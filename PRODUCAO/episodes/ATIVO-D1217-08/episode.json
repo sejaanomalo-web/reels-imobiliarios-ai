@@ -1,0 +1,475 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1217-08",
+ "lote": "D1217",
+ "title": "A dívida que vem junto",
+ "outputDir": "ATIVO_D1217_08",
+ "deliverables": {
+  "final": "ATIVO_D1217_08_FINAL.mp4",
+  "narration": "ATIVO_D1217_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1217_08_legendas.srt",
+  "cover": "ATIVO_D1217_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-17/ATIVO-D1217-08_a_divida_que_vem_junto.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se, junto com a chave, o comprador recebesse a dívida do condomínio?",
+   "caption": "E se, | junto com a *chave,* | o comprador | recebesse a *dívida* | do condomínio?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "lei",
+   "text": "Pela lei, quem compra o apartamento responde pelas dívidas de condomínio do vendedor, com multa e juros.",
+   "caption": "Pela *lei,* | quem compra | o apartamento | *responde* | pelas dívidas de condomínio | do *vendedor,* | com *multa* e juros.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "imovel",
+   "text": "A dívida não fica com a pessoa. Fica com o imóvel.",
+   "caption": "A dívida | não fica | com a *pessoa.* | Fica com o *imóvel.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Quem confere antes não descobre depois.",
+   "caption": "Quem *confere* antes | não *descobre* depois.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes da escritura, peça ao vendedor a declaração de quitação do condomínio, assinada pelo síndico ou pela administradora.",
+   "caption": "Antes da *escritura,* | peça ao vendedor | a declaração | de *quitação* | do condomínio, | assinada pelo *síndico* | ou pela administradora.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Seu cliente recebe a chave, e só a chave.",
+   "caption": "Seu cliente | recebe a *chave,* | e *só* a chave.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "lei": 0.35,
+  "imovel": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_chave": {
+   "seg": "s1",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_divida": {
+   "seg": "s1",
+   "word": "dívida",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_lei": {
+   "seg": "s2",
+   "word": "lei",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_responde": {
+   "seg": "s2",
+   "word": "responde",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_vendedor": {
+   "seg": "s2",
+   "word": "vendedor",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_multa": {
+   "seg": "s2",
+   "word": "multa",
+   "edge": "start",
+   "offset": 0
+  },
+  "i_pessoa": {
+   "seg": "s3",
+   "word": "pessoa",
+   "edge": "start",
+   "offset": 0
+  },
+  "i_imovel": {
+   "seg": "s3",
+   "word": "imóvel",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_confere": {
+   "seg": "s4",
+   "word": "confere",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_descobre": {
+   "seg": "s4",
+   "word": "descobre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escritura": {
+   "seg": "s5",
+   "word": "escritura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quitacao": {
+   "seg": "s5",
+   "word": "quitação",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sindico": {
+   "seg": "s5",
+   "word": "síndico",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_chave": {
+   "seg": "s6",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_so": {
+   "seg": "s6",
+   "word": "só",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_chave",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "l_lei",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "l_vendedor",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "i_pessoa",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_confere",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_escritura",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_sindico",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_so",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_divida",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_confere",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_so",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T04",
+  "ancoras": {
+   "virada": "cue:v_confere",
+   "insight": "cue:a_escritura",
+   "resolucao": "cue:d_so"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "chave com placa de débito; pilha ALERTA no prédio.",
+  "justificativaHorario": "08h: informação útil cedo.",
+  "trilha": "T04",
+  "justificativaTrilha": "tensão da dívida escondida.",
+  "data": "2026-12-17",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-17.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}

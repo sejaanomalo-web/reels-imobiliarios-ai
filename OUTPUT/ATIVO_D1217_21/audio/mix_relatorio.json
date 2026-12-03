@@ -1,0 +1,65 @@
+{
+ "final_lufs": "-15.19",
+ "final_true_peak": "-1.96",
+ "final_lra": "3.20",
+ "narracao_lufs": "-18.77",
+ "trilha_lufs": "-27.11",
+ "efeitos_lufs": "-39.52",
+ "eventos": 20,
+ "mixagem": "v2",
+ "trilha": "T05",
+ "licenca_trilha": "autorizada",
+ "v2": {
+  "pausa_lu": -4.0,
+  "duck_graves_db": -3.0,
+  "duck_medios_db": -10.0,
+  "cta_extra_db": -2.0,
+  "corte_hz": 250,
+  "ataque_s": 0.08,
+  "retorno_s": 0.3,
+  "junta_pausas_s": 0.35,
+  "voz_lufs": -18.8,
+  "trilha_lufs_origem": -22.9
+ },
+ "trilha_plano": {
+  "modo": "SHORTEN",
+  "ancoras": [
+   {
+    "funcao": "virada",
+    "secao": "b",
+    "alvo": 12.52,
+    "obtido": 12.571,
+    "erro": 0.051
+   },
+   {
+    "funcao": "insight",
+    "secao": "c",
+    "alvo": 17.64,
+    "obtido": 17.568,
+    "erro": -0.072
+   }
+  ],
+  "cortes": [
+   [
+    7.575,
+    "natural"
+   ],
+   [
+    15.071,
+    "natural"
+   ],
+   [
+    27.563,
+    "natural"
+   ]
+  ],
+  "velocidade_pct": 0.0
+ },
+ "inteligibilidade": {
+  "narracao": 1.0,
+  "mixagem": 0.988,
+  "palavras": 84,
+  "queda_pontos": 1.2,
+  "aprovado": true
+ }
+}

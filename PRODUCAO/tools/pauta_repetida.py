@@ -40,7 +40,7 @@ def raiz(w: str) -> str:
 def entidades(fontes: str) -> set:
     """Autores/lugares citados (nomes próprios) e artigos de lei ('art:67-A'). Anos sozinhos não contam."""
     nomes = {norm(m) for m in re.findall(r"\b[A-Z][a-zà-ú]{3,}\b", fontes)}
-    arts = {"art:" + m.upper() for m in re.findall(r"art\.?\s*(\d+(?:-[A-Za-z])?)", fontes)}
+    arts = {"art:" + m.upper() for m in re.findall(r"art\.?\s*(\d+(?:\.\d+)*(?:-[A-Za-z])?)", fontes)}
     comuns = {"lei", "brasil", "estados", "unidos", "europa", "estudo", "pesquisa", "dados", "artigo", "journal", "review",
               "universidade", "detalhes", "situacao", "roteiro", "fontes", "origem", "nenhum", "nenhuma", "quando", "segundo",
               "rotina", "pratica", "tese", "codigo", "civil", "prefeitura", "secretaria", "psychological", "science", "consumer", "psychology"}
