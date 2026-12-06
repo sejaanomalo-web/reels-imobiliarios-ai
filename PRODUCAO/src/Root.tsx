@@ -428,6 +428,12 @@ import { D1219_10, timeline as d1219_10 } from "./episodes/ATIVO-D1219-10/Episod
 import { D1219_10Cover } from "./episodes/ATIVO-D1219-10/Cover";
 import { D1219_12, timeline as d1219_12 } from "./episodes/ATIVO-D1219-12/Episode";
 import { D1219_12Cover } from "./episodes/ATIVO-D1219-12/Cover";
+import { D1219_15, timeline as d1219_15 } from "./episodes/ATIVO-D1219-15/Episode";
+import { D1219_15Cover } from "./episodes/ATIVO-D1219-15/Cover";
+import { D1219_18, timeline as d1219_18 } from "./episodes/ATIVO-D1219-18/Episode";
+import { D1219_18Cover } from "./episodes/ATIVO-D1219-18/Cover";
+import { D1219_21, timeline as d1219_21 } from "./episodes/ATIVO-D1219-21/Episode";
+import { D1219_21Cover } from "./episodes/ATIVO-D1219-21/Cover";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -1294,6 +1300,12 @@ export const RemotionRoot: React.FC = () => (
       <Still id="ATIVO-D1219-10-Capa" component={D1219_10Cover} width={VIDEO.width} height={VIDEO.height} />
       <Composition id="ATIVO-D1219-12" component={D1219_12} width={VIDEO.width} height={VIDEO.height} fps={d1219_12.fps} durationInFrames={d1219_12.durationInFrames} defaultProps={{ withAudio: true }} />
       <Still id="ATIVO-D1219-12-Capa" component={D1219_12Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1219-15" component={D1219_15} width={VIDEO.width} height={VIDEO.height} fps={d1219_15.fps} durationInFrames={d1219_15.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1219-15-Capa" component={D1219_15Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1219-18" component={D1219_18} width={VIDEO.width} height={VIDEO.height} fps={d1219_18.fps} durationInFrames={d1219_18.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1219-18-Capa" component={D1219_18Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1219-21" component={D1219_21} width={VIDEO.width} height={VIDEO.height} fps={d1219_21.fps} durationInFrames={d1219_21.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1219-21-Capa" component={D1219_21Cover} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-1" component={DemoPalitinho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-2" component={DemoDesenho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-3" component={DemoPlanta} width={VIDEO.width} height={VIDEO.height} />
