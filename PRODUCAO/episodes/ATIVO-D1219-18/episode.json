@@ -1,0 +1,557 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema",
+  "1666": "mil seiscentos e sessenta e seis"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1219-18",
+ "lote": "D1219",
+ "title": "A placa na fachada",
+ "outputDir": "ATIVO_D1219_18",
+ "deliverables": {
+  "final": "ATIVO_D1219_18_FINAL.mp4",
+  "narration": "ATIVO_D1219_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D1219_18_legendas.srt",
+  "cover": "ATIVO_D1219_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-19/ATIVO-D1219-18_a_placa_na_fachada.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Em 1666, Londres pegou fogo por dias, e milhares de casas viraram cinza.",
+   "caption": "Em *1666,* | *Londres* | pegou *fogo* por dias, | e *milhares* de casas | viraram *cinza.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "seguro",
+   "text": "Poucos anos depois, surgiu ali um dos primeiros seguros contra incêndio para casas.",
+   "caption": "Poucos anos depois, | surgiu ali | um dos *primeiros* | *seguros* | contra *incêndio* | para casas.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "placa",
+   "text": "A casa segurada ganhava uma placa de metal na fachada, e a brigada da seguradora sabia onde apagar o fogo.",
+   "caption": "A casa *segurada* | ganhava uma *placa* | de metal na fachada, | e a *brigada* | da seguradora | sabia *onde* | apagar o fogo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "A placa respondia uma pergunta que ainda existe: quem cobre esta casa?",
+   "caption": "A placa respondia | uma *pergunta* | que ainda *existe:* | quem *cobre* | esta casa?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "No aluguel, a lei põe o seguro contra fogo com o proprietário, a não ser que o contrato diga outra coisa. Escreva no contrato quem paga.",
+   "caption": "No *aluguel,* | a *lei* põe | o seguro contra fogo | com o *proprietário,* | a não ser que o contrato | diga *outra coisa.* | *Escreva* no contrato | quem *paga.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Combinado no papel, o seguro não vira briga depois do problema.",
+   "caption": "Combinado | no *papel,* | o seguro | não vira *briga* | depois do problema.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "seguro": 0.35,
+  "placa": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_1666": {
+   "seg": "s1",
+   "word": "1666",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_londres": {
+   "seg": "s1",
+   "word": "Londres",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_fogo": {
+   "seg": "s1",
+   "word": "fogo",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_milhares": {
+   "seg": "s1",
+   "word": "milhares",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cinza": {
+   "seg": "s1",
+   "word": "cinza",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_primeiros": {
+   "seg": "s2",
+   "word": "primeiros",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_seguros": {
+   "seg": "s2",
+   "word": "seguros",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_incendio": {
+   "seg": "s2",
+   "word": "incêndio",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_segurada": {
+   "seg": "s3",
+   "word": "segurada",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_placa": {
+   "seg": "s3",
+   "word": "placa",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_brigada": {
+   "seg": "s3",
+   "word": "brigada",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_onde": {
+   "seg": "s3",
+   "word": "onde",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_pergunta": {
+   "seg": "s4",
+   "word": "pergunta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_existe": {
+   "seg": "s4",
+   "word": "existe",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cobre": {
+   "seg": "s4",
+   "word": "cobre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aluguel": {
+   "seg": "s5",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lei": {
+   "seg": "s5",
+   "word": "lei",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proprietario": {
+   "seg": "s5",
+   "word": "proprietário",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_outra": {
+   "seg": "s5",
+   "word": "outra",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escreva": {
+   "seg": "s5",
+   "word": "Escreva",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_paga": {
+   "seg": "s5",
+   "word": "paga",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_papel": {
+   "seg": "s6",
+   "word": "papel",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_briga": {
+   "seg": "s6",
+   "word": "briga",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_1666",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_fogo",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_cinza",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "s_seguros",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_segurada",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_brigada",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_pergunta",
+   "offset": -0.05,
+   "sound": "impact",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_cobre",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_lei",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_outra",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_paga",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_briga",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_londres",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_pergunta",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_briga",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T04",
+  "ancoras": {
+   "virada": "cue:v_pergunta",
+   "insight": "cue:a_aluguel",
+   "resolucao": "cue:d_briga"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cidade em chamas em linha fina, placas nas fachadas, contrato com a cláusula.",
+  "justificativaHorario": "18h: história no fim da tarde.",
+  "trilha": "T04",
+  "justificativaTrilha": "tensão em movimento: fogo e corrida; T04 1× no dia.",
+  "data": "2026-12-19",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2026-12-19.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}

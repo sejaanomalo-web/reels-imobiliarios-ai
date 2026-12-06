@@ -1,0 +1,556 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1219-08",
+ "lote": "D1219",
+ "title": "O dono que não mora",
+ "outputDir": "ATIVO_D1219_08",
+ "deliverables": {
+  "final": "ATIVO_D1219_08_FINAL.mp4",
+  "narration": "ATIVO_D1219_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1219_08_legendas.srt",
+  "cover": "ATIVO_D1219_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-19/ATIVO-D1219-08_o_dono_que_nao_mora.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o cliente comprasse a casa, pagasse tudo, e não pudesse morar nela?",
+   "caption": "E se o cliente | comprasse a *casa,* | *pagasse* tudo, | e não pudesse | *morar* nela?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "usufruto",
+   "text": "Isso acontece quando a matrícula tem usufruto. É comum quando os pais doam o imóvel aos filhos e ficam com o direito de usar.",
+   "caption": "Isso acontece | quando a *matrícula* | tem *usufruto.* | É comum quando os *pais* | *doam* o imóvel | aos *filhos* | e ficam com o direito | de *usar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "dono",
+   "text": "O filho é o dono. Mas quem mora, aluga e decide o uso é o pai, até morrer ou renunciar.",
+   "caption": "O filho | é o *dono.* | Mas quem *mora,* | *aluga* | e decide o uso | é o *pai,* | até morrer | ou *renunciar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ser dono e poder morar são duas coisas diferentes.",
+   "caption": "Ser *dono* | e poder *morar* | são duas coisas | *diferentes.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na captação, leia a matrícula atualizada e procure a palavra usufruto. Se tiver, o usufrutuário precisa renunciar junto com a venda.",
+   "caption": "Na *captação,* | leia a *matrícula* atualizada | e procure a palavra | *usufruto.* | Se tiver, | o usufrutuário | precisa *renunciar* | junto com a *venda.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem lê antes vende a casa inteira, e não só o papel.",
+   "caption": "Quem *lê antes* | vende a casa *inteira,* | e não só | o *papel.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "usufruto": 0.35,
+  "dono": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_casa": {
+   "seg": "s1",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_pagasse": {
+   "seg": "s1",
+   "word": "pagasse",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_morar": {
+   "seg": "s1",
+   "word": "morar",
+   "edge": "start",
+   "offset": 0
+  },
+  "u_matricula": {
+   "seg": "s2",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "u_usufruto": {
+   "seg": "s2",
+   "word": "usufruto",
+   "edge": "start",
+   "offset": 0
+  },
+  "u_pais": {
+   "seg": "s2",
+   "word": "pais",
+   "edge": "start",
+   "offset": 0
+  },
+  "u_filhos": {
+   "seg": "s2",
+   "word": "filhos",
+   "edge": "start",
+   "offset": 0
+  },
+  "u_usar": {
+   "seg": "s2",
+   "word": "usar",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_dono": {
+   "seg": "s3",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_mora": {
+   "seg": "s3",
+   "word": "mora",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_pai": {
+   "seg": "s3",
+   "word": "pai",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_renunciar": {
+   "seg": "s3",
+   "word": "renunciar",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dono": {
+   "seg": "s4",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_morar": {
+   "seg": "s4",
+   "word": "morar",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_diferentes": {
+   "seg": "s4",
+   "word": "diferentes",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_captacao": {
+   "seg": "s5",
+   "word": "captação",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_matricula": {
+   "seg": "s5",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_usufruto": {
+   "seg": "s5",
+   "word": "usufruto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_renunciar": {
+   "seg": "s5",
+   "word": "renunciar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_venda": {
+   "seg": "s5",
+   "word": "venda",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_le": {
+   "seg": "s6",
+   "word": "lê",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_inteira": {
+   "seg": "s6",
+   "word": "inteira",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_papel": {
+   "seg": "s6",
+   "word": "papel",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_casa",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_morar",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "u_usufruto",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "u_filhos",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "o_dono",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "o_pai",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_dono",
+   "offset": -0.05,
+   "sound": "impact",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_diferentes",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_matricula",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_renunciar",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_le",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_papel",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_pagasse",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_dono",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_papel",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T01",
+  "ancoras": {
+   "virada": "cue:v_dono",
+   "insight": "cue:a_captacao",
+   "resolucao": "cue:d_papel"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "dono com a chave na mão e outra figura morando dentro; a porta que não abre.",
+  "justificativaHorario": "08h: informação útil cedo.",
+  "trilha": "T01",
+  "justificativaTrilha": "cama de explicação: regra jurídica com uma ação; T01 volta às 21h, nunca seguido.",
+  "data": "2026-12-19",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-19.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}
