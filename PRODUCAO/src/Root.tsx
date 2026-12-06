@@ -408,6 +408,8 @@ import { D1217_15, timeline as d1217_15 } from "./episodes/ATIVO-D1217-15/Episod
 import { D1217_15Cover } from "./episodes/ATIVO-D1217-15/Cover";
 import { D1217_18, timeline as d1217_18 } from "./episodes/ATIVO-D1217-18/Episode";
 import { D1217_18Cover } from "./episodes/ATIVO-D1217-18/Cover";
+import { D1217_21, timeline as d1217_21 } from "./episodes/ATIVO-D1217-21/Episode";
+import { D1217_21Cover } from "./episodes/ATIVO-D1217-21/Cover";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -1254,6 +1256,8 @@ export const RemotionRoot: React.FC = () => (
       <Still id="ATIVO-D1217-15-Capa" component={D1217_15Cover} width={VIDEO.width} height={VIDEO.height} />
       <Composition id="ATIVO-D1217-18" component={D1217_18} width={VIDEO.width} height={VIDEO.height} fps={d1217_18.fps} durationInFrames={d1217_18.durationInFrames} defaultProps={{ withAudio: true }} />
       <Still id="ATIVO-D1217-18-Capa" component={D1217_18Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1217-21" component={D1217_21} width={VIDEO.width} height={VIDEO.height} fps={d1217_21.fps} durationInFrames={d1217_21.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1217-21-Capa" component={D1217_21Cover} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-1" component={DemoPalitinho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-2" component={DemoDesenho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-3" component={DemoPlanta} width={VIDEO.width} height={VIDEO.height} />
