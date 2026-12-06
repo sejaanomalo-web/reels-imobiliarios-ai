@@ -13,7 +13,7 @@ export const D1218_12Cover: React.FC = () => (
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <Personagem t={0.5} x={290} y={1560} s={0.78} v={VIS.A} humor="neutro" braco={110} fala />
       <Personagem t={0.9} x={800} y={1560} s={0.76} v={VIS.comprador} seed={1} flip humor="feliz" fala />
-      <g transform="translate(420 820) scale(1.0)"><Balao texto="ENTENDEU?" w={330} /></g>
+      <g transform="translate(440 820) scale(1.0)"><Balao texto="ENTENDEU?" w={420} size={56} /></g>
       <g transform="translate(780 860) scale(1.3)"><Balao texto="SIM!" w={200} /></g>
     </svg>
     <div style={{ position: "absolute", left: 50, right: 50, top: 320, textAlign: "center", fontWeight: 800, fontSize: 96, lineHeight: 0.96, letterSpacing: "-0.04em", textTransform: "uppercase", WebkitTextStroke: "16px #0A0A0C", paintOrder: "stroke fill", color: "#fff" }}>

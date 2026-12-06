@@ -487,7 +487,7 @@ const NEG = /^(isoladas|nem|acontecer|qualquer|pessoa|competir|não)[,.?!]*$/i;
  * Legenda karaokê no CENTRO (padrão das referências): 1–3 palavras, ainda não falada = cinza, falada = branca e "salta",
  * palavra-chave = verde da marca, palavra negativa = vermelho. Contorno escuro grosso para ler sobre qualquer cena.
  */
-export const LegendaKaraoke: React.FC<{ t: number; chunks: CaptionChunk[]; y?: number; size?: number; negativas?: RegExp }> = ({ t, chunks, y = 1040, size = 80, negativas }) => {
+export const LegendaKaraoke: React.FC<{ t: number; chunks: CaptionChunk[]; y?: number; size?: number; negativas?: RegExp; /** blocos (texto inteiro) em que nenhuma palavra fica vermelha, p. ex. "não sei" como conduta certa */ semNegativa?: RegExp }> = ({ t, chunks, y = 1040, size = 80, negativas, semNegativa }) => {
   const chunk = chunks.find((c) => t >= c.start - 0.02 && t < c.end);
   if (!chunk) return null;
   const inS = pop(t, chunk.start - 0.02);
@@ -498,7 +498,7 @@ export const LegendaKaraoke: React.FC<{ t: number; chunks: CaptionChunk[]; y?: n
         const sal = dita ? pop(t, w.start - 0.03) : 0;
         // negativa: lista fixa, lista do episódio, ou palavra logo depois de "não/nem" no mesmo bloco ("NÃO PROVA")
         const prev = i > 0 ? chunk.words[i - 1].text : "";
-        const neg = NEG.test(w.text) || (negativas ? negativas.test(w.text) : false) || (/^(não|nem)$/i.test(prev) && w.emph);
+        const neg = !(semNegativa && semNegativa.test(chunk.words.map((q) => q.text).join(" "))) && (NEG.test(w.text) || (negativas ? negativas.test(w.text) : false) || (/^(não|nem)$/i.test(prev) && w.emph));
         const cor = !dita ? PENDENTE : neg && (w.emph || /^(não|nem)$/i.test(w.text)) ? RED : w.emph ? A.hex : BRANCO;
         return (
           <span key={i} style={{ display: "inline-block", color: cor, WebkitTextStroke: `${size * 0.16}px ${CONTORNO}`, paintOrder: "stroke fill", textShadow: "0 6px 18px rgba(0,0,0,0.7)", transform: `scale(${dita ? 1 + 0.12 * Math.min(1, 6 / Math.max(1, w.text.length)) * Math.sin(clamp01(sal) * Math.PI) : 1})`, whiteSpace: "nowrap" }}>{w.text}</span>
