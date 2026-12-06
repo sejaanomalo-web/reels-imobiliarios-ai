@@ -1,0 +1,513 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1218-18",
+ "lote": "D1218",
+ "title": "A lei do construtor",
+ "outputDir": "ATIVO_D1218_18",
+ "deliverables": {
+  "final": "ATIVO_D1218_18_FINAL.mp4",
+  "narration": "ATIVO_D1218_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D1218_18_legendas.srt",
+  "cover": "ATIVO_D1218_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-18/ATIVO-D1218-18_a_lei_do_construtor.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Há quase quatro mil anos, uma lei dizia: se a casa cair e matar o dono, o construtor morre.",
+   "caption": "Há quase *quatro mil anos,* | uma *lei* dizia: | se a casa *cair* | e matar o dono, | o construtor *morre.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "origem",
+   "text": "Era o código de Hamurabi, na Babilônia. Proteger quem compra é uma ideia muito antiga.",
+   "caption": "Era o código | de *Hamurabi,* | na *Babilônia.* | *Proteger* quem compra | é uma ideia | muito *antiga.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "hoje",
+   "text": "Hoje, no Brasil, a lei faz o construtor responder por cinco anos pela solidez e segurança da obra.",
+   "caption": "Hoje, no *Brasil,* | a lei faz o construtor | *responder* | por *cinco anos* | pela *solidez* e segurança | da obra.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Direito que ninguém conhece não protege ninguém.",
+   "caption": "*Direito* que ninguém *conhece* | não protege *ninguém.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na venda de imóvel novo, entregue ao comprador o manual do proprietário, com os prazos de cada parte da obra.",
+   "caption": "Na venda | de imóvel *novo,* | entregue ao comprador | o *manual* do proprietário, | com os *prazos* | de cada parte da obra.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem tem o papel na mão sabe o que pode cobrar.",
+   "caption": "Quem tem o *papel* | na mão | sabe o que | pode *cobrar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "origem": 0.35,
+  "hoje": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_quatro": {
+   "seg": "s1",
+   "word": "quatro",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_lei": {
+   "seg": "s1",
+   "word": "lei",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cair": {
+   "seg": "s1",
+   "word": "cair",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_morre": {
+   "seg": "s1",
+   "word": "morre",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_hamurabi": {
+   "seg": "s2",
+   "word": "Hamurabi",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_babilonia": {
+   "seg": "s2",
+   "word": "Babilônia",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_proteger": {
+   "seg": "s2",
+   "word": "Proteger",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_antiga": {
+   "seg": "s2",
+   "word": "antiga",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_brasil": {
+   "seg": "s3",
+   "word": "Brasil",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_responder": {
+   "seg": "s3",
+   "word": "responder",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_cinco": {
+   "seg": "s3",
+   "word": "cinco",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_solidez": {
+   "seg": "s3",
+   "word": "solidez",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_direito": {
+   "seg": "s4",
+   "word": "Direito",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_conhece": {
+   "seg": "s4",
+   "word": "conhece",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_novo": {
+   "seg": "s5",
+   "word": "novo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_manual": {
+   "seg": "s5",
+   "word": "manual",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prazos": {
+   "seg": "s5",
+   "word": "prazos",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_papel": {
+   "seg": "s6",
+   "word": "papel",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_cobrar": {
+   "seg": "s6",
+   "word": "cobrar",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_quatro",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_cair",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "o_hamurabi",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "o_proteger",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "b_brasil",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "b_cinco",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_direito",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_novo",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_prazos",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_cobrar",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_lei",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_direito",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_cobrar",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T03",
+  "ancoras": {
+   "virada": "cue:v_direito",
+   "insight": "cue:a_manual",
+   "resolucao": "cue:d_cobrar"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "casa de tijolos de barro que desaba; prédio novo com placa 5 ANOS.",
+  "justificativaHorario": "18h: volta para casa, história.",
+  "trilha": "T03",
+  "justificativaTrilha": "arco de descoberta do passado ao presente.",
+  "data": "2026-12-18",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2026-12-18.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}

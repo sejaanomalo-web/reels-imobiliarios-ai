@@ -1,0 +1,906 @@
+{
+ "id": "ATIVO-D1218-08",
+ "title": "A assinatura que faltou",
+ "fps": 30,
+ "duration": 34.8,
+ "durationInFrames": 1044,
+ "narrationEnd": 32.586,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.04
+  },
+  {
+   "id": "lei",
+   "start": 5.04,
+   "end": 12.11
+  },
+  {
+   "id": "anulada",
+   "start": 12.11,
+   "end": 15.52
+  },
+  {
+   "id": "virada",
+   "start": 15.52,
+   "end": 18.19
+  },
+  {
+   "id": "acao",
+   "start": 18.19,
+   "end": 23.905
+  },
+  {
+   "id": "desfecho",
+   "start": 23.905,
+   "end": 27.555
+  },
+  {
+   "id": "cta",
+   "start": 27.555,
+   "end": 34.8
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o vendedor assinasse a venda sozinho, e o cônjuge dele não?",
+   "start": 0.2,
+   "end": 4.84
+  },
+  {
+   "id": "s2",
+   "scene": "lei",
+   "text": "Pela lei, quem é casado precisa da autorização do cônjuge para vender um imóvel, salvo no regime de separação absoluta de bens.",
+   "start": 5.24,
+   "end": 11.94
+  },
+  {
+   "id": "s3",
+   "scene": "anulada",
+   "text": "Sem essa assinatura, a venda pode ser anulada depois.",
+   "start": 12.28,
+   "end": 15.32
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Antes do preço, vem o estado civil.",
+   "start": 15.72,
+   "end": 18.02
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "No primeiro contato com o vendedor, pergunte se ele é casado, em qual regime, e peça a certidão de casamento.",
+   "start": 18.36,
+   "end": 23.69
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Duas assinaturas no começo evitam um processo no fim.",
+   "start": 24.12,
+   "end": 27.39
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 27.72,
+   "end": 32.14
+  }
+ ],
+ "cues": {
+  "h_vendedor": 1.32,
+  "h_sozinho": 3.0,
+  "h_conjuge": 3.88,
+  "l_lei": 5.56,
+  "l_casado": 6.44,
+  "l_autorizacao": 7.48,
+  "l_separacao": 10.68,
+  "n_assinatura": 12.84,
+  "n_anulada": 14.36,
+  "v_preco": 16.36,
+  "v_estado": 17.32,
+  "a_contato": 19.0,
+  "a_casado": 20.92,
+  "a_regime": 21.8,
+  "a_certidao": 22.84,
+  "d_duas": 24.12,
+  "d_processo": 26.68,
+  "cta_quer": 27.72,
+  "cta_comment": 29.0,
+  "cta_word": 29.56,
+  "cta_tiles": 30.28,
+  "cta_sys": 31.08,
+  "cta_leads": 30.76,
+  "cta_atend": 31.56,
+  "cta_direct": 31.56,
+  "cta_end": 32.14
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.2,
+   "end": 1.88,
+   "words": [
+    {
+     "text": "E",
+     "start": 0.2,
+     "end": 1.08,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 1.08,
+     "end": 1.24,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 1.24,
+     "end": 1.32,
+     "emph": false
+    },
+    {
+     "text": "vendedor",
+     "start": 1.32,
+     "end": 1.88,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.88,
+   "end": 3.0,
+   "words": [
+    {
+     "text": "assinasse",
+     "start": 1.88,
+     "end": 2.52,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 2.52,
+     "end": 2.68,
+     "emph": false
+    },
+    {
+     "text": "venda",
+     "start": 2.68,
+     "end": 3.0,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.0,
+   "end": 3.64,
+   "words": [
+    {
+     "text": "sozinho,",
+     "start": 3.0,
+     "end": 3.64,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.64,
+   "end": 4.76,
+   "words": [
+    {
+     "text": "e",
+     "start": 3.64,
+     "end": 3.8,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 3.8,
+     "end": 3.88,
+     "emph": false
+    },
+    {
+     "text": "cônjuge",
+     "start": 3.88,
+     "end": 4.52,
+     "emph": true
+    },
+    {
+     "text": "dele",
+     "start": 4.52,
+     "end": 4.76,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 4.76,
+   "end": 5.24,
+   "words": [
+    {
+     "text": "não?",
+     "start": 4.76,
+     "end": 4.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.24,
+   "end": 6.04,
+   "words": [
+    {
+     "text": "Pela",
+     "start": 5.24,
+     "end": 5.56,
+     "emph": false
+    },
+    {
+     "text": "lei,",
+     "start": 5.56,
+     "end": 5.91,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.04,
+   "end": 6.92,
+   "words": [
+    {
+     "text": "quem",
+     "start": 6.04,
+     "end": 6.28,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 6.28,
+     "end": 6.44,
+     "emph": false
+    },
+    {
+     "text": "casado",
+     "start": 6.44,
+     "end": 6.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.92,
+   "end": 7.96,
+   "words": [
+    {
+     "text": "precisa",
+     "start": 6.92,
+     "end": 7.32,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 7.32,
+     "end": 7.48,
+     "emph": false
+    },
+    {
+     "text": "autorização",
+     "start": 7.48,
+     "end": 7.96,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.96,
+   "end": 8.68,
+   "words": [
+    {
+     "text": "do",
+     "start": 7.96,
+     "end": 8.04,
+     "emph": false
+    },
+    {
+     "text": "cônjuge",
+     "start": 8.04,
+     "end": 8.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.68,
+   "end": 9.64,
+   "words": [
+    {
+     "text": "para",
+     "start": 8.68,
+     "end": 8.76,
+     "emph": false
+    },
+    {
+     "text": "vender",
+     "start": 8.76,
+     "end": 9.0,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 9.0,
+     "end": 9.08,
+     "emph": false
+    },
+    {
+     "text": "imóvel,",
+     "start": 9.08,
+     "end": 9.38,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.64,
+   "end": 10.52,
+   "words": [
+    {
+     "text": "salvo",
+     "start": 9.64,
+     "end": 10.04,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 10.04,
+     "end": 10.2,
+     "emph": false
+    },
+    {
+     "text": "regime",
+     "start": 10.2,
+     "end": 10.52,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.52,
+   "end": 11.64,
+   "words": [
+    {
+     "text": "de",
+     "start": 10.52,
+     "end": 10.68,
+     "emph": false
+    },
+    {
+     "text": "separação",
+     "start": 10.68,
+     "end": 11.16,
+     "emph": true
+    },
+    {
+     "text": "absoluta",
+     "start": 11.16,
+     "end": 11.64,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 11.64,
+   "end": 12.28,
+   "words": [
+    {
+     "text": "de",
+     "start": 11.64,
+     "end": 11.72,
+     "emph": false
+    },
+    {
+     "text": "bens.",
+     "start": 11.72,
+     "end": 11.94,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.28,
+   "end": 13.48,
+   "words": [
+    {
+     "text": "Sem",
+     "start": 12.28,
+     "end": 12.35,
+     "emph": false
+    },
+    {
+     "text": "essa",
+     "start": 12.6,
+     "end": 12.84,
+     "emph": false
+    },
+    {
+     "text": "assinatura,",
+     "start": 12.84,
+     "end": 13.48,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.48,
+   "end": 13.96,
+   "words": [
+    {
+     "text": "a",
+     "start": 13.48,
+     "end": 13.64,
+     "emph": false
+    },
+    {
+     "text": "venda",
+     "start": 13.64,
+     "end": 13.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.96,
+   "end": 14.92,
+   "words": [
+    {
+     "text": "pode",
+     "start": 13.96,
+     "end": 14.2,
+     "emph": false
+    },
+    {
+     "text": "ser",
+     "start": 14.2,
+     "end": 14.36,
+     "emph": false
+    },
+    {
+     "text": "anulada",
+     "start": 14.36,
+     "end": 14.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.92,
+   "end": 15.72,
+   "words": [
+    {
+     "text": "depois.",
+     "start": 14.92,
+     "end": 15.32,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.72,
+   "end": 16.84,
+   "words": [
+    {
+     "text": "Antes",
+     "start": 15.72,
+     "end": 15.79,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 16.2,
+     "end": 16.36,
+     "emph": false
+    },
+    {
+     "text": "preço,",
+     "start": 16.36,
+     "end": 16.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.84,
+   "end": 18.36,
+   "words": [
+    {
+     "text": "vem",
+     "start": 16.84,
+     "end": 17.16,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 17.16,
+     "end": 17.32,
+     "emph": false
+    },
+    {
+     "text": "estado",
+     "start": 17.32,
+     "end": 17.72,
+     "emph": true
+    },
+    {
+     "text": "civil.",
+     "start": 17.72,
+     "end": 18.02,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 18.36,
+   "end": 19.32,
+   "words": [
+    {
+     "text": "No",
+     "start": 18.36,
+     "end": 18.43,
+     "emph": false
+    },
+    {
+     "text": "primeiro",
+     "start": 18.68,
+     "end": 19.0,
+     "emph": true
+    },
+    {
+     "text": "contato",
+     "start": 19.0,
+     "end": 19.32,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 19.32,
+   "end": 20.12,
+   "words": [
+    {
+     "text": "com",
+     "start": 19.32,
+     "end": 19.48,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 19.48,
+     "end": 19.56,
+     "emph": false
+    },
+    {
+     "text": "vendedor,",
+     "start": 19.56,
+     "end": 19.95,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.12,
+   "end": 21.4,
+   "words": [
+    {
+     "text": "pergunte",
+     "start": 20.12,
+     "end": 20.52,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 20.52,
+     "end": 20.68,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 20.68,
+     "end": 20.84,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 20.84,
+     "end": 20.92,
+     "emph": false
+    },
+    {
+     "text": "casado,",
+     "start": 20.92,
+     "end": 21.22,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.4,
+   "end": 22.28,
+   "words": [
+    {
+     "text": "em",
+     "start": 21.4,
+     "end": 21.56,
+     "emph": false
+    },
+    {
+     "text": "qual",
+     "start": 21.56,
+     "end": 21.8,
+     "emph": false
+    },
+    {
+     "text": "regime,",
+     "start": 21.8,
+     "end": 22.28,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.28,
+   "end": 23.32,
+   "words": [
+    {
+     "text": "e",
+     "start": 22.28,
+     "end": 22.44,
+     "emph": false
+    },
+    {
+     "text": "peça",
+     "start": 22.44,
+     "end": 22.76,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 22.76,
+     "end": 22.84,
+     "emph": false
+    },
+    {
+     "text": "certidão",
+     "start": 22.84,
+     "end": 23.32,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.32,
+   "end": 24.12,
+   "words": [
+    {
+     "text": "de",
+     "start": 23.32,
+     "end": 23.4,
+     "emph": false
+    },
+    {
+     "text": "casamento.",
+     "start": 23.4,
+     "end": 23.69,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 24.12,
+   "end": 25.24,
+   "words": [
+    {
+     "text": "Duas",
+     "start": 24.12,
+     "end": 24.6,
+     "emph": true
+    },
+    {
+     "text": "assinaturas",
+     "start": 24.6,
+     "end": 25.24,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 25.24,
+   "end": 25.88,
+   "words": [
+    {
+     "text": "no",
+     "start": 25.24,
+     "end": 25.4,
+     "emph": false
+    },
+    {
+     "text": "começo",
+     "start": 25.4,
+     "end": 25.88,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 25.88,
+   "end": 27.16,
+   "words": [
+    {
+     "text": "evitam",
+     "start": 25.88,
+     "end": 26.52,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 26.52,
+     "end": 26.68,
+     "emph": false
+    },
+    {
+     "text": "processo",
+     "start": 26.68,
+     "end": 27.16,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 27.16,
+   "end": 27.72,
+   "words": [
+    {
+     "text": "no",
+     "start": 27.16,
+     "end": 27.32,
+     "emph": false
+    },
+    {
+     "text": "fim.",
+     "start": 27.32,
+     "end": 27.39,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 27.72,
+   "end": 29.0,
+   "words": [
+    {
+     "text": "Se",
+     "start": 27.72,
+     "end": 27.79,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 27.96,
+     "end": 28.12,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 28.12,
+     "end": 28.28,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 28.28,
+     "end": 28.83,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 29.0,
+   "end": 30.2,
+   "words": [
+    {
+     "text": "comente",
+     "start": 29.0,
+     "end": 29.45,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 29.56,
+     "end": 30.2,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 30.2,
+   "end": 31.08,
+   "words": [
+    {
+     "text": "e",
+     "start": 30.2,
+     "end": 30.28,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 30.28,
+     "end": 30.76,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 30.76,
+     "end": 31.08,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 31.08,
+   "end": 32.64,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 31.08,
+     "end": 31.41,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 31.56,
+     "end": 32.14,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

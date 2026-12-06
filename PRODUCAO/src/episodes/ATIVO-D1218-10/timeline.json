@@ -1,0 +1,807 @@
+{
+ "id": "ATIVO-D1218-10",
+ "title": "A vaga presa",
+ "fps": 30,
+ "duration": 30.633333333333333,
+ "durationInFrames": 919,
+ "narrationEnd": 28.418,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 3.445
+  },
+  {
+   "id": "mudanca",
+   "start": 3.445,
+   "end": 7.41
+  },
+  {
+   "id": "manha",
+   "start": 7.41,
+   "end": 10.02
+  },
+  {
+   "id": "virada",
+   "start": 10.02,
+   "end": 13.73
+  },
+  {
+   "id": "acao",
+   "start": 13.73,
+   "end": 20.25
+  },
+  {
+   "id": "desfecho",
+   "start": 20.25,
+   "end": 23.55
+  },
+  {
+   "id": "cta",
+   "start": 23.55,
+   "end": 30.633
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Tem vaga para dois carros? Tem, respondeu o corretor.",
+   "start": 0.12,
+   "end": 3.25
+  },
+  {
+   "id": "s2",
+   "scene": "mudanca",
+   "text": "No dia da mudança, o cliente descobriu: um carro prendia o outro.",
+   "start": 3.64,
+   "end": 7.26
+  },
+  {
+   "id": "s3",
+   "scene": "manha",
+   "text": "Toda manhã, alguém tinha que descer para manobrar.",
+   "start": 7.56,
+   "end": 9.84
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Vaga não é só número. É como os carros entram e saem.",
+   "start": 10.2,
+   "end": 13.58
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes de anunciar, confira se a vaga é livre ou presa, coberta ou descoberta, e escreva isso no anúncio.",
+   "start": 13.88,
+   "end": 20.06
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O cliente decide sabendo, e não descobre na mudança.",
+   "start": 20.44,
+   "end": 23.38
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 23.72,
+   "end": 27.99
+  }
+ ],
+ "cues": {
+  "h_dois": 0.84,
+  "h_carros": 1.08,
+  "h_respondeu": 2.28,
+  "m_mudanca": 4.28,
+  "m_descobriu": 5.16,
+  "m_prendia": 6.533,
+  "t_manha": 7.88,
+  "t_descer": 8.92,
+  "t_manobrar": 9.4,
+  "v_numero": 11.24,
+  "v_entram": 12.76,
+  "v_saem": 13.32,
+  "a_anunciar": 14.36,
+  "a_livre": 16.04,
+  "a_presa": 16.6,
+  "a_coberta": 17.16,
+  "a_escreva": 18.76,
+  "d_sabendo": 21.48,
+  "d_mudanca": 23.08,
+  "cta_quer": 23.72,
+  "cta_comment": 24.84,
+  "cta_word": 25.48,
+  "cta_tiles": 26.2,
+  "cta_sys": 26.92,
+  "cta_leads": 26.68,
+  "cta_atend": 27.4,
+  "cta_direct": 27.4,
+  "cta_end": 27.99
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 0.68,
+   "words": [
+    {
+     "text": "Tem",
+     "start": 0.12,
+     "end": 0.36,
+     "emph": false
+    },
+    {
+     "text": "vaga",
+     "start": 0.36,
+     "end": 0.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 0.68,
+   "end": 1.72,
+   "words": [
+    {
+     "text": "para",
+     "start": 0.68,
+     "end": 0.84,
+     "emph": false
+    },
+    {
+     "text": "dois",
+     "start": 0.84,
+     "end": 1.08,
+     "emph": true
+    },
+    {
+     "text": "carros?",
+     "start": 1.08,
+     "end": 1.43,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.72,
+   "end": 2.28,
+   "words": [
+    {
+     "text": "Tem,",
+     "start": 1.72,
+     "end": 2.12,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.28,
+   "end": 3.64,
+   "words": [
+    {
+     "text": "respondeu",
+     "start": 2.28,
+     "end": 2.76,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 2.76,
+     "end": 2.84,
+     "emph": false
+    },
+    {
+     "text": "corretor.",
+     "start": 2.84,
+     "end": 3.25,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.64,
+   "end": 4.76,
+   "words": [
+    {
+     "text": "No",
+     "start": 3.64,
+     "end": 3.88,
+     "emph": false
+    },
+    {
+     "text": "dia",
+     "start": 3.88,
+     "end": 4.12,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 4.12,
+     "end": 4.28,
+     "emph": false
+    },
+    {
+     "text": "mudança,",
+     "start": 4.28,
+     "end": 4.76,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.76,
+   "end": 5.96,
+   "words": [
+    {
+     "text": "o",
+     "start": 4.76,
+     "end": 4.84,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 4.84,
+     "end": 5.16,
+     "emph": false
+    },
+    {
+     "text": "descobriu:",
+     "start": 5.16,
+     "end": 5.63,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.96,
+   "end": 6.533,
+   "words": [
+    {
+     "text": "um",
+     "start": 5.96,
+     "end": 6.2,
+     "emph": false
+    },
+    {
+     "text": "carro",
+     "start": 6.2,
+     "end": 6.533,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.533,
+   "end": 7.56,
+   "words": [
+    {
+     "text": "prendia",
+     "start": 6.533,
+     "end": 7.0,
+     "emph": true
+    },
+    {
+     "text": "o",
+     "start": 7.0,
+     "end": 7.08,
+     "emph": false
+    },
+    {
+     "text": "outro.",
+     "start": 7.08,
+     "end": 7.26,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 7.56,
+   "end": 8.2,
+   "words": [
+    {
+     "text": "Toda",
+     "start": 7.56,
+     "end": 7.88,
+     "emph": false
+    },
+    {
+     "text": "manhã,",
+     "start": 7.88,
+     "end": 8.2,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 8.2,
+   "end": 9.24,
+   "words": [
+    {
+     "text": "alguém",
+     "start": 8.2,
+     "end": 8.52,
+     "emph": false
+    },
+    {
+     "text": "tinha",
+     "start": 8.52,
+     "end": 8.84,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 8.84,
+     "end": 8.92,
+     "emph": false
+    },
+    {
+     "text": "descer",
+     "start": 8.92,
+     "end": 9.24,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 9.24,
+   "end": 10.2,
+   "words": [
+    {
+     "text": "para",
+     "start": 9.24,
+     "end": 9.4,
+     "emph": false
+    },
+    {
+     "text": "manobrar.",
+     "start": 9.4,
+     "end": 9.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 10.2,
+   "end": 11.8,
+   "words": [
+    {
+     "text": "Vaga",
+     "start": 10.2,
+     "end": 10.76,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 10.76,
+     "end": 10.84,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 10.84,
+     "end": 11.0,
+     "emph": false
+    },
+    {
+     "text": "só",
+     "start": 11.0,
+     "end": 11.24,
+     "emph": false
+    },
+    {
+     "text": "número.",
+     "start": 11.24,
+     "end": 11.54,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 11.8,
+   "end": 12.76,
+   "words": [
+    {
+     "text": "É",
+     "start": 11.8,
+     "end": 11.96,
+     "emph": false
+    },
+    {
+     "text": "como",
+     "start": 11.96,
+     "end": 12.2,
+     "emph": false
+    },
+    {
+     "text": "os",
+     "start": 12.2,
+     "end": 12.36,
+     "emph": false
+    },
+    {
+     "text": "carros",
+     "start": 12.36,
+     "end": 12.76,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 12.76,
+   "end": 13.88,
+   "words": [
+    {
+     "text": "entram",
+     "start": 12.76,
+     "end": 13.16,
+     "emph": true
+    },
+    {
+     "text": "e",
+     "start": 13.16,
+     "end": 13.32,
+     "emph": false
+    },
+    {
+     "text": "saem.",
+     "start": 13.32,
+     "end": 13.58,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 13.88,
+   "end": 14.92,
+   "words": [
+    {
+     "text": "Antes",
+     "start": 13.88,
+     "end": 13.95,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 14.2,
+     "end": 14.36,
+     "emph": false
+    },
+    {
+     "text": "anunciar,",
+     "start": 14.36,
+     "end": 14.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 14.92,
+   "end": 15.88,
+   "words": [
+    {
+     "text": "confira",
+     "start": 14.92,
+     "end": 15.32,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 15.32,
+     "end": 15.48,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 15.48,
+     "end": 15.56,
+     "emph": false
+    },
+    {
+     "text": "vaga",
+     "start": 15.56,
+     "end": 15.88,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 15.88,
+   "end": 17.16,
+   "words": [
+    {
+     "text": "é",
+     "start": 15.88,
+     "end": 16.04,
+     "emph": false
+    },
+    {
+     "text": "livre",
+     "start": 16.04,
+     "end": 16.44,
+     "emph": true
+    },
+    {
+     "text": "ou",
+     "start": 16.44,
+     "end": 16.6,
+     "emph": false
+    },
+    {
+     "text": "presa,",
+     "start": 16.6,
+     "end": 16.97,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 17.16,
+   "end": 18.52,
+   "words": [
+    {
+     "text": "coberta",
+     "start": 17.16,
+     "end": 17.72,
+     "emph": true
+    },
+    {
+     "text": "ou",
+     "start": 17.72,
+     "end": 17.88,
+     "emph": false
+    },
+    {
+     "text": "descoberta,",
+     "start": 17.88,
+     "end": 18.4,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 18.52,
+   "end": 19.56,
+   "words": [
+    {
+     "text": "e",
+     "start": 18.52,
+     "end": 18.59,
+     "emph": false
+    },
+    {
+     "text": "escreva",
+     "start": 18.76,
+     "end": 19.24,
+     "emph": true
+    },
+    {
+     "text": "isso",
+     "start": 19.24,
+     "end": 19.56,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 19.56,
+   "end": 20.44,
+   "words": [
+    {
+     "text": "no",
+     "start": 19.56,
+     "end": 19.72,
+     "emph": false
+    },
+    {
+     "text": "anúncio.",
+     "start": 19.72,
+     "end": 20.06,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 20.44,
+   "end": 21.48,
+   "words": [
+    {
+     "text": "O",
+     "start": 20.44,
+     "end": 20.6,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 20.6,
+     "end": 21.0,
+     "emph": false
+    },
+    {
+     "text": "decide",
+     "start": 21.0,
+     "end": 21.48,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 21.48,
+   "end": 21.96,
+   "words": [
+    {
+     "text": "sabendo,",
+     "start": 21.48,
+     "end": 21.96,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 21.96,
+   "end": 22.84,
+   "words": [
+    {
+     "text": "e",
+     "start": 21.96,
+     "end": 22.12,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 22.12,
+     "end": 22.28,
+     "emph": false
+    },
+    {
+     "text": "descobre",
+     "start": 22.28,
+     "end": 22.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 22.84,
+   "end": 23.72,
+   "words": [
+    {
+     "text": "na",
+     "start": 22.84,
+     "end": 23.08,
+     "emph": false
+    },
+    {
+     "text": "mudança.",
+     "start": 23.08,
+     "end": 23.38,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 23.72,
+   "end": 24.84,
+   "words": [
+    {
+     "text": "Se",
+     "start": 23.72,
+     "end": 23.88,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 23.88,
+     "end": 24.04,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 24.04,
+     "end": 24.2,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 24.2,
+     "end": 24.71,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 24.84,
+   "end": 26.04,
+   "words": [
+    {
+     "text": "comente",
+     "start": 24.84,
+     "end": 24.91,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 25.48,
+     "end": 26.04,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 26.04,
+   "end": 26.92,
+   "words": [
+    {
+     "text": "e",
+     "start": 26.04,
+     "end": 26.2,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 26.2,
+     "end": 26.68,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 26.68,
+     "end": 26.92,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 26.92,
+   "end": 28.49,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 26.92,
+     "end": 27.4,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 27.4,
+     "end": 27.99,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

@@ -1,0 +1,499 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1218-15",
+ "lote": "D1218",
+ "title": "Do que você vai sentir falta?",
+ "outputDir": "ATIVO_D1218_15",
+ "deliverables": {
+  "final": "ATIVO_D1218_15_FINAL.mp4",
+  "narration": "ATIVO_D1218_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D1218_15_legendas.srt",
+  "cover": "ATIVO_D1218_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-18/ATIVO-D1218-15_do_que_voce_vai_sentir_falta.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Pergunte ao proprietário: do que você vai sentir falta nesta casa?",
+   "caption": "Pergunte ao *proprietário:* | do que você vai | *sentir falta* | nesta *casa?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "sol",
+   "text": "Ele não vai falar da metragem. Vai falar do sol na cozinha de manhã, ou da rua silenciosa à noite.",
+   "caption": "Ele não vai falar | da *metragem.* | Vai falar do *sol* | na *cozinha* de manhã, | ou da rua *silenciosa* | à noite.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "foto",
+   "text": "Isso não aparece na foto. Só quem morou sabe.",
+   "caption": "Isso não aparece | na *foto.* | Só quem *morou* sabe.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Quem morou conhece o que a planta não mostra.",
+   "caption": "Quem morou *conhece* | o que a *planta* | não mostra.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Use a resposta dele na primeira linha do anúncio e, na visita, leve o cliente até esse lugar.",
+   "caption": "Use a *resposta* dele | na *primeira linha* | do anúncio | e, na *visita,* | leve o cliente | até esse *lugar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O cliente começa a querer o que o dono não queria deixar.",
+   "caption": "O cliente começa | a *querer* | o que o dono | não queria *deixar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "sol": 0.35,
+  "foto": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_proprietario": {
+   "seg": "s1",
+   "word": "proprietário",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_falta": {
+   "seg": "s1",
+   "word": "falta",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_casa": {
+   "seg": "s1",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_metragem": {
+   "seg": "s2",
+   "word": "metragem",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_sol": {
+   "seg": "s2",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_cozinha": {
+   "seg": "s2",
+   "word": "cozinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_silenciosa": {
+   "seg": "s2",
+   "word": "silenciosa",
+   "edge": "start",
+   "offset": 0
+  },
+  "f_foto": {
+   "seg": "s3",
+   "word": "foto",
+   "edge": "start",
+   "offset": 0
+  },
+  "f_morou": {
+   "seg": "s3",
+   "word": "morou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_conhece": {
+   "seg": "s4",
+   "word": "conhece",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_planta": {
+   "seg": "s4",
+   "word": "planta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_resposta": {
+   "seg": "s5",
+   "word": "resposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_primeira": {
+   "seg": "s5",
+   "word": "primeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_visita": {
+   "seg": "s5",
+   "word": "visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lugar": {
+   "seg": "s5",
+   "word": "lugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_querer": {
+   "seg": "s6",
+   "word": "querer",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_deixar": {
+   "seg": "s6",
+   "word": "deixar",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_proprietario",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_casa",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "m_sol",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "m_silenciosa",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "f_morou",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_planta",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_primeira",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_lugar",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_deixar",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_falta",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_conhece",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_deixar",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T02",
+  "ancoras": {
+   "virada": "cue:v_conhece",
+   "insight": "cue:a_resposta",
+   "resolucao": "cue:d_deixar"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta com o sol na cozinha e a rua silenciosa acendendo.",
+  "justificativaHorario": "15h: planejamento da tarde.",
+  "trilha": "T02",
+  "justificativaTrilha": "arco emocional da casa vivida.",
+  "data": "2026-12-18",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2026-12-18.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

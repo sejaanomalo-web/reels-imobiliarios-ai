@@ -1,0 +1,907 @@
+{
+ "id": "ATIVO-D1218-12",
+ "title": "Explica com as suas palavras",
+ "fps": 30,
+ "duration": 34.03333333333333,
+ "durationInFrames": 1021,
+ "narrationEnd": 31.806,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 3.365
+  },
+  {
+   "id": "saude",
+   "start": 3.365,
+   "end": 9.385
+  },
+  {
+   "id": "medico",
+   "start": 9.385,
+   "end": 15.145
+  },
+  {
+   "id": "virada",
+   "start": 15.145,
+   "end": 17.58
+  },
+  {
+   "id": "acao",
+   "start": 17.58,
+   "end": 23.505
+  },
+  {
+   "id": "desfecho",
+   "start": 23.505,
+   "end": 26.635
+  },
+  {
+   "id": "cta",
+   "start": 26.635,
+   "end": 34.033
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Pergunte: você entendeu? Quase todo mundo diz que sim.",
+   "start": 0.2,
+   "end": 3.25
+  },
+  {
+   "id": "s2",
+   "scene": "saude",
+   "text": "Na saúde, isso é tão conhecido que existe um método contra: o paciente diz sim, mesmo sem ter entendido.",
+   "start": 3.48,
+   "end": 9.21
+  },
+  {
+   "id": "s3",
+   "scene": "medico",
+   "text": "Em vez de perguntar se entendeu, o médico pede que ele explique, com as próprias palavras, o que vai fazer.",
+   "start": 9.56,
+   "end": 14.97
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Quem explica mostra o que entendeu.",
+   "start": 15.32,
+   "end": 17.36
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes da proposta, peça ao cliente: me conta como você entendeu o valor, a entrada e as parcelas.",
+   "start": 17.8,
+   "end": 23.37
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O erro aparece na conversa, e não na assinatura.",
+   "start": 23.64,
+   "end": 26.43
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 26.84,
+   "end": 31.4
+  }
+ ],
+ "cues": {
+  "h_entendeu": 1.24,
+  "h_todo": 2.28,
+  "h_sim": 3.08,
+  "s_saude": 3.72,
+  "s_metodo": 5.72,
+  "s_paciente": 6.84,
+  "m_medico": 11.4,
+  "m_explique": 12.36,
+  "m_proprias": 13.16,
+  "v_explica": 15.72,
+  "v_mostra": 16.36,
+  "a_proposta": 18.28,
+  "a_conta": 20.04,
+  "a_valor": 21.32,
+  "a_entrada": 21.96,
+  "a_parcelas": 22.76,
+  "d_erro": 23.8,
+  "d_conversa": 24.84,
+  "d_assinatura": 25.88,
+  "cta_quer": 26.84,
+  "cta_comment": 28.12,
+  "cta_word": 28.76,
+  "cta_tiles": 29.32,
+  "cta_sys": 30.2,
+  "cta_leads": 29.96,
+  "cta_atend": 30.68,
+  "cta_direct": 30.68,
+  "cta_end": 31.4
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.2,
+   "end": 0.92,
+   "words": [
+    {
+     "text": "Pergunte:",
+     "start": 0.2,
+     "end": 0.6,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 0.92,
+   "end": 1.96,
+   "words": [
+    {
+     "text": "você",
+     "start": 0.92,
+     "end": 1.24,
+     "emph": false
+    },
+    {
+     "text": "entendeu?",
+     "start": 1.24,
+     "end": 1.63,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.96,
+   "end": 2.68,
+   "words": [
+    {
+     "text": "Quase",
+     "start": 1.96,
+     "end": 2.28,
+     "emph": false
+    },
+    {
+     "text": "todo",
+     "start": 2.28,
+     "end": 2.52,
+     "emph": true
+    },
+    {
+     "text": "mundo",
+     "start": 2.52,
+     "end": 2.68,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.68,
+   "end": 3.48,
+   "words": [
+    {
+     "text": "diz",
+     "start": 2.68,
+     "end": 2.92,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 2.92,
+     "end": 3.08,
+     "emph": false
+    },
+    {
+     "text": "sim.",
+     "start": 3.08,
+     "end": 3.25,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.48,
+   "end": 4.12,
+   "words": [
+    {
+     "text": "Na",
+     "start": 3.48,
+     "end": 3.72,
+     "emph": false
+    },
+    {
+     "text": "saúde,",
+     "start": 3.72,
+     "end": 4.12,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.12,
+   "end": 5.16,
+   "words": [
+    {
+     "text": "isso",
+     "start": 4.12,
+     "end": 4.36,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 4.36,
+     "end": 4.52,
+     "emph": false
+    },
+    {
+     "text": "tão",
+     "start": 4.52,
+     "end": 4.68,
+     "emph": false
+    },
+    {
+     "text": "conhecido",
+     "start": 4.68,
+     "end": 5.16,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.16,
+   "end": 6.68,
+   "words": [
+    {
+     "text": "que",
+     "start": 5.16,
+     "end": 5.32,
+     "emph": false
+    },
+    {
+     "text": "existe",
+     "start": 5.32,
+     "end": 5.56,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 5.56,
+     "end": 5.72,
+     "emph": false
+    },
+    {
+     "text": "método",
+     "start": 5.72,
+     "end": 6.2,
+     "emph": true
+    },
+    {
+     "text": "contra:",
+     "start": 6.2,
+     "end": 6.44,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.68,
+   "end": 8.04,
+   "words": [
+    {
+     "text": "o",
+     "start": 6.68,
+     "end": 6.84,
+     "emph": false
+    },
+    {
+     "text": "paciente",
+     "start": 6.84,
+     "end": 7.32,
+     "emph": true
+    },
+    {
+     "text": "diz",
+     "start": 7.32,
+     "end": 7.64,
+     "emph": false
+    },
+    {
+     "text": "sim,",
+     "start": 7.64,
+     "end": 7.82,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.04,
+   "end": 9.56,
+   "words": [
+    {
+     "text": "mesmo",
+     "start": 8.04,
+     "end": 8.36,
+     "emph": false
+    },
+    {
+     "text": "sem",
+     "start": 8.36,
+     "end": 8.6,
+     "emph": false
+    },
+    {
+     "text": "ter",
+     "start": 8.6,
+     "end": 8.84,
+     "emph": false
+    },
+    {
+     "text": "entendido.",
+     "start": 8.84,
+     "end": 9.21,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 9.56,
+   "end": 10.52,
+   "words": [
+    {
+     "text": "Em",
+     "start": 9.56,
+     "end": 9.72,
+     "emph": false
+    },
+    {
+     "text": "vez",
+     "start": 9.72,
+     "end": 9.88,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 9.88,
+     "end": 10.04,
+     "emph": false
+    },
+    {
+     "text": "perguntar",
+     "start": 10.04,
+     "end": 10.52,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.52,
+   "end": 11.32,
+   "words": [
+    {
+     "text": "se",
+     "start": 10.52,
+     "end": 10.76,
+     "emph": false
+    },
+    {
+     "text": "entendeu,",
+     "start": 10.76,
+     "end": 11.14,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.32,
+   "end": 12.04,
+   "words": [
+    {
+     "text": "o",
+     "start": 11.32,
+     "end": 11.4,
+     "emph": false
+    },
+    {
+     "text": "médico",
+     "start": 11.4,
+     "end": 11.72,
+     "emph": true
+    },
+    {
+     "text": "pede",
+     "start": 11.72,
+     "end": 12.04,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.04,
+   "end": 12.84,
+   "words": [
+    {
+     "text": "que",
+     "start": 12.04,
+     "end": 12.2,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 12.2,
+     "end": 12.36,
+     "emph": false
+    },
+    {
+     "text": "explique,",
+     "start": 12.36,
+     "end": 12.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.84,
+   "end": 14.12,
+   "words": [
+    {
+     "text": "com",
+     "start": 12.84,
+     "end": 13.0,
+     "emph": false
+    },
+    {
+     "text": "as",
+     "start": 13.0,
+     "end": 13.16,
+     "emph": false
+    },
+    {
+     "text": "próprias",
+     "start": 13.16,
+     "end": 13.56,
+     "emph": true
+    },
+    {
+     "text": "palavras,",
+     "start": 13.56,
+     "end": 14.12,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.12,
+   "end": 15.32,
+   "words": [
+    {
+     "text": "o",
+     "start": 14.12,
+     "end": 14.28,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 14.28,
+     "end": 14.52,
+     "emph": false
+    },
+    {
+     "text": "vai",
+     "start": 14.52,
+     "end": 14.76,
+     "emph": false
+    },
+    {
+     "text": "fazer.",
+     "start": 14.76,
+     "end": 14.97,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.32,
+   "end": 16.36,
+   "words": [
+    {
+     "text": "Quem",
+     "start": 15.32,
+     "end": 15.39,
+     "emph": false
+    },
+    {
+     "text": "explica",
+     "start": 15.72,
+     "end": 16.16,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.36,
+   "end": 16.76,
+   "words": [
+    {
+     "text": "mostra",
+     "start": 16.36,
+     "end": 16.76,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.76,
+   "end": 17.8,
+   "words": [
+    {
+     "text": "o",
+     "start": 16.76,
+     "end": 16.92,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 16.92,
+     "end": 17.08,
+     "emph": false
+    },
+    {
+     "text": "entendeu.",
+     "start": 17.08,
+     "end": 17.36,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 17.8,
+   "end": 18.84,
+   "words": [
+    {
+     "text": "Antes",
+     "start": 17.8,
+     "end": 18.12,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 18.12,
+     "end": 18.28,
+     "emph": false
+    },
+    {
+     "text": "proposta,",
+     "start": 18.28,
+     "end": 18.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 18.84,
+   "end": 19.88,
+   "words": [
+    {
+     "text": "peça",
+     "start": 18.84,
+     "end": 18.91,
+     "emph": false
+    },
+    {
+     "text": "ao",
+     "start": 19.24,
+     "end": 19.4,
+     "emph": false
+    },
+    {
+     "text": "cliente:",
+     "start": 19.4,
+     "end": 19.7,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 19.88,
+   "end": 20.36,
+   "words": [
+    {
+     "text": "me",
+     "start": 19.88,
+     "end": 20.04,
+     "emph": false
+    },
+    {
+     "text": "conta",
+     "start": 20.04,
+     "end": 20.36,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.36,
+   "end": 21.24,
+   "words": [
+    {
+     "text": "como",
+     "start": 20.36,
+     "end": 20.6,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 20.6,
+     "end": 20.76,
+     "emph": false
+    },
+    {
+     "text": "entendeu",
+     "start": 20.76,
+     "end": 21.24,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.24,
+   "end": 21.8,
+   "words": [
+    {
+     "text": "o",
+     "start": 21.24,
+     "end": 21.32,
+     "emph": false
+    },
+    {
+     "text": "valor,",
+     "start": 21.32,
+     "end": 21.8,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.8,
+   "end": 22.52,
+   "words": [
+    {
+     "text": "a",
+     "start": 21.8,
+     "end": 21.96,
+     "emph": false
+    },
+    {
+     "text": "entrada",
+     "start": 21.96,
+     "end": 22.52,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.52,
+   "end": 23.64,
+   "words": [
+    {
+     "text": "e",
+     "start": 22.52,
+     "end": 22.6,
+     "emph": false
+    },
+    {
+     "text": "as",
+     "start": 22.6,
+     "end": 22.76,
+     "emph": false
+    },
+    {
+     "text": "parcelas.",
+     "start": 22.76,
+     "end": 23.37,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 23.64,
+   "end": 24.68,
+   "words": [
+    {
+     "text": "O",
+     "start": 23.64,
+     "end": 23.8,
+     "emph": false
+    },
+    {
+     "text": "erro",
+     "start": 23.8,
+     "end": 24.12,
+     "emph": true
+    },
+    {
+     "text": "aparece",
+     "start": 24.12,
+     "end": 24.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 24.68,
+   "end": 25.4,
+   "words": [
+    {
+     "text": "na",
+     "start": 24.68,
+     "end": 24.84,
+     "emph": false
+    },
+    {
+     "text": "conversa,",
+     "start": 24.84,
+     "end": 25.2,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 25.4,
+   "end": 26.84,
+   "words": [
+    {
+     "text": "e",
+     "start": 25.4,
+     "end": 25.56,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 25.56,
+     "end": 25.72,
+     "emph": false
+    },
+    {
+     "text": "na",
+     "start": 25.72,
+     "end": 25.88,
+     "emph": false
+    },
+    {
+     "text": "assinatura.",
+     "start": 25.88,
+     "end": 26.43,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 26.84,
+   "end": 28.12,
+   "words": [
+    {
+     "text": "Se",
+     "start": 26.84,
+     "end": 26.91,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 27.08,
+     "end": 27.32,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 27.32,
+     "end": 27.48,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 27.48,
+     "end": 28.0,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 28.12,
+   "end": 29.24,
+   "words": [
+    {
+     "text": "comente",
+     "start": 28.12,
+     "end": 28.76,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 28.76,
+     "end": 29.24,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 29.24,
+   "end": 30.2,
+   "words": [
+    {
+     "text": "e",
+     "start": 29.24,
+     "end": 29.32,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 29.32,
+     "end": 29.96,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 29.96,
+     "end": 30.2,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 30.2,
+   "end": 31.9,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 30.2,
+     "end": 30.68,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 30.68,
+     "end": 31.4,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
