@@ -51,7 +51,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
   const tA = c.g_vontade - 0.5;
   const tB = c.m_memoria - 0.5;
   const tC = c.v_recorte - 0.5;
-  const tD = c.a_troque - 0.5;
+  const tD = c.a_troque - 0.25;
   const tE = c.d_recorte - 0.6;
   const tFim = c.cta_quer - 0.05;
   return [
@@ -76,7 +76,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "2 alguém = todo mundo", a: tA, b: tB, clima: "tensao", vin: 0.8, push: 0.01, hits: [c.g_grande, c.g_qualquer], punch: [{ at: c.g_qualquer, s: 1.05 }],
-      svg: (t) => <Multidao t={t} at={c.g_alguem - 0.2} />,
+      svg: (t) => <Multidao t={t} at={c.g_grande - 0.3} />,
       html: (t) => (
         <>
           <Etiqueta t={t} at={tA + 0.1} x={540} y={480} texto="NÃO É MÁ VONTADE" cor="white" size={44} />
@@ -116,7 +116,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
       html: (t) => (
         <>
           <Etiqueta t={t} at={c.v_recorte - 0.2} x={540} y={480} texto="UMA PERGUNTA COM RECORTE" cor="green" size={40} />
-          <Carimbo t={t} at={c.v_hora - 0.05} x={540} y={640} texto="UM ROSTO NA HORA" cor="green" size={60} rot={-4} />
+          <Carimbo t={t} at={c.v_rosto + 0.25} x={540} y={640} texto="UM ROSTO NA HORA" cor="green" size={60} rot={-4} />
         </>
       ),
       selo: (t) => <Selo t={t} at={tC + 0.05} texto="A VIRADA" cor="green" />,
@@ -160,7 +160,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           <Holofote x={540} chao={FLOOR} w={880} cor={aa(1)} p={0.9} />
           <Personagem t={t} x={290} y={FLOOR} s={0.68} v={VIS.A} acentos={ac} humor="feliz" braco={gesto(t, c.d_nome - 0.2, 10, 140)} />
           <Personagem t={t} x={800} y={FLOOR} s={0.68} v={VIS.comprador} seed={2} flip humor="feliz" fala={t > c.d_recorte && t < c.d_nome + 0.4} braco={gesto(t, c.d_recorte, 10, 120)} />
-          {t >= c.d_recorte - 0.1 ? <Pop t={t} at={c.d_recorte - 0.1} x={720} y={800}><Balao texto="A ANA, DO MEU TRABALHO!" w={660} size={44} cauda={-1} /></Pop> : null}
+          {t >= c.d_recorte - 0.1 ? <Pop t={t} at={c.d_recorte - 0.1} x={590} y={800}><Balao texto="A ANA, DO MEU TRABALHO!" w={660} size={44} cauda={-1} /></Pop> : null}
         </>
       ),
       html: (t) => <Carimbo t={t} at={c.d_nome - 0.05} x={540} y={560} texto="TEM UM NOME" cor="green" size={70} rot={-4} />,
