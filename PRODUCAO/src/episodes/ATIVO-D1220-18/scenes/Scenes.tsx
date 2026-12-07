@@ -15,7 +15,7 @@ import {
  * ônibus brotam no anel; o corretor (gravata verde) e o cliente fazem o caminho juntos → tudo acende: rotina. Ilustrativo.
  */
 const G: React.FC<{ children: React.ReactNode }> = ({ children }) => <span style={{ color: A.hex }}>{children}</span>;
-const FAB: V3 = [-3.6, 0, -2.0];
+const FAB: V3 = [-5.2, 0, 1.2];
 const VILA: V3[] = [-1.5, 0, 1.5, 3.0].flatMap((x) => [[x, 0, 1.0] as V3, [x, 0, 2.6] as V3]);
 const ESC: V3 = [4.8, 0, -1.8];
 const ARM: V3 = [1.8, 0, -2.2];
@@ -25,8 +25,8 @@ const OPER: V3[] = [[-2.4, 0, 0.2], [-1.8, 0, 0.5], [-1.2, 0, 0.2]];
 const PRED: V3 = [16, 0, 0];
 const PAD: V3 = [19.8, 0, 1.6];
 const FARM2: V3 = [12.2, 0, 1.8];
-const ESC2: V3 = [16, 0, -3.8];
-const PONTO: V3 = [19.4, 0, -2.4];
+const ESC2: V3 = [13.4, 0, -1.2];
+const PONTO: V3 = [19.6, 0, -1.6];
 const CTA_BASE: V3 = [30, 0, -12];
 const ini = (tl: Timeline, id: string) => tl.scenes.find((s) => s.id === id)?.start ?? 0;
 const add = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
@@ -48,18 +48,18 @@ const deriva = (t: number, c: Record<string, number>, cam: Cam): Cam => {
   return { ...cam, pos: [cam.pos[0] + k * 0.45 * Math.sin(t * 0.41), cam.pos[1] + k * 0.2 * Math.sin(t * 0.33 + 1), cam.pos[2] - k * 0.4 * Math.sin(t * 0.27 + 0.5)] };
 };
 export const camera = (t: number, c: Record<string, number>, tl: Timeline): Cam => deriva(t, c, camAt(t, [
-  { t: 0, pos: [3.4, 4.6, 7.4], alvo: [-3.0, 1.4, -1.8], fov: 38 },
+  { t: 0, pos: [1.8, 4.6, 9.8], alvo: [-5.0, 1.4, 0.4], fov: 38 },
   { t: c.h_vila, pos: [6.4, 6.0, 10.4], alvo: [0.2, 0.6, 0.4], fov: 40, e: ease.inOut },
   { t: c.h_escola, pos: [8.0, 7.0, 11.4], alvo: [1.0, 0.6, -0.4], fov: 40, e: ease.inOut },
   { t: c.n_passos, pos: [6.6, 7.4, 10.0], alvo: [0.8, 0.4, -0.4], fov: 40, e: ease.inOut },
-  { t: c.p_capela, pos: [9.4, 5.6, 9.4], alvo: [3.6, 0.8, 1.0], fov: 40, e: ease.inOut },
+  { t: c.p_capela, pos: [11.0, 7.6, 12.6], alvo: [2.6, 0.6, 0.6], fov: 40, e: ease.inOut },
   { t: c.p_lugar, pos: [8.0, 7.2, 11.4], alvo: [0.8, 0.6, 0.0], fov: 40, e: ease.inOut },
-  { t: c.v_casa + 0.2, pos: [19.6, 6.6, 10.8], alvo: [16, 1.0, 0.4], fov: 40, e: ease.inOut },
-  { t: c.v_volta, pos: [16.2, 11.0, 13.4], alvo: [16, 0, 0.0], fov: 40, e: ease.inOut },
-  { t: c.a_ponto, pos: [16.8, 11.4, 13.8], alvo: [16, 0.3, -0.2], fov: 40, e: ease.inOut },
-  { t: c.a_junto + 0.3, pos: [21.6, 6.6, 9.8], alvo: [18.2, 0.6, 1.2], fov: 40, e: ease.inOut },
-  { t: c.d_rotina, pos: [16.6, 11.2, 14.2], alvo: [16, 0.3, -0.2], fov: 40, e: ease.inOut },
-  { t: c.cta_quer - 0.3, pos: [16.8, 11.4, 14.6], alvo: [16, 0.3, -0.2], fov: 40 },
+  { t: c.v_casa + 0.2, pos: [20.4, 8.4, 13.6], alvo: [16, 1.4, 0.4], fov: 40, e: ease.inOut },
+  { t: c.v_volta, pos: [16.2, 12.6, 15.2], alvo: [16, 0, -0.4], fov: 40, e: ease.inOut },
+  { t: c.a_ponto, pos: [16.8, 13.2, 15.8], alvo: [16, 0.0, -0.6], fov: 40, e: ease.inOut },
+  { t: c.a_junto + 0.3, pos: [18.8, 11.2, 14.0], alvo: [17.6, 0.0, 0.6], fov: 40, e: ease.inOut },
+  { t: c.d_rotina, pos: [16.6, 13.0, 15.8], alvo: [16, 0.0, -0.6], fov: 40, e: ease.inOut },
+  { t: c.cta_quer - 0.3, pos: [16.8, 13.2, 16.2], alvo: [16, 0.0, -0.6], fov: 40 },
   { t: c.cta_quer + 0.9, pos: [CTA_BASE[0], 9.0, CTA_BASE[2] + 13.5], alvo: [CTA_BASE[0], 2.1, CTA_BASE[2] - 0.8], fov: 38, e: ease.inOut },
   { t: c.cta_comment - 0.2, pos: [CTA_BASE[0], 9.2, CTA_BASE[2] + 13.8], alvo: [CTA_BASE[0], 2.2, CTA_BASE[2] - 0.8], fov: 38 },
   { t: c.cta_comment + 0.5, pos: [CTA_BASE[0], 10.0, CTA_BASE[2] + 15.0], alvo: [CTA_BASE[0], 3.2, CTA_BASE[2] - 1.0], fov: 38, e: ease.inOut },
@@ -92,10 +92,10 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
       <Poeira t={t} centro={[8, 2, 0]} n={24} />
       <Bloco pos={[12, 0, 0]} tam={[40, 0.02, 16]} surge={s(0.05, 0.2) * fimCena} mat="grafite" />
       {/* 1917: a fábrica e a chaminé */}
-      <Bloco pos={FAB} tam={[3.0, 1.4, 2.0]} surge={s(c.h_fabrica, 0.4) * fimCena} mat="grafite" acende={0} />
-      <Bloco pos={add(FAB, [-1.0, 0, -0.5])} tam={[0.42, 3.4, 0.42]} surge={s(c.h_fabrica + 0.2, 0.4) * fimCena} mat="grafite" />
+      <Bloco pos={FAB} tam={[3.0, 1.4, 2.0]} surge={s(c.h_fabrica, 0.4) * fimCena} acende={0} />
+      <Bloco pos={add(FAB, [-0.9, 0, -0.6])} tam={[0.42, 2.8, 0.42]} surge={s(c.h_fabrica + 0.2, 0.4) * fimCena} />
       {/* a vila operária */}
-      {VILA.map((p, i) => <Casa key={`v${i}`} pos={p} escala={0.55} surge={s(c.h_vila + i * 0.08, 0.3) * fimCena} acende={casas * 0.45 * (i % 3 === 2 ? 0.4 : 1)} />)}
+      {VILA.map((p, i) => <Casa key={`v${i}`} pos={p} escala={0.55} surge={s(c.h_vila + i * 0.08, 0.3) * fimCena} acende={casas * 0.3 * (i % 3 === 2 ? 0.4 : 1)} />)}
       {OPER.map((p, i) => <Boneco key={`o${i}`} pos={p} rot={0.4} escala={0.42} surge={s(c.h_operarios + i * 0.08, 0.3) * (1 - hoje) * fimCena} />)}
       <Instituicao pos={ESC} escala={0.55} surge={s(c.h_escola, 0.3) * fimCena} acende={0.35 * prog(t, c.n_escola - 0.2, 0.4) * (1 - hoje)} />
       <Bloco pos={ARM} tam={[1.6, 0.9, 1.2]} surge={s(c.h_armazem, 0.3) * fimCena} acende={0.35 * prog(t, c.n_armazem - 0.2, 0.4) * (1 - hoje)} />
@@ -136,7 +136,7 @@ export const holofote = (t: number, c: Record<string, number>, tl: Timeline) => 
 export const placas = (t: number, c: Record<string, number>, tl: Timeline): PlacaDef[] => {
   const ate = (de: number, fim: number) => prog(t, de, 0.35) * (1 - prog(t, fim, 0.3));
   return [
-    { id: "1917", pos: add(FAB, [0, 2.6, 0]), texto: "SÃO PAULO, 1917", tom: "neutra", p: ate(c.h_1917 - 0.1, c.h_vila - 0.2) },
+    { id: "1917", pos: add(FAB, [0.8, 1.8, 1.0]), texto: "SÃO PAULO, 1917", tom: "neutra", p: ate(c.h_1917 - 0.1, c.h_vila - 0.2) },
     { id: "vila", pos: [0.8, 2.0, 1.8], texto: "VILA OPERÁRIA", tom: "acento", p: ate(c.h_vila - 0.1, c.h_escola - 0.3) },
     { id: "escola", pos: add(ESC, [0, 1.9, 0]), texto: "ESCOLA", tom: "neutra", p: ate(c.h_escola - 0.1, c.n_zelia - 0.3) },
     { id: "armazem", pos: add(ARM, [0, 1.7, 0]), texto: "ARMAZÉM", tom: "neutra", p: ate(c.h_armazem - 0.1, c.n_zelia - 0.3) },
@@ -146,13 +146,13 @@ export const placas = (t: number, c: Record<string, number>, tl: Timeline): Plac
     { id: "passos", pos: [0.8, 2.2, -0.6], texto: "A POUCOS PASSOS", tom: "acento", p: ate(c.n_passos - 0.3, c.p_cem - 0.3) },
     { id: "hoje", pos: [0.8, 2.4, 0.4], texto: "1917 → HOJE", tom: "neutra", p: ate(c.p_cem - 0.1, c.p_capela - 0.2) },
     { id: "pe", pos: add(CAP, [0, 2.9, -0.9]), texto: "AINDA DE PÉ", tom: "acento", p: ate(c.p_capela - 0.1, c.v_casa - 0.6) },
-    { id: "casa", pos: add(PRED, [0, 4.4, 0]), texto: "A CASA", tom: "neutra", p: ate(c.v_casa - 0.1, c.v_dez - 0.2) },
+    { id: "casa", pos: add(PRED, [1.6, 2.4, 1.2]), texto: "A CASA", tom: "neutra", p: ate(c.v_casa - 0.1, c.v_dez - 0.2) },
     { id: "dez", pos: [PRED[0] - 4.3, 1.6, 0.2], texto: "10 MIN A PÉ", tom: "acento", p: ate(c.v_dez - 0.1, c.a_mostre - 0.2) },
     { id: "pad", pos: add(PAD, [0, 1.7, 0]), texto: "PADARIA", tom: "acento", p: ate(c.a_padaria - 0.1, c.d_perto - 0.3) },
     { id: "farm2", pos: add(FARM2, [0, 1.6, 0]), texto: "FARMÁCIA", tom: "acento", p: ate(c.a_farmacia - 0.1, c.d_perto - 0.3) },
     { id: "esc2", pos: add(ESC2, [0, 1.7, 0]), texto: "ESCOLA", tom: "acento", p: ate(c.a_escola - 0.1, c.d_perto - 0.3) },
     { id: "ponto", pos: add(PONTO, [0, 1.9, 0]), texto: "PONTO DE ÔNIBUS", tom: "acento", p: ate(c.a_ponto - 0.1, c.a_caminho - 0.3) },
-    { id: "junto", pos: [18.6, 2.6, 2.4], texto: "FAÇA O CAMINHO JUNTO", tom: "acento", p: ate(c.a_caminho - 0.1, c.d_perto - 0.3) },
-    { id: "dias", pos: add(PRED, [0, 4.4, 0]), texto: "TODOS OS DIAS", tom: "acento", p: ate(c.d_rotina - 0.1, c.cta_quer + 0.2) },
+    { id: "junto", pos: [18.0, 2.0, 3.4], texto: "FAÇA O CAMINHO JUNTO", tom: "acento", p: ate(c.a_caminho - 0.1, c.d_perto - 0.3) },
+    { id: "dias", pos: [19.4, 2.2, 2.8], texto: "TODOS OS DIAS", tom: "acento", p: ate(c.d_rotina - 0.1, c.cta_quer + 0.2) },
   ];
 };

@@ -13,8 +13,8 @@ export const D1220_18Cover: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: C.bg0, fontFamily: F.sans }}>
     <Mundo cam={{ pos: [7.4, 6.8, 10.6], alvo: [0.6, 0.6, 0.0], fov: 40 }} atm="memoria" holofote={{ pos: [0, 8, 6], alvo: [0.4, 0, 0], intensidade: 0.6 }}>
       <Bloco pos={[0, 0, 0]} tam={[24, 0.02, 14]} mat="grafite" />
-      <Bloco pos={[-3.6, 0, -2.0]} tam={[3.0, 1.4, 2.0]} mat="grafite" />
-      <Bloco pos={[-4.6, 0, -2.5]} tam={[0.42, 3.4, 0.42]} mat="grafite" />
+      <Bloco pos={[-5.2, 0, 1.2]} tam={[3.0, 1.4, 2.0]} mat="grafite" />
+      <Bloco pos={[-6.1, 0, 0.6]} tam={[0.42, 2.8, 0.42]} mat="grafite" />
       {[-1.5, 0, 1.5, 3.0].flatMap((x) => [1.0, 2.6].map((z) => <Casa key={`${x}${z}`} pos={[x, 0, z]} escala={0.55} acende={0.3} />))}
       <Instituicao pos={[4.8, 0, -1.8]} escala={0.55} acende={0.3} />
       <Bloco pos={[1.8, 0, -2.2]} tam={[1.6, 0.9, 1.2]} acende={0.3} />
