@@ -1,0 +1,562 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1220-08",
+ "lote": "D1220",
+ "title": "A parede da sala",
+ "outputDir": "ATIVO_D1220_08",
+ "deliverables": {
+  "final": "ATIVO_D1220_08_FINAL.mp4",
+  "narration": "ATIVO_D1220_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1220_08_legendas.srt",
+  "cover": "ATIVO_D1220_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-08_a_parede_da_sala.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o cliente comprar o apartamento já sonhando em derrubar aquela parede da sala?",
+   "caption": "E se o cliente | comprar o *apartamento* | já sonhando | em *derrubar* | aquela *parede* | da sala?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "plano",
+   "text": "Em condomínio, reforma não começa com a marreta. Começa com um plano.",
+   "caption": "Em *condomínio,* | reforma não começa | com a *marreta.* | Começa | com um *plano.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "norma",
+   "text": "A norma de reformas pede um plano assinado por engenheiro ou arquiteto, entregue ao síndico antes da obra.",
+   "caption": "A *norma* de reformas | pede um plano | *assinado* | por *engenheiro* | ou *arquiteto,* | entregue ao *síndico* | antes da *obra.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "E aquela parede pode estar segurando o prédio inteiro.",
+   "caption": "E aquela *parede* | pode estar *segurando* | o prédio *inteiro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Se o cliente fala em reforma, avise antes da proposta: ele vai precisar de um profissional e do aval do condomínio. E pergunte ao síndico o que o prédio exige.",
+   "caption": "Se o cliente | fala em *reforma,* | avise antes | da *proposta:* | ele vai precisar | de um *profissional* | e do *aval* | do condomínio. | E pergunte ao *síndico* | o que o prédio *exige.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Reforma combinada antes da compra não vira surpresa depois da mudança.",
+   "caption": "Reforma *combinada* | antes da compra | não vira *surpresa* | depois da *mudança.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "plano": 0.35,
+  "norma": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_apartamento": {
+   "seg": "s1",
+   "word": "apartamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_derrubar": {
+   "seg": "s1",
+   "word": "derrubar",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_parede": {
+   "seg": "s1",
+   "word": "parede",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_condominio": {
+   "seg": "s2",
+   "word": "condomínio",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_marreta": {
+   "seg": "s2",
+   "word": "marreta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_plano": {
+   "seg": "s2",
+   "word": "plano",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_norma": {
+   "seg": "s3",
+   "word": "norma",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_assinado": {
+   "seg": "s3",
+   "word": "assinado",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_engenheiro": {
+   "seg": "s3",
+   "word": "engenheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_arquiteto": {
+   "seg": "s3",
+   "word": "arquiteto",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_sindico": {
+   "seg": "s3",
+   "word": "síndico",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_obra": {
+   "seg": "s3",
+   "word": "obra",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_parede": {
+   "seg": "s4",
+   "word": "parede",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_segurando": {
+   "seg": "s4",
+   "word": "segurando",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_inteiro": {
+   "seg": "s4",
+   "word": "inteiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_reforma": {
+   "seg": "s5",
+   "word": "reforma",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proposta": {
+   "seg": "s5",
+   "word": "proposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_profissional": {
+   "seg": "s5",
+   "word": "profissional",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aval": {
+   "seg": "s5",
+   "word": "aval",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sindico": {
+   "seg": "s5",
+   "word": "síndico",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_exige": {
+   "seg": "s5",
+   "word": "exige",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_combinada": {
+   "seg": "s6",
+   "word": "combinada",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_surpresa": {
+   "seg": "s6",
+   "word": "surpresa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_mudanca": {
+   "seg": "s6",
+   "word": "mudança",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_apartamento",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_parede",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_marreta",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "n_norma",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "n_engenheiro",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "n_sindico",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_parede",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_inteiro",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_proposta",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_aval",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_exige",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_surpresa",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_derrubar",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_parede",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_mudanca",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T01",
+  "ancoras": {
+   "virada": "cue:v_parede",
+   "insight": "cue:a_reforma",
+   "resolucao": "cue:d_mudanca"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "a parede vira cota na prancha; parede estrutural marcada na planta.",
+  "justificativaHorario": "08h: informação útil cedo.",
+  "trilha": "T01",
+  "justificativaTrilha": "cama de explicação; T01 volta às 18h, nunca seguido.",
+  "data": "2026-12-20",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-20.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

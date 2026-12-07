@@ -1,0 +1,229 @@
+{
+ "plano": [
+  {
+   "secao": "a",
+   "tipo": "a",
+   "opcao": "7/18 (miolo removido, cauda 1)",
+   "fonte": [
+    0.0,
+    42.553
+   ],
+   "mantido": 15.07,
+   "removido": 27.483,
+   "saida_ini": 0.0
+  },
+  {
+   "secao": "silencio",
+   "tipo": "parada",
+   "opcao": "inteira",
+   "fonte": [
+    42.553,
+    45.051
+   ],
+   "mantido": 2.498,
+   "removido": 0.0,
+   "saida_ini": 15.07
+  },
+  {
+   "secao": "b",
+   "tipo": "b",
+   "opcao": "2/10 (miolo removido, cauda 1)",
+   "fonte": [
+    45.051,
+    70.035
+   ],
+   "mantido": 4.996,
+   "removido": 19.988,
+   "saida_ini": 17.568
+  },
+  {
+   "secao": "c",
+   "tipo": "climax",
+   "opcao": "5/7 (miolo removido, cauda 1)",
+   "fonte": [
+    70.035,
+    87.523
+   ],
+   "mantido": 12.491,
+   "removido": 4.997,
+   "saida_ini": 22.565
+  },
+  {
+   "secao": "final",
+   "tipo": "final",
+   "opcao": "inteira",
+   "fonte": [
+    87.523,
+    90.1
+   ],
+   "mantido": 2.577,
+   "removido": 0.0,
+   "saida_ini": 35.056
+  }
+ ],
+ "pecas": [
+  {
+   "secao": "a",
+   "fonte": [
+    0.0,
+    12.5722
+   ],
+   "saida": [
+    0.0,
+    12.5722
+   ]
+  },
+  {
+   "secao": "a",
+   "fonte": [
+    40.055,
+    42.553
+   ],
+   "saida": [
+    12.5722,
+    15.0702
+   ]
+  },
+  {
+   "secao": "silencio",
+   "fonte": [
+    42.553,
+    45.051
+   ],
+   "saida": [
+    15.0702,
+    17.5682
+   ]
+  },
+  {
+   "secao": "b",
+   "fonte": [
+    45.051,
+    47.5503
+   ],
+   "saida": [
+    17.5682,
+    20.0675
+   ]
+  },
+  {
+   "secao": "b",
+   "fonte": [
+    67.5378,
+    70.035
+   ],
+   "saida": [
+    20.0675,
+    22.5647
+   ]
+  },
+  {
+   "secao": "c",
+   "fonte": [
+    70.035,
+    80.03
+   ],
+   "saida": [
+    22.5647,
+    32.5597
+   ]
+  },
+  {
+   "secao": "c",
+   "fonte": [
+    85.0269,
+    87.523
+   ],
+   "saida": [
+    32.5597,
+    35.0558
+   ]
+  },
+  {
+   "secao": "final",
+   "fonte": [
+    87.523,
+    90.1
+   ],
+   "saida": [
+    35.0558,
+    37.6328
+   ]
+  }
+ ],
+ "ancoras": [
+  {
+   "funcao": "virada",
+   "secao": "b",
+   "alvo": 18.2,
+   "obtido": 17.568,
+   "erro": -0.632
+  },
+  {
+   "funcao": "insight",
+   "secao": "c",
+   "alvo": 20.68,
+   "obtido": 22.565,
+   "erro": 1.885
+  }
+ ],
+ "ancoras_ignoradas": [
+  {
+   "funcao": "resolucao",
+   "alvo": 30.36,
+   "motivo": "esta faixa não tem evento para essa função (use efeito/respiro)"
+  }
+ ],
+ "fim_musical": 37.633,
+ "custo": 61.71,
+ "modo": "SHORTEN",
+ "ref_costura": 1.5717,
+ "final": {
+  "tipo": "seco",
+  "fim_musical": 37.633,
+  "video": 38.033,
+  "ajuste": "cauda sintética 0.40 s (reverberação da última batida)",
+  "sustentacao_s": 0.315
+ },
+ "cortes": [
+  {
+   "saida": 12.572,
+   "sai_da_fonte": 12.572,
+   "entra_na_fonte": 40.055,
+   "crossfade_s": 0.04,
+   "razao": 0.85,
+   "nota": "natural",
+   "salto_amostra": 0.66
+  },
+  {
+   "saida": 20.067,
+   "sai_da_fonte": 47.55,
+   "entra_na_fonte": 67.538,
+   "crossfade_s": 0.04,
+   "razao": 0.91,
+   "nota": "natural",
+   "salto_amostra": 0.51
+  },
+  {
+   "saida": 32.56,
+   "sai_da_fonte": 80.03,
+   "entra_na_fonte": 85.027,
+   "crossfade_s": 0.04,
+   "razao": 1.17,
+   "nota": "natural",
+   "salto_amostra": 1.37
+  }
+ ],
+ "versao": 1,
+ "trilha": "T05",
+ "nome": "Batida constante",
+ "licenca": "autorizada",
+ "duracao_video": 38.033,
+ "amostras": 1825600,
+ "alteracao_velocidade_pct": 0.0,
+ "alteracao_tom_semitons": 0,
+ "lufs": -23.0,
+ "true_peak": -3.2,
+ "bpm": 96.06,
+ "tom": "Dó# (maior/menor empatados)"
+}

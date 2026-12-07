@@ -1,0 +1,615 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema",
+  "1917": "mil novecentos e dezessete"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1220-18",
+ "lote": "D1220",
+ "title": "A vila de 1917",
+ "outputDir": "ATIVO_D1220_18",
+ "deliverables": {
+  "final": "ATIVO_D1220_18_FINAL.mp4",
+  "narration": "ATIVO_D1220_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D1220_18_legendas.srt",
+  "cover": "ATIVO_D1220_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-18_a_vila_de_1917.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Em 1917, uma fábrica de São Paulo construiu uma vila inteira para os operários, com escola, armazém e farmácia na porta de casa.",
+   "caption": "Em *1917,* | uma *fábrica* | de São Paulo | construiu uma *vila inteira* | para os *operários,* | com *escola,* | *armazém* | e *farmácia* | na porta de casa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "nome",
+   "text": "Era a Vila Maria Zélia. Tinha capela, escola para as crianças e armazém para as compras do mês, tudo a poucos passos.",
+   "caption": "Era a *Vila Maria Zélia.* | Tinha *capela,* | *escola* | para as crianças | e *armazém* | para as compras do mês, | tudo a *poucos passos.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "pe",
+   "text": "Mais de cem anos depois, a capela e muitas casas continuam de pé, no mesmo lugar.",
+   "caption": "Mais de *cem anos* depois, | a *capela* | e muitas *casas* | continuam de *pé,* | no mesmo *lugar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O cliente não compra só a casa. Compra os dez minutos em volta dela.",
+   "caption": "O cliente | não compra | só a *casa.* | Compra os *dez minutos* | em *volta* dela.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na visita, mostre o que fica a pé: padaria, farmácia, escola, ponto de ônibus. Se der, faça o caminho junto com ele.",
+   "caption": "Na visita, | *mostre* | o que fica *a pé:* | *padaria,* | *farmácia,* | *escola,* | *ponto de ônibus.* | Se der, | faça o *caminho* | *junto* com ele.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O que fica perto de casa entra na rotina todos os dias.",
+   "caption": "O que fica *perto* de casa | entra na *rotina* | *todos os dias.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "nome": 0.35,
+  "pe": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_1917": {
+   "seg": "s1",
+   "word": "1917",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_fabrica": {
+   "seg": "s1",
+   "word": "fábrica",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_vila": {
+   "seg": "s1",
+   "word": "vila",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_operarios": {
+   "seg": "s1",
+   "word": "operários",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_escola": {
+   "seg": "s1",
+   "word": "escola",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_armazem": {
+   "seg": "s1",
+   "word": "armazém",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_farmacia": {
+   "seg": "s1",
+   "word": "farmácia",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_zelia": {
+   "seg": "s2",
+   "word": "Zélia",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_capela": {
+   "seg": "s2",
+   "word": "capela",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_escola": {
+   "seg": "s2",
+   "word": "escola",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_armazem": {
+   "seg": "s2",
+   "word": "armazém",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_passos": {
+   "seg": "s2",
+   "word": "passos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cem": {
+   "seg": "s3",
+   "word": "cem",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_capela": {
+   "seg": "s3",
+   "word": "capela",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_casas": {
+   "seg": "s3",
+   "word": "casas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pe": {
+   "seg": "s3",
+   "word": "pé",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lugar": {
+   "seg": "s3",
+   "word": "lugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_casa": {
+   "seg": "s4",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dez": {
+   "seg": "s4",
+   "word": "dez",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_volta": {
+   "seg": "s4",
+   "word": "volta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mostre": {
+   "seg": "s5",
+   "word": "mostre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_padaria": {
+   "seg": "s5",
+   "word": "padaria",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_farmacia": {
+   "seg": "s5",
+   "word": "farmácia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escola": {
+   "seg": "s5",
+   "word": "escola",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ponto": {
+   "seg": "s5",
+   "word": "ponto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_caminho": {
+   "seg": "s5",
+   "word": "caminho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_junto": {
+   "seg": "s5",
+   "word": "junto",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_perto": {
+   "seg": "s6",
+   "word": "perto",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_rotina": {
+   "seg": "s6",
+   "word": "rotina",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_dias": {
+   "seg": "s6",
+   "word": "dias",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_1917",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_vila",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_escola",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_farmacia",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "n_capela",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "n_armazem",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_cem",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_casas",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_lugar",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_dez",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_mostre",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_farmacia",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_ponto",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_junto",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_rotina",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_fabrica",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_casa",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_dias",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T01",
+  "ancoras": {
+   "virada": "cue:v_casa",
+   "insight": "cue:a_mostre",
+   "resolucao": "cue:d_dias"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "vila em miniatura brotando em volta da fábrica; raio de 10 min em volta do prédio de hoje.",
+  "justificativaHorario": "18h: fim do dia, conteúdo de história.",
+  "trilha": "T01",
+  "justificativaTrilha": "cama de explicação; distante do T01 das 08h.",
+  "data": "2026-12-20",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2026-12-20.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}

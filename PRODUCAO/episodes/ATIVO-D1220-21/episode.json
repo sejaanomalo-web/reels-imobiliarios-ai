@@ -1,0 +1,594 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1220-21",
+ "lote": "D1220",
+ "title": "Esse bairro é seguro?",
+ "outputDir": "ATIVO_D1220_21",
+ "deliverables": {
+  "final": "ATIVO_D1220_21_FINAL.mp4",
+  "narration": "ATIVO_D1220_21_NARRACAO.wav",
+  "subtitles": "ATIVO_D1220_21_legendas.srt",
+  "cover": "ATIVO_D1220_21_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-21_esse_bairro_e_seguro.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O cliente pergunta: esse bairro é seguro? E o corretor responde rápido: é tranquilo.",
+   "caption": "O cliente pergunta: | esse *bairro* | é *seguro?* | E o corretor | responde *rápido:* | é *tranquilo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "semana",
+   "text": "Se acontecer alguma coisa na primeira semana, essa frase vira a palavra do corretor contra a experiência do cliente.",
+   "caption": "Se *acontecer* | alguma coisa | na *primeira semana,* | essa *frase* vira | a palavra do *corretor* | *contra* | a *experiência* | do cliente.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "rua",
+   "text": "Segurança muda de rua para rua, e de um horário para outro. Ninguém consegue prometer.",
+   "caption": "Segurança *muda* | de *rua* para rua, | e de um *horário* | para outro. | *Ninguém* | consegue *prometer.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Em vez de dar opinião, entregue o jeito de conferir.",
+   "caption": "Em vez de dar *opinião,* | entregue o *jeito* | de *conferir.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Sugira passar na rua à noite, conversar com o porteiro e com os vizinhos, e consultar os dados públicos de segurança do estado.",
+   "caption": "*Sugira* | passar na rua | à *noite,* | conversar com o *porteiro* | e com os *vizinhos,* | e consultar | os *dados públicos* | de segurança | do estado.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O cliente decide pelo que viu, e confia em quem mostrou o caminho.",
+   "caption": "O cliente *decide* | pelo que *viu,* | e *confia* | em quem mostrou | o *caminho.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "semana": 0.35,
+  "rua": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_bairro": {
+   "seg": "s1",
+   "word": "bairro",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_seguro": {
+   "seg": "s1",
+   "word": "seguro",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_rapido": {
+   "seg": "s1",
+   "word": "rápido",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_tranquilo": {
+   "seg": "s1",
+   "word": "tranquilo",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_acontecer": {
+   "seg": "s2",
+   "word": "acontecer",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_semana": {
+   "seg": "s2",
+   "word": "semana",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_frase": {
+   "seg": "s2",
+   "word": "frase",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_corretor": {
+   "seg": "s2",
+   "word": "corretor",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_contra": {
+   "seg": "s2",
+   "word": "contra",
+   "edge": "start",
+   "offset": 0
+  },
+  "s_experiencia": {
+   "seg": "s2",
+   "word": "experiência",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_muda": {
+   "seg": "s3",
+   "word": "muda",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_rua": {
+   "seg": "s3",
+   "word": "rua",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_horario": {
+   "seg": "s3",
+   "word": "horário",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_ninguem": {
+   "seg": "s3",
+   "word": "Ninguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_prometer": {
+   "seg": "s3",
+   "word": "prometer",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_opiniao": {
+   "seg": "s4",
+   "word": "opinião",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_jeito": {
+   "seg": "s4",
+   "word": "jeito",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_conferir": {
+   "seg": "s4",
+   "word": "conferir",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sugira": {
+   "seg": "s5",
+   "word": "Sugira",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_noite": {
+   "seg": "s5",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_porteiro": {
+   "seg": "s5",
+   "word": "porteiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vizinhos": {
+   "seg": "s5",
+   "word": "vizinhos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dados": {
+   "seg": "s5",
+   "word": "dados",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_decide": {
+   "seg": "s6",
+   "word": "decide",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_viu": {
+   "seg": "s6",
+   "word": "viu",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_confia": {
+   "seg": "s6",
+   "word": "confia",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_caminho": {
+   "seg": "s6",
+   "word": "caminho",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_bairro",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_rapido",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "s_acontecer",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "s_frase",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "s_contra",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "r_muda",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "r_horario",
+   "offset": -0.05,
+   "sound": "impact",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "r_prometer",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_jeito",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_sugira",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_porteiro",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_dados",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_viu",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_caminho",
+   "offset": 0.0,
+   "sound": "impact",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_seguro",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_opiniao",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_caminho",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T04",
+  "ancoras": {
+   "virada": "cue:v_opiniao",
+   "insight": "cue:a_sugira",
+   "resolucao": "cue:d_caminho"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "rua noturna em linha fina, postes acendendo; corretor aponta caminhos.",
+  "justificativaHorario": "21h: noite, reflexão sobre conduta.",
+  "trilha": "T04",
+  "justificativaTrilha": "tensão em movimento: risco da promessa.",
+  "data": "2026-12-20",
+  "slot": "21:00",
+  "arquivo": "PRODUCAO/grade/2026-12-20.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}

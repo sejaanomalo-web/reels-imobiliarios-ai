@@ -1,0 +1,557 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema",
+  "BLUF": "blâf"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1220-12",
+ "lote": "D1220",
+ "title": "A resposta na primeira linha",
+ "outputDir": "ATIVO_D1220_12",
+ "deliverables": {
+  "final": "ATIVO_D1220_12_FINAL.mp4",
+  "narration": "ATIVO_D1220_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D1220_12_legendas.srt",
+  "cover": "ATIVO_D1220_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-12_a_resposta_na_primeira_linha.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "No Exército americano, a regra de escrita manda colocar a conclusão na primeira linha.",
+   "caption": "No *Exército* americano, | a regra de *escrita* | manda colocar | a *conclusão* | na *primeira linha.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "bluf",
+   "text": "Eles chamam de BLUF: a conclusão vem primeiro. Quem lê já sabe o que fazer, sem precisar chegar ao fim.",
+   "caption": "Eles chamam de *BLUF:* | a conclusão | vem *primeiro.* | Quem lê | já *sabe* | o que fazer, | sem precisar | chegar ao *fim.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "mensagem",
+   "text": "Agora pense na mensagem que o cliente recebe: bom dia, tudo bem, então, conversei com o proprietário… e a resposta só no último parágrafo.",
+   "caption": "Agora pense | na *mensagem* | que o cliente recebe: | bom dia, | tudo bem, | *então,* | conversei com o proprietário… | e a *resposta* | só no *último* parágrafo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Quem está esperando uma resposta lê procurando por ela.",
+   "caption": "Quem está *esperando* | uma resposta | lê *procurando* | por ela.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Comece pela resposta: o proprietário aceitou a visita no sábado, às dez. Depois, se precisar, explique.",
+   "caption": "*Comece* | pela *resposta:* | o proprietário *aceitou* | a visita | no *sábado,* | às dez. | *Depois,* | se precisar, | *explique.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A resposta na primeira linha poupa o tempo de quem decide.",
+   "caption": "A resposta | na *primeira linha* | *poupa* o tempo | de quem *decide.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "bluf": 0.35,
+  "mensagem": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_exercito": {
+   "seg": "s1",
+   "word": "Exército",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_escrita": {
+   "seg": "s1",
+   "word": "escrita",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_conclusao": {
+   "seg": "s1",
+   "word": "conclusão",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_primeira": {
+   "seg": "s1",
+   "word": "primeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_bluf": {
+   "seg": "s2",
+   "word": "BLUF",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_primeiro": {
+   "seg": "s2",
+   "word": "primeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_sabe": {
+   "seg": "s2",
+   "word": "sabe",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_fim": {
+   "seg": "s2",
+   "word": "fim",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_mensagem": {
+   "seg": "s3",
+   "word": "mensagem",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_entao": {
+   "seg": "s3",
+   "word": "então",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_resposta": {
+   "seg": "s3",
+   "word": "resposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_ultimo": {
+   "seg": "s3",
+   "word": "último",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_esperando": {
+   "seg": "s4",
+   "word": "esperando",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_procurando": {
+   "seg": "s4",
+   "word": "procurando",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_comece": {
+   "seg": "s5",
+   "word": "Comece",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_resposta": {
+   "seg": "s5",
+   "word": "resposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aceitou": {
+   "seg": "s5",
+   "word": "aceitou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sabado": {
+   "seg": "s5",
+   "word": "sábado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_depois": {
+   "seg": "s5",
+   "word": "Depois",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_explique": {
+   "seg": "s5",
+   "word": "explique",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_primeira": {
+   "seg": "s6",
+   "word": "primeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_poupa": {
+   "seg": "s6",
+   "word": "poupa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_decide": {
+   "seg": "s6",
+   "word": "decide",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_exercito",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_conclusao",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "b_bluf",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "b_sabe",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "m_mensagem",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "m_resposta",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_esperando",
+   "offset": -0.05,
+   "sound": "impact",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_comece",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_aceitou",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_depois",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_primeira",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_decide",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_escrita",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_esperando",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_decide",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T03",
+  "ancoras": {
+   "virada": "cue:v_esperando",
+   "insight": "cue:a_comece",
+   "resolucao": "cue:d_decide"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "mensagem longa com a resposta escondida no fim; a linha que sobe para o topo.",
+  "justificativaHorario": "12h: pausa do almoço, curiosidade.",
+  "trilha": "T03",
+  "justificativaTrilha": "arco de descoberta: ideia de fora que vira prática.",
+  "data": "2026-12-20",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2026-12-20.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}

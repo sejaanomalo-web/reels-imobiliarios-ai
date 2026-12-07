@@ -1,0 +1,578 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1220-15",
+ "lote": "D1220",
+ "title": "Quem você conhece?",
+ "outputDir": "ATIVO_D1220_15",
+ "deliverables": {
+  "final": "ATIVO_D1220_15_FINAL.mp4",
+  "narration": "ATIVO_D1220_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D1220_15_legendas.srt",
+  "cover": "ATIVO_D1220_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-15_quem_voce_conhece.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Se souber de alguém, me indica. O cliente sorri, diz que claro, e nunca indica ninguém.",
+   "caption": "Se souber | de *alguém,* | me *indica.* | O cliente *sorri,* | diz que *claro,* | e *nunca* indica | *ninguém.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "grande",
+   "text": "Não é má vontade. A pergunta é grande demais: alguém pode ser qualquer pessoa.",
+   "caption": "Não é *má vontade.* | A pergunta | é *grande demais:* | *alguém* | pode ser | *qualquer pessoa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "memoria",
+   "text": "Quando a memória precisa procurar em todo mundo, ela não acha ninguém.",
+   "caption": "Quando a *memória* | precisa procurar | em *todo mundo,* | ela não acha | *ninguém.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Uma pergunta com recorte traz um rosto na hora.",
+   "caption": "Uma pergunta | com *recorte* | traz um *rosto* | na *hora.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Troque por: quem você conhece que paga aluguel e já pensou em comprar? Ou: alguém do seu trabalho está procurando casa?",
+   "caption": "*Troque* por: | quem você *conhece* | que paga *aluguel* | e já pensou | em *comprar?* | Ou: | alguém do seu *trabalho* | está procurando *casa?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quando a pergunta tem um recorte, a resposta tem um nome.",
+   "caption": "Quando a pergunta | tem um *recorte,* | a resposta | tem um *nome.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "grande": 0.35,
+  "memoria": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_alguem": {
+   "seg": "s1",
+   "word": "alguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_indica": {
+   "seg": "s1",
+   "word": "indica",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sorri": {
+   "seg": "s1",
+   "word": "sorri",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_claro": {
+   "seg": "s1",
+   "word": "claro",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_nunca": {
+   "seg": "s1",
+   "word": "nunca",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_ninguem": {
+   "seg": "s1",
+   "word": "ninguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "g_vontade": {
+   "seg": "s2",
+   "word": "vontade",
+   "edge": "start",
+   "offset": 0
+  },
+  "g_grande": {
+   "seg": "s2",
+   "word": "grande",
+   "edge": "start",
+   "offset": 0
+  },
+  "g_alguem": {
+   "seg": "s2",
+   "word": "alguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "g_qualquer": {
+   "seg": "s2",
+   "word": "qualquer",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_memoria": {
+   "seg": "s3",
+   "word": "memória",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_todo": {
+   "seg": "s3",
+   "word": "todo",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_ninguem": {
+   "seg": "s3",
+   "word": "ninguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_recorte": {
+   "seg": "s4",
+   "word": "recorte",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_rosto": {
+   "seg": "s4",
+   "word": "rosto",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_hora": {
+   "seg": "s4",
+   "word": "hora",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_troque": {
+   "seg": "s5",
+   "word": "Troque",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conhece": {
+   "seg": "s5",
+   "word": "conhece",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aluguel": {
+   "seg": "s5",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_comprar": {
+   "seg": "s5",
+   "word": "comprar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_trabalho": {
+   "seg": "s5",
+   "word": "trabalho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_casa": {
+   "seg": "s5",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_recorte": {
+   "seg": "s6",
+   "word": "recorte",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_nome": {
+   "seg": "s6",
+   "word": "nome",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_alguem",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_sorri",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_nunca",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "g_vontade",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "g_alguem",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "m_memoria",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "m_ninguem",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_rosto",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_troque",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_aluguel",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_trabalho",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_recorte",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_indica",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_recorte",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_nome",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T02",
+  "ancoras": {
+   "virada": "cue:v_recorte",
+   "insight": "cue:a_troque",
+   "resolucao": "cue:d_nome"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "balão de pensamento vazio vs. rosto que aparece.",
+  "justificativaHorario": "15h: tarde, retomada de contatos.",
+  "trilha": "T02",
+  "justificativaTrilha": "arco emocional: do sorriso vazio ao nome.",
+  "data": "2026-12-20",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2026-12-20.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}

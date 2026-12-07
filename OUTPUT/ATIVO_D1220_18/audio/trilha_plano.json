@@ -1,0 +1,173 @@
+{
+ "plano": [
+  {
+   "secao": "entrada",
+   "tipo": "intro",
+   "opcao": "5/13 (aparo do início)",
+   "fonte": [
+    0.0,
+    6.15
+   ],
+   "mantido": 2.5,
+   "removido": 3.65,
+   "saida_ini": 0.0
+  },
+  {
+   "secao": "cama",
+   "tipo": "cama",
+   "opcao": "49/89 (aparo do fim)",
+   "fonte": [
+    6.15,
+    50.65
+   ],
+   "mantido": 24.5,
+   "removido": 20.0,
+   "saida_ini": 2.5
+  },
+  {
+   "secao": "cama2",
+   "tipo": "cama",
+   "opcao": "45/53 (miolo removido, cauda 4)",
+   "fonte": [
+    50.65,
+    77.15
+   ],
+   "mantido": 22.5,
+   "removido": 4.0,
+   "saida_ini": 27.0
+  },
+  {
+   "secao": "final",
+   "tipo": "final",
+   "opcao": "inteira",
+   "fonte": [
+    77.15,
+    79.1
+   ],
+   "mantido": 1.95,
+   "removido": 0.0,
+   "saida_ini": 49.5
+  }
+ ],
+ "pecas": [
+  {
+   "secao": "entrada",
+   "fonte": [
+    3.65,
+    6.15
+   ],
+   "saida": [
+    0.0,
+    2.5
+   ]
+  },
+  {
+   "secao": "cama",
+   "fonte": [
+    6.15,
+    30.65
+   ],
+   "saida": [
+    2.5,
+    27.0
+   ]
+  },
+  {
+   "secao": "cama2",
+   "fonte": [
+    50.65,
+    71.15
+   ],
+   "saida": [
+    27.0,
+    47.5
+   ]
+  },
+  {
+   "secao": "cama2",
+   "fonte": [
+    75.15,
+    77.15
+   ],
+   "saida": [
+    47.5,
+    49.5
+   ]
+  },
+  {
+   "secao": "final",
+   "fonte": [
+    77.15,
+    79.1
+   ],
+   "saida": [
+    49.5,
+    51.45
+   ]
+  }
+ ],
+ "ancoras": [
+  {
+   "funcao": "virada",
+   "secao": "cama2",
+   "alvo": 27.48,
+   "obtido": 27.0,
+   "erro": -0.48
+  }
+ ],
+ "ancoras_ignoradas": [
+  {
+   "funcao": "insight",
+   "alvo": 31.48,
+   "motivo": "esta faixa não tem evento para essa função (use efeito/respiro)"
+  },
+  {
+   "funcao": "resolucao",
+   "alvo": 42.76,
+   "motivo": "esta faixa não tem evento para essa função (use efeito/respiro)"
+  }
+ ],
+ "fim_musical": 51.45,
+ "custo": 8.58,
+ "modo": "SHORTEN",
+ "ref_costura": 1.0904,
+ "final": {
+  "tipo": "natural",
+  "fim_musical": 51.45,
+  "video": 51.133,
+  "ajuste": "decaimento aparado 0.32 s com fade de 0.67 s",
+  "sustentacao_s": 0.785
+ },
+ "cortes": [
+  {
+   "saida": 27.0,
+   "sai_da_fonte": 30.65,
+   "entra_na_fonte": 50.65,
+   "crossfade_s": 0.06,
+   "razao": 1.02,
+   "nota": "natural",
+   "salto_amostra": 0.05
+  },
+  {
+   "saida": 47.5,
+   "sai_da_fonte": 71.15,
+   "entra_na_fonte": 75.15,
+   "crossfade_s": 0.06,
+   "razao": 0.56,
+   "nota": "natural",
+   "salto_amostra": 0.07
+  }
+ ],
+ "versao": 1,
+ "trilha": "T01",
+ "nome": "Pulso grave contínuo",
+ "licenca": "autorizada",
+ "duracao_video": 51.133,
+ "amostras": 2454400,
+ "alteracao_velocidade_pct": 0.0,
+ "alteracao_tom_semitons": 0,
+ "lufs": -23.3,
+ "true_peak": -7.2,
+ "bpm": 120.0,
+ "tom": "Dó menor?"
+}

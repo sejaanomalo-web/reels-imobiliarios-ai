@@ -1,0 +1,234 @@
+{
+ "plano": [
+  {
+   "secao": "intro",
+   "tipo": "intro",
+   "opcao": "inteira",
+   "fonte": [
+    0.0,
+    4.54
+   ],
+   "mantido": 4.54,
+   "removido": 0.0,
+   "saida_ini": 0.0
+  },
+  {
+   "secao": "a",
+   "tipo": "a",
+   "opcao": "inteira",
+   "fonte": [
+    4.54,
+    18.54
+   ],
+   "mantido": 14.0,
+   "removido": 0.0,
+   "saida_ini": 4.54
+  },
+  {
+   "secao": "parada",
+   "tipo": "parada",
+   "opcao": "inteira",
+   "fonte": [
+    18.54,
+    20.54
+   ],
+   "mantido": 2.0,
+   "removido": 0.0,
+   "saida_ini": 18.54
+  },
+  {
+   "secao": "b",
+   "tipo": "b",
+   "opcao": "2/6 (aparo do fim)",
+   "fonte": [
+    20.54,
+    32.54
+   ],
+   "mantido": 4.0,
+   "removido": 8.0,
+   "saida_ini": 20.54
+  },
+  {
+   "secao": "subida",
+   "tipo": "subida",
+   "opcao": "removida",
+   "fonte": [
+    32.54,
+    36.54
+   ],
+   "mantido": 0.0,
+   "removido": 4.0,
+   "saida_ini": 24.54
+  },
+  {
+   "secao": "quebra",
+   "tipo": "quebra",
+   "opcao": "removida",
+   "fonte": [
+    36.54,
+    56.54
+   ],
+   "mantido": 0.0,
+   "removido": 20.0,
+   "saida_ini": 24.54
+  },
+  {
+   "secao": "drop",
+   "tipo": "climax",
+   "opcao": "8/16 (só a cabeça)",
+   "fonte": [
+    56.54,
+    88.54
+   ],
+   "mantido": 16.0,
+   "removido": 16.0,
+   "saida_ini": 24.54
+  },
+  {
+   "secao": "final",
+   "tipo": "final",
+   "opcao": "inteira",
+   "fonte": [
+    88.54,
+    90.6
+   ],
+   "mantido": 2.06,
+   "removido": 0.0,
+   "saida_ini": 40.54
+  }
+ ],
+ "pecas": [
+  {
+   "secao": "intro",
+   "fonte": [
+    0.0,
+    4.54
+   ],
+   "saida": [
+    0.0,
+    4.54
+   ]
+  },
+  {
+   "secao": "a",
+   "fonte": [
+    4.54,
+    18.54
+   ],
+   "saida": [
+    4.54,
+    18.54
+   ]
+  },
+  {
+   "secao": "parada",
+   "fonte": [
+    18.54,
+    20.54
+   ],
+   "saida": [
+    18.54,
+    20.54
+   ]
+  },
+  {
+   "secao": "b",
+   "fonte": [
+    20.54,
+    24.54
+   ],
+   "saida": [
+    20.54,
+    24.54
+   ]
+  },
+  {
+   "secao": "drop",
+   "fonte": [
+    56.54,
+    72.54
+   ],
+   "saida": [
+    24.54,
+    40.54
+   ]
+  },
+  {
+   "secao": "final",
+   "fonte": [
+    88.54,
+    90.6
+   ],
+   "saida": [
+    40.54,
+    42.6
+   ]
+  }
+ ],
+ "ancoras": [
+  {
+   "funcao": "virada",
+   "secao": "b",
+   "alvo": 21.64,
+   "obtido": 20.54,
+   "erro": -1.1
+  },
+  {
+   "funcao": "insight",
+   "secao": "drop",
+   "alvo": 24.44,
+   "obtido": 24.54,
+   "erro": 0.1
+  }
+ ],
+ "ancoras_ignoradas": [
+  {
+   "funcao": "resolucao",
+   "alvo": 34.76,
+   "motivo": "esta faixa não tem evento para essa função (use efeito/respiro)"
+  }
+ ],
+ "fim_musical": 42.6,
+ "custo": 38.12,
+ "modo": "SHORTEN",
+ "ref_costura": 1.3578,
+ "final": {
+  "tipo": "natural",
+  "fim_musical": 42.6,
+  "video": 42.467,
+  "ajuste": "decaimento aparado 0.13 s com fade de 0.48 s",
+  "sustentacao_s": 0.535
+ },
+ "cortes": [
+  {
+   "saida": 24.54,
+   "sai_da_fonte": 24.54,
+   "entra_na_fonte": 56.54,
+   "crossfade_s": 0.04,
+   "razao": 0.83,
+   "nota": "natural",
+   "salto_amostra": 0.21
+  },
+  {
+   "saida": 40.54,
+   "sai_da_fonte": 72.54,
+   "entra_na_fonte": 88.54,
+   "crossfade_s": 0.04,
+   "razao": 1.02,
+   "nota": "natural",
+   "salto_amostra": 0.09
+  }
+ ],
+ "versao": 1,
+ "trilha": "T03",
+ "nome": "Ascensão tech",
+ "licenca": "autorizada",
+ "duracao_video": 42.467,
+ "amostras": 2038400,
+ "alteracao_velocidade_pct": 0.0,
+ "alteracao_tom_semitons": 0,
+ "lufs": -23.2,
+ "true_peak": -9.1,
+ "bpm": 120.0,
+ "tom": "Ré♭ maior"
+}
