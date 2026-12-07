@@ -1,6 +1,6 @@
 # QA — ATIVO-D1220-12 · "A resposta na primeira linha" (Esteira Editorial Diária · grade 20/12/2026 12h00)
 
-**Fonte:** `ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-12_a_resposta_na_primeira_linha.md` (aprovado por delegação do cliente — ordem no chat de 24/11/2026: produzir e programar sem aprovação, revisão posterior). Território FORA DA BOLHA (pesquisa da Skill Mestre) · PUSH. Modelo: **Segundo modelo — Pictograma cinematográfico**. Reel orgânico, verde `#02FB3F`, logo oficial no fecho. CTA curta vigente: "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado."
+**Fonte:** `ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-12_a_resposta_na_primeira_linha.md` (aprovado por delegação do cliente — ordem no chat de 24/11/2026: produzir e programar sem aprovação, revisão posterior). Território FORA DA BOLHA (pesquisa da Skill Mestre) · PULL. Modelo: **Segundo modelo — Pictograma cinematográfico**. Reel orgânico, verde `#02FB3F`, logo oficial no fecho. CTA curta vigente: "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado."
 
 ## Apuração
 - Army Regulation 25-50 (Preparing and Managing Correspondence, 10/10/2020): 'bottom line up front' — propósito e ponto principal no início. Conferido também em plainlanguage.gov.

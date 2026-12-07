@@ -1,6 +1,6 @@
 # QA — ATIVO-D1220-10 · "O prédio que ninguém achou" (Esteira Editorial Diária · grade 20/12/2026 10h00)
 
-**Fonte:** `ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-10_o_predio_que_ninguem_achou.md` (aprovado por delegação do cliente — ordem no chat de 24/11/2026: produzir e programar sem aprovação, revisão posterior). Território CORRETOR NA VIDA REAL (pesquisa da Skill Mestre) · PULL. Modelo: **Primeiro modelo — Cartoon explicativo**. Reel orgânico, verde `#02FB3F`, logo oficial no fecho. CTA curta vigente: "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado."
+**Fonte:** `ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-10_o_predio_que_ninguem_achou.md` (aprovado por delegação do cliente — ordem no chat de 24/11/2026: produzir e programar sem aprovação, revisão posterior). Território CORRETOR NA VIDA REAL (pesquisa da Skill Mestre) · PUSH. Modelo: **Primeiro modelo — Cartoon explicativo**. Reel orgânico, verde `#02FB3F`, logo oficial no fecho. CTA curta vigente: "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado."
 
 ## Apuração
 - Situação de rotina; sem estatística; personagens ilustrativos. Endereço exato só para visita confirmada (dito no roteiro como cuidado, não na fala).

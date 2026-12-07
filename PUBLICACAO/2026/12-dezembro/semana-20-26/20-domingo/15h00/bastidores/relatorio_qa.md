@@ -1,6 +1,6 @@
 # QA — ATIVO-D1220-15 · "Quem você conhece" (Esteira Editorial Diária · grade 20/12/2026 15h00)
 
-**Fonte:** `ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-15_quem_voce_conhece.md` (aprovado por delegação do cliente — ordem no chat de 24/11/2026: produzir e programar sem aprovação, revisão posterior). Território CORRETOR NA VIDA REAL (pesquisa da Skill Mestre) · PULL. Modelo: **Primeiro modelo — Cartoon explicativo**. Reel orgânico, verde `#02FB3F`, logo oficial no fecho. CTA curta vigente: "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado."
+**Fonte:** `ROTEIROS/ESTEIRA/2026-12-20/ATIVO-D1220-15_quem_voce_conhece.md` (aprovado por delegação do cliente — ordem no chat de 24/11/2026: produzir e programar sem aprovação, revisão posterior). Território IDEIA QUE MUDA O JOGO (pesquisa da Skill Mestre) · PUSH. Modelo: **Primeiro modelo — Cartoon explicativo**. Reel orgânico, verde `#02FB3F`, logo oficial no fecho. CTA curta vigente: "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado."
 
 ## Apuração
 - Raciocínio prático sobre pistas de memória: lembrar com uma pista é mais fácil do que lembrar sem nenhuma (princípio geral da psicologia da memória; nenhum estudo citado na fala).
