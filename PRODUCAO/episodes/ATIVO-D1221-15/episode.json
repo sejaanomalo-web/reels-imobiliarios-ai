@@ -1,0 +1,558 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema",
+  "IPTU": "i pê tê u"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1221-15",
+ "lote": "D1221",
+ "title": "O custo do mês",
+ "outputDir": "ATIVO_D1221_15",
+ "deliverables": {
+  "final": "ATIVO_D1221_15_FINAL.mp4",
+  "narration": "ATIVO_D1221_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D1221_15_legendas.srt",
+  "cover": "ATIVO_D1221_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-21/ATIVO-D1221-15_o_custo_do_mes.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A parcela cabe no bolso do cliente. O mês, talvez não.",
+   "caption": "A *parcela* | cabe no *bolso* | do cliente. | O *mês,* | talvez *não.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "conta",
+   "text": "Ele fez a conta pela parcela do financiamento e esqueceu o resto: o condomínio, e o IPTU dividido pelos meses.",
+   "caption": "Ele fez a *conta* | pela parcela | do *financiamento* | e *esqueceu* o resto: | o *condomínio,* | e o *IPTU* | dividido pelos meses.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "contas",
+   "text": "No primeiro mês no apartamento novo, chegam três contas, e não uma.",
+   "caption": "No *primeiro mês* | no apartamento novo, | chegam *três contas,* | e não *uma.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O cliente não paga uma parcela. Paga um mês.",
+   "caption": "O cliente | não paga | uma *parcela.* | Paga um *mês.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Quando mandar uma opção, mande o custo do mês: a parcela, mais o condomínio, mais o IPTU dividido por doze. Um número só, já somado.",
+   "caption": "Quando mandar | uma *opção,* | mande o *custo do mês:* | a *parcela,* | mais o *condomínio,* | mais o *IPTU* | dividido por *doze.* | Um *número só,* | já *somado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem conhece o custo do mês compra sem susto.",
+   "caption": "Quem *conhece* | o custo do mês | compra | sem *susto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "conta": 0.35,
+  "contas": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_parcela": {
+   "seg": "s1",
+   "word": "parcela",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_bolso": {
+   "seg": "s1",
+   "word": "bolso",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_mes": {
+   "seg": "s1",
+   "word": "mês",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_nao": {
+   "seg": "s1",
+   "word": "não",
+   "edge": "start",
+   "offset": 0
+  },
+  "c_conta": {
+   "seg": "s2",
+   "word": "conta",
+   "edge": "start",
+   "offset": 0
+  },
+  "c_financiamento": {
+   "seg": "s2",
+   "word": "financiamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "c_esqueceu": {
+   "seg": "s2",
+   "word": "esqueceu",
+   "edge": "start",
+   "offset": 0
+  },
+  "c_condominio": {
+   "seg": "s2",
+   "word": "condomínio",
+   "edge": "start",
+   "offset": 0
+  },
+  "c_iptu": {
+   "seg": "s2",
+   "word": "IPTU",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_primeiro": {
+   "seg": "s3",
+   "word": "primeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tres": {
+   "seg": "s3",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_uma": {
+   "seg": "s3",
+   "word": "uma",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_parcela": {
+   "seg": "s4",
+   "word": "parcela",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_mes": {
+   "seg": "s4",
+   "word": "mês",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_opcao": {
+   "seg": "s5",
+   "word": "opção",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_custo": {
+   "seg": "s5",
+   "word": "custo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_parcela": {
+   "seg": "s5",
+   "word": "parcela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_condominio": {
+   "seg": "s5",
+   "word": "condomínio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_iptu": {
+   "seg": "s5",
+   "word": "IPTU",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_doze": {
+   "seg": "s5",
+   "word": "doze",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_numero": {
+   "seg": "s5",
+   "word": "número",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_somado": {
+   "seg": "s5",
+   "word": "somado",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_conhece": {
+   "seg": "s6",
+   "word": "conhece",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_susto": {
+   "seg": "s6",
+   "word": "susto",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_parcela",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_mes",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "c_conta",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "c_esqueceu",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "c_iptu",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_tres",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_parcela",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_opcao",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_parcela",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_iptu",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_numero",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_conhece",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_bolso",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_parcela",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_susto",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T01",
+  "ancoras": {
+   "virada": "cue:v_parcela",
+   "insight": "cue:a_custo",
+   "resolucao": "cue:d_susto"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "três blocos (parcela, condomínio, IPTU) que se somam num só; maquete não é seguida (08h e 15h).",
+  "justificativaHorario": "15h: ideia para aplicar no envio de opções da tarde.",
+  "trilha": "T01",
+  "justificativaTrilha": "cama de explicação para a soma; T01 só uma vez no dia.",
+  "data": "2026-12-21",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2026-12-21.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}

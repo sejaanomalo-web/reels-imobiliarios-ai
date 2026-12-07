@@ -1,0 +1,565 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema",
+  "1933": "mil novecentos e trinta e três",
+  "Hedwig": "Rédvig",
+  "Restorff": "Réstorf"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1221-12",
+ "lote": "D1221",
+ "title": "O imóvel diferente",
+ "outputDir": "ATIVO_D1221_12",
+ "deliverables": {
+  "final": "ATIVO_D1221_12_FINAL.mp4",
+  "narration": "ATIVO_D1221_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D1221_12_legendas.srt",
+  "cover": "ATIVO_D1221_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-21/ATIVO-D1221-12_o_imovel_diferente.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Em 1933, uma pesquisadora alemã mostrou por que a gente lembra do item diferente de uma lista.",
+   "caption": "Em *1933,* | uma *pesquisadora* alemã | mostrou *por que* | a gente *lembra* | do item *diferente* | de uma *lista.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "lista",
+   "text": "Hedwig von Restorff dava listas para as pessoas decorarem. Quando um item era diferente dos outros, era ele que ficava na memória.",
+   "caption": "*Hedwig von Restorff* | dava *listas* | para as pessoas *decorarem.* | Quando um item | era *diferente* | dos outros, | era *ele* | que ficava | na *memória.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "nome",
+   "text": "Hoje isso leva o nome dela: efeito Von Restorff.",
+   "caption": "Hoje isso | leva o *nome* dela: | *efeito* | *Von Restorff.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora pense no cliente que visitou cinco apartamentos no sábado. À noite, os cinco viraram um só.",
+   "caption": "Agora pense | no cliente | que visitou | *cinco* apartamentos | no *sábado.* | À *noite,* | os cinco viraram | *um só.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "No resumo da visita, dê a cada imóvel uma marca própria: o da varanda com sol da tarde, o do lado do parque. Uma por imóvel, e não uma lista de dez itens.",
+   "caption": "No *resumo* | da visita, | dê a cada imóvel | uma *marca* própria: | o da *varanda* | com sol da tarde, | o do lado | do *parque.* | *Uma* por imóvel, | e não uma lista | de *dez* itens.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O cliente escolhe entre os imóveis que consegue lembrar.",
+   "caption": "O cliente *escolhe* | entre os imóveis | que consegue *lembrar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "lista": 0.35,
+  "nome": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_1933": {
+   "seg": "s1",
+   "word": "1933",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_pesquisadora": {
+   "seg": "s1",
+   "word": "pesquisadora",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_lembra": {
+   "seg": "s1",
+   "word": "lembra",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_diferente": {
+   "seg": "s1",
+   "word": "diferente",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_lista": {
+   "seg": "s1",
+   "word": "lista",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_hedwig": {
+   "seg": "s2",
+   "word": "Hedwig",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_listas": {
+   "seg": "s2",
+   "word": "listas",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_decorarem": {
+   "seg": "s2",
+   "word": "decorarem",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_diferente": {
+   "seg": "s2",
+   "word": "diferente",
+   "edge": "start",
+   "offset": 0
+  },
+  "l_memoria": {
+   "seg": "s2",
+   "word": "memória",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_nome": {
+   "seg": "s3",
+   "word": "nome",
+   "edge": "start",
+   "offset": 0
+  },
+  "n_efeito": {
+   "seg": "s3",
+   "word": "efeito",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cinco": {
+   "seg": "s4",
+   "word": "cinco",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_sabado": {
+   "seg": "s4",
+   "word": "sábado",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_noite": {
+   "seg": "s4",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_so": {
+   "seg": "s4",
+   "word": "só",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_resumo": {
+   "seg": "s5",
+   "word": "resumo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_marca": {
+   "seg": "s5",
+   "word": "marca",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_varanda": {
+   "seg": "s5",
+   "word": "varanda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_parque": {
+   "seg": "s5",
+   "word": "parque",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_uma": {
+   "seg": "s5",
+   "word": "Uma",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dez": {
+   "seg": "s5",
+   "word": "dez",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_escolhe": {
+   "seg": "s6",
+   "word": "escolhe",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_lembrar": {
+   "seg": "s6",
+   "word": "lembrar",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_1933",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_lembra",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_lista",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "l_listas",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "l_diferente",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "n_nome",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_cinco",
+   "offset": -0.05,
+   "sound": "impact",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_noite",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_resumo",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_varanda",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_uma",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_escolhe",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_pesquisadora",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_cinco",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_lembrar",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T03",
+  "ancoras": {
+   "virada": "cue:v_cinco",
+   "insight": "cue:a_resumo",
+   "resolucao": "cue:d_lembrar"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "lista em linha fina com um único item verde; o noir isola o diferente.",
+  "justificativaHorario": "12h: pausa do almoço, curiosidade.",
+  "trilha": "T03",
+  "justificativaTrilha": "arco de descoberta para a ciência que vira ação.",
+  "data": "2026-12-21",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2026-12-21.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}

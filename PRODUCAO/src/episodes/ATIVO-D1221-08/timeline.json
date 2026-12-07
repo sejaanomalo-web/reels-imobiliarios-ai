@@ -1,0 +1,1190 @@
+{
+ "id": "ATIVO-D1221-08",
+ "title": "A entrada guardada",
+ "fps": 30,
+ "duration": 44.6,
+ "durationInFrames": 1338,
+ "narrationEnd": 42.372,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.165
+  },
+  {
+   "id": "fgts",
+   "start": 5.165,
+   "end": 10.855
+  },
+  {
+   "id": "regras",
+   "start": 10.855,
+   "end": 21.49
+  },
+  {
+   "id": "virada",
+   "start": 21.49,
+   "end": 25.09
+  },
+  {
+   "id": "acao",
+   "start": 25.09,
+   "end": 33.685
+  },
+  {
+   "id": "desfecho",
+   "start": 33.685,
+   "end": 37.715
+  },
+  {
+   "id": "cta",
+   "start": 37.715,
+   "end": 44.6
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o seu cliente tivesse parte da entrada guardada há anos, e nem soubesse?",
+   "start": 0.12,
+   "end": 5.01
+  },
+  {
+   "id": "s2",
+   "scene": "fgts",
+   "text": "Quem trabalha de carteira assinada tem conta no FGTS. E esse saldo pode ir para a entrada do imóvel.",
+   "start": 5.32,
+   "end": 10.71
+  },
+  {
+   "id": "s3",
+   "scene": "regras",
+   "text": "As condições básicas: três anos de trabalho com FGTS, somando os empregos, nenhum financiamento habitacional ativo, e nenhum imóvel residencial na cidade onde ele mora ou trabalha.",
+   "start": 11.0,
+   "end": 21.26
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Tem cliente que desiste da compra sem nunca ter olhado esse saldo.",
+   "start": 21.72,
+   "end": 24.94
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na primeira conversa, pergunte: você tem saldo de FGTS? Há quanto tempo trabalha de carteira assinada? O saldo aparece no aplicativo do FGTS.",
+   "start": 25.24,
+   "end": 33.41
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Às vezes a entrada não está faltando. Está esperando alguém perguntar.",
+   "start": 33.96,
+   "end": 37.55
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 37.88,
+   "end": 41.9
+  }
+ ],
+ "cues": {
+  "h_cliente": 1.0,
+  "h_entrada": 2.44,
+  "h_guardada": 2.92,
+  "h_anos": 3.64,
+  "h_soubesse": 4.44,
+  "f_carteira": 6.12,
+  "f_fgts": 7.72,
+  "f_saldo": 8.92,
+  "f_entrada": 9.88,
+  "r_basicas": 11.64,
+  "r_tres": 12.28,
+  "r_empregos": 15.24,
+  "r_financiamento": 16.36,
+  "r_imovel": 18.44,
+  "r_cidade": 19.72,
+  "r_trabalha": 21.0,
+  "v_desiste": 22.52,
+  "v_olhado": 24.2,
+  "v_saldo": 24.76,
+  "a_primeira": 25.48,
+  "a_pergunte": 26.2,
+  "a_saldo": 27.32,
+  "a_tempo": 29.24,
+  "a_aplicativo": 32.12,
+  "d_faltando": 35.64,
+  "d_esperando": 36.44,
+  "d_perguntar": 37.24,
+  "cta_quer": 37.88,
+  "cta_comment": 39.08,
+  "cta_word": 39.64,
+  "cta_tiles": 40.28,
+  "cta_sys": 41.0,
+  "cta_leads": 40.76,
+  "cta_atend": 41.4,
+  "cta_direct": 41.4,
+  "cta_end": 41.9
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.48,
+   "words": [
+    {
+     "text": "E",
+     "start": 0.12,
+     "end": 0.2,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 0.44,
+     "end": 0.68,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 0.68,
+     "end": 0.84,
+     "emph": false
+    },
+    {
+     "text": "seu",
+     "start": 0.84,
+     "end": 1.0,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 1.0,
+     "end": 1.48,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.48,
+   "end": 2.28,
+   "words": [
+    {
+     "text": "tivesse",
+     "start": 1.48,
+     "end": 2.04,
+     "emph": false
+    },
+    {
+     "text": "parte",
+     "start": 2.04,
+     "end": 2.28,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.28,
+   "end": 2.92,
+   "words": [
+    {
+     "text": "da",
+     "start": 2.28,
+     "end": 2.44,
+     "emph": false
+    },
+    {
+     "text": "entrada",
+     "start": 2.44,
+     "end": 2.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.92,
+   "end": 3.48,
+   "words": [
+    {
+     "text": "guardada",
+     "start": 2.92,
+     "end": 3.48,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.48,
+   "end": 4.04,
+   "words": [
+    {
+     "text": "há",
+     "start": 3.48,
+     "end": 3.64,
+     "emph": false
+    },
+    {
+     "text": "anos,",
+     "start": 3.64,
+     "end": 4.04,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 4.04,
+   "end": 5.32,
+   "words": [
+    {
+     "text": "e",
+     "start": 4.04,
+     "end": 4.2,
+     "emph": false
+    },
+    {
+     "text": "nem",
+     "start": 4.2,
+     "end": 4.44,
+     "emph": false
+    },
+    {
+     "text": "soubesse?",
+     "start": 4.44,
+     "end": 5.01,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.32,
+   "end": 6.04,
+   "words": [
+    {
+     "text": "Quem",
+     "start": 5.32,
+     "end": 5.39,
+     "emph": false
+    },
+    {
+     "text": "trabalha",
+     "start": 5.64,
+     "end": 6.04,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.04,
+   "end": 7.08,
+   "words": [
+    {
+     "text": "de",
+     "start": 6.04,
+     "end": 6.12,
+     "emph": false
+    },
+    {
+     "text": "carteira",
+     "start": 6.12,
+     "end": 6.52,
+     "emph": true
+    },
+    {
+     "text": "assinada",
+     "start": 6.52,
+     "end": 7.08,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.08,
+   "end": 7.56,
+   "words": [
+    {
+     "text": "tem",
+     "start": 7.08,
+     "end": 7.24,
+     "emph": false
+    },
+    {
+     "text": "conta",
+     "start": 7.24,
+     "end": 7.56,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.56,
+   "end": 8.52,
+   "words": [
+    {
+     "text": "no",
+     "start": 7.56,
+     "end": 7.72,
+     "emph": false
+    },
+    {
+     "text": "FGTS.",
+     "start": 7.72,
+     "end": 8.41,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.52,
+   "end": 9.32,
+   "words": [
+    {
+     "text": "E",
+     "start": 8.52,
+     "end": 8.76,
+     "emph": false
+    },
+    {
+     "text": "esse",
+     "start": 8.76,
+     "end": 8.92,
+     "emph": false
+    },
+    {
+     "text": "saldo",
+     "start": 8.92,
+     "end": 9.32,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.32,
+   "end": 9.72,
+   "words": [
+    {
+     "text": "pode",
+     "start": 9.32,
+     "end": 9.56,
+     "emph": false
+    },
+    {
+     "text": "ir",
+     "start": 9.56,
+     "end": 9.72,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.72,
+   "end": 10.28,
+   "words": [
+    {
+     "text": "para",
+     "start": 9.72,
+     "end": 9.8,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 9.8,
+     "end": 9.88,
+     "emph": false
+    },
+    {
+     "text": "entrada",
+     "start": 9.88,
+     "end": 10.28,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.28,
+   "end": 11.0,
+   "words": [
+    {
+     "text": "do",
+     "start": 10.28,
+     "end": 10.44,
+     "emph": false
+    },
+    {
+     "text": "imóvel.",
+     "start": 10.44,
+     "end": 10.71,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.0,
+   "end": 12.28,
+   "words": [
+    {
+     "text": "As",
+     "start": 11.0,
+     "end": 11.16,
+     "emph": false
+    },
+    {
+     "text": "condições",
+     "start": 11.16,
+     "end": 11.64,
+     "emph": false
+    },
+    {
+     "text": "básicas:",
+     "start": 11.64,
+     "end": 12.17,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.28,
+   "end": 12.84,
+   "words": [
+    {
+     "text": "três",
+     "start": 12.28,
+     "end": 12.6,
+     "emph": true
+    },
+    {
+     "text": "anos",
+     "start": 12.6,
+     "end": 12.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.84,
+   "end": 14.6,
+   "words": [
+    {
+     "text": "de",
+     "start": 12.84,
+     "end": 13.0,
+     "emph": false
+    },
+    {
+     "text": "trabalho",
+     "start": 13.0,
+     "end": 13.32,
+     "emph": false
+    },
+    {
+     "text": "com",
+     "start": 13.32,
+     "end": 13.56,
+     "emph": false
+    },
+    {
+     "text": "FGTS,",
+     "start": 13.56,
+     "end": 14.36,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.6,
+   "end": 15.96,
+   "words": [
+    {
+     "text": "somando",
+     "start": 14.6,
+     "end": 15.08,
+     "emph": false
+    },
+    {
+     "text": "os",
+     "start": 15.08,
+     "end": 15.24,
+     "emph": false
+    },
+    {
+     "text": "empregos,",
+     "start": 15.24,
+     "end": 15.76,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.96,
+   "end": 16.92,
+   "words": [
+    {
+     "text": "nenhum",
+     "start": 15.96,
+     "end": 16.36,
+     "emph": false
+    },
+    {
+     "text": "financiamento",
+     "start": 16.36,
+     "end": 16.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 16.92,
+   "end": 17.96,
+   "words": [
+    {
+     "text": "habitacional",
+     "start": 16.92,
+     "end": 17.56,
+     "emph": false
+    },
+    {
+     "text": "ativo,",
+     "start": 17.56,
+     "end": 17.86,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 17.96,
+   "end": 18.92,
+   "words": [
+    {
+     "text": "e",
+     "start": 17.96,
+     "end": 18.12,
+     "emph": false
+    },
+    {
+     "text": "nenhum",
+     "start": 18.12,
+     "end": 18.44,
+     "emph": false
+    },
+    {
+     "text": "imóvel",
+     "start": 18.44,
+     "end": 18.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 18.92,
+   "end": 19.56,
+   "words": [
+    {
+     "text": "residencial",
+     "start": 18.92,
+     "end": 19.56,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 19.56,
+   "end": 20.04,
+   "words": [
+    {
+     "text": "na",
+     "start": 19.56,
+     "end": 19.72,
+     "emph": false
+    },
+    {
+     "text": "cidade",
+     "start": 19.72,
+     "end": 20.04,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 20.04,
+   "end": 20.84,
+   "words": [
+    {
+     "text": "onde",
+     "start": 20.04,
+     "end": 20.36,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 20.36,
+     "end": 20.52,
+     "emph": false
+    },
+    {
+     "text": "mora",
+     "start": 20.52,
+     "end": 20.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 20.84,
+   "end": 21.72,
+   "words": [
+    {
+     "text": "ou",
+     "start": 20.84,
+     "end": 21.0,
+     "emph": false
+    },
+    {
+     "text": "trabalha.",
+     "start": 21.0,
+     "end": 21.26,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 21.72,
+   "end": 22.36,
+   "words": [
+    {
+     "text": "Tem",
+     "start": 21.72,
+     "end": 21.81,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 22.04,
+     "end": 22.36,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 22.36,
+   "end": 23.0,
+   "words": [
+    {
+     "text": "que",
+     "start": 22.36,
+     "end": 22.52,
+     "emph": false
+    },
+    {
+     "text": "desiste",
+     "start": 22.52,
+     "end": 23.0,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 23.0,
+   "end": 23.56,
+   "words": [
+    {
+     "text": "da",
+     "start": 23.0,
+     "end": 23.16,
+     "emph": false
+    },
+    {
+     "text": "compra",
+     "start": 23.16,
+     "end": 23.56,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 23.56,
+   "end": 24.6,
+   "words": [
+    {
+     "text": "sem",
+     "start": 23.56,
+     "end": 23.8,
+     "emph": false
+    },
+    {
+     "text": "nunca",
+     "start": 23.8,
+     "end": 24.04,
+     "emph": false
+    },
+    {
+     "text": "ter",
+     "start": 24.04,
+     "end": 24.2,
+     "emph": false
+    },
+    {
+     "text": "olhado",
+     "start": 24.2,
+     "end": 24.6,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 24.6,
+   "end": 25.24,
+   "words": [
+    {
+     "text": "esse",
+     "start": 24.6,
+     "end": 24.76,
+     "emph": false
+    },
+    {
+     "text": "saldo.",
+     "start": 24.76,
+     "end": 24.94,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.24,
+   "end": 26.2,
+   "words": [
+    {
+     "text": "Na",
+     "start": 25.24,
+     "end": 25.48,
+     "emph": false
+    },
+    {
+     "text": "primeira",
+     "start": 25.48,
+     "end": 25.8,
+     "emph": true
+    },
+    {
+     "text": "conversa,",
+     "start": 25.8,
+     "end": 26.2,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.2,
+   "end": 26.92,
+   "words": [
+    {
+     "text": "pergunte:",
+     "start": 26.2,
+     "end": 26.68,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.92,
+   "end": 27.64,
+   "words": [
+    {
+     "text": "você",
+     "start": 26.92,
+     "end": 27.16,
+     "emph": false
+    },
+    {
+     "text": "tem",
+     "start": 27.16,
+     "end": 27.32,
+     "emph": false
+    },
+    {
+     "text": "saldo",
+     "start": 27.32,
+     "end": 27.64,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.64,
+   "end": 28.68,
+   "words": [
+    {
+     "text": "de",
+     "start": 27.64,
+     "end": 27.8,
+     "emph": false
+    },
+    {
+     "text": "FGTS?",
+     "start": 27.8,
+     "end": 28.48,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.68,
+   "end": 29.56,
+   "words": [
+    {
+     "text": "Há",
+     "start": 28.68,
+     "end": 28.92,
+     "emph": false
+    },
+    {
+     "text": "quanto",
+     "start": 28.92,
+     "end": 29.24,
+     "emph": false
+    },
+    {
+     "text": "tempo",
+     "start": 29.24,
+     "end": 29.56,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.56,
+   "end": 29.96,
+   "words": [
+    {
+     "text": "trabalha",
+     "start": 29.56,
+     "end": 29.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.96,
+   "end": 31.08,
+   "words": [
+    {
+     "text": "de",
+     "start": 29.96,
+     "end": 30.04,
+     "emph": false
+    },
+    {
+     "text": "carteira",
+     "start": 30.04,
+     "end": 30.36,
+     "emph": false
+    },
+    {
+     "text": "assinada?",
+     "start": 30.36,
+     "end": 30.69,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.08,
+   "end": 31.96,
+   "words": [
+    {
+     "text": "O",
+     "start": 31.08,
+     "end": 31.24,
+     "emph": false
+    },
+    {
+     "text": "saldo",
+     "start": 31.24,
+     "end": 31.56,
+     "emph": false
+    },
+    {
+     "text": "aparece",
+     "start": 31.56,
+     "end": 31.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.96,
+   "end": 32.6,
+   "words": [
+    {
+     "text": "no",
+     "start": 31.96,
+     "end": 32.12,
+     "emph": false
+    },
+    {
+     "text": "aplicativo",
+     "start": 32.12,
+     "end": 32.6,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.6,
+   "end": 33.76,
+   "words": [
+    {
+     "text": "do",
+     "start": 32.6,
+     "end": 32.76,
+     "emph": false
+    },
+    {
+     "text": "FGTS.",
+     "start": 32.76,
+     "end": 33.41,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 33.96,
+   "end": 34.68,
+   "words": [
+    {
+     "text": "Às",
+     "start": 33.96,
+     "end": 34.36,
+     "emph": false
+    },
+    {
+     "text": "vezes",
+     "start": 34.36,
+     "end": 34.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 34.68,
+   "end": 35.32,
+   "words": [
+    {
+     "text": "a",
+     "start": 34.68,
+     "end": 34.76,
+     "emph": false
+    },
+    {
+     "text": "entrada",
+     "start": 34.76,
+     "end": 35.32,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 35.32,
+   "end": 36.2,
+   "words": [
+    {
+     "text": "não",
+     "start": 35.32,
+     "end": 35.48,
+     "emph": false
+    },
+    {
+     "text": "está",
+     "start": 35.48,
+     "end": 35.64,
+     "emph": false
+    },
+    {
+     "text": "faltando.",
+     "start": 35.64,
+     "end": 36.0,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.2,
+   "end": 36.92,
+   "words": [
+    {
+     "text": "Está",
+     "start": 36.2,
+     "end": 36.44,
+     "emph": false
+    },
+    {
+     "text": "esperando",
+     "start": 36.44,
+     "end": 36.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.92,
+   "end": 37.88,
+   "words": [
+    {
+     "text": "alguém",
+     "start": 36.92,
+     "end": 37.24,
+     "emph": false
+    },
+    {
+     "text": "perguntar.",
+     "start": 37.24,
+     "end": 37.55,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 37.88,
+   "end": 39.08,
+   "words": [
+    {
+     "text": "Se",
+     "start": 37.88,
+     "end": 37.95,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 38.12,
+     "end": 38.28,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 38.28,
+     "end": 38.44,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 38.44,
+     "end": 38.95,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 39.08,
+   "end": 40.12,
+   "words": [
+    {
+     "text": "comente",
+     "start": 39.08,
+     "end": 39.64,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 39.64,
+     "end": 40.12,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 40.12,
+   "end": 41.0,
+   "words": [
+    {
+     "text": "e",
+     "start": 40.12,
+     "end": 40.28,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 40.28,
+     "end": 40.76,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 40.76,
+     "end": 41.0,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 41.0,
+   "end": 42.4,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 41.0,
+     "end": 41.4,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 41.4,
+     "end": 41.9,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
