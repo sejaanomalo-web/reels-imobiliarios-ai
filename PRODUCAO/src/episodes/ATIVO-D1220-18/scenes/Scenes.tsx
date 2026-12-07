@@ -48,7 +48,8 @@ const deriva = (t: number, c: Record<string, number>, cam: Cam): Cam => {
   return { ...cam, pos: [cam.pos[0] + k * 0.45 * Math.sin(t * 0.41), cam.pos[1] + k * 0.2 * Math.sin(t * 0.33 + 1), cam.pos[2] - k * 0.4 * Math.sin(t * 0.27 + 0.5)] };
 };
 export const camera = (t: number, c: Record<string, number>, tl: Timeline): Cam => deriva(t, c, camAt(t, [
-  { t: 0, pos: [1.8, 4.6, 9.8], alvo: [-5.0, 1.4, 0.4], fov: 38 },
+  { t: 0, pos: [0.6, 4.2, 9.4], alvo: [-5.0, 1.2, 0.6], fov: 38 },
+  { t: c.h_fabrica + 1.0, pos: [1.4, 4.8, 10.2], alvo: [-4.2, 1.2, 0.8], fov: 38, e: ease.inOut },
   { t: c.h_vila, pos: [6.4, 6.0, 10.4], alvo: [0.2, 0.6, 0.4], fov: 40, e: ease.inOut },
   { t: c.h_escola, pos: [8.0, 7.0, 11.4], alvo: [1.0, 0.6, -0.4], fov: 40, e: ease.inOut },
   { t: c.n_passos, pos: [6.6, 7.4, 10.0], alvo: [0.8, 0.4, -0.4], fov: 40, e: ease.inOut },
