@@ -1,0 +1,582 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema",
+  "Primus": "Prímus"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1222-18",
+ "lote": "D1222",
+ "title": "O anúncio de Pompeia",
+ "outputDir": "ATIVO_D1222_18",
+ "deliverables": {
+  "final": "ATIVO_D1222_18_FINAL.mp4",
+  "narration": "ATIVO_D1222_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D1222_18_legendas.srt",
+  "cover": "ATIVO_D1222_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-22/ATIVO-D1222-18_o_anuncio_de_pompeia.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Num muro de Pompeia, há quase dois mil anos, alguém pintou um anúncio de aluguel.",
+   "caption": "Num *muro* | de *Pompeia,* | há quase *dois mil anos,* | alguém *pintou* | um *anúncio* | de *aluguel.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "oque",
+   "text": "Ele dizia o que estava disponível: lojas com sobreloja, apartamentos de alto padrão e uma casa.",
+   "caption": "Ele dizia | *o que* estava | *disponível:* | *lojas* | com sobreloja, | *apartamentos* | de alto padrão | e uma *casa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "quem",
+   "text": "Dizia com quem falar: um homem chamado Primus. E dizia quando: a partir de primeiro de julho.",
+   "caption": "Dizia | com *quem* falar: | um homem chamado | *Primus.* | E dizia *quando:* | a partir | de *primeiro de julho.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Tem anúncio de hoje que esquece justamente o quando.",
+   "caption": "Tem anúncio | de *hoje* | que *esquece* | justamente | o *quando.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Coloque a data de disponibilidade: livre a partir de tal dia. O cliente que precisa se mudar naquele mês sabe na hora se o imóvel serve.",
+   "caption": "Coloque a *data* | de *disponibilidade:* | *livre* a partir | de tal dia. | O cliente | que precisa se *mudar* | naquele *mês* | sabe na *hora* | se o imóvel *serve.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Há quase dois mil anos, o anúncio já dizia o quê, com quem e quando.",
+   "caption": "Há quase | dois mil anos, | o anúncio já dizia | *o quê,* | com *quem* | e *quando.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "oque": 0.35,
+  "quem": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_muro": {
+   "seg": "s1",
+   "word": "muro",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_pompeia": {
+   "seg": "s1",
+   "word": "Pompeia",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_dois": {
+   "seg": "s1",
+   "word": "dois",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_pintou": {
+   "seg": "s1",
+   "word": "pintou",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_anuncio": {
+   "seg": "s1",
+   "word": "anúncio",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_aluguel": {
+   "seg": "s1",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_disponivel": {
+   "seg": "s2",
+   "word": "disponível",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_lojas": {
+   "seg": "s2",
+   "word": "lojas",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_apartamentos": {
+   "seg": "s2",
+   "word": "apartamentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "o_casa": {
+   "seg": "s2",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "q_quem": {
+   "seg": "s3",
+   "word": "quem",
+   "edge": "start",
+   "offset": 0
+  },
+  "q_primus": {
+   "seg": "s3",
+   "word": "Primus",
+   "edge": "start",
+   "offset": 0
+  },
+  "q_quando": {
+   "seg": "s3",
+   "word": "quando",
+   "edge": "start",
+   "offset": 0
+  },
+  "q_julho": {
+   "seg": "s3",
+   "word": "julho",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_hoje": {
+   "seg": "s4",
+   "word": "hoje",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_esquece": {
+   "seg": "s4",
+   "word": "esquece",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_quando": {
+   "seg": "s4",
+   "word": "quando",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_data": {
+   "seg": "s5",
+   "word": "data",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_disponibilidade": {
+   "seg": "s5",
+   "word": "disponibilidade",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_livre": {
+   "seg": "s5",
+   "word": "livre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mudar": {
+   "seg": "s5",
+   "word": "mudar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mes": {
+   "seg": "s5",
+   "word": "mês",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_serve": {
+   "seg": "s5",
+   "word": "serve",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_que": {
+   "seg": "s6",
+   "word": "quê",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_quem": {
+   "seg": "s6",
+   "word": "quem",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_quando": {
+   "seg": "s6",
+   "word": "quando",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_muro",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_dois",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_anuncio",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "o_disponivel",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "o_apartamentos",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "q_quem",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "q_quando",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_hoje",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_quando",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_disponibilidade",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_mudar",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_serve",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_quem",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_pompeia",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_hoje",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_quando",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T02",
+  "ancoras": {
+   "virada": "cue:v_esquece",
+   "insight": "cue:a_data",
+   "resolucao": "cue:d_quando"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "elevação do quarteirão romano com lojas, sobrelojas e apartamentos: corte arquitetônico.",
+  "justificativaHorario": "18h: fim do dia, história.",
+  "trilha": "T02",
+  "justificativaTrilha": "arco emocional para a história; T02 só uma vez no dia.",
+  "data": "2026-12-22",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2026-12-22.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

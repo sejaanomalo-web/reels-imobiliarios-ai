@@ -1,0 +1,594 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1222-08",
+ "lote": "D1222",
+ "title": "A casa que não existe no papel",
+ "outputDir": "ATIVO_D1222_08",
+ "deliverables": {
+  "final": "ATIVO_D1222_08_FINAL.mp4",
+  "narration": "ATIVO_D1222_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1222_08_legendas.srt",
+  "cover": "ATIVO_D1222_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-22/ATIVO-D1222-08_a_casa_que_nao_existe_no_papel.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se a casa que o seu cliente quer comprar não existisse no papel?",
+   "caption": "E se a *casa* | que o seu cliente | quer *comprar* | não *existisse* | no *papel?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "matricula",
+   "text": "Às vezes, o terreno está na matrícula, mas a casa construída em cima dele nunca foi averbada no cartório.",
+   "caption": "Às vezes, | o *terreno* | está na *matrícula,* | mas a *casa* construída | em cima dele | nunca foi *averbada* | no *cartório.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "banco",
+   "text": "Para o banco, vale o que está registrado. Sem a construção averbada, o financiamento pode travar, e às vezes no meio da negociação.",
+   "caption": "Para o *banco,* | vale o que está | *registrado.* | Sem a construção *averbada,* | o *financiamento* | pode *travar,* | e às vezes | no meio | da *negociação.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O problema não aparece na visita. Aparece na análise do banco.",
+   "caption": "O problema | não aparece | na *visita.* | Aparece | na *análise* | do banco.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes de anunciar, peça a matrícula atualizada e compare com o imóvel: a construção está averbada? A área bate com o que foi construído?",
+   "caption": "Antes de *anunciar,* | peça a *matrícula* | *atualizada* | e *compare* | com o imóvel: | a construção | está *averbada?* | A *área* bate | com o que | foi *construído?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Casa boa é a que existe no terreno e no papel.",
+   "caption": "Casa *boa* | é a que existe | no *terreno* | e no *papel.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "matricula": 0.35,
+  "banco": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_casa": {
+   "seg": "s1",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_comprar": {
+   "seg": "s1",
+   "word": "comprar",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_existisse": {
+   "seg": "s1",
+   "word": "existisse",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_papel": {
+   "seg": "s1",
+   "word": "papel",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_terreno": {
+   "seg": "s2",
+   "word": "terreno",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_matricula": {
+   "seg": "s2",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_casa": {
+   "seg": "s2",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_averbada": {
+   "seg": "s2",
+   "word": "averbada",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_cartorio": {
+   "seg": "s2",
+   "word": "cartório",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_banco": {
+   "seg": "s3",
+   "word": "banco",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_registrado": {
+   "seg": "s3",
+   "word": "registrado",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_averbada": {
+   "seg": "s3",
+   "word": "averbada",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_financiamento": {
+   "seg": "s3",
+   "word": "financiamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_travar": {
+   "seg": "s3",
+   "word": "travar",
+   "edge": "start",
+   "offset": 0
+  },
+  "b_negociacao": {
+   "seg": "s3",
+   "word": "negociação",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_visita": {
+   "seg": "s4",
+   "word": "visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_analise": {
+   "seg": "s4",
+   "word": "análise",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anunciar": {
+   "seg": "s5",
+   "word": "anunciar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_matricula": {
+   "seg": "s5",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_atualizada": {
+   "seg": "s5",
+   "word": "atualizada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_compare": {
+   "seg": "s5",
+   "word": "compare",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_averbada": {
+   "seg": "s5",
+   "word": "averbada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_area": {
+   "seg": "s5",
+   "word": "área",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_construido": {
+   "seg": "s5",
+   "word": "construído",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_boa": {
+   "seg": "s6",
+   "word": "boa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_terreno": {
+   "seg": "s6",
+   "word": "terreno",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_papel": {
+   "seg": "s6",
+   "word": "papel",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_casa",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_existisse",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "m_terreno",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "m_casa",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "m_cartorio",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "b_registrado",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "b_financiamento",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "b_negociacao",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_analise",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_matricula",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_compare",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_area",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_boa",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_papel",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_comprar",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_visita",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_papel",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T04",
+  "ancoras": {
+   "virada": "cue:v_visita",
+   "insight": "cue:a_matricula",
+   "resolucao": "cue:d_papel"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "a casa na prancha e a folha da matrícula com só o terreno: documento é desenho técnico.",
+  "justificativaHorario": "08h: informação útil cedo.",
+  "trilha": "T04",
+  "justificativaTrilha": "tensão em movimento para o financiamento que trava; T04 só uma vez no dia.",
+  "data": "2026-12-22",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-22.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

@@ -1,0 +1,557 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1222-15",
+ "lote": "D1222",
+ "title": "A nota na calçada",
+ "outputDir": "ATIVO_D1222_15",
+ "deliverables": {
+  "final": "ATIVO_D1222_15_FINAL.mp4",
+  "narration": "ATIVO_D1222_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D1222_15_legendas.srt",
+  "cover": "ATIVO_D1222_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-22/ATIVO-D1222-15_a_nota_na_calcada.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-11-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Depois da quarta visita do dia, o cliente já não lembra qual era a casa da cozinha grande.",
+   "caption": "Depois da *quarta* visita | do dia, | o cliente | já não *lembra* | qual era a casa | da *cozinha grande.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "memoria",
+   "text": "As casas se misturam na memória. À noite, ele compara lembranças borradas.",
+   "caption": "As casas | se *misturam* | na *memória.* | À *noite,* | ele compara | lembranças *borradas.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "ritual",
+   "text": "Então crie um ritual: na calçada, logo ao sair de cada imóvel, peça uma nota de zero a dez.",
+   "caption": "Então crie | um *ritual:* | na *calçada,* | logo ao *sair* | de cada imóvel, | peça uma *nota* | de *zero a dez.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "A nota sozinha não basta. Peça o motivo.",
+   "caption": "A nota *sozinha* | não *basta.* | Peça o *motivo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Sete, porque a sala é escura. Nove, por causa do quintal. Anote os dois, ali mesmo.",
+   "caption": "*Sete,* | porque a sala | é *escura.* | *Nove,* | por causa | do *quintal.* | *Anote* os dois, | ali *mesmo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "No fim do dia, a melhor casa já está escrita, e com o motivo.",
+   "caption": "No fim do dia, | a *melhor* casa | já está *escrita,* | e com o *motivo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "memoria": 0.35,
+  "ritual": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_quarta": {
+   "seg": "s1",
+   "word": "quarta",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_lembra": {
+   "seg": "s1",
+   "word": "lembra",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cozinha": {
+   "seg": "s1",
+   "word": "cozinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_misturam": {
+   "seg": "s2",
+   "word": "misturam",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_memoria": {
+   "seg": "s2",
+   "word": "memória",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_noite": {
+   "seg": "s2",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "m_borradas": {
+   "seg": "s2",
+   "word": "borradas",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_ritual": {
+   "seg": "s3",
+   "word": "ritual",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_calcada": {
+   "seg": "s3",
+   "word": "calçada",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_sair": {
+   "seg": "s3",
+   "word": "sair",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_nota": {
+   "seg": "s3",
+   "word": "nota",
+   "edge": "start",
+   "offset": 0
+  },
+  "r_zero": {
+   "seg": "s3",
+   "word": "zero",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_sozinha": {
+   "seg": "s4",
+   "word": "sozinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_basta": {
+   "seg": "s4",
+   "word": "basta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_motivo": {
+   "seg": "s4",
+   "word": "motivo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sete": {
+   "seg": "s5",
+   "word": "Sete",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escura": {
+   "seg": "s5",
+   "word": "escura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_nove": {
+   "seg": "s5",
+   "word": "Nove",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quintal": {
+   "seg": "s5",
+   "word": "quintal",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anote": {
+   "seg": "s5",
+   "word": "Anote",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mesmo": {
+   "seg": "s5",
+   "word": "mesmo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_melhor": {
+   "seg": "s6",
+   "word": "melhor",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_escrita": {
+   "seg": "s6",
+   "word": "escrita",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_motivo": {
+   "seg": "s6",
+   "word": "motivo",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_quarta",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_cozinha",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "m_memoria",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "m_borradas",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "r_calcada",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "r_nota",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_sozinha",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_motivo",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_escura",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_quintal",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_mesmo",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_escrita",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_lembra",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_sozinha",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_motivo",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "trilha": "T03",
+  "ancoras": {
+   "virada": "cue:v_motivo",
+   "insight": "cue:r_ritual",
+   "resolucao": "cue:d_motivo"
+  },
+  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "rua de miniaturas com placas de nota brotando na calçada.",
+  "justificativaHorario": "15h: tarde de visitas.",
+  "trilha": "T03",
+  "justificativaTrilha": "arco de descoberta para o ritual; T03 só uma vez no dia.",
+  "data": "2026-12-22",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2026-12-22.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
