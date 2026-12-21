@@ -1,0 +1,1254 @@
+{
+ "id": "ATIVO-D1224-08",
+ "title": "O banco fecha às onze",
+ "fps": 30,
+ "duration": 48.96666666666667,
+ "durationInFrames": 1469,
+ "narrationEnd": 46.734,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 4.96
+  },
+  {
+   "id": "fecham",
+   "start": 4.96,
+   "end": 12.565
+  },
+  {
+   "id": "risco",
+   "start": 12.565,
+   "end": 22.07
+  },
+  {
+   "id": "virada",
+   "start": 22.07,
+   "end": 25.605
+  },
+  {
+   "id": "acao",
+   "start": 25.605,
+   "end": 37.055
+  },
+  {
+   "id": "desfecho",
+   "start": 37.055,
+   "end": 41.855
+  },
+  {
+   "id": "cta",
+   "start": 41.855,
+   "end": 48.967
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Hoje, véspera de Natal, as agências bancárias abrem só por duas horas.",
+   "start": 0.12,
+   "end": 4.84
+  },
+  {
+   "id": "s2",
+   "scene": "fecham",
+   "text": "Amanhã, fecham. No dia trinta e um, também. E o último dia com compensação bancária do ano é trinta de dezembro.",
+   "start": 5.08,
+   "end": 12.45
+  },
+  {
+   "id": "s3",
+   "scene": "risco",
+   "text": "Se o seu negócio depende de banco nesses dias, a transferência do sinal, a guia do imposto, uma assinatura na agência, ele pode escorregar para janeiro.",
+   "start": 12.68,
+   "end": 21.86
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O Pix funciona. O resto espera o dia útil.",
+   "start": 22.28,
+   "end": 25.41
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Hoje mesmo, abra cada negócio em andamento e marque o que depende de banco. O que der, antecipe para até o dia trinta. O que não der, avise o cliente agora, com a nova data.",
+   "start": 25.8,
+   "end": 36.87
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Em janeiro, o cliente não lembra do feriado. Lembra de quem avisou antes.",
+   "start": 37.24,
+   "end": 41.75
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 41.96,
+   "end": 46.734
+  }
+ ],
+ "cues": {
+  "h_hoje": 0.12,
+  "h_natal": 1.48,
+  "h_agencias": 2.12,
+  "h_duas": 4.12,
+  "f_amanha": 5.08,
+  "f_fecham": 5.72,
+  "f_um": 7.333,
+  "f_ultimo": 8.52,
+  "f_compensacao": 9.48,
+  "f_dezembro": 12.04,
+  "r_negocio": 13.16,
+  "r_banco": 14.12,
+  "r_transferencia": 15.56,
+  "r_guia": 17.16,
+  "r_assinatura": 18.68,
+  "r_escorregar": 20.68,
+  "r_janeiro": 21.48,
+  "v_pix": 22.52,
+  "v_resto": 24.04,
+  "v_util": 25.16,
+  "a_abra": 26.68,
+  "a_marque": 28.68,
+  "a_antecipe": 31.24,
+  "a_trinta": 32.867,
+  "a_avise": 34.36,
+  "a_nova": 36.28,
+  "d_janeiro": 37.48,
+  "d_feriado": 39.48,
+  "d_lembra": 38.92,
+  "d_avisou": 41.0,
+  "cta_quer": 41.96,
+  "cta_comment": 43.16,
+  "cta_word": 43.8,
+  "cta_tiles": 44.52,
+  "cta_sys": 45.4,
+  "cta_leads": 45.08,
+  "cta_atend": 45.88,
+  "cta_direct": 45.88,
+  "cta_end": 46.734
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 0.68,
+   "words": [
+    {
+     "text": "Hoje,",
+     "start": 0.12,
+     "end": 0.49,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 0.68,
+   "end": 1.96,
+   "words": [
+    {
+     "text": "véspera",
+     "start": 0.68,
+     "end": 1.32,
+     "emph": true
+    },
+    {
+     "text": "de",
+     "start": 1.32,
+     "end": 1.48,
+     "emph": true
+    },
+    {
+     "text": "Natal,",
+     "start": 1.48,
+     "end": 1.83,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.96,
+   "end": 3.16,
+   "words": [
+    {
+     "text": "as",
+     "start": 1.96,
+     "end": 2.12,
+     "emph": false
+    },
+    {
+     "text": "agências",
+     "start": 2.12,
+     "end": 2.6,
+     "emph": true
+    },
+    {
+     "text": "bancárias",
+     "start": 2.6,
+     "end": 3.16,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.16,
+   "end": 4.12,
+   "words": [
+    {
+     "text": "abrem",
+     "start": 3.16,
+     "end": 3.64,
+     "emph": false
+    },
+    {
+     "text": "só",
+     "start": 3.64,
+     "end": 3.96,
+     "emph": false
+    },
+    {
+     "text": "por",
+     "start": 3.96,
+     "end": 4.12,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 4.12,
+   "end": 5.08,
+   "words": [
+    {
+     "text": "duas",
+     "start": 4.12,
+     "end": 4.44,
+     "emph": true
+    },
+    {
+     "text": "horas.",
+     "start": 4.44,
+     "end": 4.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.08,
+   "end": 5.72,
+   "words": [
+    {
+     "text": "Amanhã,",
+     "start": 5.08,
+     "end": 5.72,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.72,
+   "end": 6.36,
+   "words": [
+    {
+     "text": "fecham.",
+     "start": 5.72,
+     "end": 6.17,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.36,
+   "end": 7.48,
+   "words": [
+    {
+     "text": "No",
+     "start": 6.36,
+     "end": 6.6,
+     "emph": false
+    },
+    {
+     "text": "dia",
+     "start": 6.6,
+     "end": 6.82,
+     "emph": false
+    },
+    {
+     "text": "trinta",
+     "start": 6.82,
+     "end": 7.26,
+     "emph": true
+    },
+    {
+     "text": "e",
+     "start": 7.26,
+     "end": 7.333,
+     "emph": true
+    },
+    {
+     "text": "um,",
+     "start": 7.333,
+     "end": 7.48,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.48,
+   "end": 8.12,
+   "words": [
+    {
+     "text": "também.",
+     "start": 7.48,
+     "end": 7.8,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.12,
+   "end": 9.24,
+   "words": [
+    {
+     "text": "E",
+     "start": 8.12,
+     "end": 8.28,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 8.28,
+     "end": 8.52,
+     "emph": false
+    },
+    {
+     "text": "último",
+     "start": 8.52,
+     "end": 8.92,
+     "emph": true
+    },
+    {
+     "text": "dia",
+     "start": 8.92,
+     "end": 9.24,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.24,
+   "end": 10.68,
+   "words": [
+    {
+     "text": "com",
+     "start": 9.24,
+     "end": 9.48,
+     "emph": false
+    },
+    {
+     "text": "compensação",
+     "start": 9.48,
+     "end": 10.12,
+     "emph": true
+    },
+    {
+     "text": "bancária",
+     "start": 10.12,
+     "end": 10.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.68,
+   "end": 11.24,
+   "words": [
+    {
+     "text": "do",
+     "start": 10.68,
+     "end": 10.84,
+     "emph": false
+    },
+    {
+     "text": "ano",
+     "start": 10.84,
+     "end": 11.09,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 11.24,
+   "end": 11.88,
+   "words": [
+    {
+     "text": "é",
+     "start": 11.24,
+     "end": 11.331,
+     "emph": false
+    },
+    {
+     "text": "trinta",
+     "start": 11.331,
+     "end": 11.88,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 11.88,
+   "end": 12.68,
+   "words": [
+    {
+     "text": "de",
+     "start": 11.88,
+     "end": 12.04,
+     "emph": false
+    },
+    {
+     "text": "dezembro.",
+     "start": 12.04,
+     "end": 12.45,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.68,
+   "end": 13.56,
+   "words": [
+    {
+     "text": "Se",
+     "start": 12.68,
+     "end": 12.75,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 12.92,
+     "end": 13.0,
+     "emph": false
+    },
+    {
+     "text": "seu",
+     "start": 13.0,
+     "end": 13.16,
+     "emph": false
+    },
+    {
+     "text": "negócio",
+     "start": 13.16,
+     "end": 13.56,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.56,
+   "end": 14.52,
+   "words": [
+    {
+     "text": "depende",
+     "start": 13.56,
+     "end": 13.96,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 13.96,
+     "end": 14.12,
+     "emph": false
+    },
+    {
+     "text": "banco",
+     "start": 14.12,
+     "end": 14.52,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.52,
+   "end": 15.4,
+   "words": [
+    {
+     "text": "nesses",
+     "start": 14.52,
+     "end": 14.84,
+     "emph": false
+    },
+    {
+     "text": "dias,",
+     "start": 14.84,
+     "end": 15.4,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.4,
+   "end": 16.92,
+   "words": [
+    {
+     "text": "a",
+     "start": 15.4,
+     "end": 15.56,
+     "emph": false
+    },
+    {
+     "text": "transferência",
+     "start": 15.56,
+     "end": 16.2,
+     "emph": true
+    },
+    {
+     "text": "do",
+     "start": 16.2,
+     "end": 16.36,
+     "emph": false
+    },
+    {
+     "text": "sinal,",
+     "start": 16.36,
+     "end": 16.92,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 16.92,
+   "end": 18.44,
+   "words": [
+    {
+     "text": "a",
+     "start": 16.92,
+     "end": 17.16,
+     "emph": false
+    },
+    {
+     "text": "guia",
+     "start": 17.16,
+     "end": 17.48,
+     "emph": true
+    },
+    {
+     "text": "do",
+     "start": 17.48,
+     "end": 17.64,
+     "emph": false
+    },
+    {
+     "text": "imposto,",
+     "start": 17.64,
+     "end": 18.29,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 18.44,
+   "end": 19.24,
+   "words": [
+    {
+     "text": "uma",
+     "start": 18.44,
+     "end": 18.68,
+     "emph": false
+    },
+    {
+     "text": "assinatura",
+     "start": 18.68,
+     "end": 19.24,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 19.24,
+   "end": 20.2,
+   "words": [
+    {
+     "text": "na",
+     "start": 19.24,
+     "end": 19.48,
+     "emph": false
+    },
+    {
+     "text": "agência,",
+     "start": 19.48,
+     "end": 19.93,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 20.2,
+   "end": 21.32,
+   "words": [
+    {
+     "text": "ele",
+     "start": 20.2,
+     "end": 20.44,
+     "emph": false
+    },
+    {
+     "text": "pode",
+     "start": 20.44,
+     "end": 20.68,
+     "emph": false
+    },
+    {
+     "text": "escorregar",
+     "start": 20.68,
+     "end": 21.32,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 21.32,
+   "end": 22.28,
+   "words": [
+    {
+     "text": "para",
+     "start": 21.32,
+     "end": 21.48,
+     "emph": false
+    },
+    {
+     "text": "janeiro.",
+     "start": 21.48,
+     "end": 21.86,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 22.28,
+   "end": 23.16,
+   "words": [
+    {
+     "text": "O",
+     "start": 22.28,
+     "end": 22.52,
+     "emph": false
+    },
+    {
+     "text": "Pix",
+     "start": 22.52,
+     "end": 22.97,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 23.16,
+   "end": 23.88,
+   "words": [
+    {
+     "text": "funciona.",
+     "start": 23.16,
+     "end": 23.68,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 23.88,
+   "end": 24.36,
+   "words": [
+    {
+     "text": "O",
+     "start": 23.88,
+     "end": 24.04,
+     "emph": false
+    },
+    {
+     "text": "resto",
+     "start": 24.04,
+     "end": 24.36,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 24.36,
+   "end": 25.8,
+   "words": [
+    {
+     "text": "espera",
+     "start": 24.36,
+     "end": 24.84,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 24.84,
+     "end": 24.92,
+     "emph": false
+    },
+    {
+     "text": "dia",
+     "start": 24.92,
+     "end": 25.16,
+     "emph": true
+    },
+    {
+     "text": "útil.",
+     "start": 25.16,
+     "end": 25.41,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.8,
+   "end": 26.68,
+   "words": [
+    {
+     "text": "Hoje",
+     "start": 25.8,
+     "end": 26.2,
+     "emph": false
+    },
+    {
+     "text": "mesmo,",
+     "start": 26.2,
+     "end": 26.57,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.68,
+   "end": 27.8,
+   "words": [
+    {
+     "text": "abra",
+     "start": 26.68,
+     "end": 26.96,
+     "emph": true
+    },
+    {
+     "text": "cada",
+     "start": 27.16,
+     "end": 27.32,
+     "emph": false
+    },
+    {
+     "text": "negócio",
+     "start": 27.32,
+     "end": 27.8,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.8,
+   "end": 28.52,
+   "words": [
+    {
+     "text": "em",
+     "start": 27.8,
+     "end": 28.04,
+     "emph": false
+    },
+    {
+     "text": "andamento",
+     "start": 28.04,
+     "end": 28.52,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.52,
+   "end": 29.08,
+   "words": [
+    {
+     "text": "e",
+     "start": 28.52,
+     "end": 28.68,
+     "emph": false
+    },
+    {
+     "text": "marque",
+     "start": 28.68,
+     "end": 29.08,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.08,
+   "end": 29.8,
+   "words": [
+    {
+     "text": "o",
+     "start": 29.08,
+     "end": 29.24,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 29.24,
+     "end": 29.32,
+     "emph": false
+    },
+    {
+     "text": "depende",
+     "start": 29.32,
+     "end": 29.39,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.8,
+   "end": 30.44,
+   "words": [
+    {
+     "text": "de",
+     "start": 29.8,
+     "end": 29.96,
+     "emph": false
+    },
+    {
+     "text": "banco.",
+     "start": 29.96,
+     "end": 30.21,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.44,
+   "end": 31.24,
+   "words": [
+    {
+     "text": "O",
+     "start": 30.44,
+     "end": 30.6,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 30.6,
+     "end": 30.76,
+     "emph": false
+    },
+    {
+     "text": "der,",
+     "start": 30.76,
+     "end": 30.99,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.24,
+   "end": 32.04,
+   "words": [
+    {
+     "text": "antecipe",
+     "start": 31.24,
+     "end": 32.04,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.04,
+   "end": 33.4,
+   "words": [
+    {
+     "text": "para",
+     "start": 32.04,
+     "end": 32.28,
+     "emph": false
+    },
+    {
+     "text": "até",
+     "start": 32.28,
+     "end": 32.52,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 32.52,
+     "end": 32.6,
+     "emph": false
+    },
+    {
+     "text": "dia",
+     "start": 32.6,
+     "end": 32.867,
+     "emph": false
+    },
+    {
+     "text": "trinta.",
+     "start": 32.867,
+     "end": 33.17,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.4,
+   "end": 34.36,
+   "words": [
+    {
+     "text": "O",
+     "start": 33.4,
+     "end": 33.56,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 33.56,
+     "end": 33.72,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 33.72,
+     "end": 33.88,
+     "emph": false
+    },
+    {
+     "text": "der,",
+     "start": 33.88,
+     "end": 34.09,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.36,
+   "end": 35.56,
+   "words": [
+    {
+     "text": "avise",
+     "start": 34.36,
+     "end": 34.92,
+     "emph": true
+    },
+    {
+     "text": "o",
+     "start": 34.92,
+     "end": 35.0,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 35.0,
+     "end": 35.56,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.56,
+   "end": 35.88,
+   "words": [
+    {
+     "text": "agora,",
+     "start": 35.56,
+     "end": 35.88,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.88,
+   "end": 37.24,
+   "words": [
+    {
+     "text": "com",
+     "start": 35.88,
+     "end": 36.2,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 36.2,
+     "end": 36.28,
+     "emph": false
+    },
+    {
+     "text": "nova",
+     "start": 36.28,
+     "end": 36.6,
+     "emph": true
+    },
+    {
+     "text": "data.",
+     "start": 36.6,
+     "end": 36.87,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 37.24,
+   "end": 38.12,
+   "words": [
+    {
+     "text": "Em",
+     "start": 37.24,
+     "end": 37.48,
+     "emph": false
+    },
+    {
+     "text": "janeiro,",
+     "start": 37.48,
+     "end": 37.94,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 38.12,
+   "end": 38.76,
+   "words": [
+    {
+     "text": "o",
+     "start": 38.12,
+     "end": 38.36,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 38.36,
+     "end": 38.76,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 38.76,
+   "end": 39.24,
+   "words": [
+    {
+     "text": "não",
+     "start": 38.76,
+     "end": 38.92,
+     "emph": true
+    },
+    {
+     "text": "lembra",
+     "start": 38.92,
+     "end": 39.24,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 39.24,
+   "end": 40.2,
+   "words": [
+    {
+     "text": "do",
+     "start": 39.24,
+     "end": 39.48,
+     "emph": false
+    },
+    {
+     "text": "feriado.",
+     "start": 39.48,
+     "end": 39.87,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 40.2,
+   "end": 40.6,
+   "words": [
+    {
+     "text": "Lembra",
+     "start": 40.2,
+     "end": 40.6,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 40.6,
+   "end": 41.96,
+   "words": [
+    {
+     "text": "de",
+     "start": 40.6,
+     "end": 40.76,
+     "emph": false
+    },
+    {
+     "text": "quem",
+     "start": 40.76,
+     "end": 41.0,
+     "emph": false
+    },
+    {
+     "text": "avisou",
+     "start": 41.0,
+     "end": 41.56,
+     "emph": true
+    },
+    {
+     "text": "antes.",
+     "start": 41.56,
+     "end": 41.75,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 41.96,
+   "end": 43.16,
+   "words": [
+    {
+     "text": "Se",
+     "start": 41.96,
+     "end": 42.12,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 42.12,
+     "end": 42.36,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 42.36,
+     "end": 42.44,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 42.44,
+     "end": 42.95,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 43.16,
+   "end": 44.36,
+   "words": [
+    {
+     "text": "comente",
+     "start": 43.16,
+     "end": 43.8,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 43.8,
+     "end": 44.36,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 44.36,
+   "end": 45.4,
+   "words": [
+    {
+     "text": "e",
+     "start": 44.36,
+     "end": 44.52,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 44.52,
+     "end": 45.08,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 45.08,
+     "end": 45.4,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 45.4,
+   "end": 47.234,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 45.4,
+     "end": 45.7,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 45.88,
+     "end": 46.734,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

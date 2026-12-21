@@ -470,6 +470,28 @@ import { D1222_18, timeline as d1222_18 } from "./episodes/ATIVO-D1222-18/Episod
 import { D1222_18Cover } from "./episodes/ATIVO-D1222-18/Cover";
 import { D1222_21, timeline as d1222_21 } from "./episodes/ATIVO-D1222-21/Episode";
 import { D1222_21Cover } from "./episodes/ATIVO-D1222-21/Cover";
+import { D1223_08, timeline as d1223_08 } from "./episodes/ATIVO-D1223-08/Episode";
+import { D1223_08Cover } from "./episodes/ATIVO-D1223-08/Cover";
+import { D1223_10, timeline as d1223_10 } from "./episodes/ATIVO-D1223-10/Episode";
+import { D1223_10Cover } from "./episodes/ATIVO-D1223-10/Cover";
+import { D1223_12, timeline as d1223_12 } from "./episodes/ATIVO-D1223-12/Episode";
+import { D1223_12Cover } from "./episodes/ATIVO-D1223-12/Cover";
+import { D1223_15, timeline as d1223_15 } from "./episodes/ATIVO-D1223-15/Episode";
+import { D1223_15Cover } from "./episodes/ATIVO-D1223-15/Cover";
+import { D1223_18, timeline as d1223_18 } from "./episodes/ATIVO-D1223-18/Episode";
+import { D1223_18Cover } from "./episodes/ATIVO-D1223-18/Cover";
+import { D1223_21, timeline as d1223_21 } from "./episodes/ATIVO-D1223-21/Episode";
+import { D1223_21Cover } from "./episodes/ATIVO-D1223-21/Cover";
+import { D1224_08, timeline as d1224_08 } from "./episodes/ATIVO-D1224-08/Episode";
+import { D1224_08Cover } from "./episodes/ATIVO-D1224-08/Cover";
+import { D1224_10, timeline as d1224_10 } from "./episodes/ATIVO-D1224-10/Episode";
+import { D1224_10Cover } from "./episodes/ATIVO-D1224-10/Cover";
+import { D1224_12, timeline as d1224_12 } from "./episodes/ATIVO-D1224-12/Episode";
+import { D1224_12Cover } from "./episodes/ATIVO-D1224-12/Cover";
+import { D1224_15, timeline as d1224_15 } from "./episodes/ATIVO-D1224-15/Episode";
+import { D1224_15Cover } from "./episodes/ATIVO-D1224-15/Cover";
+import { D1224_18, timeline as d1224_18 } from "./episodes/ATIVO-D1224-18/Episode";
+import { D1224_18Cover } from "./episodes/ATIVO-D1224-18/Cover";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -1378,6 +1400,28 @@ export const RemotionRoot: React.FC = () => (
       <Still id="ATIVO-D1222-18-Capa" component={D1222_18Cover} width={VIDEO.width} height={VIDEO.height} />
       <Composition id="ATIVO-D1222-21" component={D1222_21} width={VIDEO.width} height={VIDEO.height} fps={d1222_21.fps} durationInFrames={d1222_21.durationInFrames} defaultProps={{ withAudio: true }} />
       <Still id="ATIVO-D1222-21-Capa" component={D1222_21Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1223-08" component={D1223_08} width={VIDEO.width} height={VIDEO.height} fps={d1223_08.fps} durationInFrames={d1223_08.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1223-08-Capa" component={D1223_08Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1223-10" component={D1223_10} width={VIDEO.width} height={VIDEO.height} fps={d1223_10.fps} durationInFrames={d1223_10.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1223-10-Capa" component={D1223_10Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1223-12" component={D1223_12} width={VIDEO.width} height={VIDEO.height} fps={d1223_12.fps} durationInFrames={d1223_12.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1223-12-Capa" component={D1223_12Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1223-15" component={D1223_15} width={VIDEO.width} height={VIDEO.height} fps={d1223_15.fps} durationInFrames={d1223_15.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1223-15-Capa" component={D1223_15Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1223-18" component={D1223_18} width={VIDEO.width} height={VIDEO.height} fps={d1223_18.fps} durationInFrames={d1223_18.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1223-18-Capa" component={D1223_18Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1223-21" component={D1223_21} width={VIDEO.width} height={VIDEO.height} fps={d1223_21.fps} durationInFrames={d1223_21.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1223-21-Capa" component={D1223_21Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1224-08" component={D1224_08} width={VIDEO.width} height={VIDEO.height} fps={d1224_08.fps} durationInFrames={d1224_08.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1224-08-Capa" component={D1224_08Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1224-10" component={D1224_10} width={VIDEO.width} height={VIDEO.height} fps={d1224_10.fps} durationInFrames={d1224_10.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1224-10-Capa" component={D1224_10Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1224-12" component={D1224_12} width={VIDEO.width} height={VIDEO.height} fps={d1224_12.fps} durationInFrames={d1224_12.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1224-12-Capa" component={D1224_12Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1224-15" component={D1224_15} width={VIDEO.width} height={VIDEO.height} fps={d1224_15.fps} durationInFrames={d1224_15.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1224-15-Capa" component={D1224_15Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1224-18" component={D1224_18} width={VIDEO.width} height={VIDEO.height} fps={d1224_18.fps} durationInFrames={d1224_18.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1224-18-Capa" component={D1224_18Cover} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-1" component={DemoPalitinho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-2" component={DemoDesenho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-3" component={DemoPlanta} width={VIDEO.width} height={VIDEO.height} />

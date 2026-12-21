@@ -1,0 +1,617 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -2.0
+ },
+ "id": "ATIVO-D1224-12",
+ "lote": "D1224",
+ "title": "Os compradores que sobraram",
+ "outputDir": "ATIVO_D1224_12",
+ "deliverables": {
+  "final": "ATIVO_D1224_12_FINAL.mp4",
+  "narration": "ATIVO_D1224_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D1224_12_legendas.srt",
+  "cover": "ATIVO_D1224_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-24/ATIVO-D1224-12_os_compradores_que_sobraram.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-21",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Toda venda deixa compradores sobrando.",
+   "caption": "Toda *venda* | deixa *compradores* | *sobrando.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "visitas",
+   "text": "Você vendeu um apartamento no prédio. Outras três famílias visitaram, gostaram do lugar e perderam para quem fechou primeiro.",
+   "caption": "Você *vendeu* | um apartamento | no *prédio.* | Outras *três famílias* | *visitaram,* | gostaram do lugar | e *perderam* | para quem *fechou* | primeiro.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "vizinho",
+   "text": "Elas continuam querendo morar ali. E, no mesmo prédio, alguém está pensando em vender e não sabe que tem comprador esperando.",
+   "caption": "Elas *continuam* | querendo morar ali. | E, no *mesmo prédio,* | *alguém* | está pensando | em *vender* | e não sabe | que tem *comprador* | *esperando.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O seu melhor argumento de captação está nas visitas que não fecharam.",
+   "caption": "O seu melhor | *argumento* | de *captação* | está nas *visitas* | que *não fecharam.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Anote quem perdeu e o que cada um procurava. Depois, fale com o síndico e com os vizinhos: acabei de vender aqui, e tenho compradores procurando neste prédio.",
+   "caption": "*Anote* | quem *perdeu* | e o que cada um | *procurava.* | Depois, | fale com o *síndico* | e com os *vizinhos:* | *acabei de vender* aqui, | e tenho *compradores* | procurando | neste *prédio.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A venda que terminou abre a próxima captação.",
+   "caption": "A venda | que *terminou* | *abre* | a *próxima captação.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "visitas": 0.35,
+  "vizinho": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_venda": {
+   "seg": "s1",
+   "word": "venda",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_compradores": {
+   "seg": "s1",
+   "word": "compradores",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sobrando": {
+   "seg": "s1",
+   "word": "sobrando",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vendeu": {
+   "seg": "s2",
+   "word": "vendeu",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_predio": {
+   "seg": "s2",
+   "word": "prédio",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tres": {
+   "seg": "s2",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_visitaram": {
+   "seg": "s2",
+   "word": "visitaram",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_perderam": {
+   "seg": "s2",
+   "word": "perderam",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_fechou": {
+   "seg": "s2",
+   "word": "fechou",
+   "edge": "start",
+   "offset": 0
+  },
+  "z_continuam": {
+   "seg": "s3",
+   "word": "continuam",
+   "edge": "start",
+   "offset": 0
+  },
+  "z_alguem": {
+   "seg": "s3",
+   "word": "alguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "z_vender": {
+   "seg": "s3",
+   "word": "vender",
+   "edge": "start",
+   "offset": 0
+  },
+  "z_comprador": {
+   "seg": "s3",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "z_esperando": {
+   "seg": "s3",
+   "word": "esperando",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_argumento": {
+   "seg": "s4",
+   "word": "argumento",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_captacao": {
+   "seg": "s4",
+   "word": "captação",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_visitas": {
+   "seg": "s4",
+   "word": "visitas",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_fecharam": {
+   "seg": "s4",
+   "word": "fecharam",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anote": {
+   "seg": "s5",
+   "word": "Anote",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_perdeu": {
+   "seg": "s5",
+   "word": "perdeu",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_procurava": {
+   "seg": "s5",
+   "word": "procurava",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sindico": {
+   "seg": "s5",
+   "word": "síndico",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vizinhos": {
+   "seg": "s5",
+   "word": "vizinhos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_acabei": {
+   "seg": "s5",
+   "word": "acabei",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_compradores": {
+   "seg": "s5",
+   "word": "compradores",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_predio": {
+   "seg": "s5",
+   "word": "prédio",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_terminou": {
+   "seg": "s6",
+   "word": "terminou",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_abre": {
+   "seg": "s6",
+   "word": "abre",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_proxima": {
+   "seg": "s6",
+   "word": "próxima",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_venda",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_sobrando",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_predio",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_visitaram",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_fechou",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "z_alguem",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "z_comprador",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_argumento",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_captacao",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_visitas",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_anote",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_procurava",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_vizinhos",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_compradores",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_terminou",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_abre",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_proxima",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_compradores",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_argumento",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_terminou",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: o prédio com janelas que acendem mostra os dois lados (quem perdeu e quem quer vender).",
+  "justificativaHorario": "12h: ideia aplicável à carteira no intervalo.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta: os compradores que sobraram viram captação.",
+  "data": "2026-12-24",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2026-12-24.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
