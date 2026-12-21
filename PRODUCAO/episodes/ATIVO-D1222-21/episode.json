@@ -567,13 +567,8 @@
     "label": "Cadd9 — sistema"
    }
   ],
-  "trilha": "T01",
-  "ancoras": {
-   "virada": "cue:v_sol",
-   "insight": "cue:a_avise",
-   "resolucao": "cue:d_temporal"
-  },
-  "nota": "mixagem v2 (build_audio.py): trilha adaptada à história por tools/adaptar_trilha.py; prog/bpm acima ficam sem uso"
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
  },
  "formato": "cartoon-explicativo",
  "sistemaVisual": "1.0.0",
@@ -585,8 +580,8 @@
   "pushPull": "push",
   "justificativaModelo": "chuva na janela e lupas revelando os sinais: cena de personagens.",
   "justificativaHorario": "21h: planejamento do dia seguinte.",
-  "trilha": "T01",
-  "justificativaTrilha": "cama de explicação para o roteiro de vistoria; T01 também às 12h, sem horários seguidos.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12)",
   "data": "2026-12-22",
   "slot": "21:00",
   "arquivo": "PRODUCAO/grade/2026-12-22.json"
