@@ -43,9 +43,22 @@ def synth_gemini(text, voice, model="gemini-3.8-flash-tts", style=None, retries=
     raise ultimo
 
 
+def _tag_inline(style):
+    try:
+        p = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "VOZ", "voice_preset.json")))
+        if p.get("tagInline"):
+            return p["tagInline"]
+    except Exception:
+        pass
+    return "warm, friendly and confident, smiling"
+
+
 def _synth_uma_chave(text, voice, model, style, retries, key):
-    # Rótulos explícitos: sem eles o modelo lê a direção em voz alta (testado em 3.8-flash-tts).
-    prompt = f"# DIREÇÃO (não ler em voz alta)\n{style.strip()}\n\n# TEXTO A SER FALADO\n{text}" if style else text
+    # 21/12/2026: o gemini-3.8-flash-tts passou a LER EM VOZ ALTA qualquer direção em prosa (rótulos "# DIREÇÃO",
+    # "DIRECTOR'S NOTES/TRANSCRIPT" e frase de comando — todos testados e lidos). A direção agora vai como TAG inline
+    # entre colchetes (mecanismo documentado de "audio tags"), que o modelo não lê. Mesmo modelo, mesma voz, 1,0×.
+    # A tag fica em VOZ/voice_preset.json → "tagInline" (resumo da `direction` aprovada).
+    prompt = f"[{_tag_inline(style)}] {text}" if style else text
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {

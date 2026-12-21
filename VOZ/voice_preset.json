@@ -51,5 +51,7 @@
   "substitui": "tightenPauses {min 0.06, max 0.09} de NOV26_05–07 (deixava a fala embolada)"
  },
  "decisao_2026_11_19": "Cliente (19/11/2026, REGRA): fala mais dinâmica, voz mais calorosa e contagiante, quase sem pausas de respiração. Mantidos: Gemini gemini-3.8-flash-tts, voz Puck, 1,0× (sem aceleração/time-stretch). Alterados: direção de interpretação e pausas máximas de 0,14 s.",
- "decisao_2026_11_19_tarde": "Cliente (19/11/2026, REGRA): respeitar pausas de respiração e de suspense para a fala não ficar embolada, sem enrolar; narração de pessoa real, com emoção. Mantidos: Puck, gemini-3.8-flash-tts, 1,0×, voz calorosa. Alterados: direção (respira e faz suspense) e pausas (shapePauses no lugar de tightenPauses)."
+ "decisao_2026_11_19_tarde": "Cliente (19/11/2026, REGRA): respeitar pausas de respiração e de suspense para a fala não ficar embolada, sem enrolar; narração de pessoa real, com emoção. Mantidos: Puck, gemini-3.8-flash-tts, 1,0×, voz calorosa. Alterados: direção (respira e faz suspense) e pausas (shapePauses no lugar de tightenPauses).",
+ "tagInline": "warm, friendly and confident, smiling",
+ "tagInlineNota": "21/12/2026: o gemini-3.8-flash-tts passou a ler em voz alta a direção em prosa; a interpretação vai como tag inline [..] antes do texto (testada: não é lida). Mesmo modelo, mesma voz Puck, 1,0×. A `direction` continua sendo a referência aprovada."
 }
