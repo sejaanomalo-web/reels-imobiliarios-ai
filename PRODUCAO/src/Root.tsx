@@ -466,6 +466,10 @@ import { D1222_12, timeline as d1222_12 } from "./episodes/ATIVO-D1222-12/Episod
 import { D1222_12Cover } from "./episodes/ATIVO-D1222-12/Cover";
 import { D1222_15, timeline as d1222_15 } from "./episodes/ATIVO-D1222-15/Episode";
 import { D1222_15Cover } from "./episodes/ATIVO-D1222-15/Cover";
+import { D1222_18, timeline as d1222_18 } from "./episodes/ATIVO-D1222-18/Episode";
+import { D1222_18Cover } from "./episodes/ATIVO-D1222-18/Cover";
+import { D1222_21, timeline as d1222_21 } from "./episodes/ATIVO-D1222-21/Episode";
+import { D1222_21Cover } from "./episodes/ATIVO-D1222-21/Cover";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -1370,6 +1374,10 @@ export const RemotionRoot: React.FC = () => (
       <Still id="ATIVO-D1222-12-Capa" component={D1222_12Cover} width={VIDEO.width} height={VIDEO.height} />
       <Composition id="ATIVO-D1222-15" component={D1222_15} width={VIDEO.width} height={VIDEO.height} fps={d1222_15.fps} durationInFrames={d1222_15.durationInFrames} defaultProps={{ withAudio: true }} />
       <Still id="ATIVO-D1222-15-Capa" component={D1222_15Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1222-18" component={D1222_18} width={VIDEO.width} height={VIDEO.height} fps={d1222_18.fps} durationInFrames={d1222_18.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1222-18-Capa" component={D1222_18Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D1222-21" component={D1222_21} width={VIDEO.width} height={VIDEO.height} fps={d1222_21.fps} durationInFrames={d1222_21.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D1222-21-Capa" component={D1222_21Cover} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-1" component={DemoPalitinho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-2" component={DemoDesenho} width={VIDEO.width} height={VIDEO.height} />
       <Still id="DEMO-ESTILO-3" component={DemoPlanta} width={VIDEO.width} height={VIDEO.height} />

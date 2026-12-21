@@ -62,7 +62,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           <Holofote x={540} chao={FLOOR} w={860} p={pop(t, 0)} />
           <Personagem t={t} x={330} y={FLOOR} s={0.62} v={VIS.A} acentos={ac} humor={t > c.h_ouviu - 0.2 ? "espanto" : "neutro"} olhar={0.7} />
           <Personagem t={t} x={640} y={FLOOR} s={0.64} v={VIS.comprador} seed={2} flip humor="feliz" fala={t < c.h_dono + 0.4} braco={gesto(t, c.h_minimo - 0.3, 10, 120)} />
-          {t >= c.h_minimo - 0.3 && t < c.h_corretor ? <Pop t={t} at={c.h_minimo - 0.3} x={760} y={1170}><Balao texto="QUAL O MÍNIMO?" w={460} size={44} cauda={-1} /></Pop> : null}
+          {t >= c.h_minimo - 0.3 && t < c.h_corretor ? <Pop t={t} at={c.h_minimo - 0.3} x={680} y={1170}><Balao texto="QUAL O MÍNIMO?" w={460} size={44} cauda={-1} /></Pop> : null}
         </>
       ),
       html: (t) => (
@@ -82,7 +82,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           <Personagem t={t} x={300} y={FLOOR} s={0.62} v={VIS.A} acentos={ac} humor="neutro" fala={t < c.p_numero + 0.3} braco={gesto(t, c.p_responde - 0.2, 10, 60)} />
           <Personagem t={t} x={790} y={FLOOR} s={0.64} v={VIS.comprador} seed={2} flip humor={t > c.p_preco - 0.1 ? "feliz" : "neutro"} olhar={-0.4} />
           <Numero t={t} at={c.p_numero - 0.15} x0={330} y0={1180} x1={560} y1={1440} />
-          {t >= c.p_acima - 0.3 ? <Pop t={t} at={c.p_acima - 0.3} x={820} y={1180}><Balao texto="NEM UM REAL A MAIS" w={480} size={38} cauda={-1} /></Pop> : null}
+          {t >= c.p_acima - 0.3 ? <Pop t={t} at={c.p_acima - 0.3} x={640} y={1180}><Balao texto="NEM UM REAL A MAIS" w={480} size={38} cauda={-1} /></Pop> : null}
         </>
       ),
       html: (t) => (
@@ -100,7 +100,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
         <>
           <Holofote x={540} chao={FLOOR} w={620} p={0.7} />
           <Personagem t={t} x={540} y={FLOOR} s={0.7} v={VIS.lider} seed={4} humor={t > c.c_quebra - 0.2 ? "triste" : "neutro"} olhar={t > c.c_quebra - 0.2 ? -0.6 : 0.2} />
-          {t >= c.c_confiou - 0.2 && t < c.c_quebra - 0.1 ? <Pop t={t} at={c.c_confiou - 0.2} x={760} y={1190}><Balao texto="SÓ ENTRE NÓS" w={380} size={40} cauda={-1} /></Pop> : null}
+          {t >= c.c_confiou - 0.2 && t < c.c_quebra - 0.1 ? <Pop t={t} at={c.c_confiou - 0.2} x={700} y={1190}><Balao texto="SÓ ENTRE NÓS" w={380} size={40} cauda={-1} /></Pop> : null}
         </>
       ),
       html: (t) => (
