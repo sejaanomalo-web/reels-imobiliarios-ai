@@ -1,8 +1,8 @@
 // ig-publicador: publica os Reels da fila public.ig_posts no Instagram.
 // Chamado pelo pg_cron a cada minuto, com o header x-cron-secret.
 //
-// Etapa 1 (até 20 min antes do horário): cria o container do Reel com upload resumable,
-//          baixa o MP4 do GitHub e envia o binário direto para a Meta.
+// Etapa 1 (até 20 min antes do horário): cria o container do Reel; a Meta baixa o MP4 do GitHub
+//          (ou, nas tentativas pares, a função envia o binário por upload resumable).
 // Etapa 2 (no horário): se a Meta terminou de processar, publica.
 //
 // v3 (22/11/2026): 5 tentativas (antes 3) — com o intervalo de 5 min entre tentativas aplicado em
@@ -10,6 +10,9 @@
 // o tipo (debug_info.type) e se a Meta considera a falha "retriable".
 // v4 (23/11/2026): o modo teste aceita "legenda" (padrão "teste") para diagnosticar falhas que só aparecem
 // com a legenda real do post. Produção inalterada.
+// v5 (22/12/2026): a Meta baixa o MP4 pela video_url (GitHub raw). O upload resumable devolvia
+// ProcessingFailedError: nos 6 vídeos testados que tinham falhado, stream passou 1/6, corpo completo 2/6, URL 6/6.
+// Tentativas alternam: 1ª, 3ª e 5ª por URL; 2ª e 4ª por upload resumable (caso o GitHub esteja fora).
 
 import { createClient } from "npm:@supabase/supabase-js@2";
 
@@ -130,16 +133,29 @@ async function registrarFalha(post: Post, mensagem: string, manterContainer: boo
   return desistir ? "erro" : "nova tentativa";
 }
 
-async function prepararPost(post: Post, p: Perfil) {
+type Metodo = "url" | "resumable";
+
+async function criarContainer(
+  p: Perfil,
+  v: { video_url: string; capa_url: string; legenda: string },
+  metodo: Metodo,
+): Promise<string> {
   const c = await graph(p, `${p.ig_user_id}/media`, {
     media_type: "REELS",
-    upload_type: "resumable",
-    caption: post.legenda,
-    cover_url: post.capa_url,
+    ...(metodo === "url" ? { video_url: v.video_url } : { upload_type: "resumable" }),
+    caption: v.legenda,
+    cover_url: v.capa_url,
     share_to_feed: "true",
   });
-  await enviarVideo(p, c.id, post.video_url);
-  await atualizar(post.id, { status: "processando", container_id: c.id, erro: null });
+  if (metodo === "resumable") await enviarVideo(p, c.id, v.video_url);
+  return c.id;
+}
+
+async function prepararPost(post: Post, p: Perfil): Promise<Metodo> {
+  const metodo: Metodo = post.tentativas % 2 === 0 ? "url" : "resumable";
+  const id = await criarContainer(p, post, metodo);
+  await atualizar(post.id, { status: "processando", container_id: id, erro: null });
+  return metodo;
 }
 
 async function finalizarPost(post: Post, p: Perfil): Promise<string> {
@@ -180,7 +196,7 @@ async function finalizarPost(post: Post, p: Perfil): Promise<string> {
 
 // Modo teste: cria o container e envia o vídeo, mas NÃO publica.
 // O container não publicado expira sozinho em 24h.
-async function testar(corpo: { perfil?: string; video_url?: string; capa_url?: string; legenda?: string }) {
+async function testar(corpo: { perfil?: string; video_url?: string; capa_url?: string; legenda?: string; metodo?: string }) {
   const resposta = (dados: unknown, status = 200) =>
     new Response(JSON.stringify(dados), { status, headers: { "Content-Type": "application/json" } });
   const passos: string[] = [];
@@ -196,20 +212,16 @@ async function testar(corpo: { perfil?: string; video_url?: string; capa_url?: s
     const conta = await graph(perfil, perfil.ig_user_id, { fields: "username" }, "GET");
     passos.push(`token ok, conta @${conta.username}`);
 
-    const c = await graph(perfil, `${perfil.ig_user_id}/media`, {
-      media_type: "REELS",
-      upload_type: "resumable",
-      caption: corpo.legenda ?? "teste",
-      cover_url: corpo.capa_url!,
-      share_to_feed: "true",
-    });
-    passos.push(`container criado ${c.id}`);
-
-    await enviarVideo(perfil, c.id, corpo.video_url!);
-    passos.push("vídeo enviado para a Meta");
+    const metodo: Metodo = corpo.metodo === "resumable" ? "resumable" : "url";
+    const id = await criarContainer(
+      perfil,
+      { video_url: corpo.video_url!, capa_url: corpo.capa_url!, legenda: corpo.legenda ?? "teste" },
+      metodo,
+    );
+    passos.push(`container criado ${id} (${metodo})`);
 
     for (let i = 0; i < 24; i++) {
-      const st = await graph(perfil, c.id, { fields: "status_code,status" }, "GET");
+      const st = await graph(perfil, id, { fields: "status_code,status" }, "GET");
       if (st.status_code !== "IN_PROGRESS") {
         passos.push(`processamento: ${st.status_code} ${st.status ?? ""}`.trim());
         return resposta({ ok: st.status_code === "FINISHED", publicado: false, passos });
@@ -279,8 +291,8 @@ Deno.serve(async (req) => {
       continue;
     }
     try {
-      await prepararPost(post, p);
-      log.push(`${post.id}: container criado e vídeo enviado`);
+      const metodo = await prepararPost(post, p);
+      log.push(`${post.id}: container criado (${metodo})`);
     } catch (e) {
       const r = await registrarFalha(post, String((e as Error).message ?? e), false);
       log.push(`${post.id}: erro ao preparar (${r}): ${(e as Error).message}`);

@@ -102,4 +102,4 @@ select cron.schedule('buffer-tiktok', '17 */2 * * *', $$ select net.http_post(ur
 
 ## Outras funções (não versionadas aqui ainda)
 
-`ig-publicador` (fila do Instagram, v3 de 22/11/2026) e `sentinela`.
+`ig-publicador` (fila do Instagram, v5 de 22/12/2026: a Meta baixa o MP4 pela `video_url`; upload resumable só nas tentativas pares), `ig-diagnostico` (compara modos de envio, nunca publica) e `sentinela`.
