@@ -1,0 +1,640 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D1227-08",
+ "lote": "D1227",
+ "title": "O registro que faltou",
+ "outputDir": "ATIVO_D1227_08",
+ "deliverables": {
+  "final": "ATIVO_D1227_08_FINAL.mp4",
+  "narration": "ATIVO_D1227_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1227_08_legendas.srt",
+  "cover": "ATIVO_D1227_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-27/ATIVO-D1227-08_o_registro_que_faltou.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-22",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Oito prédios em Santa Catarina foram proibidos de vender apartamento na planta. E o motivo é um papel.",
+   "caption": "*Oito* *prédios* em | Santa Catarina foram | *proibidos* de vender | apartamento na *planta.* | E o motivo | é um *papel.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "fato",
+   "text": "Nesta semana, o Creci de Santa Catarina avisou: a Justiça suspendeu as vendas em empreendimentos de Porto Belo e Bombinhas.",
+   "caption": "Nesta semana, | o *Creci* de | Santa Catarina *avisou:* | a *Justiça* *suspendeu* | as vendas em | empreendimentos de *Porto* | Belo e *Bombinhas.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "motivo",
+   "text": "Segundo o Ministério Público, eles não têm registro de incorporação. Sem esse registro no cartório, a lei não permite vender na planta.",
+   "caption": "Segundo o *Ministério* | Público, | eles não têm | *registro* de *incorporação.* | Sem esse *registro* | no *cartório,* | a *lei* não | permite vender na | *planta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "E o Creci orientou os corretores a não oferecer essas unidades. Quem anuncia sem conferir leva o cliente junto para o problema.",
+   "caption": "E o Creci | *orientou* os corretores | a não *oferecer* | essas unidades. | Quem *anuncia* sem | *conferir* leva o | cliente junto para | o *problema.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes de divulgar um lançamento, peça o número do registro de incorporação, confira na matrícula do terreno e guarde a cópia.",
+   "caption": "Antes de *divulgar* | um lançamento, | peça o *número* | do *registro* de | incorporação, | confira na *matrícula* | do terreno e | *guarde* a *cópia.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Prédio sem registro não é oportunidade. É risco para o seu cliente e para o seu nome.",
+   "caption": "*Prédio* sem registro | não é *oportunidade.* | É *risco* para | o seu cliente | e para o | seu *nome.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "fato": 0.35,
+  "motivo": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_oito": {
+   "seg": "s1",
+   "word": "Oito",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_predios": {
+   "seg": "s1",
+   "word": "prédios",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_proibidos": {
+   "seg": "s1",
+   "word": "proibidos",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_planta": {
+   "seg": "s1",
+   "word": "planta",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_papel": {
+   "seg": "s1",
+   "word": "papel",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_creci": {
+   "seg": "s2",
+   "word": "Creci",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_avisou": {
+   "seg": "s2",
+   "word": "avisou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_justica": {
+   "seg": "s2",
+   "word": "Justiça",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_suspendeu": {
+   "seg": "s2",
+   "word": "suspendeu",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_porto": {
+   "seg": "s2",
+   "word": "Porto",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_bombinhas": {
+   "seg": "s2",
+   "word": "Bombinhas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_ministerio": {
+   "seg": "s3",
+   "word": "Ministério",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_registro": {
+   "seg": "s3",
+   "word": "registro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_incorporacao": {
+   "seg": "s3",
+   "word": "incorporação",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cartorio": {
+   "seg": "s3",
+   "word": "cartório",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lei": {
+   "seg": "s3",
+   "word": "lei",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_planta": {
+   "seg": "s3",
+   "word": "planta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_orientou": {
+   "seg": "s4",
+   "word": "orientou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_oferecer": {
+   "seg": "s4",
+   "word": "oferecer",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_anuncia": {
+   "seg": "s4",
+   "word": "anuncia",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_conferir": {
+   "seg": "s4",
+   "word": "conferir",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_problema": {
+   "seg": "s4",
+   "word": "problema",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_divulgar": {
+   "seg": "s5",
+   "word": "divulgar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_numero": {
+   "seg": "s5",
+   "word": "número",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_registro": {
+   "seg": "s5",
+   "word": "registro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_matricula": {
+   "seg": "s5",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_guarde": {
+   "seg": "s5",
+   "word": "guarde",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_copia": {
+   "seg": "s5",
+   "word": "cópia",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_predio": {
+   "seg": "s6",
+   "word": "Prédio",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_oportunidade": {
+   "seg": "s6",
+   "word": "oportunidade",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_risco": {
+   "seg": "s6",
+   "word": "risco",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_nome": {
+   "seg": "s6",
+   "word": "nome",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_oito",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_proibidos",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_papel",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_avisou",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_suspendeu",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_bombinhas",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_registro",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_cartorio",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_planta",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_oferecer",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_conferir",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_problema",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_divulgar",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_registro",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_guarde",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_predio",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_risco",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_predios",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_orientou",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_predio",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "agora",
+  "origem": "pesquisa",
+  "origemRef": "NSC Total, 22/12/2026, 'Justiça suspende venda de imóveis em oito empreendimentos de Porto Belo e Bombinhas' (alerta do Creci-SC divulgado em 21/12; 7 em Porto Belo e 1 em Bombinhas; Ações Civis Públicas; multa diária se continuarem anunciando; orientação do Creci-SC: não oferecer nem intermediar). ",
+  "dataFato": "2026-12-21",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: prédio na planta, carimbo de cartório vazio e checklist de documentos são a linguagem do modelo.",
+  "justificativaHorario": "08h: notícia útil para começar o dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2026-12-27",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-27.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}
