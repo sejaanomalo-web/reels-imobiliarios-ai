@@ -1,0 +1,604 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D1229-18",
+ "lote": "D1229",
+ "title": "As janelas tapadas",
+ "outputDir": "ATIVO_D1229_18",
+ "deliverables": {
+  "final": "ATIVO_D1229_18_FINAL.mp4",
+  "narration": "ATIVO_D1229_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D1229_18_legendas.srt",
+  "cover": "ATIVO_D1229_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-29/ATIVO-D1229-18_as_janelas_tapadas.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-22",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Na Inglaterra, ainda existem casas com janelas fechadas com tijolo. Por causa de um imposto.",
+   "caption": "Na *Inglaterra,* | ainda existem casas | com *janelas* fechadas | com *tijolo.* | Por causa de | um *imposto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "imposto",
+   "text": "Em mil seiscentos e noventa e seis, o país criou um imposto cobrado pelo número de janelas. Quanto mais janelas, mais imposto.",
+   "caption": "Em mil *seiscentos* | e noventa e | seis, | o país criou | um *imposto* cobrado | pelo *número* de | *janelas.* | *Quanto* mais *janelas,* | mais *imposto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "efeito",
+   "text": "Muitos donos fecharam janelas com tijolo para pagar menos. O imposto acabou em mil oitocentos e cinquenta e um. As janelas tapadas ficaram.",
+   "caption": "Muitos *donos* fecharam | janelas com *tijolo* | para *pagar* menos. | O imposto *acabou* | em mil *oitocentos* | e cinquenta e | um. | As janelas *tapadas* | ficaram.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Todo imóvel guarda as decisões de quem morou nele. E o comprador sempre pergunta: por que isto é assim?",
+   "caption": "Todo imóvel *guarda* | as *decisões* de | quem morou nele. | E o *comprador* | sempre pergunta: | por que isto | é *assim?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na captação, pergunte ao proprietário o que foi reformado, quando e por quê. Parede derrubada, cômodo fechado, área ampliada. Anote tudo na ficha do imóvel.",
+   "caption": "Na *captação,* | pergunte ao proprietário | o que foi | *reformado,* | quando e por | quê. | *Parede* derrubada, | *cômodo* fechado, | área *ampliada.* | Anote tudo na | *ficha* do imóvel.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O corretor que conhece a história do imóvel responde a pergunta antes da desconfiança.",
+   "caption": "O corretor que | conhece a *história* | do imóvel *responde* | a pergunta antes | da *desconfiança.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "imposto": 0.35,
+  "efeito": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_inglaterra": {
+   "seg": "s1",
+   "word": "Inglaterra",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_janelas": {
+   "seg": "s1",
+   "word": "janelas",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_tijolo": {
+   "seg": "s1",
+   "word": "tijolo",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_imposto": {
+   "seg": "s1",
+   "word": "imposto",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_seiscentos": {
+   "seg": "s2",
+   "word": "seiscentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_imposto": {
+   "seg": "s2",
+   "word": "imposto",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_numero": {
+   "seg": "s2",
+   "word": "número",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_janelas": {
+   "seg": "s2",
+   "word": "janelas",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_quanto": {
+   "seg": "s2",
+   "word": "Quanto",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_donos": {
+   "seg": "s3",
+   "word": "donos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_tijolo": {
+   "seg": "s3",
+   "word": "tijolo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pagar": {
+   "seg": "s3",
+   "word": "pagar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_acabou": {
+   "seg": "s3",
+   "word": "acabou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_oitocentos": {
+   "seg": "s3",
+   "word": "oitocentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_tapadas": {
+   "seg": "s3",
+   "word": "tapadas",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_guarda": {
+   "seg": "s4",
+   "word": "guarda",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_decisoes": {
+   "seg": "s4",
+   "word": "decisões",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_comprador": {
+   "seg": "s4",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_assim": {
+   "seg": "s4",
+   "word": "assim",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_captacao": {
+   "seg": "s5",
+   "word": "captação",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_reformado": {
+   "seg": "s5",
+   "word": "reformado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_parede": {
+   "seg": "s5",
+   "word": "Parede",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_comodo": {
+   "seg": "s5",
+   "word": "cômodo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ampliada": {
+   "seg": "s5",
+   "word": "ampliada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ficha": {
+   "seg": "s5",
+   "word": "ficha",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_historia": {
+   "seg": "s6",
+   "word": "história",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_responde": {
+   "seg": "s6",
+   "word": "responde",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_desconfianca": {
+   "seg": "s6",
+   "word": "desconfiança",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_inglaterra",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_tijolo",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_seiscentos",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_numero",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_quanto",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_tijolo",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_acabou",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_tapadas",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_guarda",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_decisoes",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_assim",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_reformado",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_comodo",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_ficha",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_responde",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_desconfianca",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_janelas",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_guarda",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_historia",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T02.",
+  "trilhaPlanejada": "T02"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "The National Archives (UK), 'Window tax' (introduzido em 1696; pessoas fecharam janelas com tijolos para não pagar); Lincoln Institute of Land Policy, 'The Window Tax' (isenção abaixo de 10 janelas no início); revogação em 24/07/1851 (Wikipedia, 'Window tax'). Maquete ilustrativa.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: uma rua de casas que muda com o tempo, num só plano-sequência.",
+  "justificativaHorario": "18h: história para o fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cliente em 21/12). arco emocional.",
+  "data": "2026-12-29",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2026-12-29.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
