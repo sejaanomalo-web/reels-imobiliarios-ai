@@ -10,6 +10,7 @@ import os, sys, json, re, difflib, unicodedata
 import numpy as np
 from scipy.signal import resample_poly
 sys.path.insert(0, os.path.dirname(__file__))
+import numeros_pt
 from tts_common import synth, trim_silence, write_wav, transcribe, norm, resample, ROOT, MODELS
 
 EP = next((a for a in sys.argv[1:] if not a.startswith("-") and os.path.isfile(os.path.join(ROOT, "episodes", a, "episode.json"))), "EP001")
@@ -195,10 +196,12 @@ def source_audio():
                     raise
                 break
             x = trim_silence(x, sr, pad=0.02)
-            heard_k = [key(w) for w, _ in word_times(x, sr)]
-            ratio, extra = max((difflib.SequenceMatcher(None, ek, heard_k, autojunk=False).ratio(), len(heard_k) - len(ek))
-                               for ek in (expected_k, expected_raw))
-            print(f"tentativa {attempt + 1}: {len(x) / sr:.1f} s, texto reconhecido {ratio:.1%}, palavras a mais {extra}", flush=True)
+            ouvido = word_times(x, sr)
+            # números: compara também por extenso ("26%" = "vinte e seis por cento"), senão tomada boa era regravada
+            ratio, extra = max((difflib.SequenceMatcher(None, ek, hk, autojunk=False).ratio(), -abs(len(hk) - len(ek)))
+                               for hk in ([key(w) for w, _ in ouvido], [numeros_pt.canon(key(w)) for w, _ in numeros_pt.expandir(ouvido)])
+                               for ek in (expected_k, expected_raw, [numeros_pt.canon(k) for k in expected_k]))
+            print(f"tentativa {attempt + 1}: {len(x) / sr:.1f} s, texto reconhecido {ratio:.1%}, diferença de palavras {-extra}", flush=True)
             if best is None or ratio > best[0]:
                 best = (ratio, x, sr)
             if ratio >= 0.97 and abs(extra) <= 2:
@@ -325,6 +328,8 @@ def build_whole():
         print("processamento da voz:", PROCESSING, flush=True)
     dur = len(x) / sr
     recog = word_times(x, sr)
+    if vcfg.get("expandNumbers"):  # episódios novos (30/12/2026+): números alinhados palavra a palavra; entregues saem idênticos
+        recog = numeros_pt.expandir(recog)
     exp = [(seg, w) for seg in ep["segments"] for w in re.findall(WORD_RE, seg["text"])]
     starts, matched = align([w for _, w in exp], recog, dur)
     # fim real de cada palavra: início do primeiro silêncio ≥ 0,12 s antes da palavra seguinte

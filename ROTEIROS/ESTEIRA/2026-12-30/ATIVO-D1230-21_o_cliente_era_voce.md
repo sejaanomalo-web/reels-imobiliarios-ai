@@ -71,11 +71,11 @@ TRILHA: SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cli
 ```
 📲 Comente "SISTEMA" e conheça uma solução personalizada para organizar seus imóveis, leads e atendimentos.
 
-Quanto tempo o seu atendimento leva para responder um cliente que chega por um anúncio? A maioria dos corretores não sabe, porque só enxerga o próprio lado da conversa: a agenda cheia, as visitas, as ligações.
+Quanto tempo o seu atendimento leva para responder um cliente que chega por um anúncio? É difícil saber, porque quem atende só enxerga o próprio lado da conversa: a agenda cheia, as visitas, as ligações.
 
 Lojas e empresas de serviço resolvem isso com o cliente oculto, alguém que é atendido como um cliente comum e anota tudo o que acontece.
 
-Você pode fazer a versão simples: uma vez por mês, peça a um amigo para mandar mensagem sobre um dos seus anúncios, num horário qualquer. Anote quanto tempo levou a primeira resposta, o que foi respondido e qual pergunta ficou sem resposta. Em uma conversa você descobre o que muitos clientes sentem.
+Você pode fazer a versão simples: uma vez por mês, peça a um amigo para mandar mensagem sobre um dos seus anúncios, num horário qualquer. Anote quanto tempo levou a primeira resposta, o que foi respondido e qual pergunta ficou sem resposta. Uma conversa dessas mostra o que o cliente vive do outro lado.
 
 Quanto tempo você acha que leva para responder hoje?
 

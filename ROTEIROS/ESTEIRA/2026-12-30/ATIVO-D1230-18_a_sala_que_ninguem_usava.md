@@ -4,10 +4,10 @@
 ## PARTE A — Ficha estratégica
 - **Origem:** pesquisa da Skill Mestre. `modelos/` sem MP4 pendente.
 - **Grade:** 30/12/2026 · 18h00 · **HISTÓRIA QUE ENSINA** · **PULL**.
-- **Modelo audiovisual:** **Maquete 3D** (maquete de uma casa do século 19 em corte: a sala da frente com móveis cobertos e luz apagada, a família (bonecos) na cozinha dos fundos com luz acesa; placa SALA DE VISITAS; o tempo passa (poeira), a placa troca para SALA DE ESTAR e a luz acende na sala; virada: a mesma maquete vira um apartamento atual com um cômodo apagado (QUARTO DE HÓSPEDES / SALA DE JANTAR); método: o boneco do corretor com a placa QUAL CÔMODO FICA FECHADO?).
-- **Proposta:** por muito tempo, casas americanas e inglesas tiveram uma sala da frente arrumada só para visitas, enquanto a família vivia nos fundos; no começo do século 20, o editor Edward Bok defendeu o nome sala de estar, uma sala para ser usada; a planta mostra cômodos, a vida mostra quais são usados; perguntar ao cliente qual cômodo da casa atual fica fechado.
+- **Modelo audiovisual:** **Maquete 3D** (maquete de uma casa do século 19 em corte: a sala da frente com móveis cobertos e luz apagada, a família (bonecos) nos outros cômodos, com luz acesa; placa SALA DE VISITAS; o tempo passa (poeira), a placa troca para SALA DE ESTAR e a luz acende na sala; virada: a mesma maquete vira um apartamento atual com um cômodo apagado (QUARTO DE HÓSPEDES / SALA DE JANTAR); método: o boneco do corretor com a placa QUAL CÔMODO FICA FECHADO?).
+- **Proposta:** por muito tempo, casas americanas e inglesas tiveram uma sala da frente com os melhores móveis, usada só aos domingos e em ocasiões formais; por volta de 1900, o editor Edward Bok defendeu o nome living room (sala de estar), uma sala para ser usada; a planta mostra cômodos, a vida mostra quais são usados; perguntar ao cliente qual cômodo da casa atual fica fechado.
 - **Recompensa:** perguntar ao cliente qual cômodo da casa de hoje fica fechado, para não fazê-lo pagar por um cômodo que não vai usar.
-- **Fontes e limitações:** Wikipedia ('Living room': Edward Bok, editor da Ladies' Home Journal, defendeu o termo living room para o cômodo então chamado parlour; 'Parlour'). A fala evita a lenda da 'death room', sem fonte primária, e não diz que Bok inventou o termo.
+- **Fontes e limitações:** Wikipedia ('Living room': Edward Bok, editor da Ladies' Home Journal, defendeu o termo living room para o cômodo então chamado parlour; 'Parlour'). Páginas lidas em 22/12/2026: a sala da frente era usada tradicionalmente aos domingos ou em ocasiões formais; Bok defendia que o espaço fosse 'lived in', e não uma sala cara e raramente usada. A fala evita a lenda da 'death room', sem fonte primária, e não diz que Bok inventou o termo.
 
 ## GANCHOS (etapa 04 + script-creator 02 — 3 mecanismos, teste dos 4 erros e contrafactuais)
 | # | Mecanismo | FALA | Primeiro quadro | Pergunta implícita | Risco / teste dos 4 erros |
@@ -22,13 +22,13 @@
 ### GANCHO
 FALA: Por muito tempo, muitas casas tiveram uma sala que quase ninguém usava.
 ### TAKE 01
-FALA: Nos Estados Unidos e na Inglaterra do século dezenove, a sala da frente era arrumada com os melhores móveis, só para receber visitas. A família vivia na cozinha e nos fundos.
+FALA: No século dezenove, em muitas casas americanas e inglesas, a sala da frente guardava os melhores móveis. E só abria aos domingos e em ocasiões formais.
 ### TAKE 02
-FALA: No começo do século vinte, o editor de uma revista americana, Edward Bok, passou a defender outro nome para ela: sala de estar. Uma sala para ser vivida.
+FALA: Por volta de mil e novecentos, o editor de uma revista americana defendeu outro nome para ela: sala de estar. Uma sala para ser usada pela família.
 ### VIRADA
 FALA: A planta mostra cômodos. A vida mostra quais deles são usados.
 ### TAKE 03
-FALA: No atendimento, pergunte: qual cômodo da sua casa de hoje fica fechado? A resposta mostra o que o cliente não precisa pagar, como a sala de jantar ou o quarto de hóspedes.
+FALA: No atendimento, pergunte: qual cômodo da sua casa de hoje fica fechado? A resposta mostra por qual cômodo ele não precisa pagar de novo.
 ### DESFECHO
 FALA: O imóvel certo tem os cômodos que o cliente vai usar.
 ### CTA
@@ -71,9 +71,9 @@ TRILHA: SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cli
 ```
 📲 Comente "SISTEMA" e conheça uma solução personalizada para organizar seus imóveis, leads e atendimentos.
 
-No século 19, em muitas casas dos Estados Unidos e da Inglaterra, a sala da frente era arrumada com os melhores móveis e reservada para as visitas. No dia a dia, a família vivia na cozinha e nos cômodos dos fundos.
+No século 19, em muitas casas dos Estados Unidos e da Inglaterra, a sala da frente guardava os melhores móveis e só era usada aos domingos ou em ocasiões formais. 
 
-No começo do século 20, o editor americano Edward Bok passou a defender outro nome para esse cômodo: sala de estar, uma sala feita para ser usada pela família.
+Por volta de 1900, o editor americano Edward Bok passou a defender outro nome para esse cômodo: sala de estar, uma sala feita para ser usada pela família.
 
 A planta mostra os cômodos, mas a rotina mostra quais deles são usados. No atendimento, vale perguntar ao cliente qual cômodo da casa atual fica fechado. A resposta mostra pelo que ele não precisa pagar, como uma sala de jantar formal ou um quarto de hóspedes que nunca recebe ninguém.
 
