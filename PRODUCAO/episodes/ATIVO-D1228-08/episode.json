@@ -1,0 +1,661 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D1228-08",
+ "lote": "D1228",
+ "title": "A segunda anuidade",
+ "outputDir": "ATIVO_D1228_08",
+ "deliverables": {
+  "final": "ATIVO_D1228_08_FINAL.mp4",
+  "narration": "ATIVO_D1228_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1228_08_legendas.srt",
+  "cover": "ATIVO_D1228_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-28/ATIVO-D1228-08_a_segunda_anuidade.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-22",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O corretor que trabalha do outro lado da divisa pagava duas anuidades do Creci. Desde este mês, não paga mais.",
+   "caption": "O corretor que | trabalha do outro | lado da *divisa* | pagava *duas* *anuidades* | do *Creci.* | Desde este *mês,* | *não* paga mais.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "fato",
+   "text": "No dia dez, o Cofeci publicou uma resolução que dispensa a anuidade da inscrição secundária, aquela feita no Creci de outro estado.",
+   "caption": "No dia *dez,* | o *Cofeci* publicou | uma *resolução* que | *dispensa* a anuidade | da inscrição *secundária,* | aquela feita no | Creci de outro | *estado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "regra",
+   "text": "A inscrição continua obrigatória para trabalhar lá. Mas agora se paga só o emolumento, e a regra vale também para quem já tinha a inscrição.",
+   "caption": "A *inscrição* continua | *obrigatória* para trabalhar | lá. | Mas agora se | paga só o | *emolumento,* | e a *regra* | vale também para | quem já *tinha* | a *inscrição.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Para um trabalho pontual, existe a licença eventual: quatro meses, pedida antes ao Creci da região. E imobiliária precisa abrir filial.",
+   "caption": "Para um trabalho | *pontual,* | existe a *licença* | eventual: | *quatro* *meses,* | pedida antes ao | Creci da *região.* | E *imobiliária* precisa | abrir *filial.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Se você atende cliente do outro lado da divisa, peça a certidão ao seu Creci e faça a inscrição antes do primeiro anúncio.",
+   "caption": "Se você *atende* | cliente do outro | lado da *divisa,* | peça a *certidão* | ao seu Creci | e faça a | *inscrição* antes do | *primeiro* *anúncio.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O custo caiu. O registro continua valendo.",
+   "caption": "O *custo* *caiu.* | O *registro* continua | *valendo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "fato": 0.35,
+  "regra": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_divisa": {
+   "seg": "s1",
+   "word": "divisa",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_duas": {
+   "seg": "s1",
+   "word": "duas",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_anuidades": {
+   "seg": "s1",
+   "word": "anuidades",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_creci": {
+   "seg": "s1",
+   "word": "Creci",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_mes": {
+   "seg": "s1",
+   "word": "mês",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_nao": {
+   "seg": "s1",
+   "word": "não",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dez": {
+   "seg": "s2",
+   "word": "dez",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cofeci": {
+   "seg": "s2",
+   "word": "Cofeci",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_resolucao": {
+   "seg": "s2",
+   "word": "resolução",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dispensa": {
+   "seg": "s2",
+   "word": "dispensa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_secundaria": {
+   "seg": "s2",
+   "word": "secundária",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_estado": {
+   "seg": "s2",
+   "word": "estado",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_inscricao": {
+   "seg": "s3",
+   "word": "inscrição",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_obrigatoria": {
+   "seg": "s3",
+   "word": "obrigatória",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_emolumento": {
+   "seg": "s3",
+   "word": "emolumento",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_regra": {
+   "seg": "s3",
+   "word": "regra",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_tinha": {
+   "seg": "s3",
+   "word": "tinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_pontual": {
+   "seg": "s4",
+   "word": "pontual",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_licenca": {
+   "seg": "s4",
+   "word": "licença",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_quatro": {
+   "seg": "s4",
+   "word": "quatro",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_meses": {
+   "seg": "s4",
+   "word": "meses",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_regiao": {
+   "seg": "s4",
+   "word": "região",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_imobiliaria": {
+   "seg": "s4",
+   "word": "imobiliária",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_filial": {
+   "seg": "s4",
+   "word": "filial",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_atende": {
+   "seg": "s5",
+   "word": "atende",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_divisa": {
+   "seg": "s5",
+   "word": "divisa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_certidao": {
+   "seg": "s5",
+   "word": "certidão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_inscricao": {
+   "seg": "s5",
+   "word": "inscrição",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_primeiro": {
+   "seg": "s5",
+   "word": "primeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anuncio": {
+   "seg": "s5",
+   "word": "anúncio",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_custo": {
+   "seg": "s6",
+   "word": "custo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_caiu": {
+   "seg": "s6",
+   "word": "caiu",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_registro": {
+   "seg": "s6",
+   "word": "registro",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_valendo": {
+   "seg": "s6",
+   "word": "valendo",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_divisa",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_anuidades",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_mes",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_dez",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_resolucao",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_secundaria",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_inscricao",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_emolumento",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_tinha",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_licenca",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_meses",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_regiao",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_imobiliaria",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_atende",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_certidao",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_primeiro",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_custo",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_registro",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_valendo",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_duas",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_pontual",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_custo",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "agora",
+  "origem": "pesquisa",
+  "origemRef": "Cofeci, 'Resolução atualiza regras para atuação profissional em diferentes estados e benefício às mães corretoras' (11/12/2026; Resolução-Cofeci nº 1.582/2026, DOU 10/12); Creci-PB, 'Inscrição secundária sem anuidade: Creci-PB explica o que muda para corretores' (21/12/2026): sem anuidade da secundá",
+  "dataFato": "2026-12-21",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: o território (divisa, morro, túnel) visto do alto num só plano-sequência.",
+  "justificativaHorario": "08h: notícia útil para começar o dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2026-12-28",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-28.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
