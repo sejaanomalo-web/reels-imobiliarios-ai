@@ -152,7 +152,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     {
       id: "5 o termo", a: tD, b: tE, clima: "explicacao", vin: 0.78, push: 0.01, hits: [c.a_data, c.a_condominio, c.a_obra, c.a_venda], punch: [{ at: c.a_venda, s: 1.04 }],
       svg: (t) => (
-        <g transform="translate(540 1300) scale(0.74)">
+        <g transform="translate(540 1345) scale(0.7)">
           <Pop t={t} at={tD + 0.2} x={0} y={0}>
             <Checklist t={t} w={860} titulo="SE FOR ENTREGAR ANTES" itens={[
               { k: "DATA DA POSSE", at: c.a_data - 0.05 },

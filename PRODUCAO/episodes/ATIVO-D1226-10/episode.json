@@ -1,0 +1,599 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D1226-10",
+ "lote": "D1226",
+ "title": "Duas propostas no mesmo dia",
+ "outputDir": "ATIVO_D1226_10",
+ "deliverables": {
+  "final": "ATIVO_D1226_10_FINAL.mp4",
+  "narration": "ATIVO_D1226_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D1226_10_legendas.srt",
+  "cover": "ATIVO_D1226_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-26/ATIVO-D1226-10_duas_propostas_no_mesmo_dia.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-22",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Chegaram duas propostas no mesmo imóvel, com uma hora de diferença.",
+   "caption": "Chegaram *duas* *propostas* | no mesmo imóvel, | com uma *hora* | de *diferença.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "erro",
+   "text": "O corretor avisou só o primeiro comprador, que subiu a oferta. O segundo descobriu depois, pela portaria, e se sentiu passado para trás.",
+   "caption": "O corretor *avisou* | só o *primeiro* | comprador, | que subiu a | *oferta.* | O *segundo* descobriu | depois, | pela *portaria,* | e se sentiu | passado para *trás.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "dono",
+   "text": "E o proprietário ainda perguntou: por que eu não vi as duas?",
+   "caption": "E o *proprietário* | ainda *perguntou:* | por que eu | não vi as | *duas?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Com duas propostas na mesa, quem decide é o dono. E a regra vale igual para todo mundo.",
+   "caption": "Com duas propostas | na *mesa,* | quem *decide* é | o *dono.* | E a regra | vale *igual* para | todo mundo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Leve as duas ao proprietário por escrito. Avise os dois compradores que existe outra proposta, sem contar o valor, e dê o mesmo prazo para a oferta final.",
+   "caption": "*Leve* as duas | ao proprietário por | *escrito.* | *Avise* os dois | compradores que existe | outra proposta, | sem contar o | *valor,* | e dê o | mesmo *prazo* para | a oferta *final.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem perdeu o imóvel pode comprar o próximo com você, se perdeu de forma justa.",
+   "caption": "Quem *perdeu* o | imóvel pode comprar | o *próximo* com | você, | se *perdeu* de | forma *justa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch"
+ },
+ "sceneLead": {
+  "erro": 0.35,
+  "dono": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_duas": {
+   "seg": "s1",
+   "word": "duas",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_propostas": {
+   "seg": "s1",
+   "word": "propostas",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_hora": {
+   "seg": "s1",
+   "word": "hora",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_diferenca": {
+   "seg": "s1",
+   "word": "diferença",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_avisou": {
+   "seg": "s2",
+   "word": "avisou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_primeiro": {
+   "seg": "s2",
+   "word": "primeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_oferta": {
+   "seg": "s2",
+   "word": "oferta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_segundo": {
+   "seg": "s2",
+   "word": "segundo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_portaria": {
+   "seg": "s2",
+   "word": "portaria",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tras": {
+   "seg": "s2",
+   "word": "trás",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_proprietario": {
+   "seg": "s3",
+   "word": "proprietário",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_perguntou": {
+   "seg": "s3",
+   "word": "perguntou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_duas": {
+   "seg": "s3",
+   "word": "duas",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_mesa": {
+   "seg": "s4",
+   "word": "mesa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_decide": {
+   "seg": "s4",
+   "word": "decide",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dono": {
+   "seg": "s4",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_igual": {
+   "seg": "s4",
+   "word": "igual",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_leve": {
+   "seg": "s5",
+   "word": "Leve",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escrito": {
+   "seg": "s5",
+   "word": "escrito",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_avise": {
+   "seg": "s5",
+   "word": "Avise",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_valor": {
+   "seg": "s5",
+   "word": "valor",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prazo": {
+   "seg": "s5",
+   "word": "prazo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_final": {
+   "seg": "s5",
+   "word": "final",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_perdeu": {
+   "seg": "s6",
+   "word": "perdeu",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_proximo": {
+   "seg": "s6",
+   "word": "próximo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_justa": {
+   "seg": "s6",
+   "word": "justa",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_duas",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_hora",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_avisou",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_oferta",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_portaria",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_proprietario",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_duas",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_decide",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_dono",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_igual",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_escrito",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_valor",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_final",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_proximo",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_propostas",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_mesa",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_perdeu",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "Prática de mercado: duas propostas no mesmo imóvel",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "cartoon: situação com personagens, carimbos e o conflito entre as pessoas.",
+  "justificativaHorario": "10h: situação de negociação, horário de trabalho ativo.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento para o conflito das propostas.",
+  "data": "2026-12-26",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2026-12-26.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}

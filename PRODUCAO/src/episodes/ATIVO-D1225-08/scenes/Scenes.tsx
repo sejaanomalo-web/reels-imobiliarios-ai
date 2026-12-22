@@ -79,17 +79,17 @@ export const Virada: React.FC<P> = ({ t, tl }) => {
           {/* o carnê */}
           <Carne x={cx} y={cy} s={0.9} rot={balanco * 0.08} nome={nome > 0.5 ? "VENDEDOR" : undefined} cor={colo > 0.5 && linha < 0.5 ? NOIR.vermelho : NOIR.branco} p={cai} />
           {/* a pilha da dívida desliza para o comprador */}
-          <g transform={`translate(${520 * desliza} 0)`} opacity={divida}>
-            {[0, 1, 2, 3].map((i) => <rect key={i} x={200} y={1170 - i * 22} width={130} height={18} rx={4} fill="rgba(8,8,8,0.95)" stroke={desliza > 0.5 ? NOIR.vermelho : NOIR.branco} strokeWidth={3} />)}
-            <text x={265} y={1090} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={26} fill={desliza > 0.5 ? NOIR.vermelho : NOIR.branco}>DÍVIDA</text>
+          <g transform={`translate(${420 * desliza} 0)`} opacity={divida}>
+            {[0, 1, 2, 3].map((i) => <rect key={i} x={280} y={1170 - i * 22} width={130} height={18} rx={4} fill="rgba(8,8,8,0.95)" stroke={desliza > 0.5 ? NOIR.vermelho : NOIR.branco} strokeWidth={3} />)}
+            <text x={345} y={1090} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={26} fill={desliza > 0.5 ? NOIR.vermelho : NOIR.branco}>DÍVIDA</text>
           </g>
           <Figura t={t} x={170} y={CHAO} s={0.6} pose={nome > 0.5 ? "cabisbaixo" : "pe"} tom="luz" p={cena} />
           <Figura t={t} x={910} y={CHAO} s={0.6} pose={desliza > 0.5 ? "cabisbaixo" : colo > 0.5 ? "bracosAbertos" : "pe"} tom="luz" item={colo > 0.5 ? undefined : "pasta"} flip p={cena} />
           <text x={170} y={CHAO + 50} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={26} fill={NOIR.cinza} opacity={cena}>VENDEDOR</text>
           <text x={910} y={CHAO + 50} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={26} fill={NOIR.cinza} opacity={cena}>COMPRADOR</text>
         </Svg>
-        <Pilula t={t} at={c.t_reajuste - 0.1} ate={c.t_dono - 0.3} x={540} y={900} texto="REAJUSTE ANUNCIADO · VARIA POR CIDADE" tom="branco" size={26} />
-        <Pilula t={t} at={c.t_dono - 0.1} ate={c.p_fevereiro - 0.4} x={540} y={900} texto="QUEM É O DONO EM 1º DE JANEIRO?" tom="verde" size={28} cheia />
+        <Pilula t={t} at={c.t_reajuste - 0.1} ate={c.t_dono - 0.3} x={540} y={1150} texto="REAJUSTE ANUNCIADO · VARIA POR CIDADE" tom="branco" size={26} />
+        <Pilula t={t} at={c.t_dono - 0.1} ate={c.p_fevereiro - 0.4} x={540} y={1150} texto="QUEM É O DONO EM 1º DE JANEIRO?" tom="verde" size={28} cheia />
       </CamNoir>
       <TituloNoir t={t} at={0.05} ate={c.t_semana - 0.3} linhas={[{ texto: "O IPTU DE 2027", size: 64 }, { texto: "NO COLO ERRADO", cor: "vermelho", size: 84 }]} top={290} />
       <TituloNoir t={t} at={c.t_semana - 0.15} ate={c.p_fevereiro - 0.4} linhas={[{ texto: "NA MAIORIA DAS CIDADES", size: 54 }, { texto: "VALE 1º DE JANEIRO", cor: "verde", size: 76 }]} top={290} />

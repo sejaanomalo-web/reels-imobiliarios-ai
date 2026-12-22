@@ -1,0 +1,1066 @@
+{
+ "id": "ATIVO-D1226-21",
+ "title": "Ligação, áudio ou texto?",
+ "fps": 30,
+ "duration": 39.333333333333336,
+ "durationInFrames": 1180,
+ "narrationEnd": 37.108,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 4.78
+  },
+  {
+   "id": "perfis",
+   "start": 4.78,
+   "end": 11.68
+  },
+  {
+   "id": "efeito",
+   "start": 11.68,
+   "end": 16.88
+  },
+  {
+   "id": "virada",
+   "start": 16.88,
+   "end": 20.315
+  },
+  {
+   "id": "acao",
+   "start": 20.315,
+   "end": 29.94
+  },
+  {
+   "id": "desfecho",
+   "start": 29.94,
+   "end": 32.575
+  },
+  {
+   "id": "cta",
+   "start": 32.575,
+   "end": 39.333
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Você manda áudio para quem odeia áudio e liga para quem nunca atende.",
+   "start": 0.12,
+   "end": 4.64
+  },
+  {
+   "id": "s2",
+   "scene": "perfis",
+   "text": "Tem cliente que só lê mensagem à noite. Tem cliente que prefere uma ligação rápida no almoço. E tem quem nunca ouve áudio.",
+   "start": 4.92,
+   "end": 11.48
+  },
+  {
+   "id": "s3",
+   "scene": "efeito",
+   "text": "Quando o canal está errado, a mensagem certa fica sem resposta, e parece que o cliente sumiu.",
+   "start": 11.88,
+   "end": 16.68
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O cliente não sumiu. Você só está batendo na porta errada.",
+   "start": 17.08,
+   "end": 20.11
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "No primeiro contato, pergunte: você prefere ligação, áudio ou mensagem? De manhã ou à noite? Anote no cadastro e siga isso em todo contato.",
+   "start": 20.52,
+   "end": 29.68
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quando o canal é o dele, a resposta volta.",
+   "start": 30.2,
+   "end": 32.39
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 32.76,
+   "end": 37.108
+  }
+ ],
+ "cues": {
+  "h_audio": 1.0,
+  "h_odeia": 1.8,
+  "h_liga": 2.92,
+  "h_atende": 4.2,
+  "t_noite": 6.52,
+  "t_ligacao": 8.28,
+  "t_almoco": 9.24,
+  "t_audio": 11.32,
+  "p_canal": 12.28,
+  "p_errado": 12.76,
+  "p_resposta": 14.76,
+  "p_sumiu": 16.44,
+  "v_sumiu": 17.8,
+  "v_porta": 19.64,
+  "v_errada": 19.96,
+  "a_primeiro": 20.76,
+  "a_ligacao": 22.84,
+  "a_audio": 23.56,
+  "a_mensagem": 24.28,
+  "a_manha": 25.4,
+  "a_noite": 26.04,
+  "a_cadastro": 27.4,
+  "d_canal": 30.52,
+  "d_dele": 31.16,
+  "d_resposta": 31.72,
+  "d_volta": 32.2,
+  "cta_quer": 32.76,
+  "cta_comment": 33.88,
+  "cta_word": 34.44,
+  "cta_tiles": 35.08,
+  "cta_sys": 35.88,
+  "cta_leads": 35.64,
+  "cta_atend": 36.28,
+  "cta_direct": 36.28,
+  "cta_end": 37.108
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.32,
+   "words": [
+    {
+     "text": "Você",
+     "start": 0.12,
+     "end": 0.6,
+     "emph": false
+    },
+    {
+     "text": "manda",
+     "start": 0.6,
+     "end": 1.0,
+     "emph": false
+    },
+    {
+     "text": "áudio",
+     "start": 1.0,
+     "end": 1.32,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.32,
+   "end": 2.36,
+   "words": [
+    {
+     "text": "para",
+     "start": 1.32,
+     "end": 1.48,
+     "emph": false
+    },
+    {
+     "text": "quem",
+     "start": 1.48,
+     "end": 1.8,
+     "emph": false
+    },
+    {
+     "text": "odeia",
+     "start": 1.8,
+     "end": 2.36,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.36,
+   "end": 3.32,
+   "words": [
+    {
+     "text": "áudio",
+     "start": 2.36,
+     "end": 2.76,
+     "emph": true
+    },
+    {
+     "text": "e",
+     "start": 2.76,
+     "end": 2.92,
+     "emph": false
+    },
+    {
+     "text": "liga",
+     "start": 2.92,
+     "end": 3.32,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.32,
+   "end": 4.2,
+   "words": [
+    {
+     "text": "para",
+     "start": 3.32,
+     "end": 3.56,
+     "emph": false
+    },
+    {
+     "text": "quem",
+     "start": 3.56,
+     "end": 3.96,
+     "emph": false
+    },
+    {
+     "text": "nunca",
+     "start": 3.96,
+     "end": 4.2,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 4.2,
+   "end": 4.92,
+   "words": [
+    {
+     "text": "atende.",
+     "start": 4.2,
+     "end": 4.64,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.92,
+   "end": 5.64,
+   "words": [
+    {
+     "text": "Tem",
+     "start": 4.92,
+     "end": 4.99,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 5.16,
+     "end": 5.48,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 5.48,
+     "end": 5.64,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.64,
+   "end": 6.44,
+   "words": [
+    {
+     "text": "só",
+     "start": 5.64,
+     "end": 5.8,
+     "emph": false
+    },
+    {
+     "text": "lê",
+     "start": 5.8,
+     "end": 6.04,
+     "emph": false
+    },
+    {
+     "text": "mensagem",
+     "start": 6.04,
+     "end": 6.44,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.44,
+   "end": 7.08,
+   "words": [
+    {
+     "text": "à",
+     "start": 6.44,
+     "end": 6.52,
+     "emph": false
+    },
+    {
+     "text": "noite.",
+     "start": 6.52,
+     "end": 6.75,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.08,
+   "end": 7.8,
+   "words": [
+    {
+     "text": "Tem",
+     "start": 7.08,
+     "end": 7.32,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 7.32,
+     "end": 7.64,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 7.64,
+     "end": 7.8,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.8,
+   "end": 8.6,
+   "words": [
+    {
+     "text": "prefere",
+     "start": 7.8,
+     "end": 8.2,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 8.2,
+     "end": 8.28,
+     "emph": false
+    },
+    {
+     "text": "ligação",
+     "start": 8.28,
+     "end": 8.6,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.6,
+   "end": 9.88,
+   "words": [
+    {
+     "text": "rápida",
+     "start": 8.6,
+     "end": 9.0,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 9.0,
+     "end": 9.24,
+     "emph": false
+    },
+    {
+     "text": "almoço.",
+     "start": 9.24,
+     "end": 9.49,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.88,
+   "end": 10.68,
+   "words": [
+    {
+     "text": "E",
+     "start": 9.88,
+     "end": 10.12,
+     "emph": false
+    },
+    {
+     "text": "tem",
+     "start": 10.12,
+     "end": 10.36,
+     "emph": false
+    },
+    {
+     "text": "quem",
+     "start": 10.36,
+     "end": 10.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.68,
+   "end": 11.88,
+   "words": [
+    {
+     "text": "nunca",
+     "start": 10.68,
+     "end": 10.92,
+     "emph": false
+    },
+    {
+     "text": "ouve",
+     "start": 10.92,
+     "end": 11.32,
+     "emph": false
+    },
+    {
+     "text": "áudio.",
+     "start": 11.32,
+     "end": 11.48,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.88,
+   "end": 12.6,
+   "words": [
+    {
+     "text": "Quando",
+     "start": 11.88,
+     "end": 11.95,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 12.12,
+     "end": 12.28,
+     "emph": false
+    },
+    {
+     "text": "canal",
+     "start": 12.28,
+     "end": 12.6,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.6,
+   "end": 13.16,
+   "words": [
+    {
+     "text": "está",
+     "start": 12.6,
+     "end": 12.76,
+     "emph": false
+    },
+    {
+     "text": "errado,",
+     "start": 12.76,
+     "end": 13.04,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.16,
+   "end": 14.28,
+   "words": [
+    {
+     "text": "a",
+     "start": 13.16,
+     "end": 13.32,
+     "emph": false
+    },
+    {
+     "text": "mensagem",
+     "start": 13.32,
+     "end": 13.88,
+     "emph": false
+    },
+    {
+     "text": "certa",
+     "start": 13.88,
+     "end": 14.28,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.28,
+   "end": 15.32,
+   "words": [
+    {
+     "text": "fica",
+     "start": 14.28,
+     "end": 14.6,
+     "emph": false
+    },
+    {
+     "text": "sem",
+     "start": 14.6,
+     "end": 14.76,
+     "emph": false
+    },
+    {
+     "text": "resposta,",
+     "start": 14.76,
+     "end": 15.09,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.32,
+   "end": 16.04,
+   "words": [
+    {
+     "text": "e",
+     "start": 15.32,
+     "end": 15.56,
+     "emph": false
+    },
+    {
+     "text": "parece",
+     "start": 15.56,
+     "end": 15.88,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 15.88,
+     "end": 16.04,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 16.04,
+   "end": 17.08,
+   "words": [
+    {
+     "text": "o",
+     "start": 16.04,
+     "end": 16.12,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 16.12,
+     "end": 16.44,
+     "emph": false
+    },
+    {
+     "text": "sumiu.",
+     "start": 16.44,
+     "end": 16.68,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.08,
+   "end": 17.8,
+   "words": [
+    {
+     "text": "O",
+     "start": 17.08,
+     "end": 17.24,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 17.24,
+     "end": 17.64,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 17.64,
+     "end": 17.8,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.8,
+   "end": 18.44,
+   "words": [
+    {
+     "text": "sumiu.",
+     "start": 17.8,
+     "end": 18.16,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.44,
+   "end": 19.0,
+   "words": [
+    {
+     "text": "Você",
+     "start": 18.44,
+     "end": 18.68,
+     "emph": false
+    },
+    {
+     "text": "só",
+     "start": 18.68,
+     "end": 18.84,
+     "emph": false
+    },
+    {
+     "text": "está",
+     "start": 18.84,
+     "end": 19.0,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.0,
+   "end": 19.96,
+   "words": [
+    {
+     "text": "batendo",
+     "start": 19.0,
+     "end": 19.48,
+     "emph": false
+    },
+    {
+     "text": "na",
+     "start": 19.48,
+     "end": 19.64,
+     "emph": false
+    },
+    {
+     "text": "porta",
+     "start": 19.64,
+     "end": 19.96,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.96,
+   "end": 20.52,
+   "words": [
+    {
+     "text": "errada.",
+     "start": 19.96,
+     "end": 20.11,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.52,
+   "end": 21.56,
+   "words": [
+    {
+     "text": "No",
+     "start": 20.52,
+     "end": 20.59,
+     "emph": false
+    },
+    {
+     "text": "primeiro",
+     "start": 20.76,
+     "end": 21.08,
+     "emph": true
+    },
+    {
+     "text": "contato,",
+     "start": 21.08,
+     "end": 21.56,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.56,
+   "end": 22.2,
+   "words": [
+    {
+     "text": "pergunte:",
+     "start": 21.56,
+     "end": 21.99,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.2,
+   "end": 23.56,
+   "words": [
+    {
+     "text": "você",
+     "start": 22.2,
+     "end": 22.36,
+     "emph": false
+    },
+    {
+     "text": "prefere",
+     "start": 22.36,
+     "end": 22.84,
+     "emph": false
+    },
+    {
+     "text": "ligação,",
+     "start": 22.84,
+     "end": 23.56,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.56,
+   "end": 25.08,
+   "words": [
+    {
+     "text": "áudio",
+     "start": 23.56,
+     "end": 24.04,
+     "emph": true
+    },
+    {
+     "text": "ou",
+     "start": 24.04,
+     "end": 24.28,
+     "emph": false
+    },
+    {
+     "text": "mensagem?",
+     "start": 24.28,
+     "end": 24.64,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.08,
+   "end": 25.96,
+   "words": [
+    {
+     "text": "De",
+     "start": 25.08,
+     "end": 25.4,
+     "emph": false
+    },
+    {
+     "text": "manhã",
+     "start": 25.4,
+     "end": 25.8,
+     "emph": true
+    },
+    {
+     "text": "ou",
+     "start": 25.8,
+     "end": 25.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.96,
+   "end": 26.68,
+   "words": [
+    {
+     "text": "à",
+     "start": 25.96,
+     "end": 26.04,
+     "emph": false
+    },
+    {
+     "text": "noite?",
+     "start": 26.04,
+     "end": 26.27,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.68,
+   "end": 27.96,
+   "words": [
+    {
+     "text": "Anote",
+     "start": 26.68,
+     "end": 26.75,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 27.32,
+     "end": 27.4,
+     "emph": false
+    },
+    {
+     "text": "cadastro",
+     "start": 27.4,
+     "end": 27.79,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.96,
+   "end": 28.84,
+   "words": [
+    {
+     "text": "e",
+     "start": 27.96,
+     "end": 28.12,
+     "emph": false
+    },
+    {
+     "text": "siga",
+     "start": 28.12,
+     "end": 28.6,
+     "emph": false
+    },
+    {
+     "text": "isso",
+     "start": 28.6,
+     "end": 28.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.84,
+   "end": 30.03,
+   "words": [
+    {
+     "text": "em",
+     "start": 28.84,
+     "end": 28.91,
+     "emph": false
+    },
+    {
+     "text": "todo",
+     "start": 29.08,
+     "end": 29.4,
+     "emph": false
+    },
+    {
+     "text": "contato.",
+     "start": 29.4,
+     "end": 29.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 30.2,
+   "end": 30.84,
+   "words": [
+    {
+     "text": "Quando",
+     "start": 30.2,
+     "end": 30.27,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 30.44,
+     "end": 30.52,
+     "emph": false
+    },
+    {
+     "text": "canal",
+     "start": 30.52,
+     "end": 30.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 30.84,
+   "end": 31.56,
+   "words": [
+    {
+     "text": "é",
+     "start": 30.84,
+     "end": 31.0,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 31.0,
+     "end": 31.16,
+     "emph": false
+    },
+    {
+     "text": "dele,",
+     "start": 31.16,
+     "end": 31.4,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 31.56,
+   "end": 32.76,
+   "words": [
+    {
+     "text": "a",
+     "start": 31.56,
+     "end": 31.72,
+     "emph": false
+    },
+    {
+     "text": "resposta",
+     "start": 31.72,
+     "end": 32.2,
+     "emph": true
+    },
+    {
+     "text": "volta.",
+     "start": 32.2,
+     "end": 32.39,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 32.76,
+   "end": 33.88,
+   "words": [
+    {
+     "text": "Se",
+     "start": 32.76,
+     "end": 32.92,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 32.92,
+     "end": 33.16,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 33.16,
+     "end": 33.32,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 33.32,
+     "end": 33.75,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 33.88,
+   "end": 34.92,
+   "words": [
+    {
+     "text": "comente",
+     "start": 33.88,
+     "end": 34.44,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 34.44,
+     "end": 34.92,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 34.92,
+   "end": 35.88,
+   "words": [
+    {
+     "text": "e",
+     "start": 34.92,
+     "end": 35.08,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 35.08,
+     "end": 35.64,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 35.64,
+     "end": 35.88,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 35.88,
+   "end": 37.608,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 35.88,
+     "end": 36.28,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 36.28,
+     "end": 37.108,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
