@@ -173,7 +173,7 @@ export const Venda: React.FC<SceneProps> = ({ t, tl }) => {
           <Contorno {...TELA} p={prog(t, ini, 0.6, ease.out)} tom={junta > 0.5 ? "accent" : "linha"} />
           <Rot x={X0 - 130} y={120} anchor="start" texto="CRONOGRAMA DA VENDA" p={prog(t, ini + 0.2, 0.4)} cor={C.text} />
           {LINHAS.map((l, i) => {
-            const k = prog(t, c[l.cue] - 0.25 + (i === 3 ? 0.6 : 0), 0.5, ease.out);
+            const k = prog(t, Math.min(c.v_tudo - 0.2 + i * 0.3, c[l.cue] - 0.25 + (i === 3 ? 0.6 : 0)), 0.5, ease.out);
             const b = barras[i];
             const ac = (i === 1 || i === 2) ? Math.max(dep, junta) : i === 3 ? anote : 0;
             const x = X0 + b.a * U;

@@ -18,8 +18,8 @@ const G: React.FC<{ children: React.ReactNode }> = ({ children }) => <span style
 const PREDIO: V3 = [0, 0, -1.2];
 const ESC = 0.9;
 const AND = 6;
-const FAM: V3[] = [[-3.6, 0, 1.5], [-1.4, 0, 2.7], [3.4, 0, 1.9]];
-const CORRETOR: V3 = [1.3, 0, 1.0];
+const FAM: V3[] = [[-2.7, 0, 1.8], [-0.9, 0, 2.9], [2.6, 0, 2.1]];
+const CORRETOR: V3 = [1.5, 0, 0.5];
 const SINDICO: V3 = [0.25, 0, -0.35];
 const CTA_BASE: V3 = [30, 0, -12];
 const ini = (tl: Timeline, id: string) => tl.scenes.find((s) => s.id === id)?.start ?? 0;
@@ -30,7 +30,7 @@ export const capitulos = (c: Record<string, number>, tl: Timeline): (Capitulo & 
   { de: 0, atm: "dilema", chip: "IDEIA QUE MUDA O JOGO", titulo: <>Toda venda deixa <G>compradores</G></> },
   { de: ini(tl, "visitas") + 0.1, atm: "neutra", chip: "QUEM NÃO FECHOU", titulo: <>Três famílias <G>perderam</G></> },
   { de: ini(tl, "vizinho") + 0.1, atm: "dilema", chip: "NO MESMO PRÉDIO", titulo: <>Alguém quer <G>vender</G></> },
-  { de: ini(tl, "virada") + 0.1, atm: "explicacao", chip: "A VIRADA", titulo: <>O argumento <G>de captação</G></> },
+  { de: ini(tl, "virada") + 0.1, atm: "explicacao", chip: "A VIRADA", titulo: <>O argumento <G>certo</G></> },
   { de: ini(tl, "acao") + 0.1, atm: "explicacao", chip: "O MÉTODO", titulo: <>Anote e <G>avise o prédio</G></> },
   { de: ini(tl, "desfecho") + 0.1, atm: "solucao", chip: "O RESULTADO", titulo: <>A venda abre <G>a próxima</G></> },
   { de: c.cta_quer - 0.1, atm: "explicacao", chip: "SEU SISTEMA", titulo: <>Um sistema <G>personalizado</G></> },
@@ -115,19 +115,18 @@ export const holofote = (t: number, c: Record<string, number>, tl: Timeline) => 
 export const placas = (t: number, c: Record<string, number>, tl: Timeline): PlacaDef[] => {
   const ate = (de: number, fim: number) => prog(t, de, 0.35) * (1 - prog(t, fim, 0.3));
   const crit = (de: number) => prog(t, de - 0.1, 0.35) * (1 - prog(t, c.a_sindico - 0.3, 0.3));
-  const topo = AND * 0.55 * ESC;
   return [
     { id: "vendido", pos: [PREDIO[0] + 1.3, jan(2)[1] + 0.1, PREDIO[2] + 0.5], texto: "VENDIDO", tom: "acento", p: ate(c.h_venda - 0.1, c.t_tres - 0.2) },
     { id: "visitaram", pos: [0, 2.0, 1.8], texto: "3 FAMÍLIAS VISITARAM", tom: "neutra", p: ate(c.t_tres - 0.1, c.t_perderam - 0.2) },
     { id: "perderam", pos: [0, 2.0, 1.8], texto: "PERDERAM PARA QUEM FECHOU", tom: "alerta", p: ate(c.t_perderam - 0.1, c.z_continuam - 0.2) },
     { id: "querem", pos: [0, 2.0, 1.8], texto: "CONTINUAM QUERENDO MORAR ALI", tom: "neutra", p: ate(c.z_continuam - 0.1, c.z_alguem - 0.4) },
-    { id: "vender", pos: [PREDIO[0], topo + 0.45, PREDIO[2]], texto: "PENSANDO EM VENDER", tom: "alerta", p: ate(c.z_alguem - 0.1, c.v_argumento - 0.2) },
-    { id: "argumento", pos: [PREDIO[0], topo + 0.45, PREDIO[2]], texto: "ARGUMENTO DE CAPTAÇÃO", tom: "acento", p: ate(c.v_argumento - 0.1, c.a_anote - 0.2) },
+    { id: "vender", pos: [PREDIO[0], 0.9, PREDIO[2] + 1.4], texto: "PENSANDO EM VENDER", tom: "alerta", p: ate(c.z_alguem - 0.1, c.v_argumento - 0.2) },
+    { id: "argumento", pos: [PREDIO[0], 0.9, PREDIO[2] + 1.4], texto: "ARGUMENTO DE CAPTAÇÃO", tom: "acento", p: ate(c.v_argumento - 0.1, c.a_anote - 0.2) },
     { id: "f0", pos: [FAM[0][0], 1.7, FAM[0][2]], texto: "2 QUARTOS · ANDAR ALTO", tom: "neutra", p: crit(c.a_procurava) },
     { id: "f1", pos: [FAM[1][0], 1.7, FAM[1][2]], texto: "3 QUARTOS · 2 VAGAS", tom: "neutra", p: crit(c.a_procurava + 0.35) },
     { id: "f2", pos: [FAM[2][0], 1.7, FAM[2][2]], texto: "2 QUARTOS · SOL DA MANHÃ", tom: "neutra", p: crit(c.a_procurava + 0.7) },
     { id: "sindico", pos: [SINDICO[0] - 0.9, 1.3, SINDICO[2] + 0.6], texto: "SÍNDICO", tom: "neutra", p: ate(c.a_sindico - 0.1, c.a_acabei + 0.6) },
-    { id: "aqui", pos: [PREDIO[0], topo + 0.45, PREDIO[2]], texto: "TENHO COMPRADORES PARA ESTE PRÉDIO", tom: "acento", p: ate(c.a_compradores - 0.1, c.d_terminou - 0.2) },
-    { id: "proxima", pos: [PREDIO[0], topo + 0.45, PREDIO[2]], texto: "PRÓXIMA CAPTAÇÃO", tom: "acento", p: ate(c.d_abre - 0.1, c.cta_quer) },
+    { id: "aqui", pos: [PREDIO[0], 0.9, PREDIO[2] + 1.4], texto: "TENHO COMPRADORES AQUI", tom: "acento", p: ate(c.a_compradores - 0.1, c.d_terminou - 0.2) },
+    { id: "proxima", pos: [PREDIO[0], 0.9, PREDIO[2] + 1.4], texto: "PRÓXIMA CAPTAÇÃO", tom: "acento", p: ate(c.d_abre - 0.1, c.cta_quer) },
   ];
 };

@@ -7,7 +7,7 @@ import { A } from "../NOV26/kit";
 import { Bloco, Boneco, ConeLuz, Fluxo, Mundo, Predio } from "../../estilos/maquete";
 
 const SOMBRA = "0 2px 14px rgba(0,0,0,0.85)";
-const FAM: [number, number, number][] = [[-3.6, 0, 1.5], [-1.4, 0, 2.7], [3.4, 0, 1.9]];
+const FAM: [number, number, number][] = [[-2.7, 0, 1.8], [-0.9, 0, 2.9], [2.6, 0, 2.1]];
 const J = (i: number): [number, number, number] => [0, (i * 0.55 + 0.21) * 0.9, -1.2 + 0.52 * 0.9];
 
 /** Capa 1080×1920 — ATIVO-D1224-12: o prédio com a janela VENDIDO e as três famílias ligadas à janela de quem quer vender. */

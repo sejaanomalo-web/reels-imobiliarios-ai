@@ -92,12 +92,12 @@ export const Arvore1882: React.FC<P> = ({ t, tl }) => {
           <Figura t={t} x={880} y={CHAO} s={0.56} pose="pe" tom={jorn > 0.5 ? "luz" : "cinza"} flip p={jorn} />
           {jorn > 0.01 ? <Icone nome="documento" x={880} y={980} r={42} tom="branco" p={prog(t, c.j_escreveu - 0.2, 0.4)} /> : null}
         </Svg>
-        <Pilula t={t} at={c.h_edison - 0.2} ate={c.j_enrolou - 0.2} x={540} y={470} texto="EMPRESA DE THOMAS EDISON" tom="branco" size={26} />
-        <Pilula t={t} at={c.j_johnson - 0.2} ate={c.j_mao - 0.3} x={540} y={470} texto="EDWARD H. JOHNSON · NOVA YORK" tom="branco" size={26} />
-        <Pilula t={t} at={c.j_vermelhas - 0.2} ate={c.j_jornalista - 0.3} x={540} y={1300} texto="VERMELHAS · BRANCAS · AZUIS" tom="branco" size={26} />
-        <Pilula t={t} at={c.j_mao - 0.2} ate={c.v_explicou - 0.8} x={540} y={470} texto="FEITAS À MÃO" tom="verde" size={28} cheia />
-        <Pilula t={t} at={c.j_escreveu - 0.15} ate={c.v_explicou - 0.8} x={780} y={1300} texto="UM JORNALISTA ESCREVEU" tom="branco" size={24} />
       </CamNoir>
+      <Pilula t={t} at={c.h_edison - 0.2} ate={c.j_johnson - 0.3} x={540} y={505} texto="EMPRESA DE THOMAS EDISON" tom="branco" size={26} />
+      <Pilula t={t} at={c.j_johnson - 0.2} ate={c.j_vermelhas - 0.3} x={540} y={505} texto="EDWARD H. JOHNSON · NOVA YORK" tom="branco" size={26} />
+      <Pilula t={t} at={c.j_vermelhas - 0.2} ate={c.j_mao - 0.3} x={540} y={505} texto="VERMELHAS · BRANCAS · AZUIS" tom="branco" size={26} />
+      <Pilula t={t} at={c.j_mao - 0.2} ate={c.j_jornalista - 0.3} x={540} y={505} texto="FEITAS À MÃO" tom="verde" size={28} cheia />
+      <Pilula t={t} at={c.j_jornalista - 0.2} ate={c.v_explicou - 0.8} x={540} y={505} texto="UM JORNALISTA ESCREVEU" tom="branco" size={26} />
       <TituloNoir t={t} at={0.05} ate={c.h_acendeu - 0.3} linhas={[{ texto: "1882", size: 100 }, { texto: "QUASE NINGUÉM TINHA LUZ", size: 56 }]} top={290} />
       <TituloNoir t={t} at={c.h_acendeu - 0.15} ate={c.j_oitenta - 0.3} linhas={[{ texto: "ENTÃO ACENDERAM", size: 60 }, { texto: "UMA ÁRVORE", cor: "verde", size: 86 }]} top={290} />
       <TituloNoir t={t} at={c.j_oitenta - 0.15} ate={c.v_explicou - 0.8} linhas={[{ texto: "80 LÂMPADAS", cor: "verde", size: 88 }, { texto: "EM 22/12/1882", size: 56 }]} top={290} />
@@ -171,12 +171,12 @@ export const Prova: React.FC<P> = ({ t, tl }) => {
           <g opacity={1 - sai1}>
             <g opacity={exp * (1 - 0.65 * apaga)}>
               <Icone nome="documento" x={290} y={860} r={90} tom={apaga > 0.5 ? "cinza" : "branco"} p={1} />
-              <text x={290} y={1020} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={36} fill={apaga > 0.5 ? NOIR.cinza : NOIR.branco}>EXPLICAR</text>
+              <text x={290} y={1110} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={36} fill={apaga > 0.5 ? NOIR.cinza : NOIR.branco}>EXPLICAR</text>
             </g>
             <g opacity={mostra} transform="translate(790 880) scale(0.5) translate(-540 -880)">
               <Arvore contorno={1} fio={1} acesas={1} verde={1} />
             </g>
-            <text x={790} y={1020} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={36} fill={A.hex} opacity={mostra}>MOSTRAR</text>
+            <text x={790} y={1110} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={36} fill={A.hex} opacity={mostra}>MOSTRAR</text>
           </g>
           {/* os diferenciais */}
           <g opacity={sai1 * (1 - sai2)}>
