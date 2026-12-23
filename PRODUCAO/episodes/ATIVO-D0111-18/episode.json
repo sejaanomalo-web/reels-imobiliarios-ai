@@ -1,0 +1,560 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0111-18",
+ "lote": "D0111",
+ "title": "A cidade atrás da parede",
+ "outputDir": "ATIVO_D0111_18",
+ "deliverables": {
+  "final": "ATIVO_D0111_18_FINAL.mp4",
+  "narration": "ATIVO_D0111_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0111_18_legendas.srt",
+  "cover": "ATIVO_D0111_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-11/ATIVO-D0111-18_a_cidade_atras_da_parede.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Um morador quebrou uma parede do porão. Atrás dela, tinha uma cidade inteira.",
+   "caption": "Um *morador* quebrou | uma *parede* do | porão. | Atrás dela, | tinha uma *cidade* | inteira.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "sala",
+   "text": "Foi na Turquia, em mil novecentos e sessenta e três. Ele reformava a casa e achou uma sala. Depois da sala, um túnel.",
+   "caption": "Foi na *Turquia,* | em mil novecentos | e sessenta e | três. | Ele *reformava* a | casa e achou | uma *sala.* | Depois da *sala,* | um *túnel.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "andares",
+   "text": "Eram andares e andares escavados na rocha, com cozinha, estábulo, capela e poço de ar. Cabiam até vinte mil pessoas. E quase ninguém lembrava.",
+   "caption": "Eram *andares* e | *andares* escavados na | rocha, | com *cozinha,* | *estábulo,* | *capela* e *poço* | de ar. | Cabiam até *vinte* | mil pessoas. | E quase ninguém | *lembrava.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Nenhuma casa conta sozinha o que tem atrás da parede.",
+   "caption": "Nenhuma *casa* conta | sozinha o que | tem *atrás* da | parede.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na captação, pergunte ao dono: o que já foi quebrado aqui? Peça as fotos da obra, com os canos e os fios à mostra. Se não tiver foto, anote o que ele lembra e avise que é lembrança.",
+   "caption": "Na captação, | pergunte ao *dono:* | o que já | foi *quebrado* aqui? | Peça as *fotos* | da obra, | com os *canos* | e os fios | à mostra. | Se não tiver | foto, | *anote* o que | ele lembra e | avise que é | *lembrança.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O próximo dono vai querer furar essa parede.",
+   "caption": "O *próximo* dono | vai querer *furar* | essa parede.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "sala": 0.35,
+  "andares": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_morador": {
+   "seg": "s1",
+   "word": "morador",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_parede": {
+   "seg": "s1",
+   "word": "parede",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cidade": {
+   "seg": "s1",
+   "word": "cidade",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_turquia": {
+   "seg": "s2",
+   "word": "Turquia",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_reformava": {
+   "seg": "s2",
+   "word": "reformava",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_sala": {
+   "seg": "s2",
+   "word": "sala",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tunel": {
+   "seg": "s2",
+   "word": "túnel",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_andares": {
+   "seg": "s3",
+   "word": "andares",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cozinha": {
+   "seg": "s3",
+   "word": "cozinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_estabulo": {
+   "seg": "s3",
+   "word": "estábulo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_capela": {
+   "seg": "s3",
+   "word": "capela",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_poco": {
+   "seg": "s3",
+   "word": "poço",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vinte": {
+   "seg": "s3",
+   "word": "vinte",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lembrava": {
+   "seg": "s3",
+   "word": "lembrava",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_casa": {
+   "seg": "s4",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_atras": {
+   "seg": "s4",
+   "word": "atrás",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dono": {
+   "seg": "s5",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quebrado": {
+   "seg": "s5",
+   "word": "quebrado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fotos": {
+   "seg": "s5",
+   "word": "fotos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_canos": {
+   "seg": "s5",
+   "word": "canos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anote": {
+   "seg": "s5",
+   "word": "anote",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lembranca": {
+   "seg": "s5",
+   "word": "lembrança",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_proximo": {
+   "seg": "s6",
+   "word": "próximo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_furar": {
+   "seg": "s6",
+   "word": "furar",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_morador",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_cidade",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_reformava",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_tunel",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_cozinha",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_capela",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_vinte",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_casa",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_atras",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_dono",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_fotos",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_anote",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_proximo",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_parede",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_casa",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_proximo",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia ('Derinkuyu underground city', que cita a BBC), lida em 23/12/2026: redescoberta em 1963, quando um morador, reformando a casa, atravessou uma parede do porão e achou uma sala; escavações revelaram a rede de túneis; vários andares, cerca de 85 m de profundidade, capacidade para até 20 mil ",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "maquete 3D: o corte da rocha com os andares que acendem.",
+  "justificativaHorario": "18h: história real para o fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-11",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-11.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
