@@ -1,0 +1,1221 @@
+{
+ "id": "ATIVO-D0109-21",
+ "title": "Me manda uma foto da sua cozinha",
+ "fps": 30,
+ "duration": 44.13333333333333,
+ "durationInFrames": 1324,
+ "narrationEnd": 41.913,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.226
+  },
+  {
+   "id": "palavra",
+   "start": 5.226,
+   "end": 11.191
+  },
+  {
+   "id": "foto",
+   "start": 11.191,
+   "end": 20.226
+  },
+  {
+   "id": "virada",
+   "start": 20.226,
+   "end": 22.888
+  },
+  {
+   "id": "acao",
+   "start": 22.888,
+   "end": 33.779
+  },
+  {
+   "id": "desfecho",
+   "start": 33.779,
+   "end": 37.926
+  },
+  {
+   "id": "cta",
+   "start": 37.926,
+   "end": 44.133
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A cliente pediu uma cozinha boa. Você mandou três, e ela não gostou de nenhuma.",
+   "start": 0.12,
+   "end": 5.226
+  },
+  {
+   "id": "s2",
+   "scene": "palavra",
+   "text": "Boa quer dizer o quê? Para um, é cozinha grande. Para outro, é a que fica longe da sala.",
+   "start": 5.226,
+   "end": 11.191
+  },
+  {
+   "id": "s3",
+   "scene": "foto",
+   "text": "Peça outra coisa: me manda uma foto da sua cozinha de hoje? Na foto, a porta da geladeira bate na mesa. E a louça seca em cima do fogão.",
+   "start": 11.191,
+   "end": 20.226
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ela não sabia explicar. A foto explicou.",
+   "start": 20.226,
+   "end": 22.888
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Agora você sabe o que procurar: espaço para a geladeira abrir inteira e bancada do lado da pia. Repita com o cômodo de que ela mais reclama. Só o canto, sem ninguém aparecendo.",
+   "start": 22.888,
+   "end": 33.779
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A pista da casa nova está na casa de onde ela quer sair.",
+   "start": 33.779,
+   "end": 37.926
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 37.926,
+   "end": 41.913
+  }
+ ],
+ "cues": {
+  "h_boa": 1.776,
+  "h_tres": 2.745,
+  "h_nenhuma": 4.472,
+  "t_boa": 5.226,
+  "t_grande": 7.862,
+  "t_longe": 9.932,
+  "p_foto": 13.069,
+  "p_porta": 15.675,
+  "p_louca": 18.058,
+  "v_explicar": 21.134,
+  "v_explicou": 22.104,
+  "a_geladeira": 25.705,
+  "a_bancada": 27.138,
+  "a_repita": 28.643,
+  "a_canto": 31.905,
+  "d_pista": 34.001,
+  "d_sair": 37.263,
+  "cta_quer": 37.926,
+  "cta_comment": 39.148,
+  "cta_word": 39.551,
+  "cta_tiles": 40.177,
+  "cta_sys": 40.924,
+  "cta_leads": 40.581,
+  "cta_atend": 41.328,
+  "cta_direct": 41.328,
+  "cta_end": 41.913
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.089,
+   "words": [
+    {
+     "text": "A",
+     "start": 0.12,
+     "end": 0.342,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 0.342,
+     "end": 0.746,
+     "emph": false
+    },
+    {
+     "text": "pediu",
+     "start": 0.746,
+     "end": 1.089,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.089,
+   "end": 2.059,
+   "words": [
+    {
+     "text": "uma",
+     "start": 1.089,
+     "end": 1.372,
+     "emph": false
+    },
+    {
+     "text": "cozinha",
+     "start": 1.372,
+     "end": 1.776,
+     "emph": false
+    },
+    {
+     "text": "boa.",
+     "start": 1.776,
+     "end": 2.059,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.059,
+   "end": 3.058,
+   "words": [
+    {
+     "text": "Você",
+     "start": 2.059,
+     "end": 2.372,
+     "emph": false
+    },
+    {
+     "text": "mandou",
+     "start": 2.372,
+     "end": 2.745,
+     "emph": false
+    },
+    {
+     "text": "três,",
+     "start": 2.745,
+     "end": 3.058,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.058,
+   "end": 3.846,
+   "words": [
+    {
+     "text": "e",
+     "start": 3.058,
+     "end": 3.28,
+     "emph": false
+    },
+    {
+     "text": "ela",
+     "start": 3.28,
+     "end": 3.563,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 3.563,
+     "end": 3.846,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.846,
+   "end": 5.226,
+   "words": [
+    {
+     "text": "gostou",
+     "start": 3.846,
+     "end": 4.219,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 4.219,
+     "end": 4.472,
+     "emph": false
+    },
+    {
+     "text": "nenhuma.",
+     "start": 4.472,
+     "end": 5.226,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.226,
+   "end": 6.165,
+   "words": [
+    {
+     "text": "Boa",
+     "start": 5.226,
+     "end": 5.508,
+     "emph": true
+    },
+    {
+     "text": "quer",
+     "start": 5.508,
+     "end": 5.821,
+     "emph": false
+    },
+    {
+     "text": "dizer",
+     "start": 5.821,
+     "end": 6.165,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.165,
+   "end": 6.67,
+   "words": [
+    {
+     "text": "o",
+     "start": 6.165,
+     "end": 6.387,
+     "emph": false
+    },
+    {
+     "text": "quê?",
+     "start": 6.387,
+     "end": 6.67,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.67,
+   "end": 7.236,
+   "words": [
+    {
+     "text": "Para",
+     "start": 6.67,
+     "end": 6.983,
+     "emph": false
+    },
+    {
+     "text": "um,",
+     "start": 6.983,
+     "end": 7.236,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.236,
+   "end": 8.235,
+   "words": [
+    {
+     "text": "é",
+     "start": 7.236,
+     "end": 7.458,
+     "emph": false
+    },
+    {
+     "text": "cozinha",
+     "start": 7.458,
+     "end": 7.862,
+     "emph": false
+    },
+    {
+     "text": "grande.",
+     "start": 7.862,
+     "end": 8.235,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.235,
+   "end": 8.891,
+   "words": [
+    {
+     "text": "Para",
+     "start": 8.235,
+     "end": 8.548,
+     "emph": false
+    },
+    {
+     "text": "outro,",
+     "start": 8.548,
+     "end": 8.891,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.891,
+   "end": 9.619,
+   "words": [
+    {
+     "text": "é",
+     "start": 8.891,
+     "end": 9.114,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 9.114,
+     "end": 9.336,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 9.336,
+     "end": 9.619,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.619,
+   "end": 10.528,
+   "words": [
+    {
+     "text": "fica",
+     "start": 9.619,
+     "end": 9.932,
+     "emph": false
+    },
+    {
+     "text": "longe",
+     "start": 9.932,
+     "end": 10.275,
+     "emph": true
+    },
+    {
+     "text": "da",
+     "start": 10.275,
+     "end": 10.528,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.528,
+   "end": 11.191,
+   "words": [
+    {
+     "text": "sala.",
+     "start": 10.528,
+     "end": 11.191,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.191,
+   "end": 12.19,
+   "words": [
+    {
+     "text": "Peça",
+     "start": 11.191,
+     "end": 11.504,
+     "emph": false
+    },
+    {
+     "text": "outra",
+     "start": 11.504,
+     "end": 11.847,
+     "emph": false
+    },
+    {
+     "text": "coisa:",
+     "start": 11.847,
+     "end": 12.19,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.19,
+   "end": 13.069,
+   "words": [
+    {
+     "text": "me",
+     "start": 12.19,
+     "end": 12.443,
+     "emph": false
+    },
+    {
+     "text": "manda",
+     "start": 12.443,
+     "end": 12.786,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 12.786,
+     "end": 13.069,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.069,
+   "end": 13.917,
+   "words": [
+    {
+     "text": "foto",
+     "start": 13.069,
+     "end": 13.382,
+     "emph": true
+    },
+    {
+     "text": "da",
+     "start": 13.382,
+     "end": 13.634,
+     "emph": false
+    },
+    {
+     "text": "sua",
+     "start": 13.634,
+     "end": 13.917,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.917,
+   "end": 14.887,
+   "words": [
+    {
+     "text": "cozinha",
+     "start": 13.917,
+     "end": 14.321,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 14.321,
+     "end": 14.574,
+     "emph": false
+    },
+    {
+     "text": "hoje?",
+     "start": 14.574,
+     "end": 14.887,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.887,
+   "end": 15.452,
+   "words": [
+    {
+     "text": "Na",
+     "start": 14.887,
+     "end": 15.139,
+     "emph": false
+    },
+    {
+     "text": "foto,",
+     "start": 15.139,
+     "end": 15.452,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.452,
+   "end": 16.27,
+   "words": [
+    {
+     "text": "a",
+     "start": 15.452,
+     "end": 15.675,
+     "emph": false
+    },
+    {
+     "text": "porta",
+     "start": 15.675,
+     "end": 16.018,
+     "emph": true
+    },
+    {
+     "text": "da",
+     "start": 16.018,
+     "end": 16.27,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 16.27,
+   "end": 17.3,
+   "words": [
+    {
+     "text": "geladeira",
+     "start": 16.27,
+     "end": 16.734,
+     "emph": false
+    },
+    {
+     "text": "bate",
+     "start": 16.734,
+     "end": 17.047,
+     "emph": false
+    },
+    {
+     "text": "na",
+     "start": 17.047,
+     "end": 17.3,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 17.3,
+   "end": 17.613,
+   "words": [
+    {
+     "text": "mesa.",
+     "start": 17.3,
+     "end": 17.613,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 17.613,
+   "end": 18.401,
+   "words": [
+    {
+     "text": "E",
+     "start": 17.613,
+     "end": 17.835,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 17.835,
+     "end": 18.058,
+     "emph": false
+    },
+    {
+     "text": "louça",
+     "start": 18.058,
+     "end": 18.401,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 18.401,
+   "end": 19.28,
+   "words": [
+    {
+     "text": "seca",
+     "start": 18.401,
+     "end": 18.714,
+     "emph": false
+    },
+    {
+     "text": "em",
+     "start": 18.714,
+     "end": 18.967,
+     "emph": false
+    },
+    {
+     "text": "cima",
+     "start": 18.967,
+     "end": 19.28,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 19.28,
+   "end": 20.226,
+   "words": [
+    {
+     "text": "do",
+     "start": 19.28,
+     "end": 19.532,
+     "emph": false
+    },
+    {
+     "text": "fogão.",
+     "start": 19.532,
+     "end": 20.226,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 20.226,
+   "end": 21.134,
+   "words": [
+    {
+     "text": "Ela",
+     "start": 20.226,
+     "end": 20.508,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 20.508,
+     "end": 20.791,
+     "emph": false
+    },
+    {
+     "text": "sabia",
+     "start": 20.791,
+     "end": 21.134,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 21.134,
+   "end": 21.568,
+   "words": [
+    {
+     "text": "explicar.",
+     "start": 21.134,
+     "end": 21.568,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 21.568,
+   "end": 22.888,
+   "words": [
+    {
+     "text": "A",
+     "start": 21.568,
+     "end": 21.791,
+     "emph": false
+    },
+    {
+     "text": "foto",
+     "start": 21.791,
+     "end": 22.104,
+     "emph": false
+    },
+    {
+     "text": "explicou.",
+     "start": 22.104,
+     "end": 22.888,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.888,
+   "end": 23.857,
+   "words": [
+    {
+     "text": "Agora",
+     "start": 22.888,
+     "end": 23.231,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 23.231,
+     "end": 23.544,
+     "emph": false
+    },
+    {
+     "text": "sabe",
+     "start": 23.544,
+     "end": 23.857,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.857,
+   "end": 24.796,
+   "words": [
+    {
+     "text": "o",
+     "start": 23.857,
+     "end": 24.079,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 24.079,
+     "end": 24.362,
+     "emph": false
+    },
+    {
+     "text": "procurar:",
+     "start": 24.362,
+     "end": 24.796,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.796,
+   "end": 25.705,
+   "words": [
+    {
+     "text": "espaço",
+     "start": 24.796,
+     "end": 25.169,
+     "emph": false
+    },
+    {
+     "text": "para",
+     "start": 25.169,
+     "end": 25.482,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 25.482,
+     "end": 25.705,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.705,
+   "end": 26.916,
+   "words": [
+    {
+     "text": "geladeira",
+     "start": 25.705,
+     "end": 26.169,
+     "emph": true
+    },
+    {
+     "text": "abrir",
+     "start": 26.169,
+     "end": 26.512,
+     "emph": false
+    },
+    {
+     "text": "inteira",
+     "start": 26.512,
+     "end": 26.916,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.916,
+   "end": 27.794,
+   "words": [
+    {
+     "text": "e",
+     "start": 26.916,
+     "end": 27.138,
+     "emph": false
+    },
+    {
+     "text": "bancada",
+     "start": 27.138,
+     "end": 27.542,
+     "emph": true
+    },
+    {
+     "text": "do",
+     "start": 27.542,
+     "end": 27.794,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.794,
+   "end": 28.643,
+   "words": [
+    {
+     "text": "lado",
+     "start": 27.794,
+     "end": 28.107,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 28.107,
+     "end": 28.36,
+     "emph": false
+    },
+    {
+     "text": "pia.",
+     "start": 28.36,
+     "end": 28.643,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.643,
+   "end": 29.521,
+   "words": [
+    {
+     "text": "Repita",
+     "start": 28.643,
+     "end": 29.016,
+     "emph": true
+    },
+    {
+     "text": "com",
+     "start": 29.016,
+     "end": 29.299,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 29.299,
+     "end": 29.521,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.521,
+   "end": 30.43,
+   "words": [
+    {
+     "text": "cômodo",
+     "start": 29.521,
+     "end": 29.895,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 29.895,
+     "end": 30.147,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 30.147,
+     "end": 30.43,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.43,
+   "end": 31.43,
+   "words": [
+    {
+     "text": "ela",
+     "start": 30.43,
+     "end": 30.713,
+     "emph": false
+    },
+    {
+     "text": "mais",
+     "start": 30.713,
+     "end": 31.026,
+     "emph": false
+    },
+    {
+     "text": "reclama.",
+     "start": 31.026,
+     "end": 31.43,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.43,
+   "end": 32.248,
+   "words": [
+    {
+     "text": "Só",
+     "start": 31.43,
+     "end": 31.682,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 31.682,
+     "end": 31.905,
+     "emph": false
+    },
+    {
+     "text": "canto,",
+     "start": 31.905,
+     "end": 32.248,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.248,
+   "end": 33.779,
+   "words": [
+    {
+     "text": "sem",
+     "start": 32.248,
+     "end": 32.531,
+     "emph": false
+    },
+    {
+     "text": "ninguém",
+     "start": 32.531,
+     "end": 32.934,
+     "emph": false
+    },
+    {
+     "text": "aparecendo.",
+     "start": 32.934,
+     "end": 33.779,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 33.779,
+   "end": 34.597,
+   "words": [
+    {
+     "text": "A",
+     "start": 33.779,
+     "end": 34.001,
+     "emph": false
+    },
+    {
+     "text": "pista",
+     "start": 34.001,
+     "end": 34.344,
+     "emph": true
+    },
+    {
+     "text": "da",
+     "start": 34.344,
+     "end": 34.597,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 34.597,
+   "end": 35.536,
+   "words": [
+    {
+     "text": "casa",
+     "start": 34.597,
+     "end": 34.91,
+     "emph": false
+    },
+    {
+     "text": "nova",
+     "start": 34.91,
+     "end": 35.223,
+     "emph": false
+    },
+    {
+     "text": "está",
+     "start": 35.223,
+     "end": 35.536,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 35.536,
+   "end": 36.354,
+   "words": [
+    {
+     "text": "na",
+     "start": 35.536,
+     "end": 35.788,
+     "emph": false
+    },
+    {
+     "text": "casa",
+     "start": 35.788,
+     "end": 36.101,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 36.101,
+     "end": 36.354,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.354,
+   "end": 37.263,
+   "words": [
+    {
+     "text": "onde",
+     "start": 36.354,
+     "end": 36.667,
+     "emph": false
+    },
+    {
+     "text": "ela",
+     "start": 36.667,
+     "end": 36.95,
+     "emph": false
+    },
+    {
+     "text": "quer",
+     "start": 36.95,
+     "end": 37.263,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 37.263,
+   "end": 37.926,
+   "words": [
+    {
+     "text": "sair.",
+     "start": 37.263,
+     "end": 37.926,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 37.926,
+   "end": 39.148,
+   "words": [
+    {
+     "text": "Se",
+     "start": 37.926,
+     "end": 38.179,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 38.179,
+     "end": 38.492,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 38.492,
+     "end": 38.714,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 38.714,
+     "end": 39.148,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 39.148,
+   "end": 39.955,
+   "words": [
+    {
+     "text": "comente",
+     "start": 39.148,
+     "end": 39.551,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 39.551,
+     "end": 39.955,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 39.955,
+   "end": 40.924,
+   "words": [
+    {
+     "text": "e",
+     "start": 39.955,
+     "end": 40.177,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 40.177,
+     "end": 40.581,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 40.581,
+     "end": 40.924,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 40.924,
+   "end": 42.413,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 40.924,
+     "end": 41.328,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 41.328,
+     "end": 41.913,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
