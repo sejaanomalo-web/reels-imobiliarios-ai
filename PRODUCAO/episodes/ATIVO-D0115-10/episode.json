@@ -1,0 +1,530 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0115-10",
+ "lote": "D0115",
+ "title": "Vinte mil mais barato",
+ "outputDir": "ATIVO_D0115_10",
+ "deliverables": {
+  "final": "ATIVO_D0115_10_FINAL.mp4",
+  "narration": "ATIVO_D0115_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0115_10_legendas.srt",
+  "cover": "ATIVO_D0115_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-15/ATIVO-D0115-10_vinte_mil_mais_barato.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O cliente manda um print: esse imóvel não é o seu? Aqui está vinte mil mais barato.",
+   "caption": "O cliente manda | um *print:* | esse imóvel não | é o *seu?* | Aqui está vinte | mil mais *barato.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "igual",
+   "text": "A mesma sala. A mesma foto. Só o preço mudou. E agora você é o corretor do preço errado.",
+   "caption": "A mesma *sala.* | A mesma *foto.* | Só o *preço* | mudou. | E agora você | é o corretor | do *preço* *errado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "causas",
+   "text": "Talvez o dono tenha baixado e avisado só um corretor. Talvez o outro anúncio seja antigo. O cliente não sabe. Então desconfia dos dois.",
+   "caption": "Talvez o *dono* | tenha baixado e | avisado só um | corretor. | Talvez o outro | anúncio seja *antigo.* | O cliente não | sabe. | Então *desconfia* dos | dois.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ele começou comparando preços. Terminou comparando corretores.",
+   "caption": "Ele começou comparando | *preços.* | Terminou comparando *corretores.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Responda: obrigado pelo aviso, vou confirmar e já volto. Ligue para o dono, pergunte o valor de hoje e corrija todos os seus anúncios. Depois mande ao cliente: confirmado hoje, às dez horas.",
+   "caption": "Responda: | *obrigado* pelo aviso, | vou confirmar e | já volto. | *Ligue* para o | dono, | pergunte o valor | de hoje e | *corrija* todos os | seus anúncios. | Depois *mande* ao | cliente: | confirmado hoje, | às *dez* horas.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Preço com data passa confiança. Preço solto vira print.",
+   "caption": "Preço com *data* | passa confiança. | Preço *solto* vira | print.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "igual": 0.35,
+  "causas": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_print": {
+   "seg": "s1",
+   "word": "print",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_seu": {
+   "seg": "s1",
+   "word": "seu",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_barato": {
+   "seg": "s1",
+   "word": "barato",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_sala": {
+   "seg": "s2",
+   "word": "sala",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_foto": {
+   "seg": "s2",
+   "word": "foto",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_preco": {
+   "seg": "s2",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_errado": {
+   "seg": "s2",
+   "word": "errado",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dono": {
+   "seg": "s3",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_antigo": {
+   "seg": "s3",
+   "word": "antigo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_desconfia": {
+   "seg": "s3",
+   "word": "desconfia",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_precos": {
+   "seg": "s4",
+   "word": "preços",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_corretores": {
+   "seg": "s4",
+   "word": "corretores",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_obrigado": {
+   "seg": "s5",
+   "word": "obrigado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ligue": {
+   "seg": "s5",
+   "word": "Ligue",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_corrija": {
+   "seg": "s5",
+   "word": "corrija",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mande": {
+   "seg": "s5",
+   "word": "mande",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dez": {
+   "seg": "s5",
+   "word": "dez",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_data": {
+   "seg": "s6",
+   "word": "data",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_solto": {
+   "seg": "s6",
+   "word": "solto",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_print",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_barato",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_foto",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_errado",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_antigo",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_precos",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_obrigado",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_corrija",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_dez",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_solto",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_seu",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_precos",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_data",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "Situação de rotina, ilustrativa. Valores ilustrativos.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: cena de rotina com emoção exagerada e balões.",
+  "justificativaHorario": "10h: hora em que os prints chegam e os anúncios são corrigidos.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-01-15",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-01-15.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}
