@@ -1,0 +1,597 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D1230-08",
+ "lote": "D1230",
+ "title": "O número da manchete não é o do contrato",
+ "outputDir": "ATIVO_D1230_08",
+ "deliverables": {
+  "final": "ATIVO_D1230_08_FINAL.mp4",
+  "narration": "ATIVO_D1230_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1230_08_legendas.srt",
+  "cover": "ATIVO_D1230_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-30/ATIVO-D1230-08_o_numero_da_manchete.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-22",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A prévia da inflação deu cinco vírgula zero oito por cento em doze meses. Não use esse número no aluguel do seu cliente.",
+   "caption": "A prévia da | *inflação* deu *cinco* | vírgula zero oito | por cento em | *doze* meses. | *Não* use esse | número no *aluguel* | do seu cliente.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "indice",
+   "text": "Ele é o IPCA quinze, do IBGE. Muito contrato usa outro índice, como o IGP-M, que até novembro somava seis vírgula vinte e seis.",
+   "caption": "Ele é o | IPCA quinze, | do *IBGE.* | Muito *contrato* usa | *outro* índice, | como o IGP-M, | que até *novembro* | somava *seis* vírgula | vinte e *seis.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "mes",
+   "text": "E tem o mês. Quem assinou em agosto reajusta em agosto. Janeiro não muda o aluguel só porque virou o ano.",
+   "caption": "E tem o | *mês.* | Quem *assinou* em | agosto *reajusta* em | agosto. | *Janeiro* não muda | o aluguel só | porque *virou* o | ano.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "A manchete fala do país inteiro. O contrato fala daquele apartamento.",
+   "caption": "A *manchete* fala | do *país* inteiro. | O *contrato* fala | daquele *apartamento.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes de passar um valor ao dono ou ao inquilino, abra o contrato e confira três coisas: o índice, o mês do reajuste e a data do último.",
+   "caption": "Antes de passar | um valor ao | *dono* ou ao | *inquilino,* | *abra* o contrato | e confira três | coisas: | o *índice,* | o *mês* do | reajuste e a | data do *último.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Primeiro a cláusula. Só depois a conta.",
+   "caption": "Primeiro a *cláusula.* | Só depois a | *conta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "indice": 0.35,
+  "mes": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_inflacao": {
+   "seg": "s1",
+   "word": "inflação",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cinco": {
+   "seg": "s1",
+   "word": "cinco",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_doze": {
+   "seg": "s1",
+   "word": "doze",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_nao": {
+   "seg": "s1",
+   "word": "Não",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_aluguel": {
+   "seg": "s1",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_ibge": {
+   "seg": "s2",
+   "word": "IBGE",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_contrato": {
+   "seg": "s2",
+   "word": "contrato",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_outro": {
+   "seg": "s2",
+   "word": "outro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_novembro": {
+   "seg": "s2",
+   "word": "novembro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_seis": {
+   "seg": "s2",
+   "word": "seis",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_mes": {
+   "seg": "s3",
+   "word": "mês",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_assinou": {
+   "seg": "s3",
+   "word": "assinou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_reajusta": {
+   "seg": "s3",
+   "word": "reajusta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_janeiro": {
+   "seg": "s3",
+   "word": "Janeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_virou": {
+   "seg": "s3",
+   "word": "virou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_manchete": {
+   "seg": "s4",
+   "word": "manchete",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_pais": {
+   "seg": "s4",
+   "word": "país",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_contrato": {
+   "seg": "s4",
+   "word": "contrato",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_apartamento": {
+   "seg": "s4",
+   "word": "apartamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dono": {
+   "seg": "s5",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_inquilino": {
+   "seg": "s5",
+   "word": "inquilino",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_abra": {
+   "seg": "s5",
+   "word": "abra",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_indice": {
+   "seg": "s5",
+   "word": "índice",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mes": {
+   "seg": "s5",
+   "word": "mês",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ultimo": {
+   "seg": "s5",
+   "word": "último",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_clausula": {
+   "seg": "s6",
+   "word": "cláusula",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_conta": {
+   "seg": "s6",
+   "word": "conta",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_inflacao",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_doze",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "h_aluguel",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_contrato",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_novembro",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_mes",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_reajusta",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_virou",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_manchete",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_pais",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_apartamento",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_inquilino",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_indice",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_ultimo",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_conta",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_cinco",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_manchete",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_clausula",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "agora",
+  "origem": "pesquisa",
+  "origemRef": "IBGE, Agência de Notícias ('Prévia da inflação foi de 0,67% em dezembro', 23/12/2026) e SIDRA, tabela 7062 (IPCA-15 de dezembro/2026: 0,67% no mês; 5,08% em 12 meses), consultados em 23/12/2026. IGP-M de novembro/2026: 6,26% em 12 meses (FGV, divulgado em 27/11/2026; Jornal do Comércio; série 189 do",
+  "dataFato": "2026-12-23",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: cotas para os índices, cláusula do contrato e mergulho do prédio para um apartamento.",
+  "justificativaHorario": "08h: notícia útil para começar o dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2026-12-30",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-30.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

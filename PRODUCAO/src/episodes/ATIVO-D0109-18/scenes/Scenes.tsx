@@ -62,14 +62,14 @@ export const Teste: React.FC<P> = ({ t, tl }) => {
           {/* 1 · os dois sites */}
           {e1 > 0.01 ? (
             <g opacity={e1}><Halo x={770} y={780} r={330} p={0.9 * ganha} cor={A.hex} /><Halo x={310} y={780} r={280} p={0.35} />
-              <g opacity={1 - 0.45 * ganha}><Fone x={310} y={790} s={1.02}><Busca t={t} n={rapido} /></Fone></g><Fone x={770} y={790} s={1.02 + 0.08 * ganha} cor={ganha > 0.5 ? A.hex : NOIR.branco}><Busca t={t} n={lento} gira verde={ganha > 0.5} /></Fone>
-              {[0, 1, 2, 3, 4].map((i) => { const fiel = i === 0; const x0 = 380 + i * 80; const x1 = fiel ? 310 : 620 + i * 66 - 30; const x = x0 + (x1 - x0) * vota; return <Figura key={i} t={t} x={x} y={CHAO} s={0.42} pose={vota > 0.03 && vota < 0.97 ? "andando" : "pe"} fase={t * 1.6 + i * 0.2} tom={vota > 0.8 ? (fiel ? "cinza" : "verde") : "luz"} flip={x1 < x0} />; })}</g>
+              <g opacity={1 - 0.45 * ganha}><Fone x={310} y={812} s={1.04}><Busca t={t} n={rapido} /></Fone></g><Fone x={770} y={812} s={1.04 + 0.05 * ganha} cor={ganha > 0.5 ? A.hex : NOIR.branco}><Busca t={t} n={lento} gira verde={ganha > 0.5} /></Fone>
+              {[0, 1, 2, 3, 4].map((i) => { const fiel = i === 0; const x0 = 380 + i * 80; const x1 = fiel ? 310 : 620 + i * 66 - 30; const x = x0 + (x1 - x0) * vota; return <Figura key={i} t={t} x={x} y={CHAO} s={0.36} pose={vota > 0.03 && vota < 0.97 ? "andando" : "pe"} fase={t * 1.6 + i * 0.2} tom={vota > 0.8 ? (fiel ? "cinza" : "verde") : "luz"} flip={x1 < x0} />; })}</g>
           ) : null}
           {/* 3 · a tarde inteira e os três links */}
           {e3 > 0.01 ? (
             <g opacity={e3}><Halo x={730} y={850} r={320} p={0.6} />
               <g opacity={0.25 + 0.75 * tarde}><Relogio t={Math.min(1.9, Math.max(0, t - c.p_tarde + 0.3))} x={270} y={680} r={125} vel={1.5} p={1} /></g><Figura t={t} x={270} y={CHAO} s={1.0} pose="celular" tom="luz" />
-              <Fone x={730} y={855} s={1.42}>{[0, 1, 2].map((i) => { const p = nl(i); return p > 0.01 ? <g key={i} opacity={p} transform={`translate(${40 * (1 - p)} ${-112 + i * 112})`}><rect x={-88} y={-44} width={176} height={88} rx={18} fill={NOIR.branco} /><Ico n="casa" x={-48} y={0} s={1.3} cor="#07080A" w={3} /><path d="M-10 -12 h78 M-10 14 h50" stroke="#07080A" strokeWidth={9} strokeLinecap="round" /></g> : null; })}</Fone></g>
+              <Fone x={730} y={832} s={1.3}>{[0, 1, 2].map((i) => { const p = nl(i); return p > 0.01 ? <g key={i} opacity={p} transform={`translate(${40 * (1 - p)} ${-112 + i * 112})`}><rect x={-88} y={-44} width={176} height={88} rx={18} fill={NOIR.branco} /><Ico n="casa" x={-48} y={0} s={1.3} cor="#07080A" w={3} /><path d="M-10 -12 h78 M-10 14 h50" stroke="#07080A" strokeWidth={9} strokeLinecap="round" /></g> : null; })}</Fone></g>
           ) : null}
           {/* 4 · trabalho no escuro */}
           {e4 > 0.01 ? (
@@ -80,9 +80,9 @@ export const Teste: React.FC<P> = ({ t, tl }) => {
             <g opacity={e5}><Halo x={540} y={840} r={420} p={0.35 + 0.35 * fica} cor={fica > 0.5 ? A.hex : "#FFFFFF"} /><Grade p={(i) => i === 0 ? prog(t, c.a_caminho - 0.5, 0.3) : prog(t, c.a_vinte - 0.55 + i * 0.045, 0.22)} corte={cortes} fica={fica} fora={fora} /></g>
           ) : null}
         </svg>
-        <Pilula t={t} at={0.1} ate={c.p_mensagem - 0.9} x={310} y={535} texto="RÁPIDO" tom="branco" size={36} />
-        <Pilula t={t} at={0.1} ate={c.p_mensagem - 0.9} x={770} y={535} texto="LENTO" tom="verde" size={36} />
-        <Pilula t={t} at={c.p_minuto - 0.45} ate={c.v_ninguem - 0.9} x={730} y={1165} texto="1 MINUTO?" tom="vermelho" size={44} />
+        <Pilula t={t} at={0.1} ate={c.p_mensagem - 0.9} x={310} y={524} texto="RÁPIDO" tom="branco" size={36} />
+        <Pilula t={t} at={0.1} ate={c.p_mensagem - 0.9} x={770} y={524} texto="LENTO" tom="verde" size={36} />
+        <Pilula t={t} at={c.p_minuto - 0.45} ate={c.v_ninguem - 0.9} x={730} y={1172} texto="1 MINUTO?" tom="vermelho" size={44} />
         <Pilula t={t} at={c.a_vinte + 0.35} ate={c.a_vaga - 0.6} x={540} y={1185} texto="22 IMÓVEIS" tom="branco" size={42} />
         <Pilula t={t} at={c.a_vaga - 0.25} ate={c.a_barulho - 0.55} x={540} y={1185} texto="SEM VAGA" tom="vermelho" size={42} />
         <Pilula t={t} at={c.a_barulho - 0.2} ate={c.a_valor - 0.85} x={540} y={1185} texto="BARULHO DA AVENIDA" tom="vermelho" size={42} />

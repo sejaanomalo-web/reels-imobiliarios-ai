@@ -1,0 +1,533 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0110-15",
+ "lote": "D0110",
+ "title": "O risco do cirurgião",
+ "outputDir": "ATIVO_D0110_15",
+ "deliverables": {
+  "final": "ATIVO_D0110_15_FINAL.mp4",
+  "narration": "ATIVO_D0110_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0110_15_legendas.srt",
+  "cover": "ATIVO_D0110_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-10/ATIVO-D0110-15_o_risco_do_cirurgiao.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Antes de operar um joelho, o cirurgião risca a perna do paciente com uma caneta.",
+   "caption": "Antes de operar | um *joelho,* | o cirurgião *risca* | a perna do | paciente com uma | *caneta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "regra",
+   "text": "É regra de segurança em muitos hospitais. E, sempre que dá, o próprio paciente confirma: é este aqui.",
+   "caption": "É *regra* de | segurança em muitos | hospitais. | E, | sempre que dá, | o próprio *paciente* | confirma: | é *este* aqui.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "pausa",
+   "text": "Antes do corte, a equipe para e confere outra vez: a pessoa, o lugar e o procedimento.",
+   "caption": "Antes do *corte,* | a equipe para | e confere outra | vez: | a *pessoa,* | o *lugar* e | o *procedimento.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "É gente treinada, com o exame na mão. E mesmo assim confere em voz alta.",
+   "caption": "É gente *treinada,* | com o exame | na mão. | E *mesmo* assim | confere em voz | alta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Faça isso antes da proposta. Abra a planta, circule o apartamento e a vaga e leia com o cliente: bloco B, apartamento 74, vaga 12, o valor e a data das chaves. Depois pergunte: tem algo diferente do que você entendeu?",
+   "caption": "Faça isso antes | da *proposta.* | Abra a planta, | *circule* o apartamento | e a *vaga* | e *leia* com | o cliente: | *bloco* B, | apartamento 74, | *vaga* 12, | o *valor* e | a data das | chaves. | Depois *pergunte:* | tem algo diferente | do que você | entendeu?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Erro achado na planta custa só um risco de caneta.",
+   "caption": "Erro achado na | *planta* custa só | um *risco* de | caneta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "regra": 0.35,
+  "pausa": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_joelho": {
+   "seg": "s1",
+   "word": "joelho",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_risca": {
+   "seg": "s1",
+   "word": "risca",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_caneta": {
+   "seg": "s1",
+   "word": "caneta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_regra": {
+   "seg": "s2",
+   "word": "regra",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_paciente": {
+   "seg": "s2",
+   "word": "paciente",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_este": {
+   "seg": "s2",
+   "word": "este",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_corte": {
+   "seg": "s3",
+   "word": "corte",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pessoa": {
+   "seg": "s3",
+   "word": "pessoa",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lugar": {
+   "seg": "s3",
+   "word": "lugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_procedimento": {
+   "seg": "s3",
+   "word": "procedimento",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_treinada": {
+   "seg": "s4",
+   "word": "treinada",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_mesmo": {
+   "seg": "s4",
+   "word": "mesmo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proposta": {
+   "seg": "s5",
+   "word": "proposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_circule": {
+   "seg": "s5",
+   "word": "circule",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vaga": {
+   "seg": "s5",
+   "word": "vaga",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_leia": {
+   "seg": "s5",
+   "word": "leia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bloco": {
+   "seg": "s5",
+   "word": "bloco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_valor": {
+   "seg": "s5",
+   "word": "valor",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pergunte": {
+   "seg": "s5",
+   "word": "pergunte",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_planta": {
+   "seg": "s6",
+   "word": "planta",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_risco": {
+   "seg": "s6",
+   "word": "risco",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_joelho",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_caneta",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_paciente",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_corte",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_lugar",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_treinada",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_proposta",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_vaga",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_bloco",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_pergunte",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_risco",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_risca",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_treinada",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_planta",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "The Joint Commission, Universal Protocol (verificação, marcação do local e pausa antes do procedimento) e cartaz oficial, que pede envolver o paciente na marcação sempre que possível; lidos em 23/12/2026.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: o risco da caneta passa do joelho para o apartamento e a vaga na planta.",
+  "justificativaHorario": "15h: curiosidade de outra profissão para a tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-01-10",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-01-10.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

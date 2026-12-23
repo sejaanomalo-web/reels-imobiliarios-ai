@@ -49,7 +49,7 @@ export const Chegada: React.FC<SceneProps> = ({ t, tl }) => {
   const px = entra < 0.35 ? 170 + 80 * (entra / 0.35) : entra < 0.8 ? 250 + 495 * ((entra - 0.35) / 0.45) : 745;
   const py = entra < 0.35 ? 712 - 392 * (entra / 0.35) : entra < 0.8 ? 320 : 320 - 160 * ((entra - 0.8) / 0.2);
   const mx = 760 - 120 * Math.min(1, mesa * 3) - 420 * Math.max(0, (mesa - 0.33) / 0.67), my = mesa < 0.33 ? 190 + 130 * (mesa / 0.33) : mesa < 0.7 ? 320 : 320 + 180 * ((mesa - 0.7) / 0.3);
-  const cand: [string, number, number][] = [["BEBÊ", c.t_bebe, 1.5], ["MÃE", c.t_mae, 2.1], ["FILHO", c.t_filho, 2.1]];
+  const cand: [string, number, number][] = [["BEBÊ", c.t_bebe, 1.2], ["MÃE", c.t_mae, 1.65], ["FILHO", c.t_filho, 1.65]];
   const some = 1 - prog(t, c.t_planta - 0.5, 0.3);
   return (
     <div style={{ position: "absolute", inset: 0, fontFamily: F.sans }}>
@@ -66,7 +66,7 @@ export const Chegada: React.FC<SceneProps> = ({ t, tl }) => {
             {conta > 0.01 ? <g opacity={fade(conta)}><rect x={632} y={62} width={256} height={196} fill="rgba(7,8,10,0.85)" stroke={C.warn} strokeWidth={8} strokeDasharray="18 14" /><text x={760} y={214} textAnchor="middle" fill={C.warn} fontFamily={F.sans} fontWeight={800} fontSize={150}>?</text></g> : null}
             {chega > 0.01 ? <g opacity={chega}><circle cx={px} cy={py} r={52 + 10 * Math.sin(t * 5) * (1 - entra)} fill="none" stroke={A.hex} strokeWidth={5} opacity={0.5 * (1 - entra)} /><Gente x={px} y={py} s={1.5} cheio cor={A.hex} /></g> : null}
           </g>
-          {cand.map(([k, at, e], i) => { const p = prog(t, at - 0.25, 0.25) * some; return p > 0.01 ? <g key={k} opacity={fade(p)}><Gente x={430 + i * 200} y={762} s={e * 0.8} cheio cor={A.hex} /><Rot x={430 + i * 200} y={832} texto={k} p={1} cor={A.hex} size={36} /></g> : null; })}
+          {cand.map(([k, at, e], i) => { const p = prog(t, at - 0.25, 0.25) * some; return p > 0.01 ? <g key={k} opacity={fade(p)}><Gente x={430 + i * 200} y={750 + (1.65 - e) * 22} s={e * 0.8} cheio cor={A.hex} /><Rot x={430 + i * 200} y={836} texto={k} p={1} cor={A.hex} size={36} /></g> : null; })}
           <Rot x={540} y={800} texto="MESA NA SALA" p={prog(t, c.p_mesa - 0.1, 0.25)} cor={C.warn} size={42} /><Rot x={540} y={800} texto="FILA NO BANHEIRO" p={prog(t, c.p_fila - 0.4, 0.25) * (1 - prog(t, c.p_mesa - 0.5, 0.2))} cor={C.warn} size={42} />
           </g><rect x={ESC.x} y={ESC.y} width={ESC.w} height={ESC.h} fill="none" stroke={A.hex} strokeWidth={6} opacity={prog(t, c.p_escritorio + 0.2, 0.3)} /></g>
         </Prancha>
@@ -124,7 +124,7 @@ export const Trajeto: React.FC<SceneProps> = ({ t, tl }) => {
             <rect x={150} y={468} width={224} height={92} rx={8} fill="none" stroke={A.hex} strokeWidth={6} strokeDasharray="14 12" opacity={mesa} /><Mesa x={262} y={514} cor={A.hex} o={mesa} />
             <Ok x={870} y={236} p={prog(t, c.a_dorme, 0.25)} /><Ok x={740} y={500} p={banho} /><Ok x={404} y={514} p={mesa} />
           </g>
-          {perg > 0.01 ? <g opacity={fade(perg)}><path d="M150 330 H690 V560 H150 Z M600 330 L720 268 L672 330 Z" fill="#07080A" stroke={A.hex} strokeWidth={7} strokeLinejoin="round" /><path d="M606 334 H668" stroke="#07080A" strokeWidth={12} /><text x={420} y={428} textAnchor="middle" fill={C.text} fontFamily={F.sans} fontWeight={800} fontSize={48}>Se chegar mais alguém,</text><text x={420} y={508} textAnchor="middle" fill={A.hex} fontFamily={F.sans} fontWeight={800} fontSize={58} opacity={prog(t, c.a_dorme - 0.6, 0.25)}>quem dorme aqui?</text></g> : null}
+          {perg > 0.01 ? <g opacity={fade(perg)}><path d="M110 330 H730 V560 H110 Z M600 330 L720 268 L672 330 Z" fill="#07080A" stroke={A.hex} strokeWidth={7} strokeLinejoin="round" /><path d="M606 334 H668" stroke="#07080A" strokeWidth={12} /><text x={420} y={428} textAnchor="middle" fill={C.text} fontFamily={F.sans} fontWeight={800} fontSize={50}>Se chegar mais alguém,</text><text x={420} y={508} textAnchor="middle" fill={A.hex} fontFamily={F.sans} fontWeight={800} fontSize={58} opacity={prog(t, c.a_dorme - 0.6, 0.25)}>quem dorme aqui?</text></g> : null}
         </Prancha>
       </Camera>
       <TituloFolha p={prog(t, ini, 0.3) * (1 - prog(t, c.a_ande - 0.6, 0.2))} size={58}>PARE NO <G>MENOR CÔMODO</G></TituloFolha>

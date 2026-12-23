@@ -43,7 +43,7 @@ export const Aperto: React.FC<{ k: number; l: number; t: number }> = ({ k, l, t 
   <rect x={226} y={10} width={140} height={160} fill="#F4F4F2" /><rect x={248} y={62} width={96} height={76} rx={8} fill="#3A4A60" /><path d="M222 10 H370" strokeWidth={14} />
   {l > 0.01 ? <g opacity={Math.min(1, l * 2)} transform={`translate(296 ${-60 + 50 * l})`}>{[0, 1, 2, 3].map((i) => <ellipse key={i} cx={(i % 2 ? 7 : -5)} cy={-12 - i * 22} rx={58 - i * 5} ry={13} fill={i % 2 ? "#8FA7B8" : "#F4F4F2"} strokeWidth={6} />)}<path d="M-16 -92 h36 v-34 h-36 Z" fill="#C98B5C" strokeWidth={6} /></g> : null}</g>;
 const X: React.FC<{ p: number; r?: number }> = ({ p, r = 96 }) => p < 0.01 ? null : <g opacity={p} transform={`scale(${1.5 - 0.5 * p})`}><path d={`M${-r} ${-r} L${r} ${r} M${r} ${-r} L${-r} ${r}`} stroke={INK} strokeWidth={46} strokeLinecap="round" /><path d={`M${-r} ${-r} L${r} ${r} M${r} ${-r} L${-r} ${r}`} stroke={DS.cor.alerta.fundo} strokeWidth={26} strokeLinecap="round" /></g>;
-const Cartao: React.FC<{ p: number; topo: string; k: string; cor?: string }> = ({ p, topo, k, cor = "#E8E2D6" }) => p < 0.01 ? null : <g opacity={p} transform={`scale(${0.7 + 0.3 * p})`} stroke={INK} strokeWidth={10} strokeLinejoin="round"><rect x={-128} y={-140} width={256} height={280} rx={26} fill={cor} /><Tx y={18} s={topo.length > 2 ? 78 : 104} cor={cor === A.hex ? DS.cor.acento.ink : INK}>{topo}</Tx><rect x={-128} y={58} width={256} height={82} fill="#F4F4F2" /><Tx y={117} s={k.length > 8 ? 38 : 46}>{k}</Tx></g>;
+const Cartao: React.FC<{ p: number; topo: string; k: string; cor?: string }> = ({ p, topo, k, cor = "#E8E2D6" }) => p < 0.01 ? null : <g opacity={p} transform={`scale(${0.7 + 0.3 * p})`} stroke={INK} strokeWidth={10} strokeLinejoin="round"><rect x={-128} y={-140} width={256} height={280} rx={26} fill={cor} /><Tx y={18} s={topo.length > 2 ? 78 : 104} cor={cor === A.hex ? DS.cor.acento.ink : INK}>{topo}</Tx><rect x={-128} y={58} width={256} height={82} fill="#F4F4F2" /><Tx y={117} s={k.length > 8 ? 36 : 46}>{k}</Tx></g>;
 
 export const makeShots = (tl: Timeline): Shot[] => {
   const c = tl.cues;
@@ -85,7 +85,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
       svg: (t) => (
         <>
           <Pop t={t} at={c.t_grande - 0.75} x={300} y={620}><g stroke={INK} strokeWidth={10} strokeLinejoin="round"><rect x={-210} y={-170} width={420} height={340} rx={24} fill="#E8E2D6" /><g transform="translate(0 -26) scale(1.32 0.82)"><Coz n={0} /></g><path d="M-170 118 H170 M-150 100 L-172 118 L-150 136 M150 100 L172 118 L150 136" fill="none" strokeWidth={9} strokeLinecap="round" /></g></Pop>
-          <Pop t={t} at={c.t_longe - 0.95} x={780} y={620}><g stroke={INK} strokeWidth={10} strokeLinejoin="round"><rect x={-210} y={-170} width={420} height={340} rx={24} fill="#E8E2D6" /><g transform="translate(-118 -20) scale(0.58)"><Coz n={1} /></g><g transform="translate(126 -4)"><path d="M-66 40 V-8 Q-66 -28 -46 -28 H46 Q66 -28 66 -8 V40 Z" fill="#59606E" /><rect x={-80} y={4} width={160} height={52} rx={14} fill="#6E7480" /></g><path d={`M-24 -10 H${-24 + 58 * prog(t, c.t_longe - 0.4, 0.4)}`} stroke={DS.cor.alerta.fundo} strokeDasharray="16 14" strokeLinecap="round" /></g></Pop>
+          <Pop t={t} at={c.t_longe - 0.95} x={780} y={620}><g stroke={INK} strokeWidth={10} strokeLinejoin="round"><rect x={-210} y={-170} width={420} height={340} rx={24} fill="#E8E2D6" /><g transform="translate(-118 -20) scale(0.58)"><Coz n={1} /></g><g transform="translate(112 -4) scale(0.9)"><path d="M-66 40 V-8 Q-66 -28 -46 -28 H46 Q66 -28 66 -8 V40 Z" fill="#59606E" /><rect x={-80} y={4} width={160} height={52} rx={14} fill="#6E7480" /></g><path d={`M-24 -10 H${-24 + 46 * prog(t, c.t_longe - 0.4, 0.4)}`} opacity={t > c.t_longe - 0.4 ? 1 : 0} stroke={DS.cor.alerta.fundo} strokeDasharray="16 14" strokeLinecap="round" /></g></Pop>
           <Personagem t={t} x={300} y={FLOOR} s={0.86} v={{ ...VIS.comprador, cabeloTipo: "curto", terno: "#6E7480", sombraTerno: "#59606E" }} seed={5} humor="feliz" olhar={0.3} braco={gesto(t, c.t_grande - 0.2, 10, 130)} />
           <Personagem t={t} x={780} y={FLOOR} s={0.86} v={VIS.comprador} flip seed={2} acentos={ac} humor="feliz" olhar={0.3} braco={gesto(t, c.t_longe - 0.2, 10, 130)} />
         </>
@@ -111,7 +111,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           <Personagem t={t} x={540} y={FLOOR} s={0.88} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0.4} braco={gesto(t, c.p_louca - 0.2, 10, 120)} />
         </>
       ),
-      html: (t) => t < c.p_louca - 0.5 ? <Carimbo t={t} at={c.p_porta + 0.75} x={540} y={860} texto="BATE NA MESA" cor="red" size={68} rot={-3} /> : <Carimbo t={t} at={c.p_louca} x={540} y={860} texto="LOUÇA NO FOGÃO" cor="red" size={68} rot={3} />,
+      html: (t) => t < c.p_louca - 0.5 ? <Carimbo t={t} at={c.p_porta + 0.75} x={540} y={836} texto="BATE NA MESA" cor="red" size={68} rot={-3} /> : <Carimbo t={t} at={c.p_louca} x={540} y={836} texto="LOUÇA NO FOGÃO" cor="red" size={68} rot={3} />,
       selo: (t) => <Selo t={t} at={t5 + 0.02} texto="A COZINHA DE HOJE" cor="red" size={52} />,
     },
     {
