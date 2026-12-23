@@ -41,16 +41,16 @@ export const Exposicao: React.FC<P> = ({ t, tl }) => {
   /* "Vinte" (não viram): a segunda ocorrência, com maiúscula */
   const tv = tl.captions.flatMap((k) => (k.seg === "s2" ? k.words : [])).find((w) => w.text === "Vinte")?.start ?? c.t_nodulos + 0.9;
   const e1 = 1 - prog(t, c.t_estudo - 0.3, 0.4);
-  const est = prog(t, c.t_estudo - 0.15, 0.45) * (1 - prog(t, c.p_quarenta - 0.95, 0.4));
-  const tam = prog(t, c.p_quarenta - 0.7, 0.45) * (1 - prog(t, c.v_falta - 0.6, 0.4));
-  const vir = prog(t, c.v_falta - 0.4, 0.45) * (1 - prog(t, c.a_visita - 0.55, 0.4));
-  const vis = prog(t, c.a_visita - 0.35, 0.45);
+  const est = prog(t, c.t_estudo - 0.15, 0.45) * (1 - prog(t, c.p_quarenta - 0.6, 0.3));
+  const tam = prog(t, c.p_quarenta - 0.45, 0.35) * (1 - prog(t, c.v_falta - 0.4, 0.3));
+  const vir = prog(t, c.v_falta - 0.25, 0.35) * (1 - prog(t, c.a_visita - 0.4, 0.3));
+  const vis = prog(t, c.a_visita - 0.25, 0.35);
   const acha = prog(t, c.h_gorila - 0.35, 0.35);
   const fecha = prog(t, c.v_demais - 0.4, 0.6, ease.inOut);
   const abre = prog(t, c.a_ouve - 0.3, 0.5), fim = prog(t, c.d_acha - 0.45, 0.5);
   const solOn = prog(t, c.a_sol - 0.15, 0.2) * (1 - prog(t, c.a_sol + 0.35, 0.25)), camaOn = prog(t, c.a_silencio - 0.15, 0.2) * (1 - prog(t, c.a_silencio + 0.45, 0.25));
   const v2 = prog(t, c.a_segunda - 0.3, 0.8, ease.inOut);
-  const xf = 300 + 235 * v2;
+  const xf = 420 + 115 * v2;
   const cor = (k: number) => (abre > 0.4 ? A.hex : k > 0.4 ? NOIR.branco : "rgba(244,244,242,0.28)");
   return (
     <div style={{ position: "absolute", inset: 0, opacity: on }}>
@@ -72,7 +72,7 @@ export const Exposicao: React.FC<P> = ({ t, tl }) => {
         <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
           <Holofote x={540} chao={CHAO} w={820} p={0.45} cor={abre > 0.5 ? A.hex : "#FFFFFF"} />
           {/* 1 · o exame e o gorila */}
-          {e1 > 0.01 ? <g opacity={e1}><Halo x={715} y={800} r={300} p={0.6 * acha * (1 - prog(t, c.h_medico - 0.4, 0.4))} cor={A.hex} /><Exame x={540} y={790} s={1.12} t={t} g={t < c.h_medico - 0.3 ? acha : 0} go={acha * (1 - 0.72 * prog(t, c.h_medico - 0.3, 0.3))} nod={prog(t, c.h_medico - 0.3, 0.3)} />
+          {e1 > 0.01 ? <g opacity={e1}><Halo x={728} y={854} r={300} p={0.6 * acha * (1 - prog(t, c.h_medico - 0.4, 0.4))} cor={A.hex} /><Exame x={540} y={835} s={1.06} t={t} g={t < c.h_medico - 0.3 ? acha : 0} go={acha * (1 - 0.72 * prog(t, c.h_medico - 0.3, 0.3))} nod={prog(t, c.h_medico - 0.3, 0.3)} />
             {t > c.h_medico - 0.5 ? <g opacity={prog(t, c.h_medico - 0.5, 0.3)}><Lupa x={330 + 24 * Math.sin(t * 2)} y={770 + 60 * Math.sin(t * 2.7)} s={1.3} /></g> : null}</g> : null}
           {/* 2 · 24 radiologistas */}
           {est > 0.01 ? (
@@ -114,26 +114,26 @@ export const Exposicao: React.FC<P> = ({ t, tl }) => {
               <g transform="translate(850 985) scale(1.9)"><IconeTraco nome="audio" cor={cor(camaOn)} w={3.4} /></g><path d="M812 948 L888 1022" stroke={cor(camaOn)} strokeWidth={8} strokeLinecap="round" />
               {/* o gorila da sala */}
               {fim > 0.01 ? <Gorila x={815} y={800} s={0.95 * (0.7 + 0.3 * fim)} cor={A.hex} o={fim} cheio={0.9} w={5} /> : null}
-              <Figura t={t} x={xf} y={CHAO} s={1.08} pose={v2 > 0.05 && v2 < 0.95 ? "andando" : fim > 0.5 ? "bracosAbertos" : t > c.a_rachadura - 0.4 && v2 < 0.05 ? "apontando" : "pe"} tom={abre > 0.5 ? "verde" : "luz"} />
+              <g transform={v2 < 0.03 ? `translate(${2 * xf} 0) scale(-1 1)` : undefined}><Figura t={t} x={xf} y={CHAO} s={1.08} pose={v2 > 0.05 && v2 < 0.95 ? "andando" : fim > 0.5 ? "bracosAbertos" : t > c.a_rachadura - 0.4 && v2 < 0.05 ? "apontando" : "pe"} tom={abre > 0.5 ? "verde" : "luz"} /></g>
             </g>
           ) : null}
         </svg>
-        <Pilula t={t} at={c.t_radiologista - 0.2} ate={c.t_nodulos - 0.5} x={540} y={905} texto="24 RADIOLOGISTAS" tom="branco" size={38} />
-        <Pilula t={t} at={c.t_nodulos - 0.15} ate={tv - 0.45} x={540} y={905} texto="PROCURANDO NÓDULOS" tom="branco" size={38} />
-        <Pilula t={t} at={tv - 0.05} ate={c.p_quarenta - 1.0} x={540} y={905} texto="20 NÃO VIRAM" tom="vermelho" size={42} />
+        <Pilula t={t} at={c.t_radiologista - 0.2} ate={c.t_nodulos - 0.5} x={540} y={893} texto="24 RADIOLOGISTAS" tom="branco" size={38} />
+        <Pilula t={t} at={c.t_nodulos - 0.15} ate={tv - 0.45} x={540} y={893} texto="PROCURANDO NÓDULOS" tom="branco" size={38} />
+        <Pilula t={t} at={tv - 0.05} ate={c.p_quarenta - 0.75} x={540} y={893} texto="20 NÃO VIRAM" tom="vermelho" size={42} />
         <Pilula t={t} at={c.p_nodulo - 0.25} ate={c.v_falta - 0.65} x={240} y={1010} texto="NÓDULO" tom="branco" size={36} />
         <Pilula t={t} at={c.p_quarenta - 0.1} ate={c.v_falta - 0.65} x={690} y={1070} texto="GORILA" tom="verde" size={38} />
         <Pilula t={t} at={c.v_demais - 0.2} ate={c.a_visita - 0.6} x={600} y={1130} texto="UMA COISA SÓ" tom="vermelho" size={40} />
-        <Pilula t={t} at={c.a_rachadura - 0.1} ate={c.a_duas - 0.4} x={250} y={950} texto="RACHADURA" tom="vermelho" size={32} />
+        <Pilula t={t} at={c.a_rachadura - 0.1} ate={c.a_duas - 0.4} x={262} y={690} texto="RACHADURA" tom="vermelho" size={32} />
         <Pilula t={t} at={c.a_sol - 0.15} ate={c.a_duas - 0.4} x={545} y={935} texto="SOL" tom="cinza" size={34} />
         <Pilula t={t} at={c.a_silencio - 0.15} ate={c.a_duas - 0.4} x={815} y={905} texto="SILÊNCIO" tom="cinza" size={34} />
-        <Pilula t={t} at={c.a_primeira - 0.2} ate={c.a_segunda - 0.5} x={640} y={1130} texto="ELE OLHA" tom="branco" size={42} />
+        <Pilula t={t} at={c.a_primeira - 0.2} ate={c.a_segunda - 0.5} x={590} y={965} texto="ELE OLHA" tom="branco" size={42} />
         <Pilula t={t} at={c.a_ouve - 0.3} ate={c.d_acha - 0.6} x={540} y={590} texto="“O QUE VOCÊ OUVE AQUI?”" tom="verde" size={42} cheia />
       </CamNoir>
       <TituloNoir t={t} at={0.02} ate={c.h_medico - 0.45} linhas={[{ texto: "UM GORILA", cor: "verde", size: 100 }, { texto: "NO EXAME", size: 84 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.h_medico - 0.2} ate={c.t_estudo - 0.35} linhas={[{ texto: "QUASE NENHUM", size: 80 }, { texto: "MÉDICO VIU", cor: "vermelho", size: 92 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.t_estudo - 0.1} ate={c.p_quarenta - 1.0} linhas={[{ texto: "ESTUDO DE 2013", size: 80 }]} top={300} respiro={20} />
-      <TituloNoir t={t} at={c.p_quarenta - 0.6} ate={c.v_falta - 0.65} linhas={[{ texto: "48 VEZES", cor: "verde", size: 104 }, { texto: "O TAMANHO DO NÓDULO", size: 60 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.t_estudo - 0.1} ate={c.p_quarenta - 0.75} linhas={[{ texto: "ESTUDO DE 2013", size: 80 }]} top={300} respiro={20} />
+      <TituloNoir t={t} at={c.p_quarenta - 0.45} ate={c.v_falta - 0.65} linhas={[{ texto: "48 VEZES", cor: "verde", size: 104 }, { texto: "O TAMANHO DO NÓDULO", size: 60 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.v_falta - 0.3} ate={c.a_visita - 0.6} linhas={[{ texto: "ATENÇÃO DEMAIS", size: 76 }, { texto: "NUMA COISA SÓ", cor: "vermelho", size: 82 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_visita - 0.2} ate={c.a_duas - 0.5} linhas={[{ texto: "NA VISITA", size: 84 }, { texto: "É IGUAL", cor: "vermelho", size: 92 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_duas - 0.25} ate={c.a_primeira - 0.45} linhas={[{ texto: "DÊ DUAS", size: 84 }, { texto: "VOLTAS", cor: "verde", size: 104 }]} top={270} respiro={20} />

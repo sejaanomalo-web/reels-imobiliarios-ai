@@ -60,8 +60,8 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "1 o desconto", a: 0, b: t2, clima: "evento", vin: 0.8, push: 0.014, hits: [c.h_preco, c.h_quieto, c.h_desconto], punch: [{ at: c.h_desconto, s: 1.06 }],
       svg: (t) => { const q = t > c.h_quieto - 0.25, d = t > c.h_desconto - 0.35; return (
         <>
-          <Pop t={t} at={-0.3} x={300} y={600}><Balao w={400} h={200} t={t} bico={-0.4}><text y={26} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={74} fill={INK}>R$ 480 mil</text></Balao></Pop>
-          {q ? <Pop t={t} at={c.h_quieto - 0.25} x={795} y={600}><Balao w={330} h={200} t={t} pontos bico={0.4} /></Pop> : null}
+          <Pop t={t} at={-0.3} x={310} y={600}><Balao w={470} h={200} t={t} bico={-0.4}><text y={26} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={74} fill={INK}>R$ 480 mil</text></Balao></Pop>
+          {q ? <Pop t={t} at={c.h_quieto - 0.25} x={815} y={600}><Balao w={320} h={200} t={t} pontos bico={0.4} /></Pop> : null}
           <Personagem t={t} x={290} y={FLOOR} s={0.88} v={VIS.A} seed={3} acentos={ac} humor={d ? "espanto" : q ? "neutro" : "feliz"} olhar={0.7} braco={d ? gesto(t, c.h_desconto - 0.35, 40, 100) : 40} />
           {q && !d ? <Suor x={290} y={1080} t={t} /> : null}
           <Personagem t={t} x={790} y={FLOOR} s={0.86} v={VIS.comprador} flip seed={2} humor="neutro" olhar={0.4} />
@@ -74,11 +74,11 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "2 quatro segundos", a: t2, b: t3, clima: "conflito", vin: 0.84, push: 0.014, hits: [c.t_quatro, c.t_nao], punch: [{ at: c.t_nao, s: 1.06 }],
       svg: (t) => { const k = prog(t, c.t_quatro - 0.45, 1.25); const nao = t > c.t_nao - 0.6; return (
         <>
-          {!nao ? <Pop t={t} at={t2 - 0.1} x={540} y={650}><g transform="scale(0.95)"><Crono k={k} n={Math.max(1, Math.min(4, Math.ceil(k * 4)))} /></g></Pop>
+          {!nao ? <Pop t={t} at={t2 - 0.1} x={540} y={670}><g transform="scale(0.86)"><Crono k={k} n={Math.max(1, Math.min(4, Math.ceil(k * 4)))} /></g></Pop>
             : <g><Pop t={t} at={c.t_nao - 0.6} x={540} y={600}><g fill="#F4F4F2" stroke={INK} strokeWidth={10}><path d="M-230 60 a110 110 0 0 1 20 -200 a130 130 0 0 1 230 -40 a120 120 0 0 1 210 100 a100 100 0 0 1 -40 190 H-150 a90 90 0 0 1 -80 -50 Z" /></g></Pop><circle cx={540} cy={800} r={26} fill="#F4F4F2" stroke={INK} strokeWidth={8} /><circle cx={540} cy={868} r={15} fill="#F4F4F2" stroke={INK} strokeWidth={7} /></g>}
           <Holofote x={540} chao={FLOOR} w={760} p={0.85} />
-          <Personagem t={t} x={540} y={FLOOR} s={0.9} v={VIS.A} seed={3} acentos={ac} humor={nao ? "espanto" : "triste"} olhar={0.6 * Math.sin(t * 4)} />
-          <Suor x={540} y={1070} t={t} />
+          <Personagem t={t} x={540} y={FLOOR} s={0.84} v={VIS.A} seed={3} acentos={ac} humor={nao ? "espanto" : "triste"} olhar={0.6 * Math.sin(t * 4)} />
+          <Suor x={540} y={1110} t={t} />
         </>
       ); },
       html: (t) => <Carimbo t={t} at={c.t_nao - 0.1} x={540} y={590} texto="NÃO" cor="red" size={130} rot={-5} />,
@@ -115,7 +115,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "5 feche a boca", a: t5, b: t6, clima: "explicacao", vin: 0.76, push: 0.014, hits: [c.a_preco, c.a_boca], punch: [{ at: c.a_boca, s: 1.06 }],
       svg: (t) => { const f = t > c.a_boca - 0.75; return (
         <>
-          {!f ? <Pop t={t} at={c.a_preco - 0.4} x={540} y={620}><Balao w={440} h={220} t={t} bico={0}><text y={28} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={80} fill={INK}>R$ 480 mil</text></Balao></Pop>
+          {!f ? <Pop t={t} at={c.a_preco - 0.4} x={540} y={620}><Balao w={540} h={220} t={t} bico={0}><text y={28} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={80} fill={INK}>R$ 480 mil</text></Balao></Pop>
             : <Pop t={t} at={c.a_boca - 0.75} x={540} y={620}><Boca k={prog(t, c.a_boca - 0.35, 0.5)} /></Pop>}
           <Holofote x={540} chao={FLOOR} w={760} p={0.85} />
           <Personagem t={t} x={540} y={FLOOR} s={0.9} v={VIS.A} seed={3} acentos={ac} humor={f ? "neutro" : "feliz"} />
@@ -138,10 +138,10 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "7 pergunte e espere", a: t7, b: t8, clima: "explicacao", vin: 0.76, push: 0.012, hits: [c.a_pergunte, c.a_valor, c.a_espere], punch: [{ at: c.a_espere, s: 1.04 }],
-      svg: (t) => { const e = t > c.a_espere - 0.4; return (
+      svg: (t) => { const e = t > c.a_espere - 0.2; return (
         <>
           {!e ? <Pop t={t} at={c.a_pergunte - 0.2} x={500} y={620}><Balao w={760} h={270} t={t} bico={-1.6}><text y={-16} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={66} fill={INK}>Como esse valor</text><text y={66} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={66} fill={INK}>fica para você?</text></Balao></Pop>
-            : <Pop t={t} at={c.a_espere - 0.4} x={760} y={620}><Balao w={360} h={210} t={t} pontos bico={0.4} cor={A.hex} /></Pop>}
+            : <Pop t={t} at={c.a_espere - 0.2} x={760} y={620}><Balao w={360} h={210} t={t} pontos bico={0.4} cor={A.hex} /></Pop>}
           <Personagem t={t} x={310} y={FLOOR} s={0.88} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.7} braco={e ? 10 : gesto(t, c.a_pergunte - 0.1, 10, 80)} />
           <Personagem t={t} x={780} y={FLOOR} s={0.86} v={VIS.comprador} flip seed={2} humor={e ? "feliz" : "neutro"} olhar={0.4} />
         </>

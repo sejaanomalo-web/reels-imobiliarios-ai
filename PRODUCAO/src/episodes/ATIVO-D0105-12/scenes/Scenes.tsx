@@ -44,11 +44,11 @@ export const camera = (t: number, c: Record<string, number>, tl: Timeline): Cam 
   { t: c.t_fotos, ...est(0, 12.8, 1.1), fov: 40, e: ease.inOut },
   { t: c.p_visita - 0.95, ...est(0, 12.4, 1.1), fov: 40 },
   { t: c.p_visita + 0.45, ...est(SALA[0], 12.6, 1.1), fov: 40, e: ease.inOut },
-  { t: c.p_luz + 0.3, ...est(SALA[0], 11.7, 1.1), fov: 40, e: ease.inOut },
+  { t: c.p_luz + 0.3, ...est(SALA[0], 12.4, 1.1), fov: 40, e: ease.inOut },
   { t: c.v_percebe, ...est(SALA[0], 12.6, 1.1), fov: 40, e: ease.inOut },
   { t: c.a_cliente, ...est(SALA[0], 12.9, 1.1), fov: 40, e: ease.inOut },
-  { t: c.a_janelas, ...est(SALA[0], 11.9, 1.1), fov: 40, e: ease.inOut },
-  { t: c.a_escute, ...est(SALA[0], 11.6, 1.05), fov: 40, e: ease.inOut },
+  { t: c.a_janelas, ...est(SALA[0], 12.7, 1.1), fov: 40, e: ease.inOut },
+  { t: c.a_escute, ...est(SALA[0], 12.3, 1.05), fov: 40, e: ease.inOut },
   { t: c.d_conhece, ...est(SALA[0], 12.7, 1.1), fov: 40, e: ease.inOut },
   { t: c.cta_quer - 0.3, ...est(SALA[0], 12.4, 1.1), fov: 40 },
   { t: c.cta_quer + 0.9, pos: [CTA_BASE[0], 9.0, CTA_BASE[2] + 13.5], alvo: [CTA_BASE[0], 2.1, CTA_BASE[2] - 0.8], fov: 38, e: ease.inOut },
@@ -81,8 +81,8 @@ export const SalaAberta: React.FC<{ pos: V3; surge: number; cort: number; luz: n
   <group position={pos} scale={[1, surge, 1]}>
     <Cx p={[0, 0.06, 0]} a={[4.7, 0.12, 2.7]} cor="#59606E" />
     {/* parede do fundo com vão da janela (x −1.6 a −0.5, y 0.75 a 1.65) */}
-    <Cx p={[-2.0, 1.07, -1.25]} a={[0.7, 1.9, 0.12]} cor="#B9B3A7" /><Cx p={[0.92, 1.07, -1.25]} a={[2.86, 1.9, 0.12]} cor="#B9B3A7" />
-    <Cx p={[-1.08, 0.44, -1.25]} a={[1.14, 0.64, 0.12]} cor="#B9B3A7" /><Cx p={[-1.08, 1.85, -1.25]} a={[1.14, 0.34, 0.12]} cor="#B9B3A7" />
+    <Cx p={[-2.0, 1.07, -1.25]} a={[0.7, 1.9, 0.12]} cor="#8F8A80" /><Cx p={[0.92, 1.07, -1.25]} a={[2.86, 1.9, 0.12]} cor="#8F8A80" />
+    <Cx p={[-1.08, 0.44, -1.25]} a={[1.14, 0.64, 0.12]} cor="#8F8A80" /><Cx p={[-1.08, 1.85, -1.25]} a={[1.14, 0.34, 0.12]} cor="#8F8A80" />
     <Cx p={[-2.32, 1.07, -0.35]} a={[0.1, 1.9, 1.9]} cor="#A49E92" /><Cx p={[2.32, 1.07, -0.35]} a={[0.1, 1.9, 1.9]} cor="#A49E92" />
     {/* janela: luz de fora e cortinas que abrem */}
     <mesh position={[-1.08, 1.22, -1.3]}><planeGeometry args={[1.14, 0.96]} /><meshBasicMaterial color={cort > 0.6 ? "#2A2E37" : "#C9CDD4"} /></mesh>
@@ -93,7 +93,7 @@ export const SalaAberta: React.FC<{ pos: V3; surge: number; cort: number; luz: n
     <Cx p={[0, 2.0, -0.35]} a={[4.7, 0.08, 0.1]} cor="#59606E" /><Cx p={[0.35, 1.84, -0.35]} a={[0.03, 0.28, 0.03]} cor="#2A2E37" />
     <mesh position={[0.35, 1.64, -0.35]} castShadow><coneGeometry args={[0.26, 0.24, 28, 1, true]} /><meshStandardMaterial color="#8C939F" side={THREE.DoubleSide} roughness={0.8} /></mesh>
     <mesh position={[0.35, 1.56, -0.35]}><sphereGeometry args={[0.11, 18, 12]} /><Cor cor={luz > 0.5 ? "#F4F4F2" : "#2A2E37"} brilho={luz > 0.5 ? 1.1 : 0} /></mesh>
-    {luz > 0.02 ? <pointLight position={[0.35, 1.4, -0.1]} color="#F4F1EA" intensity={5 * luz} distance={4.5} decay={1.6} /> : null}
+    {luz > 0.02 ? <pointLight position={[0.35, 1.4, -0.1]} color="#F4F1EA" intensity={2.8 * luz} distance={4.5} decay={1.6} /> : null}
     {/* interruptor */}
     <Cx p={[1.16, 1.08, -1.17]} a={[0.16, 0.22, 0.04]} cor={botao > 0.5 ? A.hex : "#D9D3C6"} b={botao > 0.5 ? 0.6 : 0.1} />
     {/* sofá */}
@@ -135,9 +135,9 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
       {campo > 0.001 ? (
         <>
           <Bloco pos={[0, 0, 0.35]} tam={[5.5, 0.04, 4.9]} surge={s(0.02, 0.3) * campo} mat="grafite" />
-          <Casa pos={[0, 0.04, -0.35]} escala={1.32} duasAguas surge={campo} acende={t > c.h_estrelas && t < c.t_escreveria - 0.3 ? 0.25 : 0} />
+          <Casa pos={[0, 0.04, -0.35]} escala={1.32} duasAguas surge={campo} />
           <ConeLuz pos={[0, 0, 0]} alt={6} raio={2.1} p={0.85 * campo} />
-          {[0, 1, 2, 3, 4].map((i) => <Estrela key={i} pos={[-1.8 + i * 0.9, 0.04, 1.65]} s={0.95 * s(c.h_estrelas - 0.75 + i * 0.1, 0.3) * campo} on={onda(i)} tom={t < c.t_escreveria - 0.3 ? "branco" : "vermelho"} />)}
+          {[0, 1, 2, 3, 4].map((i) => <Estrela key={i} pos={[-1.6 + i * 0.8, 0.04, 1.65]} s={0.88 * s(c.h_estrelas - 0.75 + i * 0.1, 0.3) * campo} on={onda(i)} tom={t < c.t_escreveria - 0.3 ? "branco" : "vermelho"} />)}
           {/* o corretor que veio uma vez e foi embora */}
           <Boneco pos={[1.65 + 1.1 * some, 0.04, 0.55 + 0.03 * Math.abs(Math.sin(t * 10)) * some]} rot={-0.7 + 2.3 * prog(t, c.t_voltou - 0.9, 0.3)} escala={0.72} gravata surge={s(c.t_uma - 0.1, 0.35) * campo * (1 - prog(t, c.t_voltou + 0.05, 0.3))} pose={t > c.t_fotos - 0.3 && t < c.t_voltou - 1 ? "aponta" : "pe"} />
           {t > c.t_fotos - 0.2 && t < c.t_voltou - 0.9 ? <Cx p={[1.28, 0.98, 0.98]} a={[0.24, 0.16, 0.12]} cor="#2A2E37" b={0.1} /> : null}
@@ -152,7 +152,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
           <Boneco pos={[X - 0.95, 0.16, 0.45]} rot={t > c.v_percebe - 0.3 && so < 0.5 ? 0.9 * Math.sin((t - c.v_percebe) * 2.6) : 0.6} escala={0.76} surge={Math.max(1 - so, volta) * cena} acende={0.5 * fim} pose={fim > 0.7 ? "bracos" : "pe"} mat={volta > 0 ? "argila" : "argila"} />
           {/* a descoberta: marcador verde na janela do sol */}
           {nova > 0.02 ? <group position={[X - 0.8, 0.2, -0.45]} scale={[nova, nova, nova]}><mesh rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.36, 0.45, 40]} /><meshBasicMaterial color={A.hex} /></mesh></group> : null}
-          {[0, 1, 2, 3, 4].map((i) => <Estrela key={i} pos={[X - 1.8 + i * 0.9, 0.04, 1.85]} s={0.95 * s(c.d_conhece - 0.35 + i * 0.05, 0.3) * cena} on={t > c.d_conhece + 0.05 + i * 0.22 ? 1 : 0} />)}
+          {[0, 1, 2, 3, 4].map((i) => <Estrela key={i} pos={[X - 1.6 + i * 0.8, 0.04, 1.85]} s={0.88 * s(c.d_conhece - 0.35 + i * 0.05, 0.3) * cena} on={t > c.d_conhece + 0.05 + i * 0.22 ? 1 : 0} />)}
           <ConeLuz pos={[X, 0, 0.3]} alt={6} raio={2.0} p={0.7 * fim * cena} verde={fim} />
         </>
       ) : null}
@@ -164,7 +164,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
 
 export const holofote = (t: number, c: Record<string, number>, _tl: Timeline) => {
   if (t >= c.cta_quer) return { pos: [CTA_BASE[0] + 0.4, 7.5, CTA_BASE[2] + 2.4] as V3, alvo: CTA_BASE, intensidade: prog(t, c.cta_quer + 0.3, 0.8) };
-  if (t >= c.p_visita - 0.5) return { pos: [SALA[0], 8, 5] as V3, alvo: SALA, intensidade: (0.16 + 0.34 * prog(t, c.a_janelas - 0.1, 0.5)) * prog(t, c.p_visita - 0.5, 0.6) };
+  if (t >= c.p_visita - 0.5) return { pos: [SALA[0], 8, 5] as V3, alvo: SALA, intensidade: (0.14 + 0.2 * prog(t, c.a_janelas - 0.1, 0.5)) * prog(t, c.p_visita - 0.5, 0.6) };
   return { pos: [0, 9, 6] as V3, alvo: [0, 0.5, 0.4] as V3, intensidade: 0.55 * prog(t, 0.0, 0.4) * (1 - prog(t, c.p_visita - 1.0, 0.4)) };
 };
 

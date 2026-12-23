@@ -53,7 +53,7 @@ export const Escada: React.FC<{ f: (i: number) => number; p?: number }> = ({ f, 
 const CARD = { x: 516, y: BASE - HD, w: 48, h: 40 };
 export const Rua: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const mg = prog(t, c.a_camera - 1.55, 0.85, ease.linear);
+  const mg = prog(t, c.a_camera - 0.95, 0.65, ease.linear);
   if (mg >= 1) return null;
   const m = mergulho(mg, CARD, TELA);
   const casa = prog(t, -0.4, 0.7, ease.out);
@@ -81,13 +81,14 @@ export const Rua: React.FC<SceneProps> = ({ t, tl }) => {
               <Rot x={195} y={600} texto="A CASA" p={prog(t, c.h_escada, 0.3) * (1 - prog(t, c.h_riram - 0.4, 0.2))} cor={A.hex} size={32} />
               <g opacity={1 - 0.62 * painel}><Escada f={f} p={prog(t, -0.5, 0.9)} /></g>
               {/* vizinhos rindo */}
-              {ri > 0.01 ? ([[195, 428, 0], [885, 348, 1], [885, 500, 2]] as [number, number, number][]).map(([x, y, i]) => <g key={i} opacity={fade(ri)} transform={`translate(0 ${-7 * Math.abs(Math.sin(t * 9 + i))})`}><Gente x={x} y={y} s={1.0} cor={C.warn} /><Rot x={x} y={i === 2 ? y + 92 : y - 76} texto="HA HA HA" p={ri} cor={C.warn} size={32} /></g>) : null}
+              {ri > 0.01 ? ([[195, 428, 0], [885, 348, 1], [885, 500, 2]] as [number, number, number][]).map(([x, y, i]) => <g key={i} opacity={fade(ri)} transform={`translate(0 ${-7 * Math.abs(Math.sin(t * 9 + i))})`}><Gente x={x} y={y} s={1.0} cor={C.warn} /><Rot x={x} y={y + 82} texto="HA HA HA" p={ri} cor={C.warn} size={32} /></g>) : null}
               {/* entulho e cacos que viram degrau */}
               {pilha > 0.01 ? <g opacity={fade(pilha)} transform={`translate(0 ${24 * (1 - pilha)})`}><path d={`M770 ${BASE - 4} L812 690 L852 706 L884 640 L926 688 L948 676 L980 ${BASE - 4} Z`} fill="#0B0F1C" stroke={C.text} strokeWidth={5} strokeLinejoin="round" />{[[822, 742, 0], [872, 700, 1], [915, 738, 2], [868, 758, 3], [945, 756, 1], [890, 668, 4]].map(([x, y, v], i) => <Caco key={i} x={x} y={y} v={v} s={0.72} rot={i * 47} />)}<Rot x={878} y={600} texto="ENTULHO" p={prog(t, c.t_entulho - 0.2, 0.25)} cor={C.text} size={36} /></g> : null}
               {t > c.t_quebrado - 0.3 && t < c.p_duzentos ? Array.from({ length: 9 }, (_, i) => { const a = c.t_quebrado - 0.1 + i * 0.2, k = prog(t, a, 0.55, ease.inOut); if (k <= 0 || k >= 1) return null; const gx = 420 + (i % 4) * 80, gy = BASE - HD * (1.5 + (i % 3)); return <Caco key={i} x={880 + (gx - 880) * k} y={690 + (gy - 690) * k - 130 * Math.sin(Math.PI * k)} v={i} s={0.8} rot={k * 260} on={i % 2 === 0} />; }) : null}
               {/* 215 degraus, 125 m */}
               {cota > 0.01 ? <g opacity={fade(cota) * (1 - painel)}><path d={`M746 ${BASE} V${BASE - (BASE - 180) * cota}`} stroke={A.hex} strokeWidth={5} /><path d={`M730 ${BASE} H762 M730 ${BASE - (BASE - 180) * cota} H762`} stroke={A.hex} strokeWidth={5} /></g> : null}
               <Rot x={885} y={600} texto="125 M" p={cota * (1 - painel)} cor={A.hex} size={44} />
+              {foto > 0.01 ? <rect x={262} y={682} width={556} height={98} rx={12} fill="rgba(7,8,10,0.86)" opacity={foto} /> : null}
               {foto > 0.01 ? [0, 1, 2, 3, 4].map((i) => { const x = 318 + i * 111; const fl = ((t * 1.7 + i * 0.37) % 1) < 0.16; return <g key={i} opacity={fade(foto)}><Gente x={x} y={738} s={1.15} />{fl ? <circle cx={x + 20} cy={690} r={24} fill={C.text} opacity={0.85} /> : null}</g>; }) : null}
               {/* a escolha */}
               {painel > 0.01 ? (
@@ -107,7 +108,7 @@ export const Rua: React.FC<SceneProps> = ({ t, tl }) => {
       <TituloFolha p={prog(t, c.t_quebrado - 0.45, 0.35) * (1 - prog(t, c.p_duzentos - 0.55, 0.2))} size={58}>FEITA DE <G>CACOS</G></TituloFolha>
       <TituloFolha p={prog(t, c.p_duzentos - 0.3, 0.35) * (1 - prog(t, c.v_certo - 1.2, 0.2))} size={58}>HOJE: <G>215 DEGRAUS</G></TituloFolha>
       <TituloFolha p={prog(t, c.v_certo - 0.95, 0.35) * (1 - prog(t, c.v_tinha - 0.55, 0.2))} size={58}>ELE <R>NÃO ESPEROU</R></TituloFolha>
-      <TituloFolha p={prog(t, c.v_tinha - 0.35, 0.35) * (1 - prog(t, c.a_camera - 1.3, 0.2))} size={58}><G>COMEÇOU</G> ASSIM MESMO</TituloFolha>
+      <TituloFolha p={prog(t, c.v_tinha - 0.35, 0.35) * (1 - prog(t, c.a_camera - 1.0, 0.15))} size={58}><G>COMEÇOU</G> ASSIM MESMO</TituloFolha>
       <SeloPlanta texto="DESENHO ILUSTRATIVO" p={prog(t, 0.4, 0.4) * (1 - prog(t, c.a_camera - 1.5, 0.3))} />
     </div>
   );
@@ -116,7 +117,7 @@ export const Rua: React.FC<SceneProps> = ({ t, tl }) => {
 /* ------------------------------------------------ 2 · o estúdio e a escada de vídeos ------------------------------------------------ */
 export const Estudio: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const ini = c.a_camera - 0.95;
+  const ini = c.a_camera - 0.55;
   if (t < ini - 0.05 || t > c.cta_quer + 0.4) return null;
   const sai = prog(t, c.cta_quer - 0.2, 0.5);
   const base = prog(t, ini - 0.2, 0.45, ease.out);
@@ -139,6 +140,7 @@ export const Estudio: React.FC<SceneProps> = ({ t, tl }) => {
                   {i === 0 ? <g><rect x={-62} y={-62} width={92} height={66} rx={8} /><path d="M30 -42 L62 -60 V2 L30 -14 M-16 4 L-52 86 M-16 4 L20 86 M-16 4 V86" /></g> : i === 1 ? <g><path d="M-52 -66 H52 L34 -2 H-34 Z M0 -2 V86 M-36 86 H36" /></g> : <g><rect x={-92} y={-66} width={184} height={122} /><path d="M-92 24 L-34 -20 L8 12 L48 -26 L92 10" /></g>}</g>
                   <Rot x={x} y={348} texto={k} p={p} cor={C.warn} size={36} /></g>; })}
               </g>
+              {falta < 0.99 ? <g opacity={fade(prog(t, ini + 0.4, 0.3)) * (1 - falta)}><Gente x={540} y={560} s={2.9} /><Rot x={540} y={700} texto="VOCÊ, ESPERANDO" p={1} cor={C.text} size={40} /></g> : null}
               {/* o celular */}
               {cel > 0.01 ? <g transform={`translate(${540 + 210 * per} 575) scale(${0.7 + 0.3 * cel})`} opacity={fade(cel)}><rect x={-104} y={-190} width={208} height={380} rx={30} fill="#07080A" stroke={A.hex} strokeWidth={10} /><rect x={-82} y={-158} width={164} height={316} rx={8} fill={aa(0.12)} />
                 {resp < 0.5 ? <g><circle r={50} fill="none" stroke={A.hex} strokeWidth={8} /><circle r={30} fill={A.hex} /></g> : <g><circle cx={-50} cy={-124} r={13} fill={C.warn} opacity={(t * 1.6) % 1 < 0.6 ? 1 : 0.25} /><g transform="translate(0 -18) scale(1.6)"><Gente x={0} y={0} s={1.3} cor={A.hex} cheio /></g><text y={128} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={48} fill={C.text}>{`0:${String(Math.round(30 * tr)).padStart(2, "0")}`}</text></g>}

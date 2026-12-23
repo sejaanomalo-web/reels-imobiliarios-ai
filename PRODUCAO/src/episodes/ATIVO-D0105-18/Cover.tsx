@@ -14,8 +14,8 @@ export const D0105_18Cover: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: C.bg0, fontFamily: F.sans }}>
     <FundoPlanta t={2} atm="dados" />
     <Prancha top={480} h={900}>
-      <g transform="translate(-162 -145) scale(1.3)"><Escada f={(i) => (i < 5 ? 1 : 0)} /></g>
-      <Caco x={210} y={700} s={2.1} on rot={-12} /><Caco x={880} y={640} s={1.7} v={1} rot={24} /><Caco x={860} y={790} s={1.9} v={2} rot={-30} />
+      <g transform="translate(-54 -60) scale(1.1)"><Escada f={(i) => (i < 5 ? 1 : 0)} /></g>
+      <Caco x={200} y={640} s={2.1} on rot={-12} /><Caco x={890} y={590} s={1.7} v={1} rot={24} /><Caco x={870} y={730} s={1.9} v={2} rot={-30} />
     </Prancha>
     <div style={{ position: "absolute", left: 80, right: 80, top: 300, textAlign: "center", fontWeight: 800, fontSize: 84, lineHeight: 1.0, letterSpacing: "-0.03em", color: C.text, textShadow: SOMBRA }}>
       Tudo começou<br /><span style={{ color: A.hex }}>com entulho</span>

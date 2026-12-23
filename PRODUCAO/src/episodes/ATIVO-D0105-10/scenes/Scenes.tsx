@@ -69,19 +69,19 @@ export const makeShots = (tl: Timeline): Shot[] => {
   const t8 = c.d_escrito - 1.05;
   const tFim = c.cta_quer - 0.05;
   const itens = [c.a_lustre, c.a_lustre + (c.a_cortina - c.a_lustre) * 0.36, c.a_lustre + (c.a_cortina - c.a_lustre) * 0.7, c.a_cortina];
-  const teto = <g><rect x={0} y={0} width={1080} height={430} fill="#1B1E25" opacity={0.85} /><line x1={0} x2={1080} y1={430} y2={430} stroke={INK} strokeWidth={12} /></g>;
+  const teto = <g><rect x={0} y={0} width={1080} height={462} fill="#1B1E25" opacity={0.85} /><line x1={0} x2={1080} y1={462} y2={462} stroke={INK} strokeWidth={12} /></g>;
   return [
     {
       id: "1 o fio no teto", a: 0, b: t2, clima: "evento", vin: 0.8, push: 0.014, hits: [c.h_chave, c.h_lustre, c.h_fio], punch: [{ at: c.h_fio, s: 1.06 }],
       svg: (t) => (
         <>
-          {teto}<g transform="translate(540 432)"><Fio t={t} /></g>
-          {t > c.h_lustre - 0.25 ? <g transform="translate(540 600)" opacity={0.75 * prog(t, c.h_lustre - 0.25, 0.25)}><Lustre fant k={0} /></g> : null}
+          {teto}<g transform="translate(540 464)"><Fio t={t} /></g>
+          {t > c.h_lustre - 0.25 ? <g transform="translate(540 625)" opacity={0.75 * prog(t, c.h_lustre - 0.25, 0.25)}><Lustre fant k={0} /></g> : null}
           <Holofote x={540} chao={FLOOR} w={760} p={0.85} />
           <Personagem t={t} x={540} y={FLOOR} s={0.88} v={VIS.comprador} seed={2} acentos={ac} humor={t > c.h_lustre - 0.2 ? "espanto" : "feliz"} braco={t > c.h_lustre - 0.3 ? gesto(t, c.h_lustre - 0.3, 95, 150) : 95} item={<g stroke={A.hex} strokeWidth={9} fill="none" strokeLinecap="round"><circle cy={-22} r={15} /><path d="M0 -7 v44 M0 20 h14 M0 34 h14" /></g>} />
         </>
       ),
-      html: (t) => (<><Etiqueta t={t} at={-0.2} x={250} y={800} texto="CHAVE NA MÃO" cor="white" size={46} /><Carimbo t={t} at={c.h_fio - 0.05} x={700} y={835} texto="CADÊ O LUSTRE?" cor="red" size={70} rot={-3} /></>),
+      html: (t) => (<>{t < c.h_lustre - 0.25 ? <Etiqueta t={t} at={-0.2} x={250} y={800} texto="CHAVE NA MÃO" cor="white" size={46} /> : null}<Carimbo t={t} at={c.h_fio - 0.05} x={540} y={850} texto="CADÊ O LUSTRE?" cor="red" size={70} rot={-3} /></>),
       selo: (t) => <Selo t={t} at={0.02} texto="DIA DA ENTREGA" />,
     },
     {
@@ -118,7 +118,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           {m ? <Personagem t={t} x={800} y={FLOOR} s={0.84} v={VIS.lider} flip seed={6} humor="feliz" olhar={0.5} braco={128} item={<Fone />} /> : null}
         </>
       ); },
-      html: (t) => (<><Carimbo t={t} at={c.p_bravo - 0.15} x={265} y={640} texto="LEVARAM!" cor="red" size={72} rot={-6} /><Etiqueta t={t} at={c.p_meu - 0.15} x={800} y={850} texto="“ISSO ERA MEU”" cor="white" size={50} /></>),
+      html: (t) => (<><Carimbo t={t} at={c.p_bravo - 0.15} x={265} y={640} texto="LEVARAM!" cor="red" size={72} rot={-6} /><Etiqueta t={t} at={c.p_meu - 0.15} x={775} y={850} texto="“ISSO ERA MEU”" cor="white" size={44} /></>),
       selo: (t) => <Selo t={t} at={t4 + 0.02} texto="A LIGAÇÃO" cor="red" />,
     },
     {
@@ -161,10 +161,10 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "8 vai embora no caminhão", a: t8, b: tFim, clima: "tensao", vin: 0.78, push: 0.012, hits: [c.d_escrito, c.d_caminhao], punch: [{ at: c.d_escrito, s: 1.04 }],
-      svg: (t) => { const k = prog(t, c.d_caminhao - 1.0, 1.7); const xk = 420 + 330 * k * k; return (
+      svg: (t) => { const k = prog(t, c.d_caminhao - 1.0, 1.7); const xk = 560 + 470 * k * k; return (
         <>
           <Pop t={t} at={t8 - 0.1} x={540} y={620}><g stroke={INK} strokeWidth={9}><rect x={-150} y={-185} width={300} height={370} rx={14} fill="#E8E2D6" /><text y={-118} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={44} fill={INK} stroke="none">CONTRATO</text>{[-70, -20, 30, 80, 130].map((y) => <line key={y} x1={-108} x2={108} y1={y} y2={y} stroke="#A9AFB9" strokeWidth={9} strokeDasharray="20 16" />)}</g></Pop>
-          <g transform={`translate(${xk} 1540)`}><Caminhao x={0} y={0} s={1.12} roda={(xk - 420) * 1.4} /><g transform="translate(-92 -386) scale(0.72) rotate(6)"><Lustre k={0} /></g></g>
+          <g transform={`translate(${xk} 1540)`}><Caminhao x={0} y={0} s={1.12} roda={(xk - 560) * 1.4} /><g transform="translate(-92 -386) scale(0.72) rotate(6)"><Lustre k={0} /></g></g>
           <Personagem t={t} x={145} y={FLOOR} s={0.74} v={VIS.comprador} seed={2} acentos={ac} humor="triste" olhar={0.9} braco={gesto(t, c.d_caminhao - 0.8, 10, 140)} />
         </>
       ); },
