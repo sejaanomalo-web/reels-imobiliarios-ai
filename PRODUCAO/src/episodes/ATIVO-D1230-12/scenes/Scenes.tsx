@@ -49,7 +49,7 @@ export const BulaCena: React.FC<P> = ({ t, tl }) => {
   const h = 480 * abre;
   return (
     <div style={{ position: "absolute", inset: 0, opacity: on }}>
-      <CamNoir t={t} push={0.004} keys={[{ t: 0, s: 1.14, x: -120, y: 30 }, { t: c.t_indicado, s: 1.0, e: ease.inOut }, { t: c.t_contraindica, s: 1.03, x: 20, y: -20, e: ease.inOut }, { t: c.p_estranho, s: 1.0, e: ease.inOut }, { t: ini2, s: 1.18, x: -160, y: 40, e: ease.in }]}>
+      <CamNoir t={t} push={0.004} keys={[{ t: 0, s: 1.14, x: -120, y: 30 }, { t: c.t_indicado, s: 1.0, e: ease.inOut }, { t: c.t_contraindica, s: 1.03, x: 20, y: -20, e: ease.inOut }, { t: c.p_estranho, s: 1.0, e: ease.inOut }, { t: ini2, s: 1.04, y: 10, e: ease.in }]}>
         <Svg>
           <Chao />
           <Holofote x={810} chao={CHAO} w={420} p={0.55 * cena} />

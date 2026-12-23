@@ -112,9 +112,9 @@ export const makeShots = (tl: Timeline): Shot[] => {
       ),
       html: (t) => (
         <>
-          <Etiqueta t={t} at={c.t_esperando - 0.15} x={540} y={480} texto="ESPERANDO" cor="white" size={46} />
-          <Etiqueta t={t} at={c.t_pergunta - 0.15} x={540} y={630} texto="PERGUNTA SEM RESPOSTA" cor="red" size={46} />
-          <Etiqueta t={t} at={c.t_preco - 0.15} x={540} y={780} texto="ANÚNCIO SEM PREÇO" cor="red" size={46} />
+          <Etiqueta t={t} at={c.t_esperando - 0.15} x={540} y={540} texto="ESPERANDO" cor="white" size={46} />
+          <Etiqueta t={t} at={c.t_pergunta - 0.15} x={540} y={675} texto="PERGUNTA SEM RESPOSTA" cor="red" size={46} />
+          <Etiqueta t={t} at={c.t_preco - 0.15} x={540} y={810} texto="ANÚNCIO SEM PREÇO" cor="red" size={46} />
         </>
       ),
       selo: (t) => <Selo t={t} at={tA2 + 0.05} texto="DO OUTRO LADO" cor="red" />,

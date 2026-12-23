@@ -43,11 +43,11 @@ const deriva = (t: number, c: Record<string, number>, cam: Cam): Cam => {
 };
 const est = (x: number, y: number, d: number, ay = 0.7, z = 0.2): { pos: V3; alvo: V3 } => ({ pos: [x + 0.3, y, d], alvo: [x, ay, z] });
 export const camera = (t: number, c: Record<string, number>, tl: Timeline): Cam => deriva(t, c, camAt(t, [
-  { t: 0, ...est(-0.3, 7.4, 9.0, 0, -0.5), fov: 40 },
+  { t: 0, ...est(-0.1, 8.2, 10.0, 0, -0.5), fov: 40 },
   { t: c.h_ninguem - 0.2, ...est(0, 8.6, 10.2, 0, -0.6), fov: 40, e: ease.inOut },
-  { t: c.t_moveis - 0.3, ...est(-0.35, 7.0, 8.8, 0, -0.3), fov: 40, e: ease.inOut },
-  { t: c.t_formais, ...est(0, 8.4, 10.0, 0, -0.6), fov: 40, e: ease.inOut },
-  { t: c.p_nome - 0.3, ...est(-0.25, 7.2, 9.0, 0, -0.4), fov: 40, e: ease.inOut },
+  { t: c.t_moveis - 0.3, ...est(-0.1, 8.0, 9.9, 0, -0.4), fov: 40, e: ease.inOut },
+  { t: c.t_formais, ...est(0, 8.7, 10.4, 0, -0.6), fov: 40, e: ease.inOut },
+  { t: c.p_nome - 0.3, ...est(-0.1, 8.1, 9.9, 0, -0.4), fov: 40, e: ease.inOut },
   { t: c.v_planta - 0.2, ...est(0, 10.0, 9.4, 0, -0.6), fov: 40, e: ease.inOut },
   { t: c.a_pergunte - 0.3, ...est(0, 8.6, 11.0, 0, -0.2), fov: 40, e: ease.inOut },
   { t: c.d_certo - 0.2, ...est(0, 8.8, 10.6, 0, -0.3), fov: 40, e: ease.inOut },
