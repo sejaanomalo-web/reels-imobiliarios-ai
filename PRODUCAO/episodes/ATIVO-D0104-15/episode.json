@@ -1,0 +1,527 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0104-15",
+ "lote": "D0104",
+ "title": "A música na mesa",
+ "outputDir": "ATIVO_D0104_15",
+ "deliverables": {
+  "final": "ATIVO_D0104_15_FINAL.mp4",
+  "narration": "ATIVO_D0104_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0104_15_legendas.srt",
+  "cover": "ATIVO_D0104_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-04/ATIVO-D0104-15_a_musica_na_mesa.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Batuque uma música famosa na mesa. Você jura que todo mundo vai adivinhar.",
+   "caption": "*Batuque* uma música | *famosa* na mesa. | Você jura que | todo mundo vai | *adivinhar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "teste",
+   "text": "Em mil novecentos e noventa, uma pesquisadora de Stanford testou isso. Quem batucava apostou que metade das músicas seria reconhecida.",
+   "caption": "Em mil novecentos | e noventa, | uma pesquisadora de | *Stanford* testou isso. | Quem batucava *apostou* | que *metade* das | músicas seria reconhecida.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "numero",
+   "text": "Foram cento e vinte músicas. Só três foram reconhecidas.",
+   "caption": "Foram *cento* e | vinte músicas. | Só *três* foram | reconhecidas.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Quem batuca ouve a música inteira na cabeça. O outro só ouve batidas na mesa.",
+   "caption": "Quem batuca ouve | a música *inteira* | na cabeça. | O outro só | ouve *batidas* na | mesa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Seu anúncio faz a mesma coisa. Ótima localização. Planta bem resolvida. Você conhece o imóvel, o cliente não. Troque cada elogio pelo que ele veria: padaria na esquina, sol na sala de manhã, quarto longe da rua.",
+   "caption": "Seu *anúncio* faz | a mesma coisa. | Ótima *localização.* | Planta bem *resolvida.* | Você *conhece* o | imóvel, | o cliente não. | Troque cada *elogio* | pelo que ele | veria: | *padaria* na esquina, | *sol* na sala | de manhã, | *quarto* longe da | rua.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Assim ele também ouve a música.",
+   "caption": "Assim ele *também* | ouve a *música.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "teste": 0.35,
+  "numero": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_batuque": {
+   "seg": "s1",
+   "word": "Batuque",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_famosa": {
+   "seg": "s1",
+   "word": "famosa",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_adivinhar": {
+   "seg": "s1",
+   "word": "adivinhar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_stanford": {
+   "seg": "s2",
+   "word": "Stanford",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_apostou": {
+   "seg": "s2",
+   "word": "apostou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_metade": {
+   "seg": "s2",
+   "word": "metade",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cento": {
+   "seg": "s3",
+   "word": "cento",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_tres": {
+   "seg": "s3",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_inteira": {
+   "seg": "s4",
+   "word": "inteira",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_batidas": {
+   "seg": "s4",
+   "word": "batidas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anuncio": {
+   "seg": "s5",
+   "word": "anúncio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_localizacao": {
+   "seg": "s5",
+   "word": "localização",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_resolvida": {
+   "seg": "s5",
+   "word": "resolvida",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conhece": {
+   "seg": "s5",
+   "word": "conhece",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_elogio": {
+   "seg": "s5",
+   "word": "elogio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_padaria": {
+   "seg": "s5",
+   "word": "padaria",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sol": {
+   "seg": "s5",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quarto": {
+   "seg": "s5",
+   "word": "quarto",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_tambem": {
+   "seg": "s6",
+   "word": "também",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_musica": {
+   "seg": "s6",
+   "word": "música",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_batuque",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_adivinhar",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_apostou",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_cento",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_inteira",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_batidas",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_anuncio",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_resolvida",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_elogio",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_sol",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_tambem",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_famosa",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_inteira",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_tambem",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Experimento de Elizabeth Newton (tese, Stanford, 1990), via Wikipedia ('Curse of knowledge') e Temple Law ('Brain Lessons: Tappers and the Curse of Knowledge'), consultadas em 23/12/2026: previsão de cerca de 50%, 3 de 120 músicas reconhecidas. Dados por fontes secundárias.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: o que só uma pessoa ouve aparece como luz acima dela.",
+  "justificativaHorario": "15h: prática de fora do mercado, tarde de captação.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-04",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-01-04.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}
