@@ -1,0 +1,515 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0114-18",
+ "lote": "D0114",
+ "title": "O teste que o rei não soube",
+ "outputDir": "ATIVO_D0114_18",
+ "deliverables": {
+  "final": "ATIVO_D0114_18_FINAL.mp4",
+  "narration": "ATIVO_D0114_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0114_18_legendas.srt",
+  "cover": "ATIVO_D0114_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-14/ATIVO-D0114-18_o_teste_que_o_rei_nao_soube.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Em mil seiscentos e vinte e oito, o navio do rei afundou na primeira viagem. E tinha gente que já sabia.",
+   "caption": "Em mil seiscentos | e vinte e | oito, | o *navio* do | rei *afundou* na | primeira viagem. | E tinha gente | que já *sabia.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "teste",
+   "text": "Era o Vasa, na Suécia. Num teste, trinta homens correram pelo convés, e ele balançou tanto que o almirante mandou parar.",
+   "caption": "Era o *Vasa,* | na Suécia. | Num teste, | *trinta* homens correram | pelo convés, | e ele *balançou* | tanto que o | almirante mandou *parar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "queda",
+   "text": "O rei estava longe, mandando cartas com pressa. O navio zarpou, andou pouco mais de um quilômetro e tombou com o vento.",
+   "caption": "O *rei* estava | longe, | mandando *cartas* com | pressa. | O navio *zarpou,* | andou pouco mais | de um quilômetro | e *tombou* com | o vento.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O teste só apareceu no inquérito. A má notícia chegou tarde.",
+   "caption": "O teste só | apareceu no *inquérito.* | A má notícia | chegou *tarde.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "O dono do imóvel também está longe da visita. Se três clientes criticaram a mesma coisa, conte hoje: o que disseram, quantos disseram e o que dá para fazer.",
+   "caption": "O *dono* do | imóvel também está | longe da visita. | Se *três* clientes | criticaram a mesma | coisa, | *conte* hoje: | o que disseram, | *quantos* disseram e | o que dá | para *fazer.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Dono avisado cedo ainda pode mudar o rumo.",
+   "caption": "Dono avisado *cedo* | ainda pode mudar | o *rumo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "teste": 0.35,
+  "queda": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_navio": {
+   "seg": "s1",
+   "word": "navio",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_afundou": {
+   "seg": "s1",
+   "word": "afundou",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sabia": {
+   "seg": "s1",
+   "word": "sabia",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vasa": {
+   "seg": "s2",
+   "word": "Vasa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_trinta": {
+   "seg": "s2",
+   "word": "trinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_balancou": {
+   "seg": "s2",
+   "word": "balançou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_parar": {
+   "seg": "s2",
+   "word": "parar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_rei": {
+   "seg": "s3",
+   "word": "rei",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cartas": {
+   "seg": "s3",
+   "word": "cartas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_zarpou": {
+   "seg": "s3",
+   "word": "zarpou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_tombou": {
+   "seg": "s3",
+   "word": "tombou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_inquerito": {
+   "seg": "s4",
+   "word": "inquérito",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_tarde": {
+   "seg": "s4",
+   "word": "tarde",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dono": {
+   "seg": "s5",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tres": {
+   "seg": "s5",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conte": {
+   "seg": "s5",
+   "word": "conte",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quantos": {
+   "seg": "s5",
+   "word": "quantos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fazer": {
+   "seg": "s5",
+   "word": "fazer",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_cedo": {
+   "seg": "s6",
+   "word": "cedo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_rumo": {
+   "seg": "s6",
+   "word": "rumo",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_navio",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_sabia",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_trinta",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_parar",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_cartas",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_tombou",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_tarde",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_tres",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_quantos",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_cedo",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_afundou",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_inquerito",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_cedo",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia, Vasa (ship), lida em 23/12/2026: trinta homens correram pelo convés, o almirante Fleming parou o teste após três corridas; o rei mandava cartas pedindo pressa; naufrágio em 10/08/1628, a cerca de 1.300 m; os detalhes do teste apareceram no inquérito.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "maquete 3D: o navio que balança e tomba, e a casa com a mesma marca.",
+  "justificativaHorario": "18h: história real para o fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-14",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-14.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}

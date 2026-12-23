@@ -1,0 +1,520 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0114-15",
+ "lote": "D0114",
+ "title": "Por que falamos meia",
+ "outputDir": "ATIVO_D0114_15",
+ "deliverables": {
+  "final": "ATIVO_D0114_15_FINAL.mp4",
+  "narration": "ATIVO_D0114_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0114_15_legendas.srt",
+  "cover": "ATIVO_D0114_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-14/ATIVO-D0114-15_por_que_falamos_meia.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que o brasileiro fala meia quando quer dizer seis?",
+   "caption": "Por que o | brasileiro fala *meia* | quando quer dizer | *seis?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "origem",
+   "text": "Meia vem de meia dúzia. E a explicação mais contada passa pelo telefone: com chiado na linha, seis e três soavam quase iguais.",
+   "caption": "Meia vem de | meia *dúzia.* | E a explicação | mais contada passa | pelo *telefone:* | com *chiado* na | linha, | seis e *três* | soavam quase iguais.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "erro",
+   "text": "O chiado acabou. A confusão, não. No áudio, cento e sessenta mil vira cento e setenta. E a visita das três vira visita das seis.",
+   "caption": "O *chiado* acabou. | A confusão, | não. | No áudio, | cento e *sessenta* | mil vira cento | e *setenta.* | E a *visita* | das três vira | *visita* das *seis.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Você falou certo. Mas o que vale é o que chegou do outro lado.",
+   "caption": "Você falou *certo.* | Mas o que | vale é o | que chegou do | outro *lado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então use o truque do meia. Diga o valor e depois os algarismos: um, meia, zero. Para o horário, diga quinze horas. E, antes de desligar, peça para a pessoa repetir.",
+   "caption": "Então use o | *truque* do meia. | Diga o valor | e depois os | *algarismos:* | um, | meia, | *zero.* | Para o horário, | diga *quinze* horas. | E, | antes de desligar, | peça para a | pessoa *repetir.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Se ela repetir igual, o número chegou.",
+   "caption": "Se ela repetir | *igual,* | o número *chegou.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "origem": 0.35,
+  "erro": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_meia": {
+   "seg": "s1",
+   "word": "meia",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_seis": {
+   "seg": "s1",
+   "word": "seis",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_duzia": {
+   "seg": "s2",
+   "word": "dúzia",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_telefone": {
+   "seg": "s2",
+   "word": "telefone",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_chiado": {
+   "seg": "s2",
+   "word": "chiado",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tres": {
+   "seg": "s2",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_chiado": {
+   "seg": "s3",
+   "word": "chiado",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_sessenta": {
+   "seg": "s3",
+   "word": "sessenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_setenta": {
+   "seg": "s3",
+   "word": "setenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_visita": {
+   "seg": "s3",
+   "word": "visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_seis": {
+   "seg": "s3",
+   "word": "seis",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_certo": {
+   "seg": "s4",
+   "word": "certo",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_lado": {
+   "seg": "s4",
+   "word": "lado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_truque": {
+   "seg": "s5",
+   "word": "truque",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_algarismos": {
+   "seg": "s5",
+   "word": "algarismos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_zero": {
+   "seg": "s5",
+   "word": "zero",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quinze": {
+   "seg": "s5",
+   "word": "quinze",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_repetir": {
+   "seg": "s5",
+   "word": "repetir",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_igual": {
+   "seg": "s6",
+   "word": "igual",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_chegou": {
+   "seg": "s6",
+   "word": "chegou",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_meia",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_duzia",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_chiado",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_chiado",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_setenta",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_seis",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_lado",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_algarismos",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_quinze",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_igual",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_seis",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_certo",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_igual",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Gazeta de S.Paulo e Correio Braziliense, sobre a origem de meia (meia dúzia; clareza ao telefone), lidos em 23/12/2026. Não há consenso total sobre a origem; por isso a fala diz 'a explicação mais contada'. Valores e horários ilustrativos.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: o número medido, a linha com chiado e as duas colunas.",
+  "justificativaHorario": "15h: hora de confirmar visitas e valores por áudio.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-01-14",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-01-14.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

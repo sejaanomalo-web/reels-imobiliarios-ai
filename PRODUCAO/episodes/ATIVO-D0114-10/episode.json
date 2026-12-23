@@ -1,0 +1,530 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0114-10",
+ "lote": "D0114",
+ "title": "E o Thor?",
+ "outputDir": "ATIVO_D0114_10",
+ "deliverables": {
+  "final": "ATIVO_D0114_10_FINAL.mp4",
+  "narration": "ATIVO_D0114_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0114_10_legendas.srt",
+  "cover": "ATIVO_D0114_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-14/ATIVO-D0114-10_e_o_thor.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Visita perfeita. Todo mundo sorrindo. Aí a filha pergunta: e o Thor?",
+   "caption": "Visita *perfeita.* | Todo mundo sorrindo. | Aí a *filha* | pergunta: | e o *Thor?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "thor",
+   "text": "Thor é o cachorro. Quarenta quilos. O corretor descobriu ali, no meio da sala.",
+   "caption": "Thor é o | *cachorro.* | *Quarenta* quilos. | O corretor *descobriu* | ali, | no meio da | sala.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "regra",
+   "text": "A vaga servia. O preço servia. Só que ninguém tinha olhado a regra do condomínio sobre animais. E a família foi embora para pensar.",
+   "caption": "A *vaga* servia. | O *preço* servia. | Só que ninguém | tinha olhado a | *regra* do condomínio | sobre animais. | E a família | foi *embora* para | pensar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "No cadastro, eram três moradores. Para a família, sempre foram quatro.",
+   "caption": "No *cadastro,* | eram três moradores. | Para a família, | sempre foram *quatro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na primeira conversa, pergunte: quem mora com você, contando os bichos? Depois, confira a convenção e o regimento. Veja o que dizem sobre elevador, áreas comuns e barulho.",
+   "caption": "Na primeira conversa, | *pergunte:* | quem mora com | você, | contando os *bichos?* | Depois, | confira a *convenção* | e o regimento. | Veja o que | dizem sobre *elevador,* | áreas comuns e | *barulho.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Esquecer o cachorro pode custar a família inteira.",
+   "caption": "Esquecer o *cachorro* | pode custar a | *família* inteira.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "thor": 0.35,
+  "regra": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_perfeita": {
+   "seg": "s1",
+   "word": "perfeita",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_filha": {
+   "seg": "s1",
+   "word": "filha",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_thor": {
+   "seg": "s1",
+   "word": "Thor",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cachorro": {
+   "seg": "s2",
+   "word": "cachorro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_quarenta": {
+   "seg": "s2",
+   "word": "Quarenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_descobriu": {
+   "seg": "s2",
+   "word": "descobriu",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vaga": {
+   "seg": "s3",
+   "word": "vaga",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_preco": {
+   "seg": "s3",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_regra": {
+   "seg": "s3",
+   "word": "regra",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_embora": {
+   "seg": "s3",
+   "word": "embora",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cadastro": {
+   "seg": "s4",
+   "word": "cadastro",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_quatro": {
+   "seg": "s4",
+   "word": "quatro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pergunte": {
+   "seg": "s5",
+   "word": "pergunte",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bichos": {
+   "seg": "s5",
+   "word": "bichos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_convencao": {
+   "seg": "s5",
+   "word": "convenção",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_elevador": {
+   "seg": "s5",
+   "word": "elevador",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_barulho": {
+   "seg": "s5",
+   "word": "barulho",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_cachorro": {
+   "seg": "s6",
+   "word": "cachorro",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_familia": {
+   "seg": "s6",
+   "word": "família",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_perfeita",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_thor",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_quarenta",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_vaga",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_regra",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_cadastro",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_pergunte",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_convencao",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_barulho",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_familia",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_filha",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_cadastro",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_cachorro",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "Situação de rotina, ilustrativa. Legenda: STJ, Terceira Turma, REsp 1.783.076, 14/05/2019 (convenção não pode proibir animais de forma genérica quando não há risco), conferido em 23/12/2026 no resumo do Informativo 649.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: cena de rotina com emoção exagerada e balões.",
+  "justificativaHorario": "10h: horário de visita com a família.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-01-14",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-01-14.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}
