@@ -103,23 +103,23 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
   const cena = 1 - prog(t, c.cta_quer + 0.4, 0.5);
   const campo = 1 - prog(t, c.v_encalhado - 0.5, 0.4);
   /* cobranças: [instante, lado do pulo (0 = fica), destino x da bola] */
-  const L: [number, number, number][] = [[c.h_pula, 1, 0], [c.h_parado, 0, 0], [c.t_pulou, -1, 0.9], [c.t_lado + 0.35, 1, -0.9]];
+  const L: [number, number, number][] = [[c.h_pula, 1, 0], [c.h_parado, 0, 0], [c.t_pulou, -1, 0.9]];
   const at = L.reduce((a, q, i) => (t > q[0] - 1.0 ? i : a), 0);
   const [tq, lado, alvo] = L[at];
   const chute = prog(t, tq - 0.35, 0.5, ease.inOut);
-  const volta = at < 3 ? prog(t, Math.min(tq + 1.15, L[at + 1][0] - 1.35), 0.3) : 0;
+  const volta = at < 2 ? prog(t, Math.min(tq + 1.15, L[at + 1][0] - 1.35), 0.3) : 0;
   const pulo = lado === 0 ? 0 : prog(t, tq - 0.3, 0.45, ease.out) * (1 - volta);
   const barras = prog(t, c.t_lado + 1.0, 0.4) * (1 - prog(t, c.p_pular - 0.3, 0.35));
   const cem = prog(t, c.t_duzentas - 0.3, 0.8) * (1 - prog(t, c.t_lado + 0.8, 0.35));
   const dupla = prog(t, c.p_pular - 0.1, 0.4);
   const jogo = campo * (1 - barras) * (1 - prog(t, c.t_lado + 1.0, 0.3));
-  const bx = lado === 0 ? 0 : alvo * chute, bz = 2.0 - (lado === 0 ? 2.35 : 3.3) * chute, by = 0.21 + 0.55 * Math.sin(Math.PI * 0.62 * chute) * (chute > 0 ? 1 : 0);
+  const bx = lado === 0 ? 0 : alvo * chute, bz = at === 2 ? 0.45 - 1.75 * chute : 2.0 - (lado === 0 ? 2.35 : 3.3) * chute, by = 0.21 + 0.55 * Math.sin(Math.PI * 0.62 * chute) * (chute > 0 ? 1 : 0);
   const X = VENDA[0];
   const cai = prog(t, c.v_preco - 0.2, 0.45, ease.inOut) * (1 - prog(t, c.a_mexer - 0.5, 0.4));
   const pulaC = prog(t, c.v_pula - 0.3, 0.45, ease.out) * (1 - prog(t, c.a_mexer - 0.8, 0.5));
   const met = prog(t, c.a_travou - 0.7, 0.4) * (1 - prog(t, c.d_preco - 0.5, 0.4));
   const G3: [number, number][] = [[-1.5, c.a_anuncio], [0, c.a_marcou], [1.5, c.a_proposta]];
-  const anda = -2.35 + 0.85 * prog(t, c.a_anuncio - 0.4, 0.5, ease.inOut) + 1.5 * prog(t, c.a_marcou - 0.5, 0.6, ease.inOut) + 1.5 * prog(t, c.a_proposta - 0.7, 0.7, ease.inOut);
+  const anda = -1.5 + 1.5 * prog(t, c.a_marcou - 0.5, 0.6, ease.inOut) + 1.5 * prog(t, c.a_proposta - 0.7, 0.7, ease.inOut);
   const rola = prog(t, c.d_solucao - 0.2, 1.6, ease.out);
   const calmo = prog(t, c.d_reflexo - 0.3, 0.5);
   return (
@@ -162,13 +162,13 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
           <Bloco pos={[X + 0.95, 0.04, 0.85]} tam={[0.08, 1.75, 0.08]} surge={s(c.v_encalhado - 0.3, 0.4) * cena * (1 - met)} mat="grafite" />
           <Bloco pos={[X + 0.95, 1.2 - 0.75 * cai, 0.92]} tam={[1.15, 0.5, 0.08]} surge={s(c.v_encalhado - 0.2, 0.4) * cena * (1 - met)} mat={cai > 0.3 ? "alerta" : "argila"} />
           {/* o corretor */}
-          <Goleiro x={X - 1.05 - 1.05 * met} z={0.75 + 0.75 * met} d={pulaC} lado={-1} s={s(c.v_encalhado, 0.4) * cena} gravata bracos={pulaC > 0.05} acende={0.4 + 0.45 * calmo} />
+          <Goleiro x={X - 0.4 - 1.55 * met} z={0.75 + 1.15 * met} d={pulaC} lado={-1} s={s(c.v_encalhado, 0.4) * cena} gravata bracos={pulaC > 0.05} acende={0.12 + 0.6 * calmo} />
           {/* três portões */}
           {G3.map(([x, q], i) => { const on = prog(t, q - 0.25, 0.3); const prox = i < 2 ? prog(t, G3[i + 1][1] - 0.35, 0.3) : prog(t, c.a_diferente - 1.4, 0.3); return <Portao key={i} x={X + x} s={prog(t, c.a_travou - 0.5 + i * 0.12, 0.4, ease.out) * met * cena} alerta={on * (1 - prox)} acende={0.6 * prog(t, c.a_diferente - 1.2 + i * 0.25, 0.3)} />; })}
           <Boneco pos={[X + anda, 0.04, 0.72]} rot={1.1} escala={0.66} surge={met * cena} />
           {/* ele espera a bola */}
-          {rola > 0.001 ? <Bola pos={[X + 0.35 - 0.95 * rola, 0.21, 2.3 - 1.25 * rola]} gira={-7 * rola} s={cena} /> : null}
-          <ConeLuz pos={[X - 1.05, 0, 0.75]} alt={5.5} raio={1.0} p={0.8 * calmo * cena} verde={calmo} />
+          {rola > 0.001 ? <Bola pos={[X + 0.75 - 0.85 * rola, 0.21, 2.4 - 1.25 * rola]} gira={-7 * rola} s={cena} /> : null}
+          <ConeLuz pos={[X - 0.4, 0, 0.75]} alt={5.5} raio={1.0} p={0.8 * calmo * cena} verde={calmo} />
         </>
       ) : null}
       <ModulosSistema t={t} tl={tl} segPergunta="s7" segComente="s7" base={CTA_BASE} />
@@ -199,6 +199,7 @@ export const placas = (t: number, c: Record<string, number>, _tl: Timeline): Pla
     { id: "ten", pos: [0.8, 2.25, -1.0], texto: "TENTANDO: “AZAR”", tom: "neutra", p: ate(c.p_tentando - 0.25, c.v_encalhado - 1.1) },
     { id: "enc", pos: [X, 2.35, -0.6], texto: "IMÓVEL ENCALHADO", tom: "neutra", p: ate(c.v_encalhado - 0.1, c.v_preco - 0.5) },
     { id: "cai", pos: [X, 2.35, -0.6], texto: "PREÇO CAI NO SUSTO", tom: "alerta", p: ate(c.v_preco - 0.1, c.a_mexer - 0.4) },
+    { id: "pr", pos: [X + 0.95, 1.12 - 0.75 * prog(t, c.v_preco - 0.2, 0.45, ease.inOut) * (1 - prog(t, c.a_mexer - 0.5, 0.4)), 1.0], texto: t > c.v_preco && t < c.a_mexer - 0.3 ? "R$ 450 MIL" : "R$ 500 MIL", tom: t > c.v_preco && t < c.a_mexer - 0.3 ? "alerta" : "neutra", p: Math.max(ate(c.v_encalhado, c.a_travou - 0.8), ate(c.d_preco - 0.2, c.cta_quer)) },
     { id: "ant", pos: [X, 2.35, -0.6], texto: "ANTES DO PREÇO…", tom: "neutra", p: ate(c.a_mexer, c.a_travou - 0.5) },
     { id: "p1", pos: [X - 1.2, 2.05, 0.1], texto: "1. VIU O ANÚNCIO?", tom: "alerta", p: ate(c.a_anuncio - 0.2, c.a_marcou - 0.35) },
     { id: "p2", pos: [X, 2.05, 0.1], texto: "2. MARCOU VISITA?", tom: "alerta", p: ate(c.a_marcou - 0.05, c.a_proposta - 0.55) },

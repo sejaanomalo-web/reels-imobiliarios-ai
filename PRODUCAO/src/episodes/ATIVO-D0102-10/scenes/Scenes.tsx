@@ -29,7 +29,7 @@ export const Cabine: React.FC<{ t: number; andar: number; tremor?: number }> = (
     {[0, 1, 2, 3].map((i) => <rect key={i} x={98 + i * 226} y={1102} width={206} height={436} fill="#6B7382" stroke="#4A5160" strokeWidth={6} />)}
     <line x1={92} y1={1395} x2={988} y2={1395} stroke="#B8BDC6" strokeWidth={13} strokeLinecap="round" /><rect x={70} y={1540} width={940} height={26} fill="#3A3F4A" stroke={INK} strokeWidth={8} />
     <line x1={540} y1={1075} x2={540} y2={900} stroke={INK} strokeWidth={12} />
-    <g transform="translate(540 470)"><rect x={-150} y={-84} width={300} height={168} rx={20} fill="#16181D" stroke={INK} strokeWidth={10} /><path d={`M-88 ${30 - 10 * ((t * 2) % 1)} l34 -48 l34 48 Z`} fill={A.hex} /><text x={52} y={46} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={130} fill="#fff">{andar}</text></g>
+    <g transform="translate(540 500)"><rect x={-130} y={-72} width={260} height={144} rx={20} fill="#16181D" stroke={INK} strokeWidth={10} /><path d={`M-80 ${28 - 10 * ((t * 2) % 1)} l34 -48 l34 48 Z`} fill={A.hex} /><text x={50} y={40} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={112} fill="#fff">{andar}</text></g>
   </g>
 );
 const Fone: React.FC = () => <g><rect x={-20} y={-36} width={40} height={70} rx={8} fill="#22252C" stroke={INK} strokeWidth={5} /><rect x={-13} y={-26} width={26} height={48} rx={3} fill="#8FA7B8" /></g>;

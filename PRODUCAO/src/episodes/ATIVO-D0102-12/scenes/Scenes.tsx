@@ -80,7 +80,7 @@ export const Extrato: React.FC<SceneProps> = ({ t, tl }) => {
           <g transform={m.transform} opacity={m.opacity}>
             <g opacity={m.outros}>
               {/* a mensagem com etiqueta */}
-              <g opacity={gancho} transform={`translate(${900 * prog(t, c.h_cliente + 0.3, 0.01) * 0} 0)`}>
+              <g opacity={gancho}>
                 <Msg x={540} y={270} w={700} h={260} p={prog(t, -0.5, 0.9, ease.out)} cor={LINHA} texto="“Oi, sumido”" size={84} />
                 <EtiquetaPreco x={690} y={400} texto={preco ? "R$ 10" : "R$ ?"} p={prog(t, c.h_mensagem - 0.2, 0.35)} cor={preco ? C.warn : C.text} rot={7 * Math.sin(t * 2.4) * (1 - 0.6 * prog(t, 1.5, 2))} s={1.25 + 0.12 * Math.max(0, 1 - Math.abs(t - c.h_dez) / 0.25)} />
                 <Rot x={330} y={560} texto="CADA ENVIO" p={prog(t, c.h_mensagem, 0.4)} cor={C.text} size={36} />
@@ -172,14 +172,14 @@ export const Portas: React.FC<SceneProps> = ({ t, tl }) => {
             const p = prog(t, c[q.cue] - 0.25, 0.4);
             const ab = p * (1 - fecha);
             const viaja = prog(t, c[q.cue] - 0.1, 0.75, ease.inOut);
-            const ang = (-88 * ab * Math.PI) / 180;
+            const ang = (88 * ab * Math.PI) / 180;
             const cor = p > 0.5 ? A.hex : LINHA;
             const repete = fim > 0 ? ((t - c.d_leitura) * 0.9 + i * 0.33 + 3) % 1 : 0;
             const yM = 690 - 150 * viaja;
             return (
               <g key={q.cue} opacity={base}>
                 <line x1={q.x - 70} y1={PAREDE} x2={q.x - 70 + 140 * Math.cos(ang)} y2={PAREDE + 140 * Math.sin(ang)} stroke={cor} strokeWidth={TRACO + 5} strokeLinecap="round" />
-                <path d={`M${q.x + 70} ${PAREDE} A140 140 0 0 0 ${q.x - 70} ${PAREDE - 140}`} fill="none" stroke={cor} strokeWidth={3} strokeDasharray="8 9" opacity={0.7 * ab} />
+                <path d={`M${q.x + 70} ${PAREDE} A140 140 0 0 1 ${q.x - 70} ${PAREDE + 140}`} fill="none" stroke={cor} strokeWidth={3} strokeDasharray="8 9" opacity={0.7 * ab} />
                 <g opacity={0.28 + 0.72 * p}>
                   <Ico i={i} x={q.x} y={330} cor={cor} />
                   <text x={q.x} y={442} textAnchor="middle" fill={p > 0.5 ? C.text : C.muted} stroke="rgba(7,8,10,0.9)" strokeWidth={8} paintOrder="stroke" fontFamily={F.sans} fontWeight={800} fontSize={34}>{q.l[0]}</text>
@@ -195,7 +195,7 @@ export const Portas: React.FC<SceneProps> = ({ t, tl }) => {
           {/* a mensagem vazia para na parede */}
           {vazia > 0.01 && some > 0.01 ? <g opacity={some}><Msg x={540} y={760 - 105 * vazia + 34 * bateu} w={330} h={84} cor={C.warn} texto="“Oi, sumido”" size={42} /></g> : null}
           <Bate x={800} y={752} w={330} h={84} l1="ESPERE" p={prog(t, c.a_espere - 0.12, 0.3) * some} cor={C.warn} rot={-4} size={50} />
-          <Rot x={540} y={700} texto="POUCAS E ÚTEIS" p={prog(t, c.d_menos - 0.1, 0.4)} cor={A.hex} size={50} />
+          <Rot x={540} y={776} texto="POUCAS E ÚTEIS" p={prog(t, c.d_menos - 0.1, 0.4)} cor={A.hex} size={50} />
         </Prancha>
       </Camera>
       <TituloFolha p={prog(t, ini, 0.35) * (1 - prog(t, c.a_espere - 1.4, 0.2))} size={58}>LEVA <G>UMA DAS TRÊS?</G></TituloFolha>

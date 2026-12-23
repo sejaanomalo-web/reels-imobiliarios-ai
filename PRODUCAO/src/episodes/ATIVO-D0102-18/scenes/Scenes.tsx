@@ -43,13 +43,13 @@ const Coroa: React.FC<{ x: number; y: number; p: number }> = ({ x, y, p }) => p 
   <g transform={`translate(${x} ${y})`} opacity={p}><Halo x={0} y={0} r={130} p={0.5} /><path d="M-68 40 L-80 -34 L-38 2 L0 -56 L38 2 L80 -34 L68 40 Z" fill="rgba(8,8,8,0.95)" stroke={NOIR.branco} strokeWidth={6} strokeLinejoin="round" pathLength={1} strokeDasharray={`${p} 1.01`} /><line x1={-66} y1={62} x2={66} y2={62} stroke={NOIR.branco} strokeWidth={6} strokeLinecap="round" /></g>
 );
 /** Régua de preços: parecidos em branco, o do proprietário na ponta. */
-export const Regua: React.FC<{ y: number; p: number; par: number; dele: number; verde?: number; anda?: number }> = ({ y, p, par, dele, verde = 0, anda = 0 }) => {
-  const x0 = 130, W = 820; const cor = verde > 0.5 ? A.hex : NOIR.vermelho; const xd = x0 + W * (0.9 - 0.27 * anda);
+export const Regua: React.FC<{ y: number; p: number; par: number; dele: number; verde?: number }> = ({ y, p, par, dele, verde = 0 }) => {
+  const x0 = 130, W = 820; const cor = verde > 0.5 ? A.hex : NOIR.vermelho; const xd = x0 + W * 0.9;
   const casa = (x: number, k: number, c: string, s = 1) => <g transform={`translate(${x} ${y - 62}) scale(${s * k})`} opacity={k}><path d="M-30 34 V-6 L0 -34 L30 -6 V34 Z" fill="rgba(8,8,8,0.96)" stroke={c} strokeWidth={5.5} strokeLinejoin="round" /><line y1={36} y2={58} stroke={c} strokeWidth={5} /></g>;
   return (
     <g>
       <line x1={x0} x2={x0 + W * p} y1={y} y2={y} stroke={NOIR.branco} strokeWidth={7} strokeLinecap="round" />
-      {Array.from({ length: 21 }, (_, i) => { const u = i / 20; return u <= p ? <line key={i} x1={x0 + W * u} x2={x0 + W * u} y1={y} y2={y + (i % 5 === 0 ? 42 : 22)} stroke={NOIR.branco} strokeWidth={i % 5 === 0 ? 6 : 3.5} strokeLinecap="round" /> : null; })}
+      {Array.from({ length: 21 }, (_, i) => { const u = i / 20; return p > 0.01 && u <= p ? <line key={i} x1={x0 + W * u} x2={x0 + W * u} y1={y} y2={y + (i % 5 === 0 ? 42 : 22)} stroke={NOIR.branco} strokeWidth={i % 5 === 0 ? 6 : 3.5} strokeLinecap="round" /> : null; })}
       {[0.2, 0.3, 0.37, 0.46, 0.55].map((u, i) => { const k = Math.min(1, Math.max(0, par * 1.8 - i * 0.2)); return k > 0.01 ? <g key={i}>{casa(x0 + W * u, k, NOIR.branco)}</g> : null; })}
       {dele > 0.01 ? <g><Halo x={xd} y={y - 66} r={120} p={0.6 * dele} cor={cor} />{casa(xd, dele, cor, 1.45)}</g> : null}
     </g>
@@ -64,7 +64,7 @@ export const Florence: React.FC<P> = ({ t, tl }) => {
   const pilha = prog(t, c.t_relatorios - 0.3, 0.3) * (1 - prog(t, c.p_roda - 0.9, 0.5));
   const h1 = 1 - prog(t, c.t_guerra - 0.5, 0.4);
   const troca = prog(t, c.h_desenho - 0.35, 0.5, ease.inOut);
-  const roda = prog(t, c.p_roda - 0.5, 0.9, ease.out) * (1 - prog(t, c.a_proprietario - 0.6, 0.4));
+  const roda = prog(t, c.p_roda - 0.5, 0.9, ease.out) * (1 - prog(t, c.a_caro - 0.6, 0.35));
   const verde = prog(t, c.p_maior - 0.2, 0.9);
   const uma = prog(t, c.p_fatia - 0.1, 0.35) * (1 - prog(t, c.p_maior - 0.4, 0.35));
   const rainha = prog(t, c.p_rainha - 0.5, 0.5, ease.inOut);
@@ -74,7 +74,7 @@ export const Florence: React.FC<P> = ({ t, tl }) => {
   const muda = prog(t, c.d_conversa - 0.3, 0.6, ease.inOut);
   const enf = 1 - prog(t, c.v_numeros - 0.5, 0.35);
   const xEnf = 230;
-  const rx = 640 + 0 * rainha + 130 * par, ry = 720 + 70 * rainha - 30 * par, rs = 1 - 0.22 * rainha + 0.0 * par;
+  const rx = 640 + 130 * par - 230 * met, ry = 720 + 70 * rainha - 30 * par, rs = (1 - 0.22 * rainha) * (1 - 0.25 * met);
   return (
     <div style={{ position: "absolute", inset: 0, opacity: on }}>
       <CamNoir t={t} push={0.0015} keys={[
@@ -95,7 +95,7 @@ export const Florence: React.FC<P> = ({ t, tl }) => {
           <Holofote x={540} chao={CHAO} w={820} p={0.5} cor={muda > 0.5 ? A.hex : "#FFFFFF"} />
           <line x1={-600} y1={CHAO} x2={1680} y2={CHAO} stroke="rgba(244,244,242,0.3)" strokeWidth={2} strokeDasharray="3 9" />
           {/* gancho: a tabela vira desenho */}
-          {h1 > 0.01 ? <g opacity={h1}><g opacity={1 - troca} transform={`translate(${650 * troca * 0.05} 0)`}><Tabela x={690} y={760} w={520} h={560} p={prog(t, -0.4, 0.4)} cheia={prog(t, -0.3, 1.6)} /></g><Roda x={690} y={760} p={prog(t, c.h_desenho - 0.25, 0.7, ease.out)} verde={prog(t, c.h_desenho - 0.05, 0.7)} /></g> : null}
+          {h1 > 0.01 ? <g opacity={h1}><g opacity={1 - troca}><Tabela x={690} y={760} w={520} h={560} p={prog(t, -0.4, 0.4)} cheia={prog(t, -0.3, 1.6)} /></g><Roda x={690} y={760} p={prog(t, c.h_desenho - 0.25, 0.7, ease.out)} verde={prog(t, c.h_desenho - 0.05, 0.7)} /></g> : null}
           {/* soldados: doença × ferimento (proporção ilustrativa) */}
           {sold > 0.01 ? (
             <g opacity={sold}>
@@ -106,9 +106,9 @@ export const Florence: React.FC<P> = ({ t, tl }) => {
           ) : null}
           {/* a pilha de tabelas cobre tudo e recolhe para o centro da roda */}
           {pilha > 0.01 ? Array.from({ length: 9 }, (_, i) => {
-            const k = prog(t, c.t_relatorios - 0.3 + i * 0.27, 0.25, ease.out); const jx = [0, -150, 160, -60, 190, -190, 90, -110, 20][i], jy = [0, 60, -50, -110, 90, -40, 120, 110, -10][i], jr = [0, -7, 6, 4, -5, 8, -3, 5, -2][i];
+            const k = prog(t, c.t_relatorios - 0.3 + i * 0.27, 0.25, ease.out); const jx = [0, -150, 160, -60, 190, -190, 90, -110, 20][i], jy = [0, 40, -40, -60, 70, -20, 80, 60, -10][i], jr = [0, -7, 6, 4, -5, 8, -3, 5, -2][i];
             const rec = prog(t, c.p_roda - 0.95, 0.5, ease.inOut);
-            return <g key={i} transform={`translate(${(640 - 640) * rec} 0)`} opacity={1 - rec}><Tabela x={650 + jx * (1 - rec)} y={760 + jy * (1 - rec) - 60 * (1 - k)} w={440 * (1 - 0.5 * rec)} h={460 * (1 - 0.5 * rec)} rot={jr} p={k} /></g>;
+            return <g key={i} opacity={1 - rec}><Tabela x={650 + jx * (1 - rec)} y={810 + jy * (1 - rec) - 40 * (1 - k)} w={420 * (1 - 0.5 * rec)} h={420 * (1 - 0.5 * rec)} rot={jr} p={k} /></g>;
           }) : null}
           {/* a roda */}
           {roda > 0.01 ? <g opacity={Math.min(1, roda * 2)}><Halo x={rx} y={ry} r={420} p={0.4 * verde} cor={A.hex} /><Roda x={rx} y={ry} s={rs} p={roda} verde={verde} uma={uma} gira={3 * Math.sin(t * 0.5)} /></g> : null}
@@ -121,17 +121,17 @@ export const Florence: React.FC<P> = ({ t, tl }) => {
           {/* a conversa com o proprietário */}
           {met > 0.01 ? (
             <g opacity={met}>
-              <Regua y={790} p={prog(t, c.a_regua - 0.4, 0.8, ease.inOut)} par={prog(t, c.a_parecidos - 0.4, 0.9)} dele={prog(t, c.a_marque - 0.15, 0.35)} verde={muda} anda={0} />
+              <Regua y={790} p={prog(t, c.a_regua - 0.4, 0.8, ease.inOut)} par={prog(t, c.a_parecidos - 0.4, 0.9)} dele={prog(t, c.a_marque - 0.15, 0.35)} verde={muda} />
               <Figura t={t} x={250} y={CHAO} s={0.92} pose={t > c.a_regua - 0.4 && t < c.d_sozinho ? "apontando" : "pe"} tom="luz" />
               <Halo x={820} y={CHAO - 150} r={210} p={0.55 * ve} cor={A.hex} />
-              <Figura t={t} x={820} y={CHAO} s={0.92} pose={ve > 0.5 ? "apontando" : t > c.a_caro - 0.2 && t < c.a_regua ? "cabisbaixo" : "pe"} tom={ve > 0.5 ? "verde" : "cinza"} flip={ve <= 0.5} />
+              <Figura t={t} x={820} y={CHAO} s={0.92} pose={ve > 0.5 ? "apontando" : t > c.a_caro - 0.2 && t < c.a_regua ? "cabisbaixo" : "pe"} tom={ve > 0.5 ? "verde" : "cinza"} flip />
               <Icone nome="chat" x={540} y={1040} r={62} tom="verde" p={muda} brilho />
             </g>
           ) : null}
         </svg>
         <Pilula t={t} at={c.t_doenca - 0.15} ate={c.t_relatorios - 0.6} x={345} y={1140} texto="DOENÇA" tom="branco" size={36} />
         <Pilula t={t} at={c.t_ferimento - 0.15} ate={c.t_relatorios - 0.6} x={860} y={1140} texto="FERIMENTO" tom="cinza" size={32} />
-        <Pilula t={t} at={c.t_tabelas - 0.35} ate={c.p_florence + 0.6} x={650} y={1100} texto="QUEM IA LER?" tom="vermelho" size={36} />
+        <Pilula t={t} at={c.t_tabelas - 0.35} ate={c.p_florence + 0.6} x={650} y={1150} texto="QUEM IA LER?" tom="vermelho" size={36} />
         <Pilula t={t} at={c.p_fatia - 0.05} ate={c.p_maior - 0.45} x={660} y={1100} texto="1 FATIA = 1 MÊS" tom="branco" size={34} />
         <Pilula t={t} at={c.p_evitar - 0.4} ate={c.p_rainha - 0.5} x={660} y={1100} texto="DAVA PARA EVITAR" tom="verde" size={36} />
         <Pilula t={t} at={c.p_rainha - 0.1} ate={c.v_numeros - 0.5} x={660} y={1100} texto="ATÉ A RAINHA" tom="branco" size={36} />
@@ -147,7 +147,7 @@ export const Florence: React.FC<P> = ({ t, tl }) => {
       <TituloNoir t={t} at={c.v_numeros - 0.25} ate={c.a_proprietario - 0.55} linhas={[{ texto: "OS MESMOS NÚMEROS,", size: 58 }, { texto: "AGORA VISÍVEIS", cor: "verde", size: 78 }]} top={280} respiro={20} />
       <TituloNoir t={t} at={c.a_proprietario - 0.3} ate={c.d_sozinho - 0.45} linhas={[{ texto: "COM O DONO,", size: 62 }, { texto: "DESENHE A RÉGUA", cor: "verde", size: 74 }]} top={280} respiro={20} />
       <TituloNoir t={t} at={c.d_sozinho - 0.2} ate={c.cta_quer - 0.2} linhas={[{ texto: "ELE VÊ SOZINHO", size: 62 }, { texto: "ONDE ESTÁ", cor: "verde", size: 92 }]} top={280} respiro={20} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1204, textAlign: "center", fontFamily: F.mono, fontWeight: 700, fontSize: 24, letterSpacing: "0.12em", color: NOIR.cinza, opacity: Math.max(luz(t, c.t_doenca, c.t_relatorios - 0.6, 0.3, 0.3), luz(t, c.p_fatia, c.p_rainha - 0.4, 0.3, 0.3), luz(t, c.a_parecidos, c.cta_quer - 0.3, 0.3, 0.3)) }}>PROPORÇÕES ILUSTRATIVAS</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1204, textAlign: "center", fontFamily: F.mono, fontWeight: 700, fontSize: 24, letterSpacing: "0.12em", color: "rgba(244,244,242,0.72)", opacity: Math.max(luz(t, c.t_doenca, c.t_relatorios - 0.6, 0.3, 0.3), luz(t, c.p_fatia, c.p_rainha - 0.4, 0.3, 0.3), luz(t, c.a_parecidos, c.cta_quer - 0.3, 0.3, 0.3)) }}>PROPORÇÕES ILUSTRATIVAS</div>
     </div>
   );
 };
