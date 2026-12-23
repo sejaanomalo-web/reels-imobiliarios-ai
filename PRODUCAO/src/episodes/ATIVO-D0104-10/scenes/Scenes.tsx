@@ -103,12 +103,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "3 dois centímetros", a: t3, b: t4, clima: "tensao", vin: 0.82, push: 0.014, hits: [c.t_centimetros], punch: [{ at: c.t_centimetros, s: 1.05 }],
       svg: (t) => (
         <>
-          <g transform="translate(540 560)"><Cota w={620} k={prog(t, t3, 0.4)} /></g><g transform="translate(540 760)"><Cota w={690} k={prog(t, t3 + 0.35, 0.4)} cor={DS.cor.alerta.fundo} /></g>
+          <g transform="translate(540 530)"><Cota w={620} k={prog(t, t3, 0.4)} /></g><g transform="translate(540 700)"><Cota w={690} k={prog(t, t3 + 0.35, 0.4)} cor={DS.cor.alerta.fundo} /></g>
           <Holofote x={540} chao={FLOOR} w={900} p={0.85} />
           <g transform="translate(720 1540)"><Geladeira /></g><Personagem t={t} x={360} y={FLOOR} s={0.84} v={VIS.comprador} seed={2} acentos={ac} humor="triste" olhar={0.6} />
         </>
       ),
-      html: (t) => (<><Etiqueta t={t} at={t3 + 0.1} x={540} y={500} texto="PORTA: 68 CM" cor="white" size={50} /><Etiqueta t={t} at={t3 + 0.45} x={540} y={700} texto="GELADEIRA: 70 CM" cor="white" size={50} /><Carimbo t={t} at={c.t_centimetros - 0.3} x={540} y={865} texto="FALTARAM 2 CM" cor="red" size={74} rot={-3} /></>),
+      html: (t) => (<><Etiqueta t={t} at={t3 + 0.1} x={540} y={470} texto="PORTA: 68 CM" cor="white" size={50} /><Etiqueta t={t} at={t3 + 0.45} x={540} y={640} texto="GELADEIRA: 70 CM" cor="white" size={50} /><Carimbo t={t} at={c.t_centimetros - 0.3} x={540} y={805} texto="FALTARAM 2 CM" cor="red" size={74} rot={-3} /></>),
       selo: (t) => <Selo t={t} at={t3 + 0.02} texto="EXEMPLO" cor="red" />,
     },
     {
@@ -118,7 +118,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           <g stroke={INK} strokeWidth={9}><rect x={90} y={1075} width={900} height={466} fill="#20263A" /><rect x={90} y={1510} width={900} height={32} fill="#3A3F4A" />{[190, 740].map((x) => <g key={x}><rect x={x} y={1180} width={160} height={330} fill="#59412F" /><circle cx={x + 136} cy={1350} r={9} fill="#F4F4F2" /></g>)}</g>
           <g transform={`translate(545 1530) scale(${1 + 0.012 * Math.sin(t * 3)} ${1 + 0.02 * Math.sin(t * 3)})`}><Geladeira manta /></g>
           <Pop t={t} at={t4 - 0.1} x={540} y={650}><g><circle r={150} fill="#0C1430" stroke={INK} strokeWidth={10} /><path d="M40 -92 A96 96 0 1 0 92 40 A76 76 0 0 1 40 -92 Z" fill="#E8E2D6" /></g></Pop>
-          {[0, 1, 2].map((i) => { const k = ((t - t4) * 0.55 + i / 3) % 1; return <text key={i} x={700 + 90 * k + i * 12} y={1090 - 150 * k} fontFamily={F.sans} fontWeight={800} fontSize={56 + 30 * k} fill="#F4F4F2" stroke={INK} strokeWidth={8} paintOrder="stroke" opacity={1 - k}>Z</text>; })}
+          {[0, 1, 2].map((i) => { const k = ((t - t4) * 0.55 + i / 3) % 1; return <text key={i} x={720 + 90 * k + i * 12} y={740 - 190 * k} fontFamily={F.sans} fontWeight={800} fontSize={56 + 30 * k} fill="#F4F4F2" stroke={INK} strokeWidth={8} paintOrder="stroke" opacity={1 - k}>Z</text>; })}
         </>
       ),
       html: (t) => <Etiqueta t={t} at={c.p_dormiu - 0.1} x={540} y={870} texto="DORMIU NO CORREDOR" cor="white" size={52} />,
@@ -128,12 +128,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "5 a foto chega", a: t5, b: t6, clima: "conflito", vin: 0.84, push: 0.014, hits: [c.p_foto, c.p_corretor], punch: [{ at: c.p_corretor, s: 1.06 }],
       svg: (t) => (
         <>
-          <Pop t={t} at={c.p_foto - 0.5} x={540} y={655} rot={-3}><g stroke={INK} strokeWidth={10}><rect x={-190} y={-225} width={380} height={450} rx={26} fill="#F4F4F2" /><rect x={-160} y={-195} width={320} height={340} fill="#20263A" /><rect x={-160} y={125} width={320} height={20} fill="#3A3F4A" /><g transform="translate(0 135) scale(0.68)"><Geladeira manta /></g></g></Pop>
+          <Pop t={t} at={c.p_foto - 0.5} x={540} y={635} rot={-3}><g transform="scale(0.88)" stroke={INK} strokeWidth={10}><rect x={-190} y={-225} width={380} height={450} rx={26} fill="#F4F4F2" /><rect x={-160} y={-195} width={320} height={340} fill="#20263A" /><rect x={-160} y={125} width={320} height={20} fill="#3A3F4A" /><g transform="translate(0 135) scale(0.68)"><Geladeira manta /></g></g></Pop>
           <Holofote x={540} chao={FLOOR} w={700} p={0.85} />
           <Personagem t={t} x={540} y={FLOOR} s={0.88} v={VIS.A} seed={3} acentos={ac} humor={t > c.p_corretor - 0.2 ? "espanto" : "neutro"} olhar={0} braco={gesto(t, c.p_foto - 0.4, 10, 60)} item={<Fone />} />
         </>
       ),
-      html: (t) => <Etiqueta t={t} at={c.p_corretor - 0.1} x={540} y={855} texto="“E AGORA?”" cor="red" size={56} />,
+      html: (t) => <Etiqueta t={t} at={c.p_corretor - 0.1} x={540} y={842} texto="“E AGORA?”" cor="red" size={56} />,
       selo: (t) => <Selo t={t} at={t5 + 0.02} texto="QUEM RECEBEU?" cor="red" />,
     },
     {

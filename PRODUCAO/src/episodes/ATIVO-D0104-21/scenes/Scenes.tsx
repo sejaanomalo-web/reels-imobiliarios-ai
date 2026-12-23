@@ -56,7 +56,7 @@ const Mesa: React.FC = () => <g stroke={INK} strokeWidth={10} strokeLinejoin="ro
 export const makeShots = (tl: Timeline): Shot[] => {
   const c = tl.cues;
   const ac = acentosDe(tl.captions);
-  const t2 = c.t_terca - 0.45;
+  const t2 = c.t_terca - 0.1;
   const t3 = c.t_quinta - 0.4;
   const t4 = c.p_parkinson - 1.45;
   const t5 = c.v_precisava - 0.95;
@@ -72,13 +72,13 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "1 segunda a sexta", a: 0, b: t2, clima: "evento", vin: 0.8, push: 0.014, hits: [c.h_segunda, c.h_sexta], punch: [{ at: c.h_sexta, s: 1.06 }],
       svg: (t) => (
         <>
-          {D.map((d, i) => { const at = i === 0 ? -0.2 : c.h_sexta - 0.5 + i * 0.12; return <g key={d} transform={`translate(${172 + i * 184} ${620}) rotate(${-3 + i * 1.5})`}><Dia d={d} on={t > at ? 1 : 0} s={t > at ? 1 + 0.12 * Math.exp(-(t - at) * 6) : 0.94} /></g>; })}
+          {D.map((d, i) => { const at = i === 0 ? -0.2 : c.h_sexta - 0.85 + i * 0.12; return <g key={d} transform={`translate(${172 + i * 184} ${620}) rotate(${-3 + i * 1.5})`}><Dia d={d} on={t > at ? 1 : 0} s={t > at ? 1 + 0.12 * Math.exp(-(t - at) * 6) : 0.94} /></g>; })}
           <Holofote x={540} chao={FLOOR} w={900} p={0.85} />
           <Personagem t={t} x={540} y={FLOOR - 40} s={0.84} v={VIS.A} seed={3} acentos={ac} humor={t > c.h_sexta - 0.2 ? "triste" : "feliz"} />
           <Mesa />
         </>
       ),
-      html: (t) => (<><Etiqueta t={t} at={c.h_segunda - 0.1} x={200} y={800} texto="COMEÇOU" cor="white" size={42} /><Etiqueta t={t} at={c.h_sexta - 0.05} x={870} y={800} texto="PRONTO" cor="red" size={48} /></>),
+      html: (t) => (<><Etiqueta t={t} at={c.h_segunda - 0.1} x={200} y={800} texto="COMEÇOU" cor="white" size={42} /><Etiqueta t={t} at={c.h_sexta - 0.3} x={870} y={800} texto="PRONTO" cor="red" size={48} /></>),
       selo: (t) => <Selo t={t} at={0.02} texto="1 ANÚNCIO" />,
     },
     {
@@ -136,12 +136,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "6 dê menos tempo", a: t6, b: t7, clima: "explicacao", vin: 0.78, push: 0.012, hits: [c.a_menos, c.a_quarenta], punch: [{ at: c.a_quarenta, s: 1.05 }],
       svg: (t) => { const q = t > c.a_quarenta - 0.35; return (
         <>
-          {q ? <Pop t={t} at={c.a_quarenta - 0.35} x={540} y={650}><Relogio f={[0, 0, 0]} t={t} s={0.92} /></Pop> : <g transform="translate(540 655)"><Caixa w={640 - 330 * prog(t, c.a_menos - 0.2, 0.5)} k={1} t={t} /></g>}
+          {q ? <Pop t={t} at={c.a_quarenta - 0.35} x={540} y={610}><Relogio f={[0, 0, 0]} t={t} s={0.82} /></Pop> : <g transform="translate(540 655)"><Caixa w={640 - 330 * prog(t, c.a_menos - 0.2, 0.5)} k={1} t={t} /></g>}
           <Holofote x={540} chao={FLOOR} w={760} p={0.85} />
           <Personagem t={t} x={540} y={FLOOR} s={0.86} v={VIS.A} seed={3} acentos={ac} humor="feliz" braco={gesto(t, c.a_menos - 0.3, 10, 120)} bracoE={-gesto(t, c.a_menos - 0.3, 10, 120)} />
         </>
       ); },
-      html: (t) => (t > c.a_quarenta - 0.3 ? <Etiqueta t={t} at={c.a_quarenta - 0.1} x={540} y={880} texto="40 MINUTOS" cor="green" size={66} /> : <Etiqueta t={t} at={c.a_menos - 0.1} x={540} y={860} texto="MENOS TEMPO" cor="green" size={56} />),
+      html: (t) => (t > c.a_quarenta - 0.3 ? <Etiqueta t={t} at={c.a_quarenta - 0.1} x={540} y={830} texto="40 MINUTOS" cor="green" size={66} /> : <Etiqueta t={t} at={c.a_menos - 0.1} x={540} y={860} texto="MENOS TEMPO" cor="green" size={56} />),
       selo: (t) => <Selo t={t} at={t6 + 0.02} texto="ENCOLHA A CAIXA" cor="green" />,
     },
     {
