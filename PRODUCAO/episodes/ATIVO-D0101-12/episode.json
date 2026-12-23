@@ -54,8 +54,8 @@
   {
    "id": "s2",
    "scene": "noite",
-   "text": "Às dez, ele ia ouvir a rua. De madrugada, o elevador e o cachorro do vizinho. Às seis, ia saber se o sol bate na cama.",
-   "caption": "Às *dez,* | ele ia ouvir | a *rua.* | De madrugada, | o *elevador* e | o *cachorro* do | vizinho. | Às *seis,* | ia saber se | o *sol* bate | na cama.",
+   "text": "Às dez, ele ouviria a rua. De madrugada, o elevador e o cachorro do vizinho. Às seis, ia saber se o sol bate na cama.",
+   "caption": "Às *dez,* | ele ouviria a | *rua.* | De madrugada, | o *elevador* e | o *cachorro* do | vizinho. | Às *seis,* | ia saber se | o *sol* bate | na cama.",
    "pauseAfter": 0.3
   },
   {
@@ -551,8 +551,9 @@
   "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
   "trilhaPlanejada": "T03"
  },
- "formato": "maquete-3d",
- "sistemaVisual": "1.0.0",
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D",
  "grade": {
   "territorio": "e-se",
   "origem": "pesquisa",
@@ -567,7 +568,6 @@
   "slot": "12:00",
   "arquivo": "PRODUCAO/grade/2027-01-01.json"
  },
- "modelos4": true,
- "modelo": 4,
- "modeloNome": "Maquete 3D"
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0"
 }

@@ -22,7 +22,7 @@
 ### GANCHO
 FALA: E se o cliente pudesse dormir uma noite no apartamento antes de comprar?
 ### TAKE 01
-FALA: Às dez, ele ia ouvir a rua. De madrugada, o elevador e o cachorro do vizinho. Às seis, ia saber se o sol bate na cama.
+FALA: Às dez, ele ouviria a rua. De madrugada, o elevador e o cachorro do vizinho. Às seis, ia saber se o sol bate na cama.
 ### TAKE 02
 FALA: Uma visita de vinte minutos não mostra nada disso. Ele só descobre na primeira semana, quando já comprou.
 ### VIRADA

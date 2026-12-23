@@ -1,10 +1,11 @@
 import React from "react";
 import type { Timeline } from "../../types";
 import { A, aa } from "../../NOV26/kit";
+import { prog } from "../../../lib/anim";
 import { DS, F } from "../../../theme";
 import {
-  CamCartoon, Carimbo, Checklist, type Clima, Etiqueta, Flash, Holofote,
-  Personagem, Pop, Raios, Selo, VIS, acentosDe, gesto, pop, prog,
+  CamCartoon, Carimbo, type Clima, Etiqueta, Flash, Holofote,
+  Personagem, Pop, Raios, Selo, VIS, acentosDe, gesto, pop,
 } from "../../../estilos/cartoon";
 
 /**
@@ -26,7 +27,7 @@ const PIPS: Record<number, [number, number][]> = {
   1: [[0, 0]], 2: [[-1, -1], [1, 1]], 3: [[-1, -1], [0, 0], [1, 1]], 4: [[-1, -1], [1, -1], [-1, 1], [1, 1]],
   5: [[-1, -1], [1, -1], [0, 0], [-1, 1], [1, 1]], 6: [[-1, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [1, 1]],
 };
-const Dado: React.FC<{ n: number; s?: number; cor?: "branco" | "verde" | "vermelho"; rot?: number }> = ({ n, s = 1, cor = "branco", rot = 0 }) => (
+export const Dado: React.FC<{ n: number; s?: number; cor?: "branco" | "verde" | "vermelho"; rot?: number }> = ({ n, s = 1, cor = "branco", rot = 0 }) => (
   <g transform={`scale(${s}) rotate(${rot})`}>
     <rect x={-100} y={-100} width={200} height={200} rx={36} fill={cor === "verde" ? A.hex : cor === "vermelho" ? DS.cor.alerta.fundo : "#F4F4F2"} stroke={INK} strokeWidth={11} />
     {PIPS[n].map(([x, y], i) => <circle key={i} cx={x * 52} cy={y * 52} r={19} fill={cor === "vermelho" ? "#fff" : INK} />)}
@@ -79,7 +80,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
   const c = tl.cues;
   const ac = acentosDe(tl.captions);
   const t2 = c.h_melhor - 1.35;
-  const t3 = c.t_seis - 1.35;
+  const t3 = c.t_seis - 1.8;
   const t4 = c.p_pessimo - 1.0;
   const t5 = c.p_anuncio - 0.75;
   const t6 = c.p_melhora - 0.85;
@@ -177,7 +178,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           <Personagem t={t} x={540} y={FLOOR} s={0.76} v={VIS.A} acentos={ac} humor="neutro" braco={gesto(t, c.v_sorte - 0.3, 10, 100)} bracoE={-gesto(t, c.v_mistura - 0.2, 10, 100)} />
         </>
       ),
-      html: (t) => (<><Etiqueta t={t} at={c.v_mistura} x={215} y={690} texto="TRABALHO" cor="green" size={40} /><Etiqueta t={t} at={c.v_sorte - 0.05} x={860} y={820} texto="SORTE" cor="white" size={40} /><Etiqueta t={t} at={c.v_pouco - 0.15} x={540} y={1470} texto="SOZINHO, ENSINA POUCO" cor="red" size={46} /></>),
+      html: (t) => (<><Etiqueta t={t} at={c.v_mistura} x={228} y={690} texto="TRABALHO" cor="green" size={40} /><Etiqueta t={t} at={c.v_sorte - 0.05} x={860} y={820} texto="SORTE" cor="white" size={40} /><Etiqueta t={t} at={c.v_pouco - 0.15} x={540} y={1470} texto="SOZINHO, ENSINA POUCO" cor="red" size={46} /></>),
       selo: (t) => <Selo t={t} at={t7 + 0.02} texto="A VIRADA" cor="green" />,
     },
     {

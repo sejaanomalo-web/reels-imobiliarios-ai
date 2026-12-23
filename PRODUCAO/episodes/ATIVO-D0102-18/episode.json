@@ -1,0 +1,566 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0102-18",
+ "lote": "D0102",
+ "title": "A roda de Florence",
+ "outputDir": "ATIVO_D0102_18",
+ "deliverables": {
+  "final": "ATIVO_D0102_18_FINAL.mp4",
+  "narration": "ATIVO_D0102_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0102_18_legendas.srt",
+  "cover": "ATIVO_D0102_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-02/ATIVO-D0102-18_a_roda_de_florence.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Em mil oitocentos e cinquenta e oito, uma enfermeira trocou a tabela por um desenho.",
+   "caption": "Em mil oitocentos | e cinquenta e | oito, | uma *enfermeira* trocou | a *tabela* por | um *desenho.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "tabelas",
+   "text": "Na guerra, os soldados morriam mais de doença do que de ferimento. Os números estavam nos relatórios. Mas quem ia ler tantas tabelas?",
+   "caption": "Na *guerra,* | os soldados morriam | mais de *doença* | do que de | *ferimento.* | Os números estavam | nos *relatórios.* | Mas quem ia | ler tantas *tabelas?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "roda",
+   "text": "Florence Nightingale desenhou uma roda. Cada fatia era um mês, e a parte maior mostrava as mortes que dava para evitar. O desenho chegou até a rainha.",
+   "caption": "*Florence* Nightingale desenhou | uma *roda.* | Cada *fatia* era | um mês, | e a parte | *maior* mostrava as | mortes que dava | para *evitar.* | O desenho chegou | até a *rainha.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Os números eram os mesmos. Só que agora todo mundo enxergava.",
+   "caption": "Os *números* eram | os mesmos. | Só que agora | todo mundo *enxergava.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Com o proprietário, faça igual. Em vez de dizer que está caro, desenhe uma régua com os preços dos imóveis parecidos da rua. E marque o dele.",
+   "caption": "Com o *proprietário,* | faça igual. | Em vez de | dizer que está | *caro,* | desenhe uma *régua* | com os preços | dos imóveis *parecidos* | da rua. | E *marque* o | dele.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Ele vê sozinho onde está, e a conversa muda.",
+   "caption": "Ele vê *sozinho* | onde está, | e a *conversa* | muda.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "tabelas": 0.35,
+  "roda": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_enfermeira": {
+   "seg": "s1",
+   "word": "enfermeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_tabela": {
+   "seg": "s1",
+   "word": "tabela",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_desenho": {
+   "seg": "s1",
+   "word": "desenho",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_guerra": {
+   "seg": "s2",
+   "word": "guerra",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_doenca": {
+   "seg": "s2",
+   "word": "doença",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_ferimento": {
+   "seg": "s2",
+   "word": "ferimento",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_relatorios": {
+   "seg": "s2",
+   "word": "relatórios",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tabelas": {
+   "seg": "s2",
+   "word": "tabelas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_florence": {
+   "seg": "s3",
+   "word": "Florence",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_roda": {
+   "seg": "s3",
+   "word": "roda",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_fatia": {
+   "seg": "s3",
+   "word": "fatia",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_maior": {
+   "seg": "s3",
+   "word": "maior",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_evitar": {
+   "seg": "s3",
+   "word": "evitar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_rainha": {
+   "seg": "s3",
+   "word": "rainha",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_numeros": {
+   "seg": "s4",
+   "word": "números",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_enxergava": {
+   "seg": "s4",
+   "word": "enxergava",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proprietario": {
+   "seg": "s5",
+   "word": "proprietário",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_caro": {
+   "seg": "s5",
+   "word": "caro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_regua": {
+   "seg": "s5",
+   "word": "régua",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_parecidos": {
+   "seg": "s5",
+   "word": "parecidos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_marque": {
+   "seg": "s5",
+   "word": "marque",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_sozinho": {
+   "seg": "s6",
+   "word": "sozinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_conversa": {
+   "seg": "s6",
+   "word": "conversa",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_enfermeira",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_desenho",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_doenca",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_relatorios",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_florence",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_fatia",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_evitar",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_numeros",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_enxergava",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_proprietario",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_regua",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_marque",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_sozinho",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_conversa",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_tabela",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_numeros",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_sozinho",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T02.",
+  "trilhaPlanejada": "T02"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia ('Florence Nightingale': diagrama de 1858 das causas de mortalidade no exército); McGill Office for Science and Society; History of Information (diagramas publicados em 1858 e enviados à rainha Vitória); consultados em 23/12/2026. Fatias do vídeo são ilustrativas, não os valores do diagram",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "pictograma: hipótese/ideia abstrata com um só acento que acende.",
+  "justificativaHorario": "18h: história para o fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cliente em 21/12). arco emocional.",
+  "data": "2027-01-02",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-02.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}

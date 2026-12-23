@@ -1,10 +1,11 @@
 import React from "react";
 import type { Timeline } from "../../types";
 import { A, aa } from "../../NOV26/kit";
+import { prog } from "../../../lib/anim";
 import { F } from "../../../theme";
 import {
   CamCartoon, Carimbo, Checklist, type Clima, Etiqueta, Flash, Holofote,
-  Personagem, Pop, Raios, Selo, VIS, acentosDe, gesto, pop, prog,
+  Personagem, Pop, Raios, Selo, VIS, acentosDe, gesto, pop,
 } from "../../../estilos/cartoon";
 
 /**
@@ -22,7 +23,7 @@ export type Shot = {
 
 const INK = "#16181D";
 /** Prédio com portaria. */
-const Edificio: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Edificio: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-150} y={-470} width={300} height={470} fill="#4A5160" stroke={INK} strokeWidth={9} />
     {[0, 1, 2].map((l) => [0, 1, 2].map((k) => <rect key={`${l}${k}`} x={-116 + k * 84} y={-436 + l * 98} width={62} height={62} fill={(l + k) % 3 === 0 ? "#E9E2D6" : "#8FA7B8"} stroke={INK} strokeWidth={6} />))}
@@ -31,7 +32,7 @@ const Edificio: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 
   </g>
 );
 /** Caminhão de mudança visto de lado; rodas giram com o deslocamento. */
-const Caminhao: React.FC<{ x: number; y: number; s?: number; roda?: number }> = ({ x, y, s = 1, roda = 0 }) => (
+export const Caminhao: React.FC<{ x: number; y: number; s?: number; roda?: number }> = ({ x, y, s = 1, roda = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-250} y={-250} width={330} height={200} rx={10} fill="#D7883A" stroke={INK} strokeWidth={9} />
     <text x={-85} y={-130} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={54} fill="#fff" stroke={INK} strokeWidth={9} paintOrder="stroke">MUDANÇA</text>
@@ -55,7 +56,7 @@ const Placa: React.FC<{ t: number; a1: number; a2: number }> = ({ t, a1, a2 }) =
     {[["SEGUNDA A SEXTA", a1], ["COM HORÁRIO MARCADO", a2]].map(([k, at], i) => { const p = pop(t, at as number); return p > 0.01 ? <text key={i} y={6 + i * 104} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={i ? 48 : 60} fill={INK} opacity={Math.min(1, p * 3)}>{k}</text> : null; })}
   </g>
 );
-const PORTEIRO = { ...VIS.lider, terno: "#2C3E66", sombraTerno: "#22314F", gravata: "#22252C", pele: "#9A6444", cabelo: "#151012" };
+export const PORTEIRO = { ...VIS.lider, terno: "#2C3E66", sombraTerno: "#22314F", gravata: "#22252C", pele: "#9A6444", cabelo: "#151012" };
 
 export const makeShots = (tl: Timeline): Shot[] => {
   const c = tl.cues;
@@ -145,7 +146,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
           <Holofote x={300} chao={FLOOR} w={520} p={0.85} /><Holofote x={790} chao={FLOOR} w={520} p={0.85} />
           <g transform="translate(540 660)">
             {[0, 1, 2].map((i) => { const k = ((t * 0.9 + i / 3) % 1); return <circle key={i} r={110 + 130 * k} fill="none" stroke="#F4F4F2" strokeWidth={8} opacity={(1 - k) * 0.7 * prog(t, c.p_ligou - 0.3, 0.2)} />; })}
-            <g transform={`rotate(${t > c.p_ligou - 0.3 ? 7 * Math.sin(t * 34) : 0})`}><rect x={-86} y={-150} width={172} height={300} rx={28} fill="#22252C" stroke={INK} strokeWidth={10} /><rect x={-68} y={-122} width={136} height={240} rx={10} fill="#2C3E66" /><circle cy={-34} r={36} fill="#D7883A" stroke={INK} strokeWidth={6} /><circle cy={72} r={28} fill={A.hex} /></g>
+            <g transform={`rotate(${t > c.p_ligou - 0.3 ? 7 * Math.sin(t * 34) : 0})`}><rect x={-86} y={-150} width={172} height={300} rx={28} fill="#22252C" stroke={INK} strokeWidth={10} /><rect x={-68} y={-122} width={136} height={240} rx={10} fill="#2C3E66" /><circle cy={-52} r={19} fill="#F4F4F2" /><path d="M-36 6 q0 -34 36 -34 q36 0 36 34 Z" fill="#F4F4F2" /><text y={38} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={25} fill="#fff">CLIENTE</text><circle cy={80} r={27} fill={A.hex} /><path d="M-13 76 q13 -13 26 0 l-3 8 l-7 -2 v-4 q-3 -1 -6 0 v4 l-7 2 Z" fill={INK} /></g>
           </g>
           <Personagem t={t} x={290} y={FLOOR} s={0.76} v={VIS.comprador} seed={2} acentos={ac} humor="bravo" olhar={0.6} braco={60} item={<Fone />} />
           <Personagem t={t} x={790} y={FLOOR} s={0.76} v={VIS.A} flip humor={t > c.p_ligou ? "espanto" : "feliz"} olhar={-0.6} braco={gesto(t, c.p_ligou, 10, 60)} item={<Fone />} />
