@@ -169,11 +169,11 @@ export const Bloco: React.FC<{ pos: V3; tam: V3; mat?: Mat; surge?: number; acen
   </group>
 );
 
-/** Casa de maquete (corpo + telhado em prisma + porta e janelas escuras). */
-export const Casa: React.FC<{ pos: V3; escala?: number; rot?: number; surge?: number; acende?: number; mat?: Mat }> = ({ pos, escala = 1, rot = 0, surge = 1, acende = 0, mat = "argila" }) => (
+/** Casa de maquete (corpo + telhado em prisma + porta e janelas escuras). `duasAguas`: cumeeira para cima (use em vídeo novo; o padrão antigo fica igual nos entregues). */
+export const Casa: React.FC<{ pos: V3; escala?: number; rot?: number; surge?: number; acende?: number; mat?: Mat; duasAguas?: boolean }> = ({ pos, escala = 1, rot = 0, surge = 1, acende = 0, mat = "argila", duasAguas = false }) => (
   <group position={pos} rotation={[0, rot, 0]} scale={[escala, escala * brota(surge), escala]} visible={surge > 0.001}>
     <mesh position={[0, 0.5, 0]} castShadow receiveShadow><boxGeometry args={[1.2, 1, 1]} /><Material mat={mat} acende={acende} /></mesh>
-    <mesh position={[0, 1.28, 0]} rotation={[0, 0, Math.PI / 2]} castShadow><cylinderGeometry args={[0.62, 0.62, 1.04, 3]} /><Material mat="grafite" acende={acende * 0.6} /></mesh>
+    <mesh position={[0, 1.28, 0]} rotation={[duasAguas ? -Math.PI / 2 : 0, 0, Math.PI / 2]} castShadow><cylinderGeometry args={duasAguas ? [0.64, 0.64, 1.3, 3] : [0.62, 0.62, 1.04, 3]} /><Material mat="grafite" acende={acende * 0.6} /></mesh>
     <mesh position={[0, 0.32, 0.505]}><boxGeometry args={[0.26, 0.5, 0.02]} /><meshStandardMaterial color={C.surface} roughness={1} /></mesh>
     {[-0.36, 0.36].map((x) => <mesh key={x} position={[x, 0.6, 0.505]}><boxGeometry args={[0.22, 0.2, 0.02]} /><meshStandardMaterial color={C.surface} roughness={1} /></mesh>)}
   </group>

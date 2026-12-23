@@ -1,0 +1,623 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D1231-15",
+ "lote": "D1231",
+ "title": "O vinho elegante",
+ "outputDir": "ATIVO_D1231_15",
+ "deliverables": {
+  "final": "ATIVO_D1231_15_FINAL.mp4",
+  "narration": "ATIVO_D1231_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D1231_15_legendas.srt",
+  "cover": "ATIVO_D1231_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-31/ATIVO-D1231-15_o_vinho_elegante.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Que gosto tem um vinho elegante? Ninguém sabe dizer.",
+   "caption": "Que *gosto* tem | um vinho *elegante?* | *Ninguém* sabe dizer.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "lista",
+   "text": "Em mil novecentos e oitenta e quatro, uma professora da Califórnia e seus colegas publicaram uma lista de aromas para os provadores. No lugar do elogio, entraram palavras como limão, morango e pimenta.",
+   "caption": "Em mil novecentos | e *oitenta* e | quatro, | uma *professora* da | Califórnia e seus | colegas publicaram uma | lista de *aromas* | para os provadores. | No lugar do | *elogio,* | entraram palavras como | *limão,* | *morango* e *pimenta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "efeito",
+   "text": "Quem lê elegante imagina qualquer coisa. Quem lê limão já sabe o que esperar.",
+   "caption": "Quem lê *elegante* | imagina *qualquer* coisa. | Quem lê *limão* | já sabe o | que esperar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O seu anúncio também tem vinho elegante: amplo, bem localizado, iluminado.",
+   "caption": "O seu *anúncio* | também tem vinho | elegante: | *amplo,* | bem *localizado,* | *iluminado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Troque cada elogio por algo que dá para ver ou medir. Amplo vira sala de trinta metros. Bem localizado vira padaria a duzentos metros. Iluminado vira sol da manhã na sala.",
+   "caption": "*Troque* cada elogio | por algo que | dá para ver | ou *medir.* | *Amplo* vira sala | de *trinta* metros. | Bem *localizado* vira | *padaria* a duzentos | metros. | *Iluminado* vira sol | da *manhã* na | sala.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Elogio, o cliente lê e esquece. Detalhe, ele imagina.",
+   "caption": "*Elogio,* | o cliente lê | e *esquece.* | *Detalhe,* | ele *imagina.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "lista": 0.35,
+  "efeito": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_gosto": {
+   "seg": "s1",
+   "word": "gosto",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_elegante": {
+   "seg": "s1",
+   "word": "elegante",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_ninguem": {
+   "seg": "s1",
+   "word": "Ninguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_oitenta": {
+   "seg": "s2",
+   "word": "oitenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_professora": {
+   "seg": "s2",
+   "word": "professora",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_aromas": {
+   "seg": "s2",
+   "word": "aromas",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_elogio": {
+   "seg": "s2",
+   "word": "elogio",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_limao": {
+   "seg": "s2",
+   "word": "limão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_morango": {
+   "seg": "s2",
+   "word": "morango",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_pimenta": {
+   "seg": "s2",
+   "word": "pimenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_elegante": {
+   "seg": "s3",
+   "word": "elegante",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_qualquer": {
+   "seg": "s3",
+   "word": "qualquer",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_limao": {
+   "seg": "s3",
+   "word": "limão",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_anuncio": {
+   "seg": "s4",
+   "word": "anúncio",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_amplo": {
+   "seg": "s4",
+   "word": "amplo",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_localizado": {
+   "seg": "s4",
+   "word": "localizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_iluminado": {
+   "seg": "s4",
+   "word": "iluminado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_troque": {
+   "seg": "s5",
+   "word": "Troque",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_medir": {
+   "seg": "s5",
+   "word": "medir",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_amplo": {
+   "seg": "s5",
+   "word": "Amplo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_trinta": {
+   "seg": "s5",
+   "word": "trinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_localizado": {
+   "seg": "s5",
+   "word": "localizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_padaria": {
+   "seg": "s5",
+   "word": "padaria",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_iluminado": {
+   "seg": "s5",
+   "word": "Iluminado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_manha": {
+   "seg": "s5",
+   "word": "manhã",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_elogio": {
+   "seg": "s6",
+   "word": "Elogio",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_esquece": {
+   "seg": "s6",
+   "word": "esquece",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_detalhe": {
+   "seg": "s6",
+   "word": "Detalhe",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_imagina": {
+   "seg": "s6",
+   "word": "imagina",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_gosto",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_ninguem",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_professora",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_elogio",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_morango",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_elegante",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_limao",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_amplo",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_localizado",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_iluminado",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_medir",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_trinta",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_padaria",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_manha",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_esquece",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_detalhe",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_imagina",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_elegante",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_anuncio",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_elogio",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia ('Ann C. Noble'), consultada em 23/12/2026, com referência a Noble et al., 'Progress Towards a Standardized System of Wine Aroma Terminology', American Journal of Enology and Viticulture, 1984, 35(2), 107–109; winearomawheel.com e Scientific American (roda com termos específicos, como limã",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: cotas, rotas e chamadas são a linguagem do assunto.",
+  "justificativaHorario": "15h: prática de fora do mercado, tarde de captação.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2026-12-31",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2026-12-31.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

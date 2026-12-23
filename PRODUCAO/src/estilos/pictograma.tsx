@@ -282,7 +282,7 @@ export const Pilula: React.FC<{ t: number; at: number; x: number; y: number; tex
  * Título cinematográfico: cada letra sai do desfoque (14 px → 0) com 0,045 s de defasagem, brilho suave; some em `ate`
  * desfocando inteiro em 0,45 s. Linhas: [{texto, cor: "branco"|"verde"|"vermelho"}]. Maiúsculas, Manrope 800.
  */
-export const TituloNoir: React.FC<{ t: number; at: number; ate?: number; linhas: { texto: string; cor?: "branco" | "verde" | "vermelho"; size?: number }[]; top?: number; size?: number }> = ({ t, at, ate, linhas, top = 300, size = 104 }) => {
+export const TituloNoir: React.FC<{ t: number; at: number; ate?: number; linhas: { texto: string; cor?: "branco" | "verde" | "vermelho"; size?: number }[]; top?: number; size?: number; /** espaço extra (px) entre as linhas, para acento de maiúscula não encostar na linha de cima */ respiro?: number }> = ({ t, at, ate, linhas, top = 300, size = 104, respiro = 0 }) => {
   if (t < at - 0.05) return null;
   const sai = ate !== undefined ? prog(t, ate, 0.45, ease.in) : 0;
   if (sai >= 1) return null;
@@ -293,7 +293,7 @@ export const TituloNoir: React.FC<{ t: number; at: number; ate?: number; linhas:
         const cor = l.cor === "verde" ? A.hex : l.cor === "vermelho" ? NOIR.vermelho : NOIR.branco;
         const sz = l.size ?? (li === 0 ? size : size * 0.78);
         return (
-          <div key={li} style={{ fontSize: sz, color: cor, textShadow: l.cor === "verde" ? `0 0 34px ${aa(0.45)}` : "0 0 30px rgba(255,255,255,0.28)", whiteSpace: "nowrap" }}>
+          <div key={li} style={{ fontSize: sz, color: cor, marginTop: li > 0 ? respiro : 0, textShadow: l.cor === "verde" ? `0 0 34px ${aa(0.45)}` : "0 0 30px rgba(255,255,255,0.28)", whiteSpace: "nowrap" }}>
             {l.texto.split("").map((ch, ci) => {
               const k = prog(t, at + (idx++) * 0.045, 0.32, ease.out);
               return <span key={ci} style={{ display: "inline-block", opacity: k, filter: k < 1 ? `blur(${(1 - k) * 14}px)` : undefined, whiteSpace: "pre" }}>{ch}</span>;
