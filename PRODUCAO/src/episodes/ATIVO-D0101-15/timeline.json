@@ -1,0 +1,1079 @@
+{
+ "id": "ATIVO-D0101-15",
+ "title": "Cada farol pisca de um jeito",
+ "fps": 30,
+ "duration": 44.8,
+ "durationInFrames": 1344,
+ "narrationEnd": 42.584,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 2.83
+  },
+  {
+   "id": "farol",
+   "start": 2.83,
+   "end": 12.7
+  },
+  {
+   "id": "iguais",
+   "start": 12.7,
+   "end": 16.49
+  },
+  {
+   "id": "virada",
+   "start": 16.49,
+   "end": 22.745
+  },
+  {
+   "id": "acao",
+   "start": 22.745,
+   "end": 33.925
+  },
+  {
+   "id": "desfecho",
+   "start": 33.925,
+   "end": 37.645
+  },
+  {
+   "id": "cta",
+   "start": 37.645,
+   "end": 44.8
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que cada farol pisca de um jeito diferente?",
+   "start": 0.12,
+   "end": 2.66
+  },
+  {
+   "id": "s2",
+   "scene": "farol",
+   "text": "Porque, no escuro, o navegante precisa saber qual farol está vendo. Um dá um clarão longo. Outro, dois curtos. O ritmo de cada um está marcado no mapa.",
+   "start": 3.0,
+   "end": 12.4
+  },
+  {
+   "id": "s3",
+   "scene": "iguais",
+   "text": "Se todos piscassem iguais, seriam só luzes na costa.",
+   "start": 13.0,
+   "end": 16.03
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora olhe os anúncios do seu bairro. Muita luz, e todas piscando iguais.",
+   "start": 16.84,
+   "end": 22.49
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Escolha um ritmo seu e repita: o mesmo bairro, o mesmo dia, o mesmo tipo de informação. Por exemplo, toda quinta, quanto custa morar numa rua da região.",
+   "start": 23.0,
+   "end": 33.73
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem repete o mesmo sinal acaba reconhecido de longe.",
+   "start": 34.12,
+   "end": 37.41
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 37.88,
+   "end": 42.584
+  }
+ ],
+ "cues": {
+  "h_farol": 0.84,
+  "h_pisca": 1.32,
+  "h_diferente": 2.28,
+  "t_escuro": 3.48,
+  "t_navegante": 4.04,
+  "t_longo": 7.88,
+  "t_curtos": 9.16,
+  "t_ritmo": 10.2,
+  "t_mapa": 12.28,
+  "p_todos": 13.32,
+  "p_iguais": 14.2,
+  "p_luzes": 15.32,
+  "v_anuncios": 17.96,
+  "v_luz": 20.2,
+  "v_iguais": 22.12,
+  "a_ritmo": 23.72,
+  "a_bairro": 26.2,
+  "a_dia": 27.24,
+  "a_informacao": 28.92,
+  "a_quinta": 30.92,
+  "a_rua": 33.0,
+  "d_sinal": 35.48,
+  "d_reconhecido": 36.36,
+  "d_longe": 37.16,
+  "cta_quer": 37.88,
+  "cta_comment": 39.16,
+  "cta_word": 39.8,
+  "cta_tiles": 40.52,
+  "cta_sys": 41.32,
+  "cta_leads": 41.08,
+  "cta_atend": 41.72,
+  "cta_direct": 41.72,
+  "cta_end": 42.584
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 0.84,
+   "words": [
+    {
+     "text": "Por",
+     "start": 0.12,
+     "end": 0.36,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 0.36,
+     "end": 0.43,
+     "emph": false
+    },
+    {
+     "text": "cada",
+     "start": 0.6,
+     "end": 0.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 0.84,
+   "end": 1.88,
+   "words": [
+    {
+     "text": "farol",
+     "start": 0.84,
+     "end": 1.32,
+     "emph": true
+    },
+    {
+     "text": "pisca",
+     "start": 1.32,
+     "end": 1.72,
+     "emph": true
+    },
+    {
+     "text": "de",
+     "start": 1.72,
+     "end": 1.88,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.88,
+   "end": 3.0,
+   "words": [
+    {
+     "text": "um",
+     "start": 1.88,
+     "end": 1.96,
+     "emph": false
+    },
+    {
+     "text": "jeito",
+     "start": 1.96,
+     "end": 2.28,
+     "emph": false
+    },
+    {
+     "text": "diferente?",
+     "start": 2.28,
+     "end": 2.66,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.0,
+   "end": 3.32,
+   "words": [
+    {
+     "text": "Porque,",
+     "start": 3.0,
+     "end": 3.32,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.32,
+   "end": 3.96,
+   "words": [
+    {
+     "text": "no",
+     "start": 3.32,
+     "end": 3.48,
+     "emph": false
+    },
+    {
+     "text": "escuro,",
+     "start": 3.48,
+     "end": 3.96,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.96,
+   "end": 5.0,
+   "words": [
+    {
+     "text": "o",
+     "start": 3.96,
+     "end": 4.04,
+     "emph": false
+    },
+    {
+     "text": "navegante",
+     "start": 4.04,
+     "end": 4.68,
+     "emph": true
+    },
+    {
+     "text": "precisa",
+     "start": 4.68,
+     "end": 5.0,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.0,
+   "end": 6.04,
+   "words": [
+    {
+     "text": "saber",
+     "start": 5.0,
+     "end": 5.32,
+     "emph": false
+    },
+    {
+     "text": "qual",
+     "start": 5.32,
+     "end": 5.56,
+     "emph": false
+    },
+    {
+     "text": "farol",
+     "start": 5.56,
+     "end": 6.04,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.04,
+   "end": 6.76,
+   "words": [
+    {
+     "text": "está",
+     "start": 6.04,
+     "end": 6.2,
+     "emph": false
+    },
+    {
+     "text": "vendo.",
+     "start": 6.2,
+     "end": 6.33,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.76,
+   "end": 7.4,
+   "words": [
+    {
+     "text": "Um",
+     "start": 6.76,
+     "end": 7.0,
+     "emph": false
+    },
+    {
+     "text": "dá",
+     "start": 7.0,
+     "end": 7.24,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 7.24,
+     "end": 7.4,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.4,
+   "end": 8.44,
+   "words": [
+    {
+     "text": "clarão",
+     "start": 7.4,
+     "end": 7.88,
+     "emph": false
+    },
+    {
+     "text": "longo.",
+     "start": 7.88,
+     "end": 8.15,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.44,
+   "end": 8.84,
+   "words": [
+    {
+     "text": "Outro,",
+     "start": 8.44,
+     "end": 8.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.84,
+   "end": 9.96,
+   "words": [
+    {
+     "text": "dois",
+     "start": 8.84,
+     "end": 9.16,
+     "emph": false
+    },
+    {
+     "text": "curtos.",
+     "start": 9.16,
+     "end": 9.74,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.96,
+   "end": 10.92,
+   "words": [
+    {
+     "text": "O",
+     "start": 9.96,
+     "end": 10.2,
+     "emph": false
+    },
+    {
+     "text": "ritmo",
+     "start": 10.2,
+     "end": 10.68,
+     "emph": true
+    },
+    {
+     "text": "de",
+     "start": 10.68,
+     "end": 10.92,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.92,
+   "end": 11.56,
+   "words": [
+    {
+     "text": "cada",
+     "start": 10.92,
+     "end": 11.16,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 11.16,
+     "end": 11.4,
+     "emph": false
+    },
+    {
+     "text": "está",
+     "start": 11.4,
+     "end": 11.56,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 11.56,
+   "end": 12.75,
+   "words": [
+    {
+     "text": "marcado",
+     "start": 11.56,
+     "end": 12.04,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 12.04,
+     "end": 12.28,
+     "emph": false
+    },
+    {
+     "text": "mapa.",
+     "start": 12.28,
+     "end": 12.4,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.0,
+   "end": 14.2,
+   "words": [
+    {
+     "text": "Se",
+     "start": 13.0,
+     "end": 13.32,
+     "emph": false
+    },
+    {
+     "text": "todos",
+     "start": 13.32,
+     "end": 13.56,
+     "emph": true
+    },
+    {
+     "text": "piscassem",
+     "start": 13.56,
+     "end": 14.2,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.2,
+   "end": 14.68,
+   "words": [
+    {
+     "text": "iguais,",
+     "start": 14.2,
+     "end": 14.68,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.68,
+   "end": 15.72,
+   "words": [
+    {
+     "text": "seriam",
+     "start": 14.68,
+     "end": 15.08,
+     "emph": false
+    },
+    {
+     "text": "só",
+     "start": 15.08,
+     "end": 15.32,
+     "emph": false
+    },
+    {
+     "text": "luzes",
+     "start": 15.32,
+     "end": 15.72,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.72,
+   "end": 16.38,
+   "words": [
+    {
+     "text": "na",
+     "start": 15.72,
+     "end": 15.96,
+     "emph": false
+    },
+    {
+     "text": "costa.",
+     "start": 15.96,
+     "end": 16.03,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.84,
+   "end": 17.96,
+   "words": [
+    {
+     "text": "Agora",
+     "start": 16.84,
+     "end": 17.48,
+     "emph": false
+    },
+    {
+     "text": "olhe",
+     "start": 17.48,
+     "end": 17.55,
+     "emph": false
+    },
+    {
+     "text": "os",
+     "start": 17.8,
+     "end": 17.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.96,
+   "end": 18.84,
+   "words": [
+    {
+     "text": "anúncios",
+     "start": 17.96,
+     "end": 18.52,
+     "emph": true
+    },
+    {
+     "text": "do",
+     "start": 18.52,
+     "end": 18.68,
+     "emph": false
+    },
+    {
+     "text": "seu",
+     "start": 18.68,
+     "end": 18.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.84,
+   "end": 19.41,
+   "words": [
+    {
+     "text": "bairro.",
+     "start": 18.84,
+     "end": 19.06,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.64,
+   "end": 20.84,
+   "words": [
+    {
+     "text": "Muita",
+     "start": 19.64,
+     "end": 20.2,
+     "emph": false
+    },
+    {
+     "text": "luz,",
+     "start": 20.2,
+     "end": 20.67,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 20.84,
+   "end": 22.12,
+   "words": [
+    {
+     "text": "e",
+     "start": 20.84,
+     "end": 21.0,
+     "emph": false
+    },
+    {
+     "text": "todas",
+     "start": 21.16,
+     "end": 21.48,
+     "emph": false
+    },
+    {
+     "text": "piscando",
+     "start": 21.48,
+     "end": 22.12,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 22.12,
+   "end": 22.84,
+   "words": [
+    {
+     "text": "iguais.",
+     "start": 22.12,
+     "end": 22.49,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.0,
+   "end": 24.2,
+   "words": [
+    {
+     "text": "Escolha",
+     "start": 23.0,
+     "end": 23.07,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 23.64,
+     "end": 23.72,
+     "emph": false
+    },
+    {
+     "text": "ritmo",
+     "start": 23.72,
+     "end": 24.2,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.2,
+   "end": 25.26,
+   "words": [
+    {
+     "text": "seu",
+     "start": 24.2,
+     "end": 24.4,
+     "emph": false
+    },
+    {
+     "text": "e",
+     "start": 24.68,
+     "end": 24.84,
+     "emph": false
+    },
+    {
+     "text": "repita:",
+     "start": 24.84,
+     "end": 24.91,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.64,
+   "end": 26.68,
+   "words": [
+    {
+     "text": "o",
+     "start": 25.64,
+     "end": 25.88,
+     "emph": false
+    },
+    {
+     "text": "mesmo",
+     "start": 25.88,
+     "end": 26.2,
+     "emph": false
+    },
+    {
+     "text": "bairro,",
+     "start": 26.2,
+     "end": 26.68,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.68,
+   "end": 27.8,
+   "words": [
+    {
+     "text": "o",
+     "start": 26.68,
+     "end": 26.92,
+     "emph": false
+    },
+    {
+     "text": "mesmo",
+     "start": 26.92,
+     "end": 27.24,
+     "emph": false
+    },
+    {
+     "text": "dia,",
+     "start": 27.24,
+     "end": 27.5,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.8,
+   "end": 28.68,
+   "words": [
+    {
+     "text": "o",
+     "start": 27.8,
+     "end": 28.04,
+     "emph": false
+    },
+    {
+     "text": "mesmo",
+     "start": 28.04,
+     "end": 28.36,
+     "emph": false
+    },
+    {
+     "text": "tipo",
+     "start": 28.36,
+     "end": 28.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.68,
+   "end": 29.72,
+   "words": [
+    {
+     "text": "de",
+     "start": 28.68,
+     "end": 28.92,
+     "emph": false
+    },
+    {
+     "text": "informação.",
+     "start": 28.92,
+     "end": 29.26,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.72,
+   "end": 30.6,
+   "words": [
+    {
+     "text": "Por",
+     "start": 29.72,
+     "end": 29.96,
+     "emph": false
+    },
+    {
+     "text": "exemplo,",
+     "start": 29.96,
+     "end": 30.29,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.6,
+   "end": 31.56,
+   "words": [
+    {
+     "text": "toda",
+     "start": 30.6,
+     "end": 30.92,
+     "emph": false
+    },
+    {
+     "text": "quinta,",
+     "start": 30.92,
+     "end": 31.35,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.56,
+   "end": 32.68,
+   "words": [
+    {
+     "text": "quanto",
+     "start": 31.56,
+     "end": 31.88,
+     "emph": false
+    },
+    {
+     "text": "custa",
+     "start": 31.88,
+     "end": 32.44,
+     "emph": false
+    },
+    {
+     "text": "morar",
+     "start": 32.44,
+     "end": 32.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.68,
+   "end": 33.48,
+   "words": [
+    {
+     "text": "numa",
+     "start": 32.68,
+     "end": 33.0,
+     "emph": false
+    },
+    {
+     "text": "rua",
+     "start": 33.0,
+     "end": 33.32,
+     "emph": true
+    },
+    {
+     "text": "da",
+     "start": 33.32,
+     "end": 33.48,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.48,
+   "end": 34.12,
+   "words": [
+    {
+     "text": "região.",
+     "start": 33.48,
+     "end": 33.73,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 34.12,
+   "end": 35.16,
+   "words": [
+    {
+     "text": "Quem",
+     "start": 34.12,
+     "end": 34.2,
+     "emph": false
+    },
+    {
+     "text": "repete",
+     "start": 34.44,
+     "end": 35.0,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 35.0,
+     "end": 35.16,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 35.16,
+   "end": 36.36,
+   "words": [
+    {
+     "text": "mesmo",
+     "start": 35.16,
+     "end": 35.48,
+     "emph": false
+    },
+    {
+     "text": "sinal",
+     "start": 35.48,
+     "end": 35.72,
+     "emph": true
+    },
+    {
+     "text": "acaba",
+     "start": 35.88,
+     "end": 36.36,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.36,
+   "end": 37.88,
+   "words": [
+    {
+     "text": "reconhecido",
+     "start": 36.36,
+     "end": 37.0,
+     "emph": true
+    },
+    {
+     "text": "de",
+     "start": 37.0,
+     "end": 37.16,
+     "emph": false
+    },
+    {
+     "text": "longe.",
+     "start": 37.16,
+     "end": 37.41,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 37.88,
+   "end": 39.16,
+   "words": [
+    {
+     "text": "Se",
+     "start": 37.88,
+     "end": 37.99,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 38.12,
+     "end": 38.36,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 38.36,
+     "end": 38.52,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 38.52,
+     "end": 39.03,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 39.16,
+   "end": 40.36,
+   "words": [
+    {
+     "text": "comente",
+     "start": 39.16,
+     "end": 39.8,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 39.8,
+     "end": 40.36,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 40.36,
+   "end": 41.32,
+   "words": [
+    {
+     "text": "e",
+     "start": 40.36,
+     "end": 40.52,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 40.52,
+     "end": 41.08,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 41.08,
+     "end": 41.32,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 41.32,
+   "end": 43.084,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 41.32,
+     "end": 41.72,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 41.72,
+     "end": 42.584,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

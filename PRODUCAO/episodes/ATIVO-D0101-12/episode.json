@@ -1,0 +1,573 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0101-12",
+ "lote": "D0101",
+ "title": "E se ele dormisse lá?",
+ "outputDir": "ATIVO_D0101_12",
+ "deliverables": {
+  "final": "ATIVO_D0101_12_FINAL.mp4",
+  "narration": "ATIVO_D0101_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0101_12_legendas.srt",
+  "cover": "ATIVO_D0101_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-01/ATIVO-D0101-12_e_se_ele_dormisse_la.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o cliente pudesse dormir uma noite no apartamento antes de comprar?",
+   "caption": "E se o | *cliente* pudesse *dormir* | uma noite no | apartamento antes de | *comprar?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "noite",
+   "text": "Às dez, ele ia ouvir a rua. De madrugada, o elevador e o cachorro do vizinho. Às seis, ia saber se o sol bate na cama.",
+   "caption": "Às *dez,* | ele ia ouvir | a *rua.* | De madrugada, | o *elevador* e | o *cachorro* do | vizinho. | Às *seis,* | ia saber se | o *sol* bate | na cama.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "visita",
+   "text": "Uma visita de vinte minutos não mostra nada disso. Ele só descobre na primeira semana, quando já comprou.",
+   "caption": "Uma visita de | *vinte* minutos não | *mostra* nada disso. | Ele só descobre | na primeira *semana,* | quando já *comprou.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "A noite, você não pode oferecer. Mas pode contar como ela é.",
+   "caption": "A *noite,* | você não pode | *oferecer.* | Mas pode *contar* | como ela é.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Pergunte a quem mora lá como fica o barulho depois das dez. Passe na rua à noite e grave trinta segundos. E mande ao cliente, mesmo que não seja perfeito.",
+   "caption": "Pergunte a quem | *mora* lá como | fica o *barulho* | depois das dez. | *Passe* na rua | à noite e | *grave* *trinta* segundos. | E *mande* ao | cliente, | mesmo que não | seja perfeito.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem já sabe como é a noite decide com menos medo.",
+   "caption": "Quem já *sabe* | como é a | *noite* decide com | menos *medo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "noite": 0.35,
+  "visita": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_cliente": {
+   "seg": "s1",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_dormir": {
+   "seg": "s1",
+   "word": "dormir",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_comprar": {
+   "seg": "s1",
+   "word": "comprar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dez": {
+   "seg": "s2",
+   "word": "dez",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_rua": {
+   "seg": "s2",
+   "word": "rua",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_elevador": {
+   "seg": "s2",
+   "word": "elevador",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cachorro": {
+   "seg": "s2",
+   "word": "cachorro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_seis": {
+   "seg": "s2",
+   "word": "seis",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_sol": {
+   "seg": "s2",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vinte": {
+   "seg": "s3",
+   "word": "vinte",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_mostra": {
+   "seg": "s3",
+   "word": "mostra",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_semana": {
+   "seg": "s3",
+   "word": "semana",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_comprou": {
+   "seg": "s3",
+   "word": "comprou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_noite": {
+   "seg": "s4",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_oferecer": {
+   "seg": "s4",
+   "word": "oferecer",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_contar": {
+   "seg": "s4",
+   "word": "contar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mora": {
+   "seg": "s5",
+   "word": "mora",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_barulho": {
+   "seg": "s5",
+   "word": "barulho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_passe": {
+   "seg": "s5",
+   "word": "Passe",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_grave": {
+   "seg": "s5",
+   "word": "grave",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_trinta": {
+   "seg": "s5",
+   "word": "trinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mande": {
+   "seg": "s5",
+   "word": "mande",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_sabe": {
+   "seg": "s6",
+   "word": "sabe",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_noite": {
+   "seg": "s6",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_medo": {
+   "seg": "s6",
+   "word": "medo",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_cliente",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_comprar",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_rua",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_cachorro",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_sol",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_mostra",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_comprou",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_oferecer",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_contar",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_mora",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_passe",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_trinta",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_sabe",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_medo",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_dormir",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_noite",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_sabe",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "Premissa hipotética (território E SE…?); sem dados.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: o quarto em corte atravessa a noite num só plano-sequência.",
+  "justificativaHorario": "12h: hipótese para o intervalo do almoço.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-01-01",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-01-01.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
