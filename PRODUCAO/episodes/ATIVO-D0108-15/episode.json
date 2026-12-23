@@ -1,0 +1,590 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0108-15",
+ "lote": "D0108",
+ "title": "Me conta a sua terça-feira",
+ "outputDir": "ATIVO_D0108_15",
+ "deliverables": {
+  "final": "ATIVO_D0108_15_FINAL.mp4",
+  "narration": "ATIVO_D0108_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0108_15_legendas.srt",
+  "cover": "ATIVO_D0108_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-08/ATIVO-D0108-15_me_conta_a_sua_terca.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Existe um jeito de perguntar que faz a testemunha lembrar de mais detalhes. E ele serve para o seu cliente.",
+   "caption": "Existe um jeito | de *perguntar* que | faz a *testemunha* | lembrar de mais | *detalhes.* | E ele serve | para o seu | *cliente.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "metodo",
+   "text": "Chama entrevista cognitiva. Em vez de disparar perguntas, o investigador pede: volte para aquele lugar e me conte tudo, desde o começo. Uma revisão de estudos encontrou mais detalhes certos assim.",
+   "caption": "Chama *entrevista* cognitiva. | Em vez de | disparar *perguntas,* | o investigador pede: | volte para aquele | *lugar* e me | conte tudo, | desde o *começo.* | Uma revisão de | estudos encontrou mais | detalhes *certos* assim.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "quartos",
+   "text": "Agora olha a nossa pergunta. Quantos quartos você quer? Três. E a conversa acaba ali.",
+   "caption": "Agora olha a | nossa *pergunta.* | Quantos *quartos* você | quer? | *Três.* | E a conversa | *acaba* ali.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Três é um número. Quem vai morar na casa é a rotina dele.",
+   "caption": "Três é um | *número.* | Quem vai morar | na casa é | a *rotina* dele.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Peça uma história: me conta a sua terça-feira, da hora que acorda até dormir. E não interrompa. Vai aparecer a reunião na mesa da cozinha, a criança que dorme cedo, a moto que não pode ficar na chuva. Anote e procure por isso.",
+   "caption": "Peça uma *história:* | me *conta* a | sua terça-feira, | da hora que | *acorda* até dormir. | E não *interrompa.* | Vai aparecer a | *reunião* na mesa | da *cozinha,* | a *criança* que | dorme cedo, | a *moto* que | não pode ficar | na chuva. | *Anote* e procure | por isso.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Três quartos, muita casa tem. Lugar para a terça-feira dele, poucas têm.",
+   "caption": "Três *quartos,* | muita casa tem. | *Lugar* para a | terça-feira dele, | *poucas* têm.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "metodo": 0.35,
+  "quartos": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_perguntar": {
+   "seg": "s1",
+   "word": "perguntar",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_testemunha": {
+   "seg": "s1",
+   "word": "testemunha",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_detalhes": {
+   "seg": "s1",
+   "word": "detalhes",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cliente": {
+   "seg": "s1",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_entrevista": {
+   "seg": "s2",
+   "word": "entrevista",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_perguntas": {
+   "seg": "s2",
+   "word": "perguntas",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_lugar": {
+   "seg": "s2",
+   "word": "lugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_comeco": {
+   "seg": "s2",
+   "word": "começo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_certos": {
+   "seg": "s2",
+   "word": "certos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pergunta": {
+   "seg": "s3",
+   "word": "pergunta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_quartos": {
+   "seg": "s3",
+   "word": "quartos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_tres": {
+   "seg": "s3",
+   "word": "Três",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_acaba": {
+   "seg": "s3",
+   "word": "acaba",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_numero": {
+   "seg": "s4",
+   "word": "número",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_rotina": {
+   "seg": "s4",
+   "word": "rotina",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_historia": {
+   "seg": "s5",
+   "word": "história",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conta": {
+   "seg": "s5",
+   "word": "conta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_acorda": {
+   "seg": "s5",
+   "word": "acorda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_interrompa": {
+   "seg": "s5",
+   "word": "interrompa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_reuniao": {
+   "seg": "s5",
+   "word": "reunião",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cozinha": {
+   "seg": "s5",
+   "word": "cozinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_crianca": {
+   "seg": "s5",
+   "word": "criança",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_moto": {
+   "seg": "s5",
+   "word": "moto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anote": {
+   "seg": "s5",
+   "word": "Anote",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_quartos": {
+   "seg": "s6",
+   "word": "quartos",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_lugar": {
+   "seg": "s6",
+   "word": "Lugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_poucas": {
+   "seg": "s6",
+   "word": "poucas",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_perguntar",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_detalhes",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_entrevista",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_lugar",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_certos",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_quartos",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_acaba",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_rotina",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_conta",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_interrompa",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cozinha",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_moto",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_quartos",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_poucas",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_testemunha",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_numero",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_quartos",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Entrevista cognitiva: Geiselman, Fisher e colegas (1985); meta-análise de Köhnken, Milne, Memon e Bull (1999, Psychology, Crime & Law), lida em resumo e na Wikipedia em 23/12/2026. Ressalva: o método também traz um pequeno aumento de detalhes errados.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: a rota da rotina do cliente se desenha pelos cômodos da casa.",
+  "justificativaHorario": "15h: prática de fora do mercado, tarde de captação.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-01-08",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-01-08.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}
