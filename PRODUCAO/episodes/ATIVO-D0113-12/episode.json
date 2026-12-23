@@ -1,0 +1,508 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0113-12",
+ "lote": "D0113",
+ "title": "E se o imóvel fosse vendido no meio da visita?",
+ "outputDir": "ATIVO_D0113_12",
+ "deliverables": {
+  "final": "ATIVO_D0113_12_FINAL.mp4",
+  "narration": "ATIVO_D0113_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0113_12_legendas.srt",
+  "cover": "ATIVO_D0113_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-13/ATIVO-D0113-12_e_se_vendesse_no_meio_da_visita.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o imóvel fosse vendido bem no meio da visita? O que você diria para o cliente?",
+   "caption": "E se o | imóvel fosse *vendido* | bem no meio | da *visita?* | O que você | *diria* para o | cliente?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "perda",
+   "text": "Ele já tinha escolhido o quarto do filho. Já sabia onde ficaria a mesa. E, de repente, a porta se fecha.",
+   "caption": "Ele já tinha | escolhido o *quarto* | do filho. | Já sabia onde | ficaria a *mesa.* | E, | de repente, | a *porta* se | fecha.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "vazio",
+   "text": "Sem outro imóvel pronto, sobra aquela frase: vou ver o que aparece. Aí o cliente também vai ver. Com outro corretor.",
+   "caption": "Sem *outro* imóvel | pronto, | sobra aquela frase: | vou ver o | que *aparece.* | Aí o cliente | também vai ver. | Com *outro* *corretor.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Perder o imóvel acontece. Perder o cliente junto não precisa acontecer.",
+   "caption": "Perder o *imóvel* | acontece. | Perder o *cliente* | junto não precisa | acontecer.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes da visita, deixe um segundo imóvel separado, com a chave combinada. E, na saída, pergunte: se este for vendido, o que o próximo precisa ter? Anote as duas primeiras respostas.",
+   "caption": "Antes da visita, | deixe um *segundo* | imóvel separado, | com a *chave* | combinada. | E, | na *saída,* | pergunte: | se este for | vendido, | o que o | *próximo* precisa ter? | *Anote* as duas | primeiras respostas.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O imóvel mudou de dono. O cliente continuou com você.",
+   "caption": "O imóvel mudou | de *dono.* | O cliente continuou | com *você.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "perda": 0.35,
+  "vazio": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_vendido": {
+   "seg": "s1",
+   "word": "vendido",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_visita": {
+   "seg": "s1",
+   "word": "visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_diria": {
+   "seg": "s1",
+   "word": "diria",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_quarto": {
+   "seg": "s2",
+   "word": "quarto",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_mesa": {
+   "seg": "s2",
+   "word": "mesa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_porta": {
+   "seg": "s2",
+   "word": "porta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_outro": {
+   "seg": "s3",
+   "word": "outro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_aparece": {
+   "seg": "s3",
+   "word": "aparece",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_corretor": {
+   "seg": "s3",
+   "word": "corretor",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_imovel": {
+   "seg": "s4",
+   "word": "imóvel",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cliente": {
+   "seg": "s4",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_segundo": {
+   "seg": "s5",
+   "word": "segundo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chave": {
+   "seg": "s5",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_saida": {
+   "seg": "s5",
+   "word": "saída",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proximo": {
+   "seg": "s5",
+   "word": "próximo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anote": {
+   "seg": "s5",
+   "word": "Anote",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_dono": {
+   "seg": "s6",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_voce": {
+   "seg": "s6",
+   "word": "você",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_vendido",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_diria",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_mesa",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_outro",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_corretor",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_imovel",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_cliente",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_chave",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_proximo",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_dono",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_visita",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_imovel",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_dono",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "Premissa hipotética (território E SE…?); sem dados.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: a sala imaginada que se apaga no escuro.",
+  "justificativaHorario": "12h: hipótese leve para o almoço.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-01-13",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-01-13.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}

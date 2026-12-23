@@ -1,0 +1,509 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0113-18",
+ "lote": "D0113",
+ "title": "O homem que vendia a ponte",
+ "outputDir": "ATIVO_D0113_18",
+ "deliverables": {
+  "final": "ATIVO_D0113_18_FINAL.mp4",
+  "narration": "ATIVO_D0113_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0113_18_legendas.srt",
+  "cover": "ATIVO_D0113_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-13/ATIVO-D0113-18_o_homem_que_vendia_a_ponte.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-23",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Um homem ficou famoso por vender a ponte do Brooklyn. Só que ela não era dele.",
+   "caption": "Um homem ficou | *famoso* por vender | a *ponte* do | Brooklyn. | Só que ela | não era *dele.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "golpe",
+   "text": "George Parker se apresentava como dono, mostrava documentos falsos e prometia lucro com o pedágio.",
+   "caption": "George Parker se | apresentava como *dono,* | mostrava *documentos* falsos | e prometia *lucro* | com o pedágio.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "pedagio",
+   "text": "Contam que teve comprador montando a cancela no meio da ponte, até a polícia aparecer. Em mil novecentos e vinte e oito, Parker pegou prisão perpétua.",
+   "caption": "Contam que teve | *comprador* montando a | *cancela* no meio | da ponte, | até a *polícia* | aparecer. | Em mil novecentos | e *vinte* e | oito, | Parker pegou *prisão* | perpétua.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Hoje ele não precisaria de uma ponte. Bastaria um corretor que não confere.",
+   "caption": "Hoje ele não | precisaria de uma | *ponte.* | Bastaria um *corretor* | que não confere.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes de anunciar, peça a matrícula atualizada. O nome de quem te procurou está lá? Tem mais alguém como dono? Então fale com essa pessoa também.",
+   "caption": "Antes de anunciar, | peça a *matrícula* | atualizada. | O *nome* de | quem te procurou | está lá? | Tem *mais* alguém | como dono? | Então fale com | essa *pessoa* também.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem não confere o dono empresta o próprio nome para o golpe.",
+   "caption": "Quem não *confere* | o dono empresta | o próprio nome | para o *golpe.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "golpe": 0.35,
+  "pedagio": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_famoso": {
+   "seg": "s1",
+   "word": "famoso",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_ponte": {
+   "seg": "s1",
+   "word": "ponte",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_dele": {
+   "seg": "s1",
+   "word": "dele",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dono": {
+   "seg": "s2",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_documentos": {
+   "seg": "s2",
+   "word": "documentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_lucro": {
+   "seg": "s2",
+   "word": "lucro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_comprador": {
+   "seg": "s3",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cancela": {
+   "seg": "s3",
+   "word": "cancela",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_policia": {
+   "seg": "s3",
+   "word": "polícia",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vinte": {
+   "seg": "s3",
+   "word": "vinte",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_prisao": {
+   "seg": "s3",
+   "word": "prisão",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_ponte": {
+   "seg": "s4",
+   "word": "ponte",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_corretor": {
+   "seg": "s4",
+   "word": "corretor",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_matricula": {
+   "seg": "s5",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_nome": {
+   "seg": "s5",
+   "word": "nome",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mais": {
+   "seg": "s5",
+   "word": "mais",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pessoa": {
+   "seg": "s5",
+   "word": "pessoa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_confere": {
+   "seg": "s6",
+   "word": "confere",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_golpe": {
+   "seg": "s6",
+   "word": "golpe",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_famoso",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_dele",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_documentos",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_comprador",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_policia",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_prisao",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_corretor",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_nome",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_pessoa",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_golpe",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_ponte",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_ponte",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_confere",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia, George C. Parker (documentos falsificados, vítimas tentavam cobrar pedágio e a polícia intervinha; pena de prisão perpétua em 17/12/1928); CrimeReads, sobre o mesmo golpista (várias identidades, Sing Sing em 1928), lidos em 23/12/2026. Parte da história é contada como lenda; por isso a fa",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "maquete 3D: a ponte à venda, a cancela e a matrícula que brota.",
+  "justificativaHorario": "18h: história real para o fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-13",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-13.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
