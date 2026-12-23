@@ -534,12 +534,13 @@
   "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
   "trilhaPlanejada": "T05"
  },
- "formato": "cartoon-explicativo",
- "sistemaVisual": "1.0.0",
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
  "grade": {
   "territorio": "corretor-real",
   "origem": "pesquisa",
-  "origemRef": "Situação de rotina, ilustrativa. Base legal da legenda: Código Civil, arts. 93 e 94 (pertenças), texto do Planalto lido em 23/12/2026.",
+  "origemRef": "Situação de rotina, ilustrativa. Base legal da legenda: Código Civil, arts. 93 e 94 (pertenças), conferidos no Jurisway e no Informativo 412 do TJDFT em 23/12/2026.",
   "dataFato": "",
   "pushPull": "pull",
   "justificativaModelo": "cartoon: cena cômica de rotina com escalada e carimbo.",
@@ -550,7 +551,6 @@
   "slot": "10:00",
   "arquivo": "PRODUCAO/grade/2027-01-05.json"
  },
- "modelos4": true,
- "modelo": 1,
- "modeloNome": "Cartoon explicativo"
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
 }

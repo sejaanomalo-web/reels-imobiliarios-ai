@@ -7,7 +7,7 @@
 - **Modelo audiovisual:** **Cartoon explicativo** (sala vazia com um fio pendurado no teto; marcas na parede onde ficavam o armário e o ar; ligação dividida entre comprador bravo e antigo dono tranquilo ERA MEU; virada: carimbo NINGUÉM PERGUNTOU; método: duas listas FICA e VAI, com foto, presas ao contrato; desfecho: o caminhão da mudança leva o lustre).
 - **Proposta:** na entrega das chaves o comprador descobre que o lustre, o armário e o ar foram embora; os dois lados acham que têm razão porque ninguém combinou; perguntar cômodo por cômodo o que fica e anexar a lista ao contrato.
 - **Recompensa:** uma pergunta por cômodo (isto fica ou vai?), foto e duas listas no contrato.
-- **Fontes e limitações:** Situação de rotina, ilustrativa. Base legal da legenda: Código Civil, arts. 93 e 94 (pertenças), texto do Planalto lido em 23/12/2026.
+- **Fontes e limitações:** Situação de rotina, ilustrativa. Base legal da legenda: Código Civil, arts. 93 e 94 (pertenças), conferidos no Jurisway e no Informativo 412 do TJDFT em 23/12/2026.
 
 ## GANCHOS (etapa 04 + script-creator 02 — 3 mecanismos, teste dos 4 erros e contrafactuais)
 | # | Mecanismo | FALA | Primeiro quadro | Pergunta implícita | Risco / teste dos 4 erros |
