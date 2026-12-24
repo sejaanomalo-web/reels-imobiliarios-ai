@@ -1,61 +1,65 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.44,
+    "seconds": 3.73,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.57,
-    "palavras_nao_reconhecidas": []
+    "seconds": 6.44,
+    "palavras_nao_reconhecidas": [
+      "as"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 3.13,
+    "seconds": 3.21,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 3.79,
+    "seconds": 3.6,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 11.08,
-    "palavras_nao_reconhecidas": []
+    "seconds": 10.19,
+    "palavras_nao_reconhecidas": [
+      "Paro"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 3.47,
+    "seconds": 3.44,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.37,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 35.47,
-    "asr_match": 1.0,
-    "aligned_words": "101/101",
-    "words_per_min": 171,
-    "heard": "Cliente parou de responder Mande esta posso parar de te mandar imóveis Parece desistência Mas olha as suas últimas mensagens oi tudo bem Viu esse E aí gostou Todas cobram uma resposta Essa oferece uma saída Fica fácil dizer não E fica fácil dizer que ainda quer Escreva assim Marina já te mandei seis casas e acho que errei a mão Paro por aqui ou você continua procurando e mudou alguma coisa E se ela pedir para parar pare de verdade Um não claro ajuda mais que dez mensagens visualizadas Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 36.77,
+    "asr_match": 0.985,
+    "aligned_words": "99/101",
+    "words_per_min": 165,
+    "heard": "Cliente parou de responder? Mande esta. Posso parar de te mandar imóveis? Parece desistência, mas olha suas últimas mensagens. Oi, tudo bem? Viu esse? E aí, gostou? Todas cobram uma resposta. Essa oferece uma saída. Fica fácil dizer não. E fica fácil dizer que ainda quer. Escreva assim. Marina, já te mandei seis casas e acho que errei a mão. Par por aqui ou você continua procurando e mudou alguma coisa? E se ela pedir para parar, pare de verdade. Um não claro ajuda mais que dez mensagens visualizadas. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 35.47,
-      "wpm": 171
+      "seconds": 38.52,
+      "wpm": 157
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 22,
+      "max_s": 0.54
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 1.75,
     "final": {
-      "seconds": 35.47,
-      "wpm": 171
+      "seconds": 36.77,
+      "wpm": 165
     }
   }
 ]

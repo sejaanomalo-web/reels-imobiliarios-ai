@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 6.04,
+    "seconds": 5.92,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 7.12,
+    "seconds": 5.79,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 6.36,
+    "seconds": 5.68,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 3.91,
+    "seconds": 3.21,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 9.28,
-    "palavras_nao_reconhecidas": []
+    "seconds": 8.66,
+    "palavras_nao_reconhecidas": [
+      "ponha"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 3.39,
+    "seconds": 2.66,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.31,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 40.09,
-    "asr_match": 1.0,
-    "aligned_words": "118/118",
-    "words_per_min": 177,
-    "heard": "No meio da visita o celular do corretor tocou Ele atendeu E a venda ficou na sala esperando A cliente ia contar uma coisa a mãe dela vem morar junto Mas olhou para ele no telefone e guardou a frase Ele desligou e perguntou onde a gente estava Ela disse nada pode seguir E ele nunca soube da mãe O cliente não reclama da interrupção Ele só para de contar Antes de abrir a porta ponha o celular no silencioso e avise pelos próximos vinte minutos eu sou seu Se esperar uma ligação urgente combine isso antes Tem frase que o cliente só tenta dizer uma vez Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 37.99,
+    "asr_match": 0.983,
+    "aligned_words": "116/118",
+    "words_per_min": 186,
+    "heard": "No meio da visita, o celular do corretor tocou. Ele atendeu. E a venda ficou na sala, esperando. A cliente ia contar uma coisa. A mãe dela vem morar junto, mas olhou pra ele no telefone e guardou a frase. Ele desligou e perguntou, onde a gente estava? Ela disse, nada, pode seguir. E ele nunca soube da mãe. O cliente não reclama da interrupção. Ele só para de contar. Antes de abrir a porta, põe o celular no silencioso e avise. Pelos próximos vinte minutos, eu sou seu. Se esperar uma ligação urgente, combine isso antes. Tem frase que o cliente só tenta dizer uma vez. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 40.09,
-      "wpm": 177
+      "seconds": 39.66,
+      "wpm": 179
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 18,
+      "max_s": 0.56
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 1.68,
     "final": {
-      "seconds": 40.09,
-      "wpm": 177
+      "seconds": 37.99,
+      "wpm": 186
     }
   }
 ]

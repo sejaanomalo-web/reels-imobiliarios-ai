@@ -1,60 +1,62 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.11,
+    "seconds": 4.08,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.97,
-    "palavras_nao_reconhecidas": []
+    "seconds": 5.12,
+    "palavras_nao_reconhecidas": [
+      "outro"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 9.03,
+    "seconds": 8.6,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 2.66,
+    "seconds": 2.51,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 10.89,
+    "seconds": 10.53,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 4.15,
+    "seconds": 2.97,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 5.13,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 41.79,
-    "asr_match": 1.0,
-    "aligned_words": "127/127",
+    "seconds": 41.85,
+    "asr_match": 0.992,
+    "aligned_words": "126/127",
     "words_per_min": 182,
-    "heard": "A cliente pediu uma cozinha boa Você mandou três e ela não gostou de nenhuma Boa quer dizer o quê Para um é cozinha grande Para outro é a que fica longe da sala Peça outra coisa me manda uma foto da sua cozinha de hoje Na foto a porta da geladeira bate na mesa E a louça seca em cima do fogão Ela não sabia explicar A foto explicou Agora você sabe o que procurar espaço para a geladeira abrir inteira e bancada do lado da pia Repita com o cômodo de que ela mais reclama Só o canto sem ninguém aparecendo A pista da casa nova está na casa de onde ela quer sair Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "heard": "A cliente pediu uma cozinha boa. Você mandou três e ela não gostou de nenhuma. Boa quer dizer o quê? Para um é cozinha grande. Para outra é a que fica longe da sala. Peça outra coisa. Me manda uma foto da sua cozinha de hoje. Na foto, a porta da geladeira bate na mesa. E a louça seca em cima do fogão. Ela não sabia explicar. A foto explicou. Agora você sabe o que procurar. Espaço para a geladeira abrir inteira e bancada do lado da pia. Repita com o cômodo de que ela mais reclama. Só o canto, sem ninguém aparecendo. A pista da casa nova está na casa de onde ela quer sair. Se você é corretor, comente Sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 41.79,
-      "wpm": 182
+      "seconds": 44.05,
+      "wpm": 173
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 25,
+      "max_s": 0.59
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.2,
     "final": {
-      "seconds": 41.79,
+      "seconds": 41.85,
       "wpm": 182
     }
   }

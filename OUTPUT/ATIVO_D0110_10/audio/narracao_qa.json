@@ -1,7 +1,7 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.14,
+    "seconds": 4.4,
     "palavras_nao_reconhecidas": []
   },
   {
@@ -11,51 +11,53 @@
   },
   {
     "seg": "s3",
-    "seconds": 7.47,
-    "palavras_nao_reconhecidas": []
+    "seconds": 7.01,
+    "palavras_nao_reconhecidas": [
+      "para"
+    ]
   },
   {
     "seg": "s4",
-    "seconds": 3.04,
+    "seconds": 2.48,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 11.15,
+    "seconds": 11.85,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 4.11,
+    "seconds": 3.64,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.55,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 39.63,
-    "asr_match": 1.0,
-    "aligned_words": "120/120",
-    "words_per_min": 182,
-    "heard": "O cliente filmou a visita inteira Chegou em casa e a esposa não entendeu nada No vídeo tem chão teto metade da pia e a sua voz falando da vaga Ela pergunta a sala fica para que lado Ele não lembra E a casa de que ele gostou perde a força ali no sofá Ele gravou os cômodos Faltou gravar o caminho Na próxima grave você em um minuto e sem cortar Comece na porta ande devagar e diga onde está saí da sala este é o corredor aqui é o quarto Termine na janela em silêncio Quem ficou em casa também decide Esse vídeo é a visita dela Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 40.55,
+    "asr_match": 0.992,
+    "aligned_words": "119/120",
+    "words_per_min": 178,
+    "heard": "O cliente filmou a visita inteira. Chegou em casa e a esposa não entendeu nada. No vídeo tem chão, teto, metade da pia e a sua voz falando da vaga. Ela pergunta, a sala fica pra que lado? Ele não lembra. E a casa de que ele gostou perde a força ali, no sofá. Ele gravou os cômodos, faltou gravar o caminho. Na próxima, grave você, em um minuto e sem cortar. Comece na porta, ande devagar e diga onde está. Saí da sala, este é o corredor, aqui é o quarto. Termine na janela, em silêncio. Quem ficou em casa também decide. Esse vídeo é a visita dela. Se você é corretor, comente Sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 39.63,
-      "wpm": 182
+      "seconds": 42.89,
+      "wpm": 168
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 24,
+      "max_s": 0.54
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.34,
     "final": {
-      "seconds": 39.63,
-      "wpm": 182
+      "seconds": 40.55,
+      "wpm": 178
     }
   }
 ]
