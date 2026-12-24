@@ -2,46 +2,45 @@
  "id": "ATIVO-D0112-15",
  "title": "A fila do pronto-socorro",
  "fps": 30,
- "duration": 45.666666666666664,
- "durationInFrames": 1370,
- "narrationEnd": 43.439,
+ "duration": 45.833333333333336,
+ "durationInFrames": 1375,
+ "narrationEnd": 43.616,
  "voice": "Puck",
- "estimada": true,
  "scenes": [
   {
    "id": "hook",
    "start": 0.0,
-   "end": 5.184
+   "end": 4.67
   },
   {
    "id": "triagem",
-   "start": 5.184,
-   "end": 15.62
+   "start": 4.67,
+   "end": 14.9
   },
   {
    "id": "criterio",
-   "start": 15.62,
-   "end": 19.715
+   "start": 14.9,
+   "end": 18.56
   },
   {
    "id": "virada",
-   "start": 19.715,
-   "end": 24.749
+   "start": 18.56,
+   "end": 24.15
   },
   {
    "id": "acao",
-   "start": 24.749,
-   "end": 35.701
+   "start": 24.15,
+   "end": 34.875
   },
   {
    "id": "desfecho",
-   "start": 35.701,
-   "end": 39.453
+   "start": 34.875,
+   "end": 38.745
   },
   {
    "id": "cta",
-   "start": 39.453,
-   "end": 45.667
+   "start": 38.745,
+   "end": 45.833
   }
  ],
  "segments": [
@@ -50,1128 +49,1128 @@
    "scene": "hook",
    "text": "No pronto-socorro, quem chega primeiro nem sempre é atendido primeiro. E ainda bem.",
    "start": 0.12,
-   "end": 5.184
+   "end": 4.5
   },
   {
    "id": "s2",
    "scene": "triagem",
    "text": "Um enfermeiro avalia cada pessoa e define quanto tempo ela pode esperar. No protocolo de Manchester, a emergência entra na hora. O caso mais leve pode esperar até quatro horas.",
-   "start": 5.184,
-   "end": 15.62
+   "start": 4.84,
+   "end": 14.8
   },
   {
    "id": "s3",
    "scene": "criterio",
    "text": "Não importa quem reclama mais alto. Importa quem não pode esperar.",
-   "start": 15.62,
-   "end": 19.715
+   "start": 15.0,
+   "end": 18.28
   },
   {
    "id": "s4",
    "scene": "virada",
    "text": "Agora olhe as suas mensagens. Você responde por urgência ou por ordem de chegada?",
-   "start": 19.715,
-   "end": 24.749
+   "start": 18.84,
+   "end": 24.02
   },
   {
    "id": "s5",
    "scene": "acao",
    "text": "Faça a sua triagem com uma pergunta: até quando você precisa se mudar? Quem tem trinta dias vem primeiro. Quem tem um ano recebe uma data de retorno. E ninguém fica sem resposta.",
-   "start": 24.749,
-   "end": 35.701
+   "start": 24.28,
+   "end": 34.67
   },
   {
    "id": "s6",
    "scene": "desfecho",
    "text": "Cliente com prazo nem sempre avisa que tem pressa. Pergunte.",
-   "start": 35.701,
-   "end": 39.453
+   "start": 35.08,
+   "end": 38.57
   },
   {
    "id": "s7",
    "scene": "cta",
    "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
-   "start": 39.453,
-   "end": 43.439
+   "start": 38.92,
+   "end": 43.616
   }
  ],
  "cues": {
-  "h_chega": 1.463,
-  "h_atendido": 3.118,
-  "h_bem": 4.552,
-  "t_enfermeiro": 5.437,
-  "t_tempo": 7.96,
-  "t_manchester": 10.272,
-  "t_emergencia": 10.989,
-  "t_leve": 13.241,
-  "t_quatro": 14.553,
-  "p_alto": 17.336,
-  "p_esperar": 18.961,
-  "v_mensagens": 20.937,
-  "v_urgencia": 22.43,
-  "v_chegada": 23.996,
-  "a_triagem": 25.567,
-  "a_quando": 27.253,
-  "a_trinta": 29.535,
-  "a_ano": 31.787,
-  "a_ninguem": 33.917,
-  "d_prazo": 36.387,
-  "d_pergunte": 38.669,
-  "cta_quer": 39.453,
-  "cta_comment": 40.674,
-  "cta_word": 41.078,
-  "cta_tiles": 41.704,
-  "cta_sys": 42.451,
-  "cta_leads": 42.108,
-  "cta_atend": 42.855,
-  "cta_direct": 42.855,
-  "cta_end": 43.439
+  "h_chega": 1.4,
+  "h_atendido": 2.84,
+  "h_bem": 4.36,
+  "t_enfermeiro": 5.0,
+  "t_tempo": 7.8,
+  "t_manchester": 9.96,
+  "t_emergencia": 10.76,
+  "t_leve": 12.92,
+  "t_quatro": 14.2,
+  "p_alto": 16.52,
+  "p_esperar": 18.12,
+  "v_mensagens": 20.04,
+  "v_urgencia": 22.12,
+  "v_chegada": 23.72,
+  "a_triagem": 25.0,
+  "a_quando": 26.92,
+  "a_trinta": 29.16,
+  "a_ano": 31.24,
+  "a_ninguem": 33.48,
+  "d_prazo": 35.88,
+  "d_pergunte": 38.12,
+  "cta_quer": 38.92,
+  "cta_comment": 40.12,
+  "cta_word": 40.76,
+  "cta_tiles": 41.48,
+  "cta_sys": 42.44,
+  "cta_leads": 42.04,
+  "cta_atend": 42.76,
+  "cta_direct": 42.76,
+  "cta_end": 43.616
  },
  "series": {},
  "captions": [
   {
    "seg": "s1",
    "start": 0.12,
-   "end": 1.15,
+   "end": 1.24,
    "words": [
     {
      "text": "No",
      "start": 0.12,
-     "end": 0.373,
+     "end": 0.269,
      "emph": false
     },
     {
      "text": "pronto-socorro,",
-     "start": 0.373,
-     "end": 1.15,
+     "start": 0.269,
+     "end": 1.07,
      "emph": false
     }
    ]
   },
   {
    "seg": "s1",
-   "start": 1.15,
-   "end": 2.24,
+   "start": 1.24,
+   "end": 2.12,
    "words": [
     {
      "text": "quem",
-     "start": 1.15,
-     "end": 1.463,
+     "start": 1.24,
+     "end": 1.4,
      "emph": false
     },
     {
      "text": "chega",
-     "start": 1.463,
-     "end": 1.806,
+     "start": 1.4,
+     "end": 1.72,
      "emph": true
     },
     {
      "text": "primeiro",
-     "start": 1.806,
-     "end": 2.24,
+     "start": 1.72,
+     "end": 2.12,
      "emph": false
     }
    ]
   },
   {
    "seg": "s1",
-   "start": 2.24,
-   "end": 3.118,
+   "start": 2.12,
+   "end": 2.84,
    "words": [
     {
      "text": "nem",
-     "start": 2.24,
-     "end": 2.523,
+     "start": 2.12,
+     "end": 2.36,
      "emph": false
     },
     {
      "text": "sempre",
-     "start": 2.523,
-     "end": 2.896,
+     "start": 2.36,
+     "end": 2.6,
      "emph": false
     },
     {
      "text": "é",
-     "start": 2.896,
-     "end": 3.118,
+     "start": 2.6,
+     "end": 2.84,
      "emph": false
     }
    ]
   },
   {
    "seg": "s1",
-   "start": 3.118,
-   "end": 3.986,
+   "start": 2.84,
+   "end": 3.8,
    "words": [
     {
      "text": "atendido",
-     "start": 3.118,
-     "end": 3.552,
+     "start": 2.84,
+     "end": 3.32,
      "emph": true
     },
     {
      "text": "primeiro.",
-     "start": 3.552,
-     "end": 3.986,
+     "start": 3.32,
+     "end": 3.54,
      "emph": false
     }
    ]
   },
   {
    "seg": "s1",
-   "start": 3.986,
-   "end": 5.184,
+   "start": 3.8,
+   "end": 4.84,
    "words": [
     {
      "text": "E",
-     "start": 3.986,
-     "end": 4.208,
+     "start": 3.8,
+     "end": 4.04,
      "emph": false
     },
     {
      "text": "ainda",
-     "start": 4.208,
-     "end": 4.552,
+     "start": 4.04,
+     "end": 4.36,
      "emph": false
     },
     {
      "text": "bem.",
-     "start": 4.552,
-     "end": 5.184,
+     "start": 4.36,
+     "end": 4.5,
      "emph": true
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 5.184,
-   "end": 6.305,
+   "start": 4.84,
+   "end": 6.2,
    "words": [
     {
      "text": "Um",
-     "start": 5.184,
-     "end": 5.437,
+     "start": 4.84,
+     "end": 5.0,
      "emph": false
     },
     {
      "text": "enfermeiro",
-     "start": 5.437,
-     "end": 5.931,
+     "start": 5.0,
+     "end": 5.56,
      "emph": true
     },
     {
      "text": "avalia",
-     "start": 5.931,
-     "end": 6.305,
+     "start": 5.56,
+     "end": 6.2,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 6.305,
-   "end": 7.214,
+   "start": 6.2,
+   "end": 7.0,
    "words": [
     {
      "text": "cada",
-     "start": 6.305,
-     "end": 6.618,
+     "start": 6.2,
+     "end": 6.52,
      "emph": false
     },
     {
      "text": "pessoa",
-     "start": 6.618,
-     "end": 6.991,
+     "start": 6.52,
+     "end": 6.84,
      "emph": false
     },
     {
      "text": "e",
-     "start": 6.991,
-     "end": 7.214,
+     "start": 6.84,
+     "end": 7.0,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 7.214,
-   "end": 8.304,
+   "start": 7.0,
+   "end": 8.04,
    "words": [
     {
      "text": "define",
-     "start": 7.214,
-     "end": 7.587,
+     "start": 7.0,
+     "end": 7.48,
      "emph": false
     },
     {
      "text": "quanto",
-     "start": 7.587,
-     "end": 7.96,
+     "start": 7.48,
+     "end": 7.8,
      "emph": false
     },
     {
      "text": "tempo",
-     "start": 7.96,
-     "end": 8.304,
+     "start": 7.8,
+     "end": 8.04,
      "emph": true
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 8.304,
-   "end": 9.303,
+   "start": 8.04,
+   "end": 9.08,
    "words": [
     {
      "text": "ela",
-     "start": 8.304,
-     "end": 8.586,
+     "start": 8.04,
+     "end": 8.2,
      "emph": false
     },
     {
      "text": "pode",
-     "start": 8.586,
-     "end": 8.899,
+     "start": 8.2,
+     "end": 8.44,
      "emph": false
     },
     {
      "text": "esperar.",
-     "start": 8.899,
-     "end": 9.303,
+     "start": 8.44,
+     "end": 8.64,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 9.303,
-   "end": 10.272,
+   "start": 9.08,
+   "end": 9.96,
    "words": [
     {
      "text": "No",
-     "start": 9.303,
-     "end": 9.556,
+     "start": 9.08,
+     "end": 9.16,
      "emph": false
     },
     {
      "text": "protocolo",
-     "start": 9.556,
-     "end": 10.02,
+     "start": 9.32,
+     "end": 9.8,
      "emph": false
     },
     {
      "text": "de",
-     "start": 10.02,
-     "end": 10.272,
+     "start": 9.8,
+     "end": 9.96,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 10.272,
-   "end": 10.767,
+   "start": 9.96,
+   "end": 10.6,
    "words": [
     {
      "text": "Manchester,",
-     "start": 10.272,
-     "end": 10.767,
+     "start": 9.96,
+     "end": 10.6,
      "emph": true
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 10.767,
-   "end": 11.826,
+   "start": 10.6,
+   "end": 11.72,
    "words": [
     {
      "text": "a",
-     "start": 10.767,
-     "end": 10.989,
+     "start": 10.6,
+     "end": 10.76,
      "emph": false
     },
     {
      "text": "emergência",
-     "start": 10.989,
-     "end": 11.483,
+     "start": 10.76,
+     "end": 11.4,
      "emph": true
     },
     {
      "text": "entra",
-     "start": 11.483,
-     "end": 11.826,
+     "start": 11.4,
+     "end": 11.72,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 11.826,
-   "end": 12.392,
+   "start": 11.72,
+   "end": 12.28,
    "words": [
     {
      "text": "na",
-     "start": 11.826,
-     "end": 12.079,
+     "start": 11.72,
+     "end": 11.96,
      "emph": false
     },
     {
      "text": "hora.",
-     "start": 12.079,
-     "end": 12.392,
+     "start": 11.96,
+     "end": 12.11,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 12.392,
-   "end": 13.241,
+   "start": 12.28,
+   "end": 12.92,
    "words": [
     {
      "text": "O",
-     "start": 12.392,
-     "end": 12.615,
+     "start": 12.28,
+     "end": 12.52,
      "emph": false
     },
     {
      "text": "caso",
-     "start": 12.615,
-     "end": 12.928,
+     "start": 12.52,
+     "end": 12.76,
      "emph": false
     },
     {
      "text": "mais",
-     "start": 12.928,
-     "end": 13.241,
+     "start": 12.76,
+     "end": 12.92,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 13.241,
-   "end": 14.27,
+   "start": 12.92,
+   "end": 13.88,
    "words": [
     {
      "text": "leve",
-     "start": 13.241,
-     "end": 13.554,
+     "start": 12.92,
+     "end": 13.32,
      "emph": true
     },
     {
      "text": "pode",
-     "start": 13.554,
-     "end": 13.867,
+     "start": 13.32,
+     "end": 13.56,
      "emph": false
     },
     {
      "text": "esperar",
-     "start": 13.867,
-     "end": 14.27,
+     "start": 13.56,
+     "end": 13.88,
      "emph": false
     }
    ]
   },
   {
    "seg": "s2",
-   "start": 14.27,
-   "end": 15.62,
+   "start": 13.88,
+   "end": 15.0,
    "words": [
     {
      "text": "até",
-     "start": 14.27,
-     "end": 14.553,
+     "start": 13.88,
+     "end": 14.2,
      "emph": false
     },
     {
      "text": "quatro",
-     "start": 14.553,
-     "end": 14.926,
+     "start": 14.2,
+     "end": 14.52,
      "emph": true
     },
     {
      "text": "horas.",
-     "start": 14.926,
-     "end": 15.62,
+     "start": 14.52,
+     "end": 14.8,
      "emph": false
     }
    ]
   },
   {
    "seg": "s3",
-   "start": 15.62,
-   "end": 16.619,
+   "start": 15.0,
+   "end": 15.88,
    "words": [
     {
      "text": "Não",
-     "start": 15.62,
-     "end": 15.902,
+     "start": 15.0,
+     "end": 15.08,
      "emph": false
     },
     {
      "text": "importa",
-     "start": 15.902,
-     "end": 16.306,
+     "start": 15.24,
+     "end": 15.64,
      "emph": false
     },
     {
      "text": "quem",
-     "start": 16.306,
-     "end": 16.619,
+     "start": 15.64,
+     "end": 15.88,
      "emph": false
     }
    ]
   },
   {
    "seg": "s3",
-   "start": 16.619,
-   "end": 17.649,
+   "start": 15.88,
+   "end": 16.92,
    "words": [
     {
      "text": "reclama",
-     "start": 16.619,
-     "end": 17.023,
+     "start": 15.88,
+     "end": 16.36,
      "emph": false
     },
     {
      "text": "mais",
-     "start": 17.023,
-     "end": 17.336,
+     "start": 16.36,
+     "end": 16.52,
      "emph": false
     },
     {
      "text": "alto.",
-     "start": 17.336,
-     "end": 17.649,
+     "start": 16.52,
+     "end": 16.6,
      "emph": true
     }
    ]
   },
   {
    "seg": "s3",
-   "start": 17.649,
-   "end": 18.648,
+   "start": 16.92,
+   "end": 17.8,
    "words": [
     {
      "text": "Importa",
-     "start": 17.649,
-     "end": 18.052,
+     "start": 16.92,
+     "end": 17.4,
      "emph": false
     },
     {
      "text": "quem",
-     "start": 18.052,
-     "end": 18.365,
+     "start": 17.4,
+     "end": 17.64,
      "emph": false
     },
     {
      "text": "não",
-     "start": 18.365,
-     "end": 18.648,
+     "start": 17.64,
+     "end": 17.8,
      "emph": false
     }
    ]
   },
   {
    "seg": "s3",
-   "start": 18.648,
-   "end": 19.715,
+   "start": 17.8,
+   "end": 18.63,
    "words": [
     {
      "text": "pode",
-     "start": 18.648,
-     "end": 18.961,
+     "start": 17.8,
+     "end": 18.12,
      "emph": false
     },
     {
      "text": "esperar.",
-     "start": 18.961,
-     "end": 19.715,
+     "start": 18.12,
+     "end": 18.28,
      "emph": true
     }
    ]
   },
   {
    "seg": "s4",
-   "start": 19.715,
-   "end": 20.624,
+   "start": 18.84,
+   "end": 19.8,
    "words": [
     {
      "text": "Agora",
-     "start": 19.715,
-     "end": 20.058,
+     "start": 18.84,
+     "end": 18.91,
      "emph": false
     },
     {
      "text": "olhe",
-     "start": 20.058,
-     "end": 20.371,
+     "start": 19.32,
+     "end": 19.72,
      "emph": false
     },
     {
      "text": "as",
-     "start": 20.371,
-     "end": 20.624,
+     "start": 19.72,
+     "end": 19.8,
      "emph": false
     }
    ]
   },
   {
    "seg": "s4",
-   "start": 20.624,
-   "end": 21.401,
+   "start": 19.8,
+   "end": 21.0,
    "words": [
     {
      "text": "suas",
-     "start": 20.624,
-     "end": 20.937,
+     "start": 19.8,
+     "end": 20.04,
      "emph": false
     },
     {
      "text": "mensagens.",
-     "start": 20.937,
-     "end": 21.401,
+     "start": 20.04,
+     "end": 20.63,
      "emph": true
     }
    ]
   },
   {
    "seg": "s4",
-   "start": 21.401,
-   "end": 22.43,
+   "start": 21.0,
+   "end": 22.12,
    "words": [
     {
      "text": "Você",
-     "start": 21.401,
-     "end": 21.714,
+     "start": 21.0,
+     "end": 21.24,
      "emph": false
     },
     {
      "text": "responde",
-     "start": 21.714,
-     "end": 22.148,
+     "start": 21.24,
+     "end": 21.88,
      "emph": false
     },
     {
      "text": "por",
-     "start": 22.148,
-     "end": 22.43,
+     "start": 21.88,
+     "end": 22.12,
      "emph": false
     }
    ]
   },
   {
    "seg": "s4",
-   "start": 22.43,
-   "end": 23.4,
+   "start": 22.12,
+   "end": 23.24,
    "words": [
     {
      "text": "urgência",
-     "start": 22.43,
-     "end": 22.864,
+     "start": 22.12,
+     "end": 22.84,
      "emph": true
     },
     {
      "text": "ou",
-     "start": 22.864,
-     "end": 23.117,
+     "start": 22.84,
+     "end": 23.0,
      "emph": false
     },
     {
      "text": "por",
-     "start": 23.117,
-     "end": 23.4,
+     "start": 23.0,
+     "end": 23.24,
      "emph": false
     }
    ]
   },
   {
    "seg": "s4",
-   "start": 23.4,
-   "end": 24.749,
+   "start": 23.24,
+   "end": 24.28,
    "words": [
     {
      "text": "ordem",
-     "start": 23.4,
-     "end": 23.743,
+     "start": 23.24,
+     "end": 23.56,
      "emph": false
     },
     {
      "text": "de",
-     "start": 23.743,
-     "end": 23.996,
+     "start": 23.56,
+     "end": 23.72,
      "emph": false
     },
     {
      "text": "chegada?",
-     "start": 23.996,
-     "end": 24.749,
+     "start": 23.72,
+     "end": 24.02,
      "emph": true
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 24.749,
-   "end": 25.567,
+   "start": 24.28,
+   "end": 25.0,
    "words": [
     {
      "text": "Faça",
-     "start": 24.749,
-     "end": 25.062,
+     "start": 24.28,
+     "end": 24.35,
      "emph": false
     },
     {
      "text": "a",
-     "start": 25.062,
-     "end": 25.285,
+     "start": 24.68,
+     "end": 24.76,
      "emph": false
     },
     {
      "text": "sua",
-     "start": 25.285,
-     "end": 25.567,
+     "start": 24.76,
+     "end": 25.0,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 25.567,
-   "end": 26.537,
+   "start": 25.0,
+   "end": 25.8,
    "words": [
     {
      "text": "triagem",
-     "start": 25.567,
-     "end": 25.971,
+     "start": 25.0,
+     "end": 25.48,
      "emph": true
     },
     {
      "text": "com",
-     "start": 25.971,
-     "end": 26.254,
+     "start": 25.48,
+     "end": 25.64,
      "emph": false
     },
     {
      "text": "uma",
-     "start": 26.254,
-     "end": 26.537,
+     "start": 25.64,
+     "end": 25.8,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 26.537,
-   "end": 26.97,
+   "start": 25.8,
+   "end": 26.52,
    "words": [
     {
      "text": "pergunta:",
-     "start": 26.537,
-     "end": 26.97,
+     "start": 25.8,
+     "end": 26.16,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 26.97,
-   "end": 27.94,
+   "start": 26.52,
+   "end": 27.4,
    "words": [
     {
      "text": "até",
-     "start": 26.97,
-     "end": 27.253,
+     "start": 26.52,
+     "end": 26.92,
      "emph": false
     },
     {
      "text": "quando",
-     "start": 27.253,
-     "end": 27.627,
+     "start": 26.92,
+     "end": 27.16,
      "emph": true
     },
     {
      "text": "você",
-     "start": 27.627,
-     "end": 27.94,
+     "start": 27.16,
+     "end": 27.4,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 27.94,
-   "end": 28.939,
+   "start": 27.4,
+   "end": 28.6,
    "words": [
     {
      "text": "precisa",
-     "start": 27.94,
-     "end": 28.343,
+     "start": 27.4,
+     "end": 27.8,
      "emph": false
     },
     {
      "text": "se",
-     "start": 28.343,
-     "end": 28.596,
+     "start": 27.8,
+     "end": 27.96,
      "emph": false
     },
     {
      "text": "mudar?",
-     "start": 28.596,
-     "end": 28.939,
+     "start": 27.96,
+     "end": 28.17,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 28.939,
-   "end": 29.908,
+   "start": 28.6,
+   "end": 29.48,
    "words": [
     {
      "text": "Quem",
-     "start": 28.939,
-     "end": 29.252,
+     "start": 28.6,
+     "end": 28.92,
      "emph": false
     },
     {
      "text": "tem",
-     "start": 29.252,
-     "end": 29.535,
+     "start": 28.92,
+     "end": 29.16,
      "emph": false
     },
     {
      "text": "trinta",
-     "start": 29.535,
-     "end": 29.908,
+     "start": 29.16,
+     "end": 29.48,
      "emph": true
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 29.908,
-   "end": 30.938,
+   "start": 29.48,
+   "end": 30.6,
    "words": [
     {
      "text": "dias",
-     "start": 29.908,
-     "end": 30.221,
+     "start": 29.48,
+     "end": 29.8,
      "emph": false
     },
     {
      "text": "vem",
-     "start": 30.221,
-     "end": 30.504,
+     "start": 29.8,
+     "end": 30.12,
      "emph": false
     },
     {
      "text": "primeiro.",
-     "start": 30.504,
-     "end": 30.938,
+     "start": 30.12,
+     "end": 30.35,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 30.938,
-   "end": 31.787,
+   "start": 30.6,
+   "end": 31.24,
    "words": [
     {
      "text": "Quem",
-     "start": 30.938,
-     "end": 31.251,
+     "start": 30.6,
+     "end": 30.84,
      "emph": false
     },
     {
      "text": "tem",
-     "start": 31.251,
-     "end": 31.534,
+     "start": 30.84,
+     "end": 31.08,
      "emph": false
     },
     {
      "text": "um",
-     "start": 31.534,
-     "end": 31.787,
+     "start": 31.08,
+     "end": 31.24,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 31.787,
-   "end": 32.726,
+   "start": 31.24,
+   "end": 32.2,
    "words": [
     {
      "text": "ano",
-     "start": 31.787,
-     "end": 32.069,
+     "start": 31.24,
+     "end": 31.56,
      "emph": true
     },
     {
      "text": "recebe",
-     "start": 32.069,
-     "end": 32.443,
+     "start": 31.56,
+     "end": 31.96,
      "emph": false
     },
     {
      "text": "uma",
-     "start": 32.443,
-     "end": 32.726,
+     "start": 31.96,
+     "end": 32.2,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 32.726,
-   "end": 33.695,
+   "start": 32.2,
+   "end": 33.32,
    "words": [
     {
      "text": "data",
-     "start": 32.726,
-     "end": 33.039,
+     "start": 32.2,
+     "end": 32.44,
      "emph": false
     },
     {
      "text": "de",
-     "start": 33.039,
-     "end": 33.291,
+     "start": 32.44,
+     "end": 32.6,
      "emph": false
     },
     {
      "text": "retorno.",
-     "start": 33.291,
-     "end": 33.695,
+     "start": 32.6,
+     "end": 32.98,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 33.695,
-   "end": 34.634,
+   "start": 33.32,
+   "end": 34.2,
    "words": [
     {
      "text": "E",
-     "start": 33.695,
-     "end": 33.917,
+     "start": 33.32,
+     "end": 33.48,
      "emph": false
     },
     {
      "text": "ninguém",
-     "start": 33.917,
-     "end": 34.321,
+     "start": 33.48,
+     "end": 33.88,
      "emph": true
     },
     {
      "text": "fica",
-     "start": 34.321,
-     "end": 34.634,
+     "start": 33.88,
+     "end": 34.2,
      "emph": false
     }
    ]
   },
   {
    "seg": "s5",
-   "start": 34.634,
-   "end": 35.701,
+   "start": 34.2,
+   "end": 35.08,
    "words": [
     {
      "text": "sem",
-     "start": 34.634,
-     "end": 34.917,
+     "start": 34.2,
+     "end": 34.36,
      "emph": false
     },
     {
      "text": "resposta.",
-     "start": 34.917,
-     "end": 35.701,
+     "start": 34.36,
+     "end": 34.67,
      "emph": false
     }
    ]
   },
   {
    "seg": "s6",
-   "start": 35.701,
-   "end": 36.73,
+   "start": 35.08,
+   "end": 36.44,
    "words": [
     {
      "text": "Cliente",
-     "start": 35.701,
-     "end": 36.104,
+     "start": 35.08,
+     "end": 35.15,
      "emph": false
     },
     {
      "text": "com",
-     "start": 36.104,
-     "end": 36.387,
+     "start": 35.56,
+     "end": 35.88,
      "emph": false
     },
     {
      "text": "prazo",
-     "start": 36.387,
-     "end": 36.73,
+     "start": 35.88,
+     "end": 36.14,
      "emph": true
     }
    ]
   },
   {
    "seg": "s6",
-   "start": 36.73,
-   "end": 37.73,
+   "start": 36.44,
+   "end": 37.24,
    "words": [
     {
      "text": "nem",
-     "start": 36.73,
-     "end": 37.013,
+     "start": 36.44,
+     "end": 36.6,
      "emph": false
     },
     {
      "text": "sempre",
-     "start": 37.013,
-     "end": 37.386,
+     "start": 36.6,
+     "end": 36.92,
      "emph": false
     },
     {
      "text": "avisa",
-     "start": 37.386,
-     "end": 37.73,
+     "start": 36.92,
+     "end": 37.24,
      "emph": false
     }
    ]
   },
   {
    "seg": "s6",
-   "start": 37.73,
-   "end": 38.669,
+   "start": 37.24,
+   "end": 38.12,
    "words": [
     {
      "text": "que",
-     "start": 37.73,
-     "end": 38.012,
+     "start": 37.24,
+     "end": 37.4,
      "emph": false
     },
     {
      "text": "tem",
-     "start": 38.012,
-     "end": 38.295,
+     "start": 37.4,
+     "end": 37.64,
      "emph": false
     },
     {
      "text": "pressa.",
-     "start": 38.295,
-     "end": 38.669,
+     "start": 37.64,
+     "end": 37.87,
      "emph": false
     }
    ]
   },
   {
    "seg": "s6",
-   "start": 38.669,
-   "end": 39.453,
+   "start": 38.12,
+   "end": 38.92,
    "words": [
     {
      "text": "Pergunte.",
-     "start": 38.669,
-     "end": 39.453,
+     "start": 38.12,
+     "end": 38.57,
      "emph": true
     }
    ]
   },
   {
    "seg": "s7",
-   "start": 39.453,
-   "end": 40.674,
+   "start": 38.92,
+   "end": 40.12,
    "words": [
     {
      "text": "Se",
-     "start": 39.453,
-     "end": 39.705,
+     "start": 38.92,
+     "end": 39.08,
      "emph": false
     },
     {
      "text": "você",
-     "start": 39.705,
-     "end": 40.018,
+     "start": 39.08,
+     "end": 39.32,
      "emph": false
     },
     {
      "text": "é",
-     "start": 40.018,
-     "end": 40.241,
+     "start": 39.32,
+     "end": 39.48,
      "emph": false
     },
     {
      "text": "corretor,",
-     "start": 40.241,
-     "end": 40.674,
+     "start": 39.48,
+     "end": 39.96,
      "emph": true
     }
    ]
   },
   {
    "seg": "s7",
-   "start": 40.674,
-   "end": 41.482,
+   "start": 40.12,
+   "end": 41.32,
    "words": [
     {
      "text": "comente",
-     "start": 40.674,
-     "end": 41.078,
+     "start": 40.12,
+     "end": 40.76,
      "emph": false
     },
     {
      "text": "SISTEMA",
-     "start": 41.078,
-     "end": 41.482,
+     "start": 40.76,
+     "end": 41.32,
      "emph": true
     }
    ]
   },
   {
    "seg": "s7",
-   "start": 41.482,
-   "end": 42.451,
+   "start": 41.32,
+   "end": 42.44,
    "words": [
     {
      "text": "e",
-     "start": 41.482,
-     "end": 41.704,
+     "start": 41.32,
+     "end": 41.48,
      "emph": false
     },
     {
      "text": "conheça",
-     "start": 41.704,
-     "end": 42.108,
+     "start": 41.48,
+     "end": 42.04,
      "emph": false
     },
     {
      "text": "nosso",
-     "start": 42.108,
-     "end": 42.451,
+     "start": 42.04,
+     "end": 42.44,
      "emph": false
     }
    ]
   },
   {
    "seg": "s7",
-   "start": 42.451,
-   "end": 43.939,
+   "start": 42.44,
+   "end": 44.116,
    "words": [
     {
      "text": "sistema",
-     "start": 42.451,
-     "end": 42.855,
+     "start": 42.44,
+     "end": 42.76,
      "emph": false
     },
     {
      "text": "personalizado.",
-     "start": 42.855,
-     "end": 43.439,
+     "start": 42.76,
+     "end": 43.616,
      "emph": true
     }
    ]

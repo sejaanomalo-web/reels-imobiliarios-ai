@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.42,
+    "seconds": 5.08,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 6.58,
-    "palavras_nao_reconhecidas": []
+    "seconds": 6.59,
+    "palavras_nao_reconhecidas": [
+      "onde"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 3.01,
+    "seconds": 2.85,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 5.78,
+    "seconds": 5.76,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 9.69,
+    "seconds": 9.52,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.23,
+    "seconds": 2.67,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.57,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 36.69,
-    "asr_match": 1.0,
-    "aligned_words": "105/105",
-    "words_per_min": 172,
-    "heard": "Ela elogiou a sala a vista até a maçaneta E nunca mais respondeu O outro cliente só reclamou O armário é pequeno A tomada fica longe da cama E a geladeira vai onde Adivinha quem voltou no sábado com uma trena Elogio pode ser só educação Reclamação de detalhe pode ser a mudança começando na cabeça dele Quando ele reclamar do armário não defenda o armário Pergunte o que você precisa guardar aqui E quando ela gostar de tudo pergunte o que você mudaria primeiro Quem quer morar já começa a arrastar os móveis Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 38.73,
+    "asr_match": 0.99,
+    "aligned_words": "104/105",
+    "words_per_min": 163,
+    "heard": "Ela elogiou a sala, a vista, até a maçaneta e nunca mais respondeu. O outro cliente só reclamou. O armário é pequeno, a tomada fica longe da cama e a geladeira. Vai aonde? Adivinha quem voltou no sábado? Com uma trena. Elogio pode ser só educação. Reclamação de detalhe pode ser a mudança começando na cabeça dele. Quando ele reclamar do armário, não defenda o armário. Pergunte, o que você precisa guardar aqui? E quando ela gostar de tudo, pergunte, o que você mudaria primeiro? Quem quer morar já começa a arrastar os móveis. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 36.69,
-      "wpm": 172
+      "seconds": 40.69,
+      "wpm": 155
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 22,
+      "max_s": 0.46
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 1.96,
     "final": {
-      "seconds": 36.69,
-      "wpm": 172
+      "seconds": 38.73,
+      "wpm": 163
     }
   }
 ]

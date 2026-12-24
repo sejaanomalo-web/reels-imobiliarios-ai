@@ -1,60 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.06,
-    "palavras_nao_reconhecidas": []
+    "seconds": 4.38,
+    "palavras_nao_reconhecidas": [
+      "pronto",
+      "socorro"
+    ]
   },
   {
     "seg": "s2",
-    "seconds": 10.44,
+    "seconds": 9.96,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 4.1,
+    "seconds": 3.28,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 5.03,
+    "seconds": 5.18,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 10.95,
+    "seconds": 10.39,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.75,
+    "seconds": 3.49,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.7,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 43.32,
-    "asr_match": 1.0,
-    "aligned_words": "123/123",
+    "seconds": 43.5,
+    "asr_match": 0.988,
+    "aligned_words": "121/123",
     "words_per_min": 170,
-    "heard": "No pronto socorro quem chega primeiro nem sempre é atendido primeiro E ainda bem Um enfermeiro avalia cada pessoa e define quanto tempo ela pode esperar No protocolo de Manchester a emergência entra na hora O caso mais leve pode esperar até quatro horas Não importa quem reclama mais alto Importa quem não pode esperar Agora olhe as suas mensagens Você responde por urgência ou por ordem de chegada Faça a sua triagem com uma pergunta até quando você precisa se mudar Quem tem trinta dias vem primeiro Quem tem um ano recebe uma data de retorno E ninguém fica sem resposta Cliente com prazo nem sempre avisa que tem pressa Pergunte Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "heard": "No pronto-socorro, quem chega primeiro nem sempre é atendido primeiro. E ainda bem, um enfermeiro avalia cada pessoa e define quanto tempo ela pode esperar. No protocolo de Manchester, a emergência entra na hora. O caso mais leve pode esperar até quatro horas. Não importa quem reclama mais alto. Importa quem não pode esperar. Agora olhe as suas mensagens. Você responde por urgência ou por ordem de chegada? Faça a sua triagem com uma pergunta. Até quando você precisa se mudar? Quem tem trinta dias vem primeiro. Quem tem um ano recebe uma data de retorno. E ninguém fica sem resposta. Cliente com prazo nem sempre avisa que tem pressa. Pergunte. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 43.32,
-      "wpm": 170
+      "seconds": 45.55,
+      "wpm": 162
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 20,
+      "max_s": 0.56
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.06,
     "final": {
-      "seconds": 43.32,
+      "seconds": 43.5,
       "wpm": 170
     }
   }
