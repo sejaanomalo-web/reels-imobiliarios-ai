@@ -1,0 +1,533 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0101-08",
+ "lote": "D0101",
+ "title": "O salário que muda a faixa",
+ "outputDir": "ATIVO_D0101_08",
+ "deliverables": {
+  "final": "ATIVO_D0101_08_FINAL.mp4",
+  "narration": "ATIVO_D0101_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D0101_08_legendas.srt",
+  "cover": "ATIVO_D0101_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-01/ATIVO-D0101-08_o_salario_que_muda_a_faixa.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-25",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O salário mínimo subiu hoje. E isso pode mudar o financiamento do seu cliente.",
+   "caption": "O salário *mínimo* | *subiu* hoje. | E isso pode | mudar o *financiamento* | do seu cliente.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "valor",
+   "text": "Ele passou de mil seiscentos e vinte e um para mil setecentos e quarenta e três reais. São cento e vinte e dois a mais por mês.",
+   "caption": "Ele passou de | mil *seiscentos* e | vinte e um | para mil *setecentos* | e quarenta e | três reais. | São *cento* e | vinte e dois | a mais por | mês.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "conta",
+   "text": "Pense numa família que soma um salário mínimo e mais mil e quinhentos. Em dezembro, ela cabia na faixa um do Minha Casa, Minha Vida, que vai até três mil e duzentos. Com o aumento, passa quarenta e três reais do limite. Cai na faixa dois.",
+   "caption": "Pense numa *família* | que soma um | salário mínimo e | mais mil e | *quinhentos.* | Em *dezembro,* | ela cabia na | faixa um do | Minha Casa, | Minha Vida, | que vai até | três mil e | *duzentos.* | Com o aumento, | passa *quarenta* e | três reais do | limite. | Cai na faixa | *dois.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ninguém trocou de emprego. Mas os juros e o subsídio podem ser outros.",
+   "caption": "Ninguém trocou de | *emprego.* | Mas os *juros* | e o *subsídio* | podem ser outros.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na próxima conversa, pergunte se alguém da casa recebe pelo mínimo. Quando chegar o holerite novo, some as rendas de novo e confirme a faixa na Caixa.",
+   "caption": "Na próxima conversa, | *pergunte* se alguém | da casa recebe | pelo mínimo. | Quando chegar o | *holerite* novo, | *some* as rendas | de novo e | *confirme* a faixa | na Caixa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A simulação de dezembro foi feita para outra renda.",
+   "caption": "A *simulação* de | dezembro foi feita | para outra *renda.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "valor": 0.35,
+  "conta": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_minimo": {
+   "seg": "s1",
+   "word": "mínimo",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_subiu": {
+   "seg": "s1",
+   "word": "subiu",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_financiament": {
+   "seg": "s1",
+   "word": "financiamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_seiscentos": {
+   "seg": "s2",
+   "word": "seiscentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_setecentos": {
+   "seg": "s2",
+   "word": "setecentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cento": {
+   "seg": "s2",
+   "word": "cento",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_familia": {
+   "seg": "s3",
+   "word": "família",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_quinhentos": {
+   "seg": "s3",
+   "word": "quinhentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dezembro": {
+   "seg": "s3",
+   "word": "dezembro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_duzentos": {
+   "seg": "s3",
+   "word": "duzentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_quarenta": {
+   "seg": "s3",
+   "word": "quarenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dois": {
+   "seg": "s3",
+   "word": "dois",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_emprego": {
+   "seg": "s4",
+   "word": "emprego",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_juros": {
+   "seg": "s4",
+   "word": "juros",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_subsidio": {
+   "seg": "s4",
+   "word": "subsídio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pergunte": {
+   "seg": "s5",
+   "word": "pergunte",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_holerite": {
+   "seg": "s5",
+   "word": "holerite",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_some": {
+   "seg": "s5",
+   "word": "some",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_confirme": {
+   "seg": "s5",
+   "word": "confirme",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_simulacao": {
+   "seg": "s6",
+   "word": "simulação",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_renda": {
+   "seg": "s6",
+   "word": "renda",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_minimo",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_financiament",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_setecentos",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_familia",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_dezembro",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_quarenta",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_emprego",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_subsidio",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_holerite",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_confirme",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_renda",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_subiu",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_emprego",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_simulacao",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "agora",
+  "origem": "pesquisa",
+  "origemRef": "Decreto nº 13.219, de 23/12/2026 (Presidência da República, lido em 25/12/2026): salário mínimo de R$ 1.743,00 a partir de 1º/01/2027; valor de 2026: R$ 1.621. Limites de renda familiar do Minha Casa, Minha Vida urbano: Faixa 1 até R$ 3.200; Faixa 2 de R$ 3.200,01 a R$ 5 mil (QuintoAndar, guia atual",
+  "dataFato": "2027-01-01",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: cota, limite e pilha de rendas são a linguagem do assunto (a linha que a renda cruza).",
+  "justificativaHorario": "08h: notícia útil para começar o dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-01-01",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2027-01-01.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

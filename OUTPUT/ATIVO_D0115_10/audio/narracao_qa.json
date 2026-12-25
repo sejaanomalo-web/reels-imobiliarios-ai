@@ -1,32 +1,34 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.55,
+    "seconds": 4.74,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 6.0,
+    "seconds": 5.75,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 8.22,
-    "palavras_nao_reconhecidas": []
+    "seconds": 7.74,
+    "palavras_nao_reconhecidas": [
+      "baixado"
+    ]
   },
   {
     "seg": "s4",
-    "seconds": 3.33,
+    "seconds": 3.27,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 11.22,
+    "seconds": 11.17,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.44,
+    "seconds": 3.53,
     "palavras_nao_reconhecidas": []
   },
   {
@@ -36,26 +38,26 @@
   },
   {
     "seg": "TOTAL",
-    "seconds": 41.75,
-    "asr_match": 1.0,
-    "aligned_words": "120/120",
-    "words_per_min": 172,
-    "heard": "O cliente manda um print esse imóvel não é o seu Aqui está vinte mil mais barato A mesma sala A mesma foto Só o preço mudou E agora você é o corretor do preço errado Talvez o dono tenha baixado e avisado só um corretor Talvez o outro anúncio seja antigo O cliente não sabe Então desconfia dos dois Ele começou comparando preços Terminou comparando corretores Responda obrigado pelo aviso vou confirmar e já volto Ligue para o dono pergunte o valor de hoje e corrija todos os seus anúncios Depois mande ao cliente confirmado hoje às dez horas Preço com data passa confiança Preço solto vira print Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 42.39,
+    "asr_match": 0.988,
+    "aligned_words": "119/120",
+    "words_per_min": 170,
+    "heard": "O cliente manda um print. Esse imóvel não é o seu? Aqui está a vinte mil mais barato. A mesma sala, a mesma foto, só o preço mudou. E agora você é o corretor do preço errado. Talvez o dono tenha abaixado e avisado só um corretor. Talvez o outro anúncio seja antigo. O cliente não sabe, então desconfia dos dois. Ele começou comparando preços. Terminou comparando corretores. Responda, obrigado pelo aviso, vou confirmar e já volto. Ligue para o dono, pergunte o valor de hoje e corrija todos os seus anúncios. Depois mande ao cliente, confirmado hoje, às dez horas. Preço com data, passa confiança. Preço solto, vira print. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 41.75,
-      "wpm": 172
+      "seconds": 45.21,
+      "wpm": 159
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 21,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.82,
     "final": {
-      "seconds": 41.75,
-      "wpm": 172
+      "seconds": 42.39,
+      "wpm": 170
     }
   }
 ]

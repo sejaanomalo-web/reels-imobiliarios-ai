@@ -76,9 +76,9 @@ export const Movimento: React.FC<SceneProps> = ({ t, tl }) => {
 /* ------------------------------------------------ 3 · a placa lotada ------------------------------------------------ */
 export const Lotada: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const ini = c.p_slogan - 1.4, fim = c.v_parado - 1.65;
+  const ini = c.p_slogan - 1.4, fim = c.p_nada + 0.45;
   if (t < ini - 0.05 || t > fim + 0.4) return null;
-  const tres = c.p_nada - 1.7, n = Math.max(0, Math.min(3, 3 - Math.floor((t - tres) / 0.55))), x = prog(t, c.p_nada - 0.25, 0.25);
+  const tres = c.p_nada - 2.15, n = Math.max(0, Math.min(3, 3 - Math.floor((t - tres) / 0.55))), x = prog(t, c.p_nada - 0.5, 0.25);
   return (
     <div style={{ position: "absolute", inset: 0, fontFamily: F.sans, opacity: Math.min(prog(t, ini, 0.25), 1 - prog(t, fim, 0.35)) }}>
       <Camera drift={6} t={t} keys={[{ t: ini, s: 1.0 }, { t: c.p_casinha, s: 1.04, e: ease.inOut }, { t: c.p_nada, s: 1.02, e: ease.inOut }]}>
@@ -101,7 +101,7 @@ export const Lotada: React.FC<SceneProps> = ({ t, tl }) => {
 /* ------------------------------------------------ 4 · parado × dirigindo ------------------------------------------------ */
 export const Rua: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const ini = c.v_parado - 1.35;
+  const ini = Math.max(c.v_parado - 1.35, c.p_nada + 0.65);
   const mg = prog(t, c.a_teste - 0.95, 0.7, ease.linear);
   if (t < ini - 0.05 || mg >= 1) return null;
   const m = mergulho(mg, CARD, TELA); const d = prog(t, c.v_dirigindo - 0.35, 0.3), pr = prog(t, c.v_parado - 0.3, 0.3);

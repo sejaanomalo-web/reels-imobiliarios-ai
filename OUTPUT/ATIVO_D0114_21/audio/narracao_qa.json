@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.09,
+    "seconds": 4.26,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 7.36,
+    "seconds": 6.75,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 5.33,
+    "seconds": 4.79,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 3.24,
+    "seconds": 2.83,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 9.99,
-    "palavras_nao_reconhecidas": []
+    "seconds": 9.34,
+    "palavras_nao_reconhecidas": [
+      "quando"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 2.88,
+    "seconds": 2.75,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.56,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 37.88,
-    "asr_match": 1.0,
-    "aligned_words": "112/112",
-    "words_per_min": 177,
-    "heard": "Três da manhã véspera da assinatura Seu cliente está acordado olhando para o teto Ele não desistiu da casa Só está pensando quanto tempo demora Vou entender o que estão lendo E se faltar um papel Você já foi a muitas assinaturas Para ele é a primeira E ninguém contou como é O que assusta não é o contrato É o escuro Na véspera mande o roteiro do dia Onde é e a que horas Quem vai estar lá O que levar Quanto costuma demorar E avise pode parar e perguntar quando quiser Cinco linhas suas Uma noite de sono dele Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 37.76,
+    "asr_match": 0.982,
+    "aligned_words": "110/112",
+    "words_per_min": 178,
+    "heard": "tres da manhã, véspera da assinatura. Seu cliente está acordado, olhando para o teto. Ele não desistiu da casa, só está pensando quanto tempo demora. Vou entender o que estão lendo? E se faltar um papel? Você já foi a muitas assinaturas. Pra ele é a primeira e ninguém contou como é. O que assusta não é o contrato, é o escuro. Na véspera, mande o roteiro do dia. Onde é e a que horas, quem vai estar lá, o que levar, quanto costuma demorar. E avise, pode parar e perguntar quanto quiser. Cinco linhas suas, uma noite de sono dele. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 37.88,
-      "wpm": 177
+      "seconds": 40.07,
+      "wpm": 168
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 20,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.31,
     "final": {
-      "seconds": 37.88,
-      "wpm": 177
+      "seconds": 37.76,
+      "wpm": 178
     }
   }
 ]

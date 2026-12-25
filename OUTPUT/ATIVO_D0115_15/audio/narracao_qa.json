@@ -1,61 +1,65 @@
 [
   {
     "seg": "s1",
-    "seconds": 3.48,
+    "seconds": 2.47,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 8.01,
+    "seconds": 6.88,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 8.13,
-    "palavras_nao_reconhecidas": []
+    "seconds": 8.46,
+    "palavras_nao_reconhecidas": [
+      "olhe"
+    ]
   },
   {
     "seg": "s4",
-    "seconds": 4.13,
+    "seconds": 3.11,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 10.44,
+    "seconds": 10.51,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.3,
-    "palavras_nao_reconhecidas": []
+    "seconds": 2.2,
+    "palavras_nao_reconhecidas": [
+      "leu"
+    ]
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.31,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 41.48,
-    "asr_match": 1.0,
-    "aligned_words": "123/123",
-    "words_per_min": 178,
-    "heard": "Por que a placa de trânsito tem tão pouca palavra Porque quem lê está em movimento A quarenta por hora um carro anda onze metros por segundo A letra precisa ser lida de longe Agora olhe a placa de vende se Slogan três telefones rede social e o desenho de uma casinha Em três segundos ninguém guarda nada Você escreveu para quem está parado Mas quem passa está dirigindo Faça o teste passe de carro na velocidade da rua e tente ler Deixe grande só o vende se e um telefone O registro continua menor E vire a placa para quem vem Se nem você leu o seu número quem vai ligar Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 39.99,
+    "asr_match": 0.967,
+    "aligned_words": "118/123",
+    "words_per_min": 185,
+    "heard": "Por que a placa de trânsito tem tão pouca palavra? Porque quem lê está em movimento. A quarenta por hora, um carro anda onze metros por segundo. A letra precisa ser lida de longe. Agora olha a placa de vende-se. Slogan, três telefones, rede social e o desenho de uma casinha. Em três segundos, ninguém guarda nada. Você escreveu para quem está parado, mas quem passa está dirigindo. Faça o teste. Passe de carro, na velocidade da rua e tente ler. Deixe grande só o vende e um telefone. O registro continua, menor. E vire a placa para quem vem. Se nem você lê o seu número, quem vai ligar? Se você é corretor, comente Sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 41.48,
-      "wpm": 178
+      "seconds": 41.25,
+      "wpm": 179
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 16,
+      "max_s": 0.51
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 1.26,
     "final": {
-      "seconds": 41.48,
-      "wpm": 178
+      "seconds": 39.99,
+      "wpm": 185
     }
   }
 ]
