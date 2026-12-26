@@ -53,6 +53,40 @@ def _tag_inline(style):
     return "warm, friendly and confident, smiling"
 
 
+def pcm_do_audio(b, sr=24000):
+    """Bytes do Gemini → (int16, taxa). Se vier um WAV (RIFF), lê SÓ o bloco `data`: o serviço anexa um bloco de metadados C2PA
+    no fim do arquivo que, lido como som, vira ~0,2 s de chiado mais alto que a voz (defeito de 20/11 a 26/12/2026)."""
+    if b[:4] == b"RIFF" and b[8:12] == b"WAVE":
+        i = 12
+        while i + 8 <= len(b):
+            cid, n = b[i:i + 4], int.from_bytes(b[i + 4:i + 8], "little")
+            if cid == b"fmt ":
+                sr = int.from_bytes(b[i + 12:i + 16], "little")
+            elif cid == b"data":
+                d = b[i + 8:i + 8 + n]
+                return corta_metadados(np.frombuffer(d[:len(d) // 2 * 2], dtype="<i2")), sr
+            i += 8 + n + (n & 1)
+    return corta_metadados(np.frombuffer(b[:len(b) // 2 * 2], dtype="<i2")), sr
+
+
+def corta_metadados(x):
+    """Remove do fim de um áudio int16 o bloco C2PA gravado como som. Aceita ±1 por amostra (arredondamento das narrações já congeladas)."""
+    x = np.asarray(x, dtype=np.int16)
+    n = min(len(x), 24000)
+    cauda = x[len(x) - n:].astype(np.int32)
+    a, b2 = int.from_bytes(b"C2", "little"), int.from_bytes(b"PA", "little")  # blocos RIFF começam sempre em byte par
+    for k in np.where((np.abs(cauda[:-1] - a) <= 1) & (np.abs(cauda[1:] - b2) <= 1))[0]:
+        if _tem_jumb(cauda, int(k) + 4):
+            return x[:len(x) - n + int(k)]
+    return x
+
+
+def _tem_jumb(c, k):
+    a, b2 = int.from_bytes(b"ju", "little"), int.from_bytes(b"mb", "little")
+    v = c[k:k + 8]
+    return any(abs(int(v[i]) - a) <= 1 and abs(int(v[i + 1]) - b2) <= 1 for i in range(max(0, len(v) - 1)))
+
+
 def _synth_uma_chave(text, voice, model, style, retries, key):
     # 21/12/2026: o gemini-3.8-flash-tts passou a LER EM VOZ ALTA qualquer direção em prosa (rótulos "# DIREÇÃO",
     # "DIRECTOR'S NOTES/TRANSCRIPT" e frase de comando — todos testados e lidos). A direção agora vai como TAG inline
@@ -76,8 +110,8 @@ def _synth_uma_chave(text, voice, model, style, retries, key):
             part = d["candidates"][0]["content"]["parts"][0]["inlineData"]
             mime = part.get("mimeType", "")
             sr = int(mime.split("rate=")[1].split(";")[0]) if "rate=" in mime else 24000
-            pcm = np.frombuffer(base64.b64decode(part["data"]), dtype="<i2").astype(np.float32) / 32768
-            return pcm, sr
+            pcm, sr = pcm_do_audio(base64.b64decode(part["data"]), sr)
+            return pcm.astype(np.float32) / 32768, sr
         except urllib.error.HTTPError as e:
             corpo = e.read().decode()
             last = f"HTTP {e.code}: {corpo[:300]}" + (" [PerDay]" if "PerDay" in corpo else "")

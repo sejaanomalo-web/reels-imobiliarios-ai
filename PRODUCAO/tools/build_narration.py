@@ -157,7 +157,12 @@ def full_text():
 def source_audio():
     """Narração inteira em um arquivo: gerada pelo Gemini (com cache) ou fornecida (gravação/outro serviço)."""
     import hashlib
-    from tts_common import read_wav
+    from tts_common import read_wav as _ler
+    from tts_gemini import corta_metadados
+
+    def read_wav(p):  # as narrações congeladas até 26/12/2026 trazem o bloco C2PA no fim: sai aqui, sem alterar o arquivo-fonte
+        x_, sr_ = _ler(p)
+        return corta_metadados(np.round(x_ * 32768).clip(-32768, 32767).astype(np.int16)).astype(np.float32) / 32768, sr_
     text = full_text()
     # --model <id>: rascunho com outro modelo (ex.: cota diária do aprovado esgotada). O meta registra o modelo
     # usado, então a próxima execução sem --model detecta a diferença e regenera com o modelo aprovado.

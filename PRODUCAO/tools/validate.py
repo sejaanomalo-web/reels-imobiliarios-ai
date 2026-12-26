@@ -18,6 +18,8 @@ bd = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-vf", "blackdetect=d=0.
 black = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", bd)
 sd = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-af", "silencedetect=noise=-50dB:d=0.4", "-vn", "-f", "null", "-"], capture_output=True, text=True).stderr
 sil = re.findall(r"silence_start: ([\d.]+)", sd)
+from chiado import janela, ler
+chi = janela(ler(f))
 checks = [
     (f"Dimensões {_ep.get('width', 1080)}x{_ep.get('height', 1920)}", v["width"] == _ep.get("width", 1080) and v["height"] == _ep.get("height", 1920), f'{v["width"]}x{v["height"]}'),
     ("Codec de vídeo H.264", v["codec_name"] == "h264", v["codec_name"]),
@@ -30,6 +32,7 @@ checks = [
     ("True peak ≤ -1 dBTP", float(lj["input_tp"]) <= -1.0, f'{lj["input_tp"]} dBTP'),
     ("Sem trechos pretos ≥ 0,2 s", not black, str(black) if black else "nenhum"),
     ("Sem silêncio total ≥ 0,4 s", not sil, str(sil) if sil else "nenhum"),
+    ("Sem chiado de metadados na fala", chi is None, "nenhum" if chi is None else f"{chi[0] / 48000:.2f} s"),
 ]
 rep = dict(file=os.path.basename(f), size_mb=round(os.path.getsize(f) / 1e6, 2), duration=round(dur, 2),
            video_bitrate_kbps=round(int(v.get("bit_rate", 0)) / 1000), color_space=v.get("color_space"),
