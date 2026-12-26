@@ -1,0 +1,527 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0121-15",
+ "lote": "D0121",
+ "title": "A costura feita para desmanchar",
+ "outputDir": "ATIVO_D0121_15",
+ "deliverables": {
+  "final": "ATIVO_D0121_15_FINAL.mp4",
+  "narration": "ATIVO_D0121_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0121_15_legendas.srt",
+  "cover": "ATIVO_D0121_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-21/ATIVO-D0121-15_o_terno_que_se_desmancha.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O alfaiate faz uma costura que já nasce para ser desmanchada.",
+   "caption": "O *alfaiate* faz | uma costura que | já nasce para | ser *desmanchada.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "alinhavo",
+   "text": "O nome é alinhavo. São pontos largos, com uma linha fraca, só para segurar o terno no corpo.",
+   "caption": "O nome é | *alinhavo.* | São pontos *largos,* | com uma linha | fraca, | só para *segurar* | o terno no | corpo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "prova",
+   "text": "Aí você prova. Aperta no ombro, sobra na manga. Ele puxa a linha, e arruma.",
+   "caption": "Aí você *prova.* | Aperta no *ombro,* | sobra na *manga.* | Ele *puxa* a | linha, | e arruma.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Nessa hora, errar sai barato. Depois da costura final, sai caro.",
+   "caption": "Nessa hora, | errar sai *barato.* | Depois da costura | final, | sai *caro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Faça a mesma prova com a venda. Antes do contrato, mande um rascunho para os dois lados. O preço e a forma de pagar. A data da chave. O que fica no imóvel. E quem paga o quê. Cada um marca onde está apertando.",
+   "caption": "Faça a mesma | prova com a | *venda.* | Antes do contrato, | mande um *rascunho* | para os dois | lados. | O *preço* e | a forma de | pagar. | A data da | *chave.* | O que *fica* | no imóvel. | E quem *paga* | o quê. | Cada um marca | onde está *apertando.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Aí, quando o contrato chegar, ele já foi provado.",
+   "caption": "Aí, | quando o *contrato* | chegar, | ele já foi | *provado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "alinhavo": 0.35,
+  "prova": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_alfaiate": {
+   "seg": "s1",
+   "word": "alfaiate",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_desmanchada": {
+   "seg": "s1",
+   "word": "desmanchada",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_alinhavo": {
+   "seg": "s2",
+   "word": "alinhavo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_largos": {
+   "seg": "s2",
+   "word": "largos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_segurar": {
+   "seg": "s2",
+   "word": "segurar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_prova": {
+   "seg": "s3",
+   "word": "prova",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_ombro": {
+   "seg": "s3",
+   "word": "ombro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_manga": {
+   "seg": "s3",
+   "word": "manga",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_puxa": {
+   "seg": "s3",
+   "word": "puxa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_barato": {
+   "seg": "s4",
+   "word": "barato",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_caro": {
+   "seg": "s4",
+   "word": "caro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_venda": {
+   "seg": "s5",
+   "word": "venda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_rascunho": {
+   "seg": "s5",
+   "word": "rascunho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_preco": {
+   "seg": "s5",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chave": {
+   "seg": "s5",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fica": {
+   "seg": "s5",
+   "word": "fica",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_paga": {
+   "seg": "s5",
+   "word": "paga",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_apertando": {
+   "seg": "s5",
+   "word": "apertando",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_contrato": {
+   "seg": "s6",
+   "word": "contrato",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_provado": {
+   "seg": "s6",
+   "word": "provado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_alfaiate",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_alinhavo",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_segurar",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_ombro",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_puxa",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_barato",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_caro",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_rascunho",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_chave",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_paga",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_contrato",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_desmanchada",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_barato",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_contrato",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Prova alinhavada (baste fitting) descrita por King & Allen, He Spoke Style e Permanent Style, e verbete Tack (sewing) da Wikipedia, consultados por busca em 26/12/2026: costura temporária, removida depois da prova. Nem toda alfaiataria faz a prova alinhavada.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: o molde do terno vira projeto, com cota e linha tracejada.",
+  "justificativaHorario": "15h: curiosidade para a pausa da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-01-21",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-01-21.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

@@ -1,0 +1,541 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0121-18",
+ "lote": "D0121",
+ "title": "O cartão que nasceu num semáforo",
+ "outputDir": "ATIVO_D0121_18",
+ "deliverables": {
+  "final": "ATIVO_D0121_18_FINAL.mp4",
+  "narration": "ATIVO_D0121_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0121_18_legendas.srt",
+  "cover": "ATIVO_D0121_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-21/ATIVO-D0121-18_o_cartao_que_nasceu_num_semaforo.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O cartão amarelo do futebol nasceu num semáforo.",
+   "caption": "O *cartão* amarelo | do futebol nasceu | num *semáforo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "copa",
+   "text": "Foi na Copa de sessenta e seis. O juiz era alemão, o jogador era argentino. Ele foi expulso, não entendeu, e ficou em campo discutindo.",
+   "caption": "Foi na *Copa* | de sessenta e | seis. | O juiz era | *alemão,* | o jogador era | *argentino.* | Ele foi *expulso,* | não entendeu, | e ficou em | campo *discutindo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "sinal",
+   "text": "Ken Aston, que cuidava dos árbitros, voltava do estádio e parou num sinal vermelho. Aí veio a ideia. Amarelo, calma. Vermelho, saiu.",
+   "caption": "Ken Aston, | que cuidava dos | *árbitros,* | voltava do estádio | e *parou* num | sinal vermelho. | Aí veio a | ideia. | *Amarelo,* | calma. | *Vermelho,* | saiu.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O juiz já avisava antes. O que faltava era um aviso que todo mundo entendesse.",
+   "caption": "O juiz já | *avisava* antes. | O que faltava | era um aviso | que todo mundo | *entendesse.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Com o seu cliente é igual. Você fala que falta um documento, e ele entende que está tudo certo. Então mande em três cores. Verde, pronto. Amarelo, falta alguma coisa. Vermelho, parou. E do lado de cada uma, quem resolve e até quando.",
+   "caption": "Com o seu | *cliente* é igual. | Você fala que | falta um *documento,* | e ele entende | que está tudo | certo. | Então mande em | três *cores.* | *Verde,* | pronto. | *Amarelo,* | falta alguma coisa. | *Vermelho,* | parou. | E do lado | de cada uma, | quem *resolve* e | até quando.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Aviso bom é aquele que dá para entender de longe.",
+   "caption": "*Aviso* bom é | aquele que dá | para entender de | *longe.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "copa": 0.35,
+  "sinal": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_cartao": {
+   "seg": "s1",
+   "word": "cartão",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_semaforo": {
+   "seg": "s1",
+   "word": "semáforo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_copa": {
+   "seg": "s2",
+   "word": "Copa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_alemao": {
+   "seg": "s2",
+   "word": "alemão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_argentino": {
+   "seg": "s2",
+   "word": "argentino",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_expulso": {
+   "seg": "s2",
+   "word": "expulso",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_discutindo": {
+   "seg": "s2",
+   "word": "discutindo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_arbitros": {
+   "seg": "s3",
+   "word": "árbitros",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_parou": {
+   "seg": "s3",
+   "word": "parou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_amarelo": {
+   "seg": "s3",
+   "word": "Amarelo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vermelho": {
+   "seg": "s3",
+   "word": "Vermelho",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_avisava": {
+   "seg": "s4",
+   "word": "avisava",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_entendesse": {
+   "seg": "s4",
+   "word": "entendesse",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cliente": {
+   "seg": "s5",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_documento": {
+   "seg": "s5",
+   "word": "documento",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cores": {
+   "seg": "s5",
+   "word": "cores",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_verde": {
+   "seg": "s5",
+   "word": "Verde",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_amarelo": {
+   "seg": "s5",
+   "word": "Amarelo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vermelho": {
+   "seg": "s5",
+   "word": "Vermelho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_resolve": {
+   "seg": "s5",
+   "word": "resolve",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_aviso": {
+   "seg": "s6",
+   "word": "Aviso",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_longe": {
+   "seg": "s6",
+   "word": "longe",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_cartao",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_copa",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_argentino",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_discutindo",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_parou",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_vermelho",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_entendesse",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_documento",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_verde",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_vermelho",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_aviso",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_longe",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_semaforo",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_avisava",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_aviso",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia (Ken Aston) e History.com, lidos em 26/12/2026: jogo Inglaterra x Argentina de 1966, árbitro alemão que não falava espanhol, jogador expulso que não entendeu de imediato e ficou de 7 a 10 minutos em campo; semáforo em Kensington High Street; cartões usados pela primeira vez na Copa de 1970",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "maquete 3D: o campo em miniatura, o semáforo e as três fichas.",
+  "justificativaHorario": "18h: futebol e história no fim do expediente.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-21",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-21.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}

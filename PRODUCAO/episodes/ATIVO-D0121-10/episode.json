@@ -1,0 +1,537 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0121-10",
+ "lote": "D0121",
+ "title": "Já pode anunciar",
+ "outputDir": "ATIVO_D0121_10",
+ "deliverables": {
+  "final": "ATIVO_D0121_10_FINAL.mp4",
+  "narration": "ATIVO_D0121_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0121_10_legendas.srt",
+  "cover": "ATIVO_D0121_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-21/ATIVO-D0121-10_ja_pode_anunciar.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Onze da noite. O dono manda nove fotos do apartamento, e avisa: já pode anunciar.",
+   "caption": "Onze da *noite.* | O dono manda | *nove* fotos do | apartamento, | e avisa: | já pode *anunciar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "fotos",
+   "text": "Tem clarão no espelho. Tem dedo na lente. Tem uma que parece o teto.",
+   "caption": "Tem *clarão* no | espelho. | Tem *dedo* na | lente. | Tem uma que | parece o *teto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "digita",
+   "text": "Você já começa a digitar: assim não dá.",
+   "caption": "Você já começa | a *digitar:* | assim não *dá.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Calma. Olhe de novo. São cinco fotos da varanda, e nenhuma do banheiro. Ele contou do que gosta, e o que preferiu esconder.",
+   "caption": "*Calma.* | Olhe de novo. | São *cinco* fotos | da varanda, | e *nenhuma* do | banheiro. | Ele contou do | que *gosta,* | e o que | preferiu *esconder.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então agradeça, e faça duas perguntas. O que tem de bom nessa varanda? E o banheiro, está precisando de quê? Depois, marque as fotos de verdade para um dia claro.",
+   "caption": "Então *agradeça,* | e faça duas | perguntas. | O que tem | de bom nessa | *varanda?* | E o *banheiro,* | está precisando de | quê? | Depois, | marque as fotos | de verdade para | um dia *claro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Para o anúncio, elas não servem. Para conhecer o imóvel, servem muito.",
+   "caption": "Para o anúncio, | elas não *servem.* | Para *conhecer* o | imóvel, | *servem* muito.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "fotos": 0.35,
+  "digita": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_noite": {
+   "seg": "s1",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_nove": {
+   "seg": "s1",
+   "word": "nove",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_anunciar": {
+   "seg": "s1",
+   "word": "anunciar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_clarao": {
+   "seg": "s2",
+   "word": "clarão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dedo": {
+   "seg": "s2",
+   "word": "dedo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_teto": {
+   "seg": "s2",
+   "word": "teto",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_digitar": {
+   "seg": "s3",
+   "word": "digitar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_da": {
+   "seg": "s3",
+   "word": "dá",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_calma": {
+   "seg": "s4",
+   "word": "Calma",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cinco": {
+   "seg": "s4",
+   "word": "cinco",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_nenhuma": {
+   "seg": "s4",
+   "word": "nenhuma",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_gosta": {
+   "seg": "s4",
+   "word": "gosta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_esconder": {
+   "seg": "s4",
+   "word": "esconder",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_agradeca": {
+   "seg": "s5",
+   "word": "agradeça",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_varanda": {
+   "seg": "s5",
+   "word": "varanda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_banheiro": {
+   "seg": "s5",
+   "word": "banheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_claro": {
+   "seg": "s5",
+   "word": "claro",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_servem": {
+   "seg": "s6",
+   "word": "servem",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_conhecer": {
+   "seg": "s6",
+   "word": "conhecer",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_noite",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_anunciar",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_dedo",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_digitar",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_calma",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_cinco",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_nenhuma",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_esconder",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_varanda",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_claro",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_conhecer",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_nove",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_calma",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_servem",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "Situação de rotina, ilustrativa. Sem dado estatístico.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: caras, exagero e fichas do método.",
+  "justificativaHorario": "10h: o corretor abre, de manhã, as mensagens que chegaram na noite anterior.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-01-21",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-01-21.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}
