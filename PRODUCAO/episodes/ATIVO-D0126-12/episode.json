@@ -1,0 +1,496 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0126-12",
+ "lote": "D0126",
+ "title": "E se o cardápio não tivesse preço?",
+ "outputDir": "ATIVO_D0126_12",
+ "deliverables": {
+  "final": "ATIVO_D0126_12_FINAL.mp4",
+  "narration": "ATIVO_D0126_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0126_12_legendas.srt",
+  "cover": "ATIVO_D0126_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-26/ATIVO-D0126-12_e_se_o_cardapio_nao_tivesse_preco.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se você abrisse o cardápio, e no lugar do preço estivesse escrito: consulte?",
+   "caption": "E se você | abrisse o *cardápio,* | e no lugar | do preço estivesse | escrito: | *consulte?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "garcom",
+   "text": "Você teria que chamar o garçom para cada prato. E se for caro demais, dizer isso na frente de todo mundo.",
+   "caption": "Você teria que | chamar o *garçom* | para cada prato. | E se for | *caro* demais, | dizer isso na | frente de todo | *mundo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "lado",
+   "text": "Muito mais fácil fechar o cardápio, agradecer, e comer no restaurante ao lado.",
+   "caption": "Muito mais fácil | *fechar* o cardápio, | agradecer, | e comer no | restaurante ao *lado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "No anúncio sem valor, o cliente faz isso com um dedo só.",
+   "caption": "No anúncio sem | *valor,* | o cliente faz | isso com um | *dedo* só.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então procure os seus que estão com preço sob consulta. Escreva o valor, e o condomínio do lado. O proprietário não deixa? Pergunte o motivo. E combine pelo menos uma faixa, tipo de quatrocentos e oitenta a quinhentos mil. Quem chamar já sabe se cabe.",
+   "caption": "Então procure os | seus que estão | com preço sob | *consulta.* | Escreva o *valor,* | e o *condomínio* | do lado. | O *proprietário* não | deixa? | Pergunte o *motivo.* | E combine pelo | menos uma *faixa,* | tipo de quatrocentos | e oitenta a | quinhentos mil. | Quem chamar já | sabe se *cabe.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Cardápio sem preço parece caro. Imóvel também.",
+   "caption": "Cardápio sem *preço* | parece caro. | *Imóvel* também.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "garcom": 0.35,
+  "lado": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_cardapio": {
+   "seg": "s1",
+   "word": "cardápio",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_consulte": {
+   "seg": "s1",
+   "word": "consulte",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_garcom": {
+   "seg": "s2",
+   "word": "garçom",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_caro": {
+   "seg": "s2",
+   "word": "caro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_mundo": {
+   "seg": "s2",
+   "word": "mundo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_fechar": {
+   "seg": "s3",
+   "word": "fechar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lado": {
+   "seg": "s3",
+   "word": "lado",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_valor": {
+   "seg": "s4",
+   "word": "valor",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dedo": {
+   "seg": "s4",
+   "word": "dedo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_consulta": {
+   "seg": "s5",
+   "word": "consulta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_valor": {
+   "seg": "s5",
+   "word": "valor",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_condominio": {
+   "seg": "s5",
+   "word": "condomínio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proprietario": {
+   "seg": "s5",
+   "word": "proprietário",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_motivo": {
+   "seg": "s5",
+   "word": "motivo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_faixa": {
+   "seg": "s5",
+   "word": "faixa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cabe": {
+   "seg": "s5",
+   "word": "cabe",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_preco": {
+   "seg": "s6",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_imovel": {
+   "seg": "s6",
+   "word": "Imóvel",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_cardapio",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_garcom",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_mundo",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_lado",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_dedo",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_valor",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_proprietario",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_faixa",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_preco",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_consulte",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_valor",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_preco",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "Hipótese autoral. Valores ilustrativos. Sem dado estatístico.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: o cardápio gigante e os dois restaurantes lado a lado.",
+  "justificativaHorario": "12h: hora do almoço, o cardápio está na mão de quem assiste.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-01-26",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-01-26.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
