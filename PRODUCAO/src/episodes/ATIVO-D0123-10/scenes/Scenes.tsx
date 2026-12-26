@@ -125,7 +125,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "13 o mesmo combinado", a: t13, b: t14, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_avise], punch: [{ at: c.a_avise, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t13} x={540} y={630}><g transform="scale(0.95)"><Cartao k="MESMO COMBINADO" on={true} s={72} /></g></Pop><Personagem t={t} x={215} y={FLOOR} s={0.84} v={PROP} seed={5} humor="feliz" olhar={0.6} braco={120} /><Personagem t={t} x={865} y={FLOOR} s={0.84} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={-0.6} braco={20} bracoE={-120} /></>),
+      svg: (t) => (<><Pop t={t} at={t13} x={540} y={630}><g transform="scale(0.95)"><Cartao k="MESMO COMBINADO" on={true} s={62} /></g></Pop><Personagem t={t} x={215} y={FLOOR} s={0.84} v={PROP} seed={5} humor="feliz" olhar={0.6} braco={120} /><Personagem t={t} x={865} y={FLOOR} s={0.84} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={-0.6} braco={20} bracoE={-120} /></>),
       selo: (t) => <Selo t={t} at={t13 + 0.02} texto="AVISE O PROPRIETÁRIO" cor="green" size={50} />,
     },
     {
