@@ -1,0 +1,527 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0118-15",
+ "lote": "D0118",
+ "title": "Dizer, mostrar, fazer",
+ "outputDir": "ATIVO_D0118_15",
+ "deliverables": {
+  "final": "ATIVO_D0118_15_FINAL.mp4",
+  "narration": "ATIVO_D0118_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0118_15_legendas.srt",
+  "cover": "ATIVO_D0118_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-18/ATIVO-D0118-15_o_dentista_de_crianca.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que o dentista de criança mostra o aparelho antes de usar?",
+   "caption": "Por que o | *dentista* de criança | mostra o *aparelho* | antes de usar?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "tecnica",
+   "text": "É uma técnica conhecida: dizer, mostrar e fazer. Ele explica, deixa ver e ouvir. Só depois começa.",
+   "caption": "É uma técnica | conhecida: | *dizer,* | *mostrar* e *fazer.* | Ele explica, | deixa ver e | *ouvir.* | Só depois *começa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "susto",
+   "text": "Porque o barulho que chega sem aviso assusta muito mais.",
+   "caption": "Porque o *barulho* | que chega sem | aviso *assusta* muito | mais.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O proprietário também leva esse susto. Na primeira proposta.",
+   "caption": "O *proprietário* também | leva esse susto. | Na primeira *proposta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então diga, no dia do anúncio: ela pode vir abaixo do que você pediu. Mostre como seria, com um valor de exemplo. E já combinem a resposta. Quando a proposta chegar, vocês conversam, em vez de discutir.",
+   "caption": "Então *diga,* | no dia do | anúncio: | ela pode vir | *abaixo* do que | você pediu. | *Mostre* como seria, | com um valor | de *exemplo.* | E já *combinem* | a resposta. | Quando a proposta | *chegar,* | vocês *conversam,* | em vez de | discutir.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Proposta baixa não assusta quem já foi avisado.",
+   "caption": "Proposta *baixa* não | assusta quem já | foi *avisado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "tecnica": 0.35,
+  "susto": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_dentista": {
+   "seg": "s1",
+   "word": "dentista",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_aparelho": {
+   "seg": "s1",
+   "word": "aparelho",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dizer": {
+   "seg": "s2",
+   "word": "dizer",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_mostrar": {
+   "seg": "s2",
+   "word": "mostrar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_fazer": {
+   "seg": "s2",
+   "word": "fazer",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_ouvir": {
+   "seg": "s2",
+   "word": "ouvir",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_comeca": {
+   "seg": "s2",
+   "word": "começa",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_barulho": {
+   "seg": "s3",
+   "word": "barulho",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_assusta": {
+   "seg": "s3",
+   "word": "assusta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_proprietario": {
+   "seg": "s4",
+   "word": "proprietário",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_proposta": {
+   "seg": "s4",
+   "word": "proposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_diga": {
+   "seg": "s5",
+   "word": "diga",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_abaixo": {
+   "seg": "s5",
+   "word": "abaixo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mostre": {
+   "seg": "s5",
+   "word": "Mostre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_exemplo": {
+   "seg": "s5",
+   "word": "exemplo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_combinem": {
+   "seg": "s5",
+   "word": "combinem",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chegar": {
+   "seg": "s5",
+   "word": "chegar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conversam": {
+   "seg": "s5",
+   "word": "conversam",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_baixa": {
+   "seg": "s6",
+   "word": "baixa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_avisado": {
+   "seg": "s6",
+   "word": "avisado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_dentista",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_dizer",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_fazer",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_comeca",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_assusta",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_proprietario",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_proposta",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_abaixo",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_exemplo",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_chegar",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_baixa",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_aparelho",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_proprietario",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_baixa",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Artigos de revisão em odontopediatria (PMC4999635 e PubMed 20840826) e Dental Fear Central, consultados por busca em 26/12/2026: técnica dizer-mostrar-fazer, atribuída a Addelston (1959), explicação, demonstração e só então o procedimento.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: a mesma cadeira troca de paciente e a proposta surge do escuro.",
+  "justificativaHorario": "15h: curiosidade para a pausa da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-01-18",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-01-18.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}

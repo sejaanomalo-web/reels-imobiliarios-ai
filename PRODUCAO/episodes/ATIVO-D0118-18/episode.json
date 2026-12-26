@@ -1,0 +1,484 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0118-18",
+ "lote": "D0118",
+ "title": "A ponte que balançava",
+ "outputDir": "ATIVO_D0118_18",
+ "deliverables": {
+  "final": "ATIVO_D0118_18_FINAL.mp4",
+  "narration": "ATIVO_D0118_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0118_18_legendas.srt",
+  "cover": "ATIVO_D0118_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-18/ATIVO-D0118-18_a_ponte_que_balancava.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Em mil novecentos e quarenta, as pessoas faziam fila para atravessar uma ponte que balançava.",
+   "caption": "Em mil novecentos | e quarenta, | as pessoas faziam | *fila* para atravessar | uma ponte que | *balançava.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "ponte",
+   "text": "Era a ponte de Tacoma, nos Estados Unidos. Com o vento, ela ondulava. E o povo achava divertido.",
+   "caption": "Era a ponte | de *Tacoma,* | nos Estados Unidos. | Com o *vento,* | ela ondulava. | E o povo | achava *divertido.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "queda",
+   "text": "Quatro meses depois da inauguração, ela caiu.",
+   "caption": "*Quatro* meses depois | da inauguração, | ela *caiu.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O aviso estava à vista. Só que tinha virado graça.",
+   "caption": "O *aviso* estava | à vista. | Só que tinha | virado *graça.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Venda também balança antes de cair. É o documento que fica sempre para a semana que vem. É a resposta que muda a cada ligação. Apareceu duas vezes? Pare e pergunte: o que está faltando de verdade?",
+   "caption": "*Venda* também balança | antes de cair. | É o *documento* | que fica sempre | para a semana | que vem. | É a *resposta* | que muda a | cada ligação. | Apareceu *duas* vezes? | Pare e pergunte: | o que está | *faltando* de verdade?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Balanço que se repete não é o jeito da ponte. É aviso.",
+   "caption": "*Balanço* que se | repete não é | o jeito da | ponte. | É *aviso.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "ponte": 0.35,
+  "queda": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_fila": {
+   "seg": "s1",
+   "word": "fila",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_balancava": {
+   "seg": "s1",
+   "word": "balançava",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tacoma": {
+   "seg": "s2",
+   "word": "Tacoma",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vento": {
+   "seg": "s2",
+   "word": "vento",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_divertido": {
+   "seg": "s2",
+   "word": "divertido",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_quatro": {
+   "seg": "s3",
+   "word": "Quatro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_caiu": {
+   "seg": "s3",
+   "word": "caiu",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_aviso": {
+   "seg": "s4",
+   "word": "aviso",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_graca": {
+   "seg": "s4",
+   "word": "graça",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_venda": {
+   "seg": "s5",
+   "word": "Venda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_documento": {
+   "seg": "s5",
+   "word": "documento",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_resposta": {
+   "seg": "s5",
+   "word": "resposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_duas": {
+   "seg": "s5",
+   "word": "duas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_faltando": {
+   "seg": "s5",
+   "word": "faltando",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_balanco": {
+   "seg": "s6",
+   "word": "Balanço",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_aviso": {
+   "seg": "s6",
+   "word": "aviso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_fila",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_tacoma",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_divertido",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_caiu",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_graca",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_documento",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_duas",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_balanco",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_aviso",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_balancava",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_aviso",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_balanco",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "WSDOT (Departamento de Transportes do Estado de Washington), HistoryLink e APS, consultados por busca em 26/12/2026: aberta em 1º/07/1940, caiu em 07/11/1940, público fazia fila para andar na ponte.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "maquete 3D: a ponte que ondula, cai e vira a passarela da venda.",
+  "justificativaHorario": "18h: história conhecida contada por outro lado, no fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-18",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-18.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}

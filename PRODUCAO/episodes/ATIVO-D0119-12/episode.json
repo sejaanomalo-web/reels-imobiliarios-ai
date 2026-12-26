@@ -1,0 +1,489 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0119-12",
+ "lote": "D0119",
+ "title": "E se o imóvel viesse com manual?",
+ "outputDir": "ATIVO_D0119_12",
+ "deliverables": {
+  "final": "ATIVO_D0119_12_FINAL.mp4",
+  "narration": "ATIVO_D0119_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0119_12_legendas.srt",
+  "cover": "ATIVO_D0119_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-19/ATIVO-D0119-12_e_se_o_imovel_viesse_com_manual.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Torradeira vem com manual. E se o imóvel também viesse?",
+   "caption": "*Torradeira* vem com | manual. | E se o | *imóvel* também viesse?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "vazou",
+   "text": "Primeira noite na casa nova. A água começa a vazar, e ninguém sabe onde fecha.",
+   "caption": "Primeira noite na | casa nova. | A água começa | a *vazar,* | e ninguém sabe | onde *fecha.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "ninguem",
+   "text": "Nem qual disjuntor é o do chuveiro. Nem em que parede passa o cano.",
+   "caption": "Nem qual *disjuntor* | é o do | chuveiro. | Nem em que | *parede* passa o | cano.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Tem uma pessoa que sabe tudo isso. É o antigo dono. E ele está indo embora.",
+   "caption": "Tem uma pessoa | que sabe tudo | isso. | É o antigo | *dono.* | E ele está | indo *embora.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então, antes da entrega, faça cinco perguntas a ele. Onde fecha a água? Onde desliga a luz? Que parede não pode furar? Que dia passa o lixo? E quem conserta as coisas ali?",
+   "caption": "Então, | antes da entrega, | faça *cinco* perguntas | a ele. | Onde fecha a | *água?* | Onde desliga a | *luz?* | Que parede não | pode *furar?* | Que dia passa | o *lixo?* | E quem *conserta* | as coisas ali?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Escreva numa página, e entregue junto com a chave.",
+   "caption": "Escreva numa *página,* | e entregue junto | com a *chave.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "vazou": 0.35,
+  "ninguem": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_torradeira": {
+   "seg": "s1",
+   "word": "Torradeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_imovel": {
+   "seg": "s1",
+   "word": "imóvel",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vazar": {
+   "seg": "s2",
+   "word": "vazar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_fecha": {
+   "seg": "s2",
+   "word": "fecha",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_disjuntor": {
+   "seg": "s3",
+   "word": "disjuntor",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_parede": {
+   "seg": "s3",
+   "word": "parede",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dono": {
+   "seg": "s4",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_embora": {
+   "seg": "s4",
+   "word": "embora",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cinco": {
+   "seg": "s5",
+   "word": "cinco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_agua": {
+   "seg": "s5",
+   "word": "água",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_luz": {
+   "seg": "s5",
+   "word": "luz",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_furar": {
+   "seg": "s5",
+   "word": "furar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lixo": {
+   "seg": "s5",
+   "word": "lixo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conserta": {
+   "seg": "s5",
+   "word": "conserta",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_pagina": {
+   "seg": "s6",
+   "word": "página",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_chave": {
+   "seg": "s6",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_torradeira",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_vazar",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_disjuntor",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_dono",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cinco",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_luz",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_lixo",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_pagina",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_chave",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_imovel",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_dono",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_pagina",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "Hipótese autoral. Imóvel novo costuma vir com manual da construtora; a ideia trata do usado. Sem dado estatístico.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: a planta que acende em cada item do manual.",
+  "justificativaHorario": "12h: hipótese curta para o intervalo do almoço.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-01-19",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-01-19.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}
