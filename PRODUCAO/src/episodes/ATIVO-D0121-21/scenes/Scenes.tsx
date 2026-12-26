@@ -28,21 +28,19 @@ export const Balao: React.FC<{ w: number; h: number; t: number; pontos?: boolean
     {pontos ? [-1, 0, 1].map((i) => <circle key={i} cx={i * 74} r={24 + 7 * Math.sin(t * 5 - i * 0.9)} fill={INK} />) : null}{children}</g>
 );
 const Tx: React.FC<{ y: number; s?: number; x?: number; cor?: string; children: React.ReactNode }> = ({ y, s = 60, x = 0, cor = INK, children }) => <text x={x} y={y} textAnchor="middle" fontFamily={F.sans} fontWeight={800} fontSize={s} fill={cor} stroke="none">{children}</text>;
-const DONO = { ...VIS.comprador, cabeloTipo: "curto" as const, terno: "#6E7480", sombraTerno: "#59606E" };
 const CLI2 = { ...VIS.B, terno: "#8E9096", sombraTerno: "#6E7480" };
 const RED = DS.cor.alerta.fundo;
-const X: React.FC<{ p: number; w?: number; h?: number }> = ({ p, w = 150, h = 130 }) => p < 0.02 ? null : <g fill="none" strokeLinecap="round">{[[INK, 46], [RED, 28]].map(([cor, e]) => <path key={String(cor)} d={`M${-w} ${-h} L${-w + 2 * w * p} ${-h + 2 * h * p} M${w} ${-h} L${w - 2 * w * p} ${-h + 2 * h * p}`} stroke={String(cor)} strokeWidth={Number(e)} />)}</g>;
 const Lua: React.FC = () => <path d="M60 -150 A160 160 0 1 0 150 60 A130 130 0 0 1 60 -150 Z" fill="#F4F4F2" stroke={INK} strokeWidth={14} strokeLinejoin="round" />;
 const Relog: React.FC<{ t: number }> = ({ t }) => <g stroke={INK} strokeWidth={14} strokeLinecap="round"><circle r={170} fill="#F4F4F2" /><circle r={12} fill={INK} />{[0, 90, 180, 270].map((g) => <path key={g} d="M0 -146 V-122" transform={`rotate(${g})`} />)}<path d="M0 0 V-100" transform={`rotate(${t * 110})`} stroke={A.hex} strokeWidth={18} /><path d="M0 0 H66" /></g>;
 /** Placar de jogo com um número grande. */
-export const Placar: React.FC<{ n: string; cor?: string; k?: string }> = ({ n, cor = "#F4F4F2", k = "VENDAS HOJE" }) => <g stroke={INK} strokeWidth={14} strokeLinejoin="round"><rect x={-330} y={-215} width={660} height={430} rx={40} fill="#22252C" /><rect x={-296} y={-182} width={592} height={364} rx={22} fill="none" stroke="#59606E" strokeWidth={8} /><Tx y={-98} s={66} cor="#C9CDD4">{k}</Tx><Tx y={146} s={270} cor={cor}>{n}</Tx></g>;
+export const Placar: React.FC<{ n: string; cor?: string; k?: string }> = ({ n, cor = "#F4F4F2", k = "VENDAS HOJE" }) => <g stroke={INK} strokeWidth={14} strokeLinejoin="round"><rect x={-330} y={-215} width={660} height={430} rx={40} fill="#22252C" /><rect x={-296} y={-182} width={592} height={364} rx={22} fill="none" stroke="#59606E" strokeWidth={8} /><Tx y={-98} s={66} cor="#C9CDD4">{`${k}`}</Tx><Tx y={146} s={270} cor={cor}>{n}</Tx></g>;
 /** Papel com três linhas; cada `p` acende a linha. */
 export const Lista: React.FC<{ it: [string, number][] }> = ({ it }) => <g stroke={INK} strokeWidth={13} strokeLinejoin="round"><rect x={-370} y={-215} width={740} height={430} rx={24} fill="#F4F4F2" />{it.map(([k, p], i) => <g key={i} transform={`translate(0 ${-130 + i * 130})`}><rect x={-325} y={-42} width={84} height={84} rx={18} fill={p > 0.5 ? A.hex : "#F4F4F2"} strokeWidth={10} />{p > 0.5 ? <path d="M-306 0 L-288 20 L-258 -20" fill="none" stroke={DS.cor.acento.ink} strokeWidth={13} strokeLinecap="round" /> : null}<path d="M-205 46 H325" stroke="#C9CDD4" strokeWidth={8} />{p > 0.02 ? <text x={-205} y={26} fontFamily={F.sans} fontWeight={800} fontSize={66} fill={INK} strokeWidth={0} opacity={p}>{k}</text> : null}</g>)}</g>;
 /** Quadro de quinze dias; `n` dias marcados e o último com a venda. */
 export const Dias: React.FC<{ n: number; v?: number }> = ({ n, v = 0 }) => <g stroke={INK} strokeWidth={10} strokeLinejoin="round">{Array.from({ length: 15 }, (_, i) => { const x = -320 + (i % 5) * 160, y = -140 + Math.floor(i / 5) * 140, u = i === 14; const f = u && v > 0.5; return <g key={i} transform={`translate(${x} ${y}) scale(${u ? 1 + 0.35 * v : 1})`}><rect x={-64} y={-56} width={128} height={112} rx={18} fill={f ? A.hex : i < n ? "#F4F4F2" : "#3A4A60"} />{f ? <path d="M-34 4 L0 -28 L34 4 V34 H-34 Z" fill={DS.cor.acento.ink} strokeWidth={0} /> : i < n ? <path d="M-26 0 L-6 20 L28 -20" fill="none" strokeWidth={14} strokeLinecap="round" /> : null}</g>; })}</g>;
 const Trena: React.FC<{ p: number }> = ({ p }) => <g stroke={INK} strokeWidth={13} strokeLinejoin="round"><rect x={-330} y={-44} width={60 + 600 * p} height={88} rx={10} fill="#F4F4F2" />{Array.from({ length: 11 }, (_, i) => -290 + i * 56).filter((x) => x < -290 + 600 * p).map((x, i) => <path key={i} d={`M${x} -40 V${i % 2 ? -14 : 6}`} strokeWidth={8} />)}<rect x={-440} y={-90} width={170} height={180} rx={36} fill={RED} /></g>;
 /** Mão aberta de frente, vazia. */
-const Mao: React.FC = () => <g stroke={INK} strokeWidth={13} strokeLinejoin="round" strokeLinecap="round" fill={DS.apoio.pele}>{[-88, -30, 28, 84].map((x, i) => <rect key={x} x={x - 26} y={[-150, -190, -180, -130][i]} width={52} height={210} rx={26} />)}<rect x={-190} y={-10} width={130} height={56} rx={28} transform="rotate(28 -120 20)" /><path d="M-116 0 H112 V90 A90 90 0 0 1 22 180 H-26 A90 90 0 0 1 -116 90 Z" /><path d="M-106 4 H104" stroke={DS.apoio.pele} strokeWidth={26} /></g>;
+const Mao: React.FC = () => <g stroke={INK} strokeWidth={13} strokeLinejoin="round" strokeLinecap="round" fill={DS.apoio.pele[0]}>{[-88, -30, 28, 84].map((x, i) => <rect key={x} x={x - 26} y={[-150, -190, -180, -130][i]} width={52} height={210} rx={26} />)}<rect x={-190} y={-10} width={130} height={56} rx={28} transform="rotate(28 -120 20)" /><path d="M-116 0 H112 V90 A90 90 0 0 1 22 180 H-26 A90 90 0 0 1 -116 90 Z" /><path d="M-106 4 H104" stroke={DS.apoio.pele[0]} strokeWidth={26} /></g>;
 const Cartao: React.FC<{ k: string; on: boolean; s?: number }> = ({ k, on, s = 104 }) => <g><rect x={-350} y={-130} width={700} height={260} rx={36} fill={on ? A.hex : "#F4F4F2"} stroke={INK} strokeWidth={12} /><Tx y={s * 0.34} s={s} cor={on ? DS.cor.acento.ink : INK}>{k}</Tx></g>;
 
 export const makeShots = (tl: Timeline): Shot[] => {
@@ -58,7 +56,8 @@ export const makeShots = (tl: Timeline): Shot[] => {
   const t9 = c.v_mao - 1.15;
   const t10 = c.a_papel - 0.8;
   const t11 = c.a_ligacao - 0.8;
-  const t12 = c.a_deu - 0.25;
+  const deu = c.a_imovel + 1.52; // "Deu três?" (o cue a_deu caiu no "você deu" anterior)
+  const t12 = deu - 0.25;
   const t13 = c.a_amanha - 2.25;
   const t14 = c.d_nenhuma - 0.35;
   const t15 = c.d_aparece - 0.75;
@@ -71,7 +70,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "2 placar zero", a: t2, b: t3, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.h_vendeu], punch: [{ at: c.h_vendeu, s: 1.06 }],
-      svg: (t) => (<><Pop t={t} at={t2} x={540} y={630}><Placar n="0" cor={DS.cor.alerta.texto} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} /></>),
+      svg: (t) => (<><Pop t={t} at={t2} x={540} y={630}><Placar n="0" cor={DS.cor.alerta.hex} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} /></>),
     },
     {
       id: "3 não fez nada", a: t3, b: t4, clima: "conflito", vin: 0.8, push: 0.015, hits: [c.h_nada], punch: [{ at: c.h_nada, s: 1.08 }],
@@ -81,7 +80,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "4 quem segura a venda", a: t4, b: t5, clima: "dilema", vin: 0.8, push: 0.015, hits: [c.t_cliente, c.t_dono, c.t_banco], punch: [{ at: c.t_cliente, s: 1.03 }, { at: c.t_dono, s: 1.03 }, { at: c.t_banco, s: 1.03 }],
-      svg: (t) => (<><Pop t={t} at={t4} x={540} y={760}><Cartao k="VENDA" on={false} s={104} /></Pop><path d="M200 500 L421 690" stroke="#F4F4F2" strokeWidth={11} strokeLinecap="round" opacity={prog(t, c.t_cliente - 0.2, 0.2)} /><path d="M540 500 L540 690" stroke="#F4F4F2" strokeWidth={11} strokeLinecap="round" opacity={prog(t, c.t_dono - 0.2, 0.2)} /><path d="M880 500 L659 690" stroke="#F4F4F2" strokeWidth={11} strokeLinecap="round" opacity={prog(t, c.t_banco - 0.2, 0.2)} /><Pop t={t} at={c.t_cliente - 0.25} x={215} y={460}><g transform="scale(0.62)"><Cartao k="CLIENTE" on={false} s={76} /></g></Pop><Pop t={t} at={c.t_dono - 0.25} x={540} y={460}><g transform="scale(0.62)"><Cartao k="DONO" on={false} s={76} /></g></Pop><Pop t={t} at={c.t_banco - 0.25} x={865} y={460}><g transform="scale(0.62)"><Cartao k="BANCO" on={false} s={76} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.4 * Math.sin(t * 3)} /></>),
+      svg: (t) => (<><Pop t={t} at={t4} x={540} y={760}><Cartao k="VENDA" on={false} s={104} /></Pop><path d="M200 500 L421 690" stroke="#F4F4F2" strokeWidth={11} strokeLinecap="round" opacity={prog(t, c.t_cliente - 0.2, 0.2)} /><path d="M540 500 L540 690" stroke="#F4F4F2" strokeWidth={11} strokeLinecap="round" opacity={prog(t, c.t_dono - 0.2, 0.2)} /><path d="M880 500 L659 690" stroke="#F4F4F2" strokeWidth={11} strokeLinecap="round" opacity={prog(t, c.t_banco - 0.2, 0.2)} /><Pop t={t} at={c.t_cliente - 0.25} x={215} y={460}><g transform="scale(0.4)"><Cartao k="CLIENTE" on={false} s={110} /></g></Pop><Pop t={t} at={c.t_dono - 0.25} x={540} y={460}><g transform="scale(0.4)"><Cartao k="DONO" on={false} s={110} /></g></Pop><Pop t={t} at={c.t_banco - 0.25} x={865} y={460}><g transform="scale(0.4)"><Cartao k="BANCO" on={false} s={110} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.4 * Math.sin(t * 3)} /></>),
     },
     {
       id: "5 um deles demorou", a: t5, b: t6, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.p_demorou], punch: [{ at: c.p_demorou, s: 1.05 }],
@@ -90,7 +89,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "6 seu placar", a: t6, b: t7, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.p_zero], punch: [{ at: c.p_zero, s: 1.07 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Placar n="0" cor={DS.cor.alerta.texto} k="SEU PLACAR" /></g><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} /></>),
+      svg: (t) => (<><g transform="translate(540 630)"><Placar n="0" cor={DS.cor.alerta.hex} k="SEU PLACAR" /></g><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} /></>),
     },
     {
       id: "7 o dia inteiro", a: t7, b: t8, clima: "dilema", vin: 0.8, push: 0.015, hits: [c.p_trabalho], punch: [{ at: c.p_trabalho, s: 1.05 }],
@@ -115,12 +114,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "11 as três linhas", a: t11, b: t12, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_ligacao, c.a_retorno, c.a_imovel], punch: [{ at: c.a_ligacao, s: 1.04 }, { at: c.a_retorno, s: 1.04 }, { at: c.a_imovel, s: 1.04 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Lista it={[["Liguei", prog(t, c.a_ligacao - 0.2, 0.2)], ["Dei retorno", prog(t, c.a_retorno - 0.2, 0.2)], ["Fui conhecer", prog(t, c.a_imovel - 0.2, 0.2)]]} /></g><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={105 + 8 * Math.sin(t * 9)} /></>),
+      svg: (t) => (<><g transform="translate(540 665) scale(0.92)"><Lista it={[["Liguei", prog(t, c.a_ligacao - 0.2, 0.2)], ["Dei retorno", prog(t, c.a_retorno - 0.2, 0.2)], ["Fui conhecer", prog(t, c.a_imovel - 0.2, 0.2)]]} /></g><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={105 + 8 * Math.sin(t * 9)} /></>),
       selo: (t) => <Selo t={t} at={t11 + 0.02} texto="SÓ DEPENDIA DE VOCÊ" cor="green" size={54} />,
     },
     {
-      id: "12 deu três", a: t12, b: t13, clima: "ganho", vin: 0.8, push: 0.015, hits: [c.a_deu + 0.9], punch: [{ at: c.a_deu + 0.9, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t12} x={540} y={620}><Placar n="3" cor={A.hex} k="DEPENDEU DE MIM" /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={gesto(t, t12 + 0.3, 10, 160)} /></>),
+      id: "12 deu três", a: t12, b: t13, clima: "ganho", vin: 0.8, push: 0.015, hits: [deu + 0.4], punch: [{ at: deu + 0.4, s: 1.05 }],
+      svg: (t) => (<><Pop t={t} at={t12} x={540} y={620}><Placar n="3" cor={A.hex} k="SÓ DE MIM" /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={gesto(t, t12 + 0.3, 10, 160)} /></>),
     },
     {
       id: "13 não deu", a: t13, b: t14, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_amanha], punch: [{ at: c.a_amanha, s: 1.05 }],

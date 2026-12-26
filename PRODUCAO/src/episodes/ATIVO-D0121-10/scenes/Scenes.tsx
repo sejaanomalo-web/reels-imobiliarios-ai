@@ -42,7 +42,7 @@ type Tipo = "varanda" | "clarao" | "dedo" | "teto" | "sala";
 export const Foto: React.FC<{ k: Tipo; s?: number; r?: number }> = ({ k, s = 1, r = 0 }) => <g transform={`rotate(${r}) scale(${s})`} stroke={INK} strokeWidth={13} strokeLinejoin="round" strokeLinecap="round"><rect x={-225} y={-180} width={450} height={360} rx={18} fill="#F4F4F2" /><g strokeWidth={9}><rect x={-195} y={-150} width={390} height={270} rx={8} fill={k === "teto" ? "#C9CDD4" : "#3A4A60"} />
   {k === "varanda" ? <><circle cx={95} cy={-85} r={36} fill="#F4F4F2" /><path d="M-190 20 L-90 -50 L10 20 L90 -20 L190 30 V60 H-190 Z" fill="#59606E" strokeWidth={7} /><path d="M-190 20 H190 M-150 20 V116 M-90 20 V116 M-30 20 V116 M30 20 V116 M90 20 V116 M150 20 V116" stroke="#C9CDD4" strokeWidth={14} /></> : null}
   {k === "clarao" ? <><rect x={-100} y={-135} width={200} height={240} rx={12} fill="#8E9096" /><g fill="#F4F4F2" strokeWidth={0}>{[0, 30, 60, 90, 120, 150].map((g) => <rect key={g} x={-165} y={-11} width={330} height={22} rx={11} transform={`rotate(${g})`} />)}<circle r={74} /></g></> : null}
-  {k === "dedo" ? <><path d="M-110 116 V-40 L0 -115 L110 -40 V116" fill="#6E7480" /><path d="M-190 116 V-60 C-150 -120 -20 -90 0 0 C14 60 -20 110 -40 116 Z" fill={DS.apoio.pele} /><path d="M-60 -70 C-20 -60 -6 -30 -4 0" fill="none" strokeWidth={6} /></> : null}
+  {k === "dedo" ? <><path d="M-110 116 V-40 L0 -115 L110 -40 V116" fill="#6E7480" /><path d="M-190 116 V-60 C-150 -120 -20 -90 0 0 C14 60 -20 110 -40 116 Z" fill={DS.apoio.pele[0]} /><path d="M-60 -70 C-20 -60 -6 -30 -4 0" fill="none" strokeWidth={6} /></> : null}
   {k === "teto" ? <><path d="M0 -146 V-30" strokeWidth={10} /><path d="M-70 -30 H70 L44 30 H-44 Z" fill="#8E9096" /><circle cy={48} r={24} fill="#F4F4F2" /></> : null}
   {k === "sala" ? <><rect x={-140} y={0} width={280} height={90} rx={20} fill="#6E7480" /><rect x={-150} y={-60} width={300} height={80} rx={20} fill="#8E9096" /></> : null}
 </g></g>;
@@ -80,7 +80,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "2 nove fotos", a: t2, b: t3, clima: "evento", vin: 0.8, push: 0.015, hits: [c.h_nove], punch: [{ at: c.h_nove, s: 1.06 }],
-      svg: (t) => (<><Pop t={t} at={t2 + 0.05} x={200} y={520}><Foto k="clarao" s={0.62} r={-14} /></Pop><Pop t={t} at={t2 + 0.16} x={540} y={480}><Foto k="varanda" s={0.62} r={8} /></Pop><Pop t={t} at={t2 + 0.27} x={880} y={530}><Foto k="dedo" s={0.62} r={-6} /></Pop><Pop t={t} at={t2 + 0.38} x={330} y={690}><Foto k="varanda" s={0.62} r={10} /></Pop><Pop t={t} at={t2 + 0.49} x={740} y={710}><Foto k="teto" s={0.62} r={-12} /></Pop><Pop t={t} at={t2 + 0.60} x={180} y={830}><Foto k="varanda" s={0.62} r={6} /></Pop><Pop t={t} at={t2 + 0.71} x={540} y={850}><Foto k="varanda" s={0.62} r={-5} /></Pop><Pop t={t} at={t2 + 0.82} x={900} y={840}><Foto k="varanda" s={0.62} r={12} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.9} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0.4 * Math.sin(t * 6)} /></>),
+      svg: (t) => (<><Pop t={t} at={t2 + 0.05} x={235} y={500}><Foto k="clarao" s={0.52} r={-7} /></Pop><Pop t={t} at={t2 + 0.14} x={540} y={500}><Foto k="varanda" s={0.52} r={5} /></Pop><Pop t={t} at={t2 + 0.23} x={845} y={500}><Foto k="dedo" s={0.52} r={-4} /></Pop><Pop t={t} at={t2 + 0.32} x={235} y={665}><Foto k="varanda" s={0.52} r={6} /></Pop><Pop t={t} at={t2 + 0.41} x={540} y={665}><Foto k="teto" s={0.52} r={-5} /></Pop><Pop t={t} at={t2 + 0.50} x={845} y={665}><Foto k="varanda" s={0.52} r={7} /></Pop><Pop t={t} at={t2 + 0.59} x={235} y={830}><Foto k="varanda" s={0.52} r={-6} /></Pop><Pop t={t} at={t2 + 0.68} x={540} y={830}><Foto k="teto" s={0.52} r={4} /></Pop><Pop t={t} at={t2 + 0.77} x={845} y={830}><Foto k="varanda" s={0.52} r={-7} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.9} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0.4 * Math.sin(t * 6)} /></>),
       selo: (t) => <Selo t={t} at={t2 + 0.02} texto="NOVE FOTOS" cor="green" size={60} />,
     },
     {
@@ -116,7 +116,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "9 cinco da varanda", a: t9, b: t10, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.v_cinco], punch: [{ at: c.v_cinco, s: 1.06 }],
-      svg: (t) => (<><Pop t={t} at={v5(c) + 0.00} x={210} y={610}><Foto k="varanda" s={0.72} r={-8} /></Pop><Pop t={t} at={v5(c) + 0.13} x={375} y={660}><Foto k="varanda" s={0.72} r={5} /></Pop><Pop t={t} at={v5(c) + 0.26} x={540} y={610}><Foto k="varanda" s={0.72} r={-3} /></Pop><Pop t={t} at={v5(c) + 0.39} x={705} y={660}><Foto k="varanda" s={0.72} r={7} /></Pop><Pop t={t} at={v5(c) + 0.52} x={870} y={610}><Foto k="varanda" s={0.72} r={-6} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.96} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /></>),
+      svg: (t) => (<><Pop t={t} at={v5(c) + 0.00} x={250} y={610}><Foto k="varanda" s={0.72} r={-8} /></Pop><Pop t={t} at={v5(c) + 0.13} x={395} y={660}><Foto k="varanda" s={0.72} r={5} /></Pop><Pop t={t} at={v5(c) + 0.26} x={540} y={610}><Foto k="varanda" s={0.72} r={-3} /></Pop><Pop t={t} at={v5(c) + 0.39} x={685} y={660}><Foto k="varanda" s={0.72} r={7} /></Pop><Pop t={t} at={v5(c) + 0.52} x={830} y={610}><Foto k="varanda" s={0.72} r={-6} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.96} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /></>),
       selo: (t) => <Selo t={t} at={t9 + 0.02} texto="5 DA VARANDA" cor="green" size={64} />,
     },
     {
@@ -126,7 +126,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "11 gosta e esconde", a: t11, b: t12, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.v_gosta, c.v_esconder], punch: [{ at: c.v_gosta, s: 1.05 }, { at: c.v_esconder, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={c.v_gosta - 0.25} x={540} y={510}><Cartao k="O QUE ELE AMA" on s={72} /></Pop><Pop t={t} at={c.v_esconder - 0.3} x={540} y={740}><Cartao k="O QUE ESCONDEU" on={false} s={72} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /></>),
+      svg: (t) => (<><Pop t={t} at={c.v_gosta - 0.25} x={540} y={550}><Cartao k="O QUE ELE AMA" on s={64} /></Pop><Pop t={t} at={c.v_esconder - 0.3} x={540} y={770}><Cartao k="O QUE ESCONDEU" on={false} s={64} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /></>),
       selo: (t) => <Selo t={t} at={t11 + 0.02} texto="AS FOTOS CONTARAM" size={56} />,
     },
     {
