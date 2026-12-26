@@ -38,7 +38,7 @@ const Cel: React.FC<{ t: number; pts?: number; msg?: string[]; fs?: number; verd
 const Cadeado: React.FC<{ p: number }> = ({ p }) => <g stroke={INK} strokeWidth={14} strokeLinejoin="round"><path d="M-80 -40 V-110 A80 80 0 0 1 80 -110 V-40" fill="none" strokeWidth={56} transform={`translate(0 ${-50 * p}) rotate(${-24 * p} -80 -40)`} /><path d="M-80 -40 V-110 A80 80 0 0 1 80 -110 V-40" fill="none" stroke="#C9CDD4" strokeWidth={30} transform={`translate(0 ${-50 * p}) rotate(${-24 * p} -80 -40)`} /><rect x={-150} y={-50} width={300} height={240} rx={34} fill={p > 0.4 ? A.hex : "#8E9096"} /><Tx y={126} s={160} cor={p > 0.4 ? DS.cor.acento.ink : INK}>{""}</Tx></g>;
 const Relog: React.FC<{ t: number }> = ({ t }) => <g stroke={INK} strokeWidth={14} strokeLinecap="round"><circle r={170} fill="#F4F4F2" /><circle r={12} fill={INK} />{[0, 90, 180, 270].map((g) => <path key={g} d="M0 -146 V-122" transform={`rotate(${g})`} />)}<path d="M0 0 V-100" transform={`rotate(${t * 110})`} stroke={A.hex} strokeWidth={18} /><path d="M0 0 H66" /></g>;
 /** Crachá com o nome de quem indicou; `ok` = devolvido com notícia. */
-export const Cracha: React.FC<{ ok?: number; s?: number }> = ({ ok = 0, s = 1 }) => <g transform={`scale(${s})`} stroke={INK} strokeWidth={14} strokeLinejoin="round"><path d="M-120 -330 L-30 -170 M120 -330 L30 -170" stroke={INK} strokeWidth={40} /><path d="M-120 -330 L-30 -170 M120 -330 L30 -170" stroke={A.hex} strokeWidth={20} /><rect x={-280} y={-170} width={560} height={360} rx={34} fill="#F4F4F2" /><path d="M-280 -60 V-136 A34 34 0 0 1 -246 -170 H246 A34 34 0 0 1 280 -136 V-60 Z" fill="#59606E" /><Tx y={-86} s={64} cor="#F4F4F2">INDICADO POR</Tx><Tx y={90} s={110} cor={INK}>PAULA</Tx>{ok > 0.02 ? <g transform={`translate(260 170) scale(${ok})`}><circle r={84} fill={A.hex} /><path d="M-36 2 L-10 30 L40 -26" fill="none" stroke={DS.cor.acento.ink} strokeWidth={26} strokeLinecap="round" /></g> : null}</g>;
+export const Cracha: React.FC<{ ok?: number; s?: number }> = ({ ok = 0, s = 1 }) => <g transform={`scale(${s})`} stroke={INK} strokeWidth={14} strokeLinejoin="round"><path d="M-20 -196 C-30 -246 -170 -236 -170 -290 C-170 -344 170 -344 170 -290 C170 -236 30 -246 20 -196" fill="none" stroke={INK} strokeWidth={42} /><path d="M-20 -196 C-30 -246 -170 -236 -170 -290 C-170 -344 170 -344 170 -290 C170 -236 30 -246 20 -196" fill="none" stroke={A.hex} strokeWidth={22} /><rect x={-44} y={-214} width={88} height={56} rx={12} fill="#C9CDD4" /><rect x={-280} y={-170} width={560} height={360} rx={34} fill="#F4F4F2" /><path d="M-280 -60 V-136 A34 34 0 0 1 -246 -170 H246 A34 34 0 0 1 280 -136 V-60 Z" fill="#59606E" /><Tx y={-86} s={64} cor="#F4F4F2">INDICADO POR</Tx><Tx y={90} s={110} cor={INK}>PAULA</Tx>{ok > 0.02 ? <g transform={`translate(260 170) scale(${ok})`}><circle r={84} fill={A.hex} /><path d="M-36 2 L-10 30 L40 -26" fill="none" stroke={DS.cor.acento.ink} strokeWidth={26} strokeLinecap="round" /></g> : null}</g>;
 const Cartao: React.FC<{ k: string; on: boolean; s?: number }> = ({ k, on, s = 104 }) => <g><rect x={-350} y={-130} width={700} height={260} rx={36} fill={on ? A.hex : "#F4F4F2"} stroke={INK} strokeWidth={12} /><Tx y={s * 0.34} s={s} cor={on ? DS.cor.acento.ink : INK}>{k}</Tx></g>;
 
 export const makeShots = (tl: Timeline): Shot[] => {
@@ -55,7 +55,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
   const t10 = c.a_ana - 1.0;
   const t11 = c.a_obrigado - 0.3;
   const t12 = c.a_certo - 1.1;
-  const t13 = c.a_renda - 2.1;
+  const t13 = c.a_renda - 1.3;
   const t14 = c.d_empresta - 1.0;
   const t15 = c.d_noticia - 0.75;
   const tFim = c.cta_quer - 0.05;
@@ -117,12 +117,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "12 não deu certo", a: t12, b: t13, clima: "dilema", vin: 0.8, push: 0.015, hits: [c.a_certo], punch: [{ at: c.a_certo, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t12} x={540} y={540}><Cartao k="NÃO DEU CERTO?" on={false} s={64} /></Pop><Pop t={t} at={c.a_certo + 0.45} x={540} y={750}><Cartao k="CONTE TAMBÉM" on={true} s={64} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.2} /></>),
+      svg: (t) => (<><Pop t={t} at={t12} x={540} y={540}><g transform="scale(0.75)"><Cartao k="NÃO DEU CERTO?" on={false} s={76} /></g></Pop><Pop t={t} at={c.a_certo + 0.45} x={540} y={750}><g transform="scale(0.78)"><Cartao k="CONTE TAMBÉM" on={true} s={82} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.2} /></>),
       selo: (t) => <Selo t={t} at={t12 + 0.02} texto="E SE NÃO DEU?" size={56} />,
     },
     {
       id: "13 o que é da Ana", a: t13, b: t14, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.a_renda, c.a_voce], punch: [{ at: c.a_renda, s: 1.04 }, { at: c.a_voce, s: 1.04 }],
-      svg: (t) => (<><Pop t={t} at={c.a_renda + -0.25} x={300} y={500}><g transform="scale(0.8)"><Cartao k="RENDA" on={false} s={60} /></g></Pop><Pop t={t} at={c.a_renda + 0.35} x={300} y={660}><g transform="scale(0.8)"><Cartao k="PROPOSTA" on={false} s={60} /></g></Pop><Pop t={t} at={c.a_renda + 0.95} x={300} y={820}><g transform="scale(0.8)"><Cartao k="VALOR" on={false} s={60} /></g></Pop><Pop t={t} at={t13} x={800} y={640}><g transform="scale(0.95)"><Cadeado p={0} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.88} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.2} braco={90} /></>),
+      svg: (t) => (<><Pop t={t} at={c.a_renda + -0.25} x={300} y={500}><g transform="scale(0.52)"><Cartao k="RENDA" on={false} s={120} /></g></Pop><Pop t={t} at={c.a_renda + 0.35} x={300} y={660}><g transform="scale(0.52)"><Cartao k="PROPOSTA" on={false} s={110} /></g></Pop><Pop t={t} at={c.a_renda + 0.95} x={300} y={820}><g transform="scale(0.52)"><Cartao k="VALOR" on={false} s={120} /></g></Pop><Pop t={t} at={t13} x={800} y={640}><g transform="scale(0.95)"><Cadeado p={0} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.88} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.2} braco={90} /></>),
       selo: (t) => <Selo t={t} at={t13 + 0.02} texto="ISSO É DA ANA" cor="red" size={60} />,
     },
     {

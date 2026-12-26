@@ -48,7 +48,7 @@ const Cartao: React.FC<{ k: string; on: boolean; s?: number }> = ({ k, on, s = 1
 export const makeShots = (tl: Timeline): Shot[] => {
   const c = tl.cues;
   const ac = acentosDe(tl.captions);
-  const t2 = c.h_esposa - 0.5;
+  const t2 = c.h_esposa - 0.25;
   const t3 = c.t_segredo - 0.75;
   const t4 = c.t_imovel - 0.6;
   const t5 = c.p_descobre - 0.55;
@@ -76,12 +76,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "3 o segredo", a: t3, b: t4, clima: "dilema", vin: 0.8, push: 0.015, hits: [c.t_segredo], punch: [{ at: c.t_segredo, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t3} x={540} y={620}><g transform="scale(1.15)"><Cadeado p={0} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.96} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /></>),
+      svg: (t) => (<><Pop t={t} at={t3} x={540} y={620}><g transform="scale(1.0)"><Cadeado p={0} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.96} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /></>),
       selo: (t) => <Selo t={t} at={t3 + 0.02} texto="VOCÊ GUARDA" size={56} />,
     },
     {
       id: "4 a pilha cresce", a: t4, b: t5, clima: "dilema", vin: 0.8, push: 0.015, hits: [c.t_imovel, c.t_visita, c.t_proposta], punch: [{ at: c.t_imovel, s: 1.04 }, { at: c.t_visita, s: 1.04 }, { at: c.t_proposta, s: 1.04 }],
-      svg: (t) => (<><Pop t={t} at={c.t_proposta - 0.25} x={540} y={470}><Cartao k="PROPOSTA" on={true} s={64} /></Pop><Pop t={t} at={c.t_visita - 0.25} x={540} y={640}><Cartao k="VISITA" on={false} s={64} /></Pop><Pop t={t} at={c.t_imovel - 0.25} x={540} y={810}><Cartao k="IMÓVEL" on={false} s={64} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.86} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={105 + 10 * Math.sin(t * 9)} /></>),
+      svg: (t) => (<><Pop t={t} at={c.t_proposta - 0.25} x={540} y={470}><g transform="scale(0.6)"><Cartao k="PROPOSTA" on={true} s={104} /></g></Pop><Pop t={t} at={c.t_visita - 0.25} x={540} y={640}><g transform="scale(0.6)"><Cartao k="VISITA" on={false} s={104} /></g></Pop><Pop t={t} at={c.t_imovel - 0.25} x={540} y={810}><g transform="scale(0.6)"><Cartao k="IMÓVEL" on={false} s={104} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.86} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={105 + 10 * Math.sin(t * 9)} /></>),
     },
     {
       id: "5 ela descobre", a: t5, b: t6, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.p_descobre], punch: [{ at: c.p_descobre, s: 1.05 }],
@@ -102,12 +102,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "8 ficou de fora", a: t8, b: t9, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.v_fora], punch: [{ at: c.v_fora, s: 1.06 }],
-      svg: (t) => (<><rect x={90} y={470} width={560} height={390} rx={36} fill="none" stroke="#F4F4F2" strokeWidth={12} strokeDasharray="40 28" /><g transform="translate(370 690) scale(1)"><Cartao k="A COMPRA" on={false} s={60} /></g><Personagem t={t} x={230} y={FLOOR} s={0.72} v={ELE} seed={2} humor="feliz" olhar={0.2} /><Personagem t={t} x={490} y={FLOOR} s={0.72} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /><Personagem t={t} x={860} y={FLOOR} s={0.8} v={ELA} seed={4} humor="triste" olhar={-0.7} /></>),
+      svg: (t) => (<><rect x={90} y={470} width={560} height={390} rx={36} fill="none" stroke="#F4F4F2" strokeWidth={12} strokeDasharray="40 28" /><g transform="translate(370 690) scale(1)"><g transform="scale(0.62)"><Cartao k="A COMPRA" on={false} s={100} /></g></g><Personagem t={t} x={230} y={FLOOR} s={0.72} v={ELE} seed={2} humor="feliz" olhar={0.2} /><Personagem t={t} x={490} y={FLOOR} s={0.72} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} /><Personagem t={t} x={860} y={FLOOR} s={0.8} v={ELA} seed={4} humor="triste" olhar={-0.7} /></>),
       selo: (t) => <Selo t={t} at={t8 + 0.02} texto="ELA FICOU DE FORA" cor="red" size={56} />,
     },
     {
       id: "9 pergunte no começo", a: t9, b: t10, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_pergunta], punch: [{ at: c.a_pergunta, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t9} x={540} y={540}><Cartao k="1ª CONVERSA" on={false} s={64} /></Pop><Pop t={t} at={c.a_pergunta - 0.2} x={540} y={750}><Cartao k="PERGUNTE" on={true} s={84} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={gesto(t, t9, 10, 120)} /></>),
+      svg: (t) => (<><Pop t={t} at={t9} x={540} y={540}><g transform="scale(0.72)"><Cartao k="1ª CONVERSA" on={false} s={78} /></g></Pop><Pop t={t} at={c.a_pergunta - 0.2} x={540} y={750}><g transform="scale(0.8)"><Cartao k="PERGUNTE" on={true} s={100} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.94} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={gesto(t, t9, 10, 120)} /></>),
       selo: (t) => <Selo t={t} at={t9 + 0.02} texto="LOGO NO COMEÇO" cor="green" size={56} />,
     },
     {
@@ -122,7 +122,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "12 espere por ela", a: t12, b: t13, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_espere], punch: [{ at: c.a_espere, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={c.a_espere - 0.25} x={540} y={550}><Cartao k="1. ELA" on={true} s={84} /></Pop><Pop t={t} at={c.a_espere + 1.3} x={540} y={760}><Cartao k="2. A VISITA" on={false} s={84} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.2} /></>),
+      svg: (t) => (<><Pop t={t} at={c.a_espere - 0.25} x={540} y={550}><g transform="scale(0.75)"><Cartao k="1. ELA" on={true} s={104} /></g></Pop><Pop t={t} at={c.a_espere + 1.3} x={540} y={760}><g transform="scale(0.75)"><Cartao k="2. A VISITA" on={false} s={88} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0.2} /></>),
       selo: (t) => <Selo t={t} at={t12 + 0.02} texto="FALTA CONVERSA?" cor="green" size={56} />,
     },
     {
@@ -132,7 +132,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "14 pode ser surpresa", a: t14, b: t15, clima: "ganho", vin: 0.8, push: 0.015, hits: [c.d_surpresa], punch: [{ at: c.d_surpresa, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t14} x={540} y={650}><Presente p={prog(t, c.d_surpresa - 0.2, 0.3)} s={1.1} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.96} v={ELA} seed={4} humor="espanto" olhar={0.2} /></>),
+      svg: (t) => (<><Pop t={t} at={t14} x={540} y={650}><Presente p={prog(t, c.d_surpresa - 0.2, 0.3)} s={0.98} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.96} v={ELA} seed={4} humor="espanto" olhar={0.2} /></>),
       selo: (t) => <Selo t={t} at={t14 + 0.02} texto="A CASA PODE" size={64} />,
     },
     {

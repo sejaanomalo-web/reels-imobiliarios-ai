@@ -12,7 +12,7 @@ export const D0122_15Cover: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#050505", fontFamily: F.sans }}>
     <FundoNoir t={2} quente={0.6} verde={0.3} />
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-      <Figura t={0.3} x={540} y={1300} s={1.75} pose="bracosAbertos" />
+      <Figura t={0.3} x={540} y={1262} s={1.75} pose="bracosAbertos" />
       <rect x={90} y={1060} width={900} height={240} rx={12} fill="#090909" stroke="#F4F4F2" strokeWidth={11} />
       <Pote x={230} y={1052} s={1.25} cor={A.hex} />
       <Prato x={540} y={1050} s={0.85} t={1} />
