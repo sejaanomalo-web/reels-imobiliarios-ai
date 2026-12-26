@@ -1,0 +1,521 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0117-15",
+ "lote": "D0117",
+ "title": "O cartão antes do dinheiro",
+ "outputDir": "ATIVO_D0117_15",
+ "deliverables": {
+  "final": "ATIVO_D0117_15_FINAL.mp4",
+  "narration": "ATIVO_D0117_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0117_15_legendas.srt",
+  "cover": "ATIVO_D0117_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-17/ATIVO-D0117-15_o_cartao_antes_do_dinheiro.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que muito caixa eletrônico devolve o cartão antes do dinheiro?",
+   "caption": "Por que muito | *caixa* eletrônico devolve | o *cartão* antes | do *dinheiro?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "esquece",
+   "text": "Porque, quando o dinheiro saía primeiro, as pessoas pegavam as notas e iam embora. E o cartão ficava lá.",
+   "caption": "Porque, | quando o *dinheiro* | saía primeiro, | as pessoas pegavam | as *notas* e | iam embora. | E o *cartão* | ficava lá.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "ordem",
+   "text": "Quem já conseguiu o que queria para de prestar atenção. Então a máquina trocou a ordem.",
+   "caption": "Quem já *conseguiu* | o que queria | para de prestar | atenção. | Então a máquina | trocou a *ordem.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ninguém ficou mais atento. Só mudou o que vem primeiro.",
+   "caption": "Ninguém ficou mais | *atento.* | Só mudou o | que vem *primeiro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "No atendimento é igual. Você manda o endereço, e o cliente some sem confirmar. Inverta: sábado às dez está certo para você? Ele confirma, e o endereço vai. Na visita, pergunte o que ele achou antes de entregar o folheto.",
+   "caption": "No atendimento é | igual. | Você manda o | *endereço,* | e o cliente | *some* sem confirmar. | *Inverta:* | sábado às dez | está certo para | você? | Ele *confirma,* | e o *endereço* | vai. | Na *visita,* | pergunte o que | ele *achou* antes | de entregar o | *folheto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Você não esconde nada. Só pede a sua parte antes de ele ir embora.",
+   "caption": "Você não *esconde* | nada. | Só pede a | sua *parte* antes | de ele ir | embora.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "esquece": 0.35,
+  "ordem": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_caixa": {
+   "seg": "s1",
+   "word": "caixa",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cartao": {
+   "seg": "s1",
+   "word": "cartão",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_dinheiro": {
+   "seg": "s1",
+   "word": "dinheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dinheiro": {
+   "seg": "s2",
+   "word": "dinheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_notas": {
+   "seg": "s2",
+   "word": "notas",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cartao": {
+   "seg": "s2",
+   "word": "cartão",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_conseguiu": {
+   "seg": "s3",
+   "word": "conseguiu",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_ordem": {
+   "seg": "s3",
+   "word": "ordem",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_atento": {
+   "seg": "s4",
+   "word": "atento",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_primeiro": {
+   "seg": "s4",
+   "word": "primeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_endereco": {
+   "seg": "s5",
+   "word": "endereço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_some": {
+   "seg": "s5",
+   "word": "some",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_inverta": {
+   "seg": "s5",
+   "word": "Inverta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_confirma": {
+   "seg": "s5",
+   "word": "confirma",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_visita": {
+   "seg": "s5",
+   "word": "visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_achou": {
+   "seg": "s5",
+   "word": "achou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_folheto": {
+   "seg": "s5",
+   "word": "folheto",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_esconde": {
+   "seg": "s6",
+   "word": "esconde",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_parte": {
+   "seg": "s6",
+   "word": "parte",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_caixa",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_dinheiro",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_notas",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_conseguiu",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_atento",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_primeiro",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_endereco",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_inverta",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_visita",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_folheto",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_parte",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_cartao",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_atento",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_esconde",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Quality and Innovation (practical poka-yoke) e UX Movement (preventing user errors in ATMs), consultadas por busca em 26/12/2026: erro de pós-conclusão, cartão esquecido quando o dinheiro saía primeiro. Nem todo caixa usa essa ordem.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: o fluxo do caixa e da conversa, com as caixas trocando de lugar.",
+  "justificativaHorario": "15h: curiosidade para a pausa da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-01-17",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-01-17.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}
