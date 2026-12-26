@@ -1,0 +1,1235 @@
+{
+ "id": "ATIVO-D0125-21",
+ "title": "O seguro que não cobre a geladeira",
+ "fps": 30,
+ "duration": 44.63333333333333,
+ "durationInFrames": 1339,
+ "narrationEnd": 42.426,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 4.528
+  },
+  {
+   "id": "boleto",
+   "start": 4.528,
+   "end": 9.26
+  },
+  {
+   "id": "edificio",
+   "start": 9.26,
+   "end": 15.184
+  },
+  {
+   "id": "virada",
+   "start": 15.184,
+   "end": 18.201
+  },
+  {
+   "id": "acao",
+   "start": 18.201,
+   "end": 33.726
+  },
+  {
+   "id": "desfecho",
+   "start": 33.726,
+   "end": 38.439
+  },
+  {
+   "id": "cta",
+   "start": 38.439,
+   "end": 44.633
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O prédio do seu cliente tem seguro. A geladeira dele, provavelmente não.",
+   "start": 0.12,
+   "end": 4.528
+  },
+  {
+   "id": "s2",
+   "scene": "boleto",
+   "text": "Ele abre o boleto do condomínio, vê a linha do seguro, e fica tranquilo.",
+   "start": 4.528,
+   "end": 9.26
+  },
+  {
+   "id": "s3",
+   "scene": "edificio",
+   "text": "Só que aquele seguro é do edifício. Os móveis e os aparelhos dele, em regra, ficam de fora.",
+   "start": 9.26,
+   "end": 15.184
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "E ele só vai descobrir isso no pior dia.",
+   "start": 15.184,
+   "end": 18.201
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na entrega das chaves, avise em uma frase: o seguro do condomínio cuida do prédio, e para o que é seu existe o seguro residencial. Ajude a pedir uma cópia da apólice ao síndico, porque cada uma cobre uma coisa. E deixe a escolha da seguradora com ele.",
+   "start": 18.201,
+   "end": 33.726
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A chave abre a porta. O aviso cuida do que ele vai pôr lá dentro.",
+   "start": 33.726,
+   "end": 38.439
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 38.439,
+   "end": 42.426
+  }
+ ],
+ "cues": {
+  "h_seguro": 1.938,
+  "h_geladeira": 2.534,
+  "t_boleto": 5.346,
+  "t_tranquilo": 8.446,
+  "p_edificio": 11.018,
+  "p_moveis": 11.704,
+  "p_fora": 14.521,
+  "v_descobrir": 16.225,
+  "v_dia": 17.568,
+  "a_avise": 19.513,
+  "a_predio": 22.673,
+  "a_residencial": 25.562,
+  "a_apolice": 27.874,
+  "a_cada": 29.307,
+  "a_escolha": 31.66,
+  "d_chave": 33.949,
+  "d_aviso": 35.393,
+  "cta_quer": 38.439,
+  "cta_comment": 39.661,
+  "cta_word": 40.065,
+  "cta_tiles": 40.691,
+  "cta_sys": 41.438,
+  "cta_leads": 41.095,
+  "cta_atend": 41.841,
+  "cta_direct": 41.841,
+  "cta_end": 42.426
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 0.968,
+   "words": [
+    {
+     "text": "O",
+     "start": 0.12,
+     "end": 0.342,
+     "emph": false
+    },
+    {
+     "text": "prédio",
+     "start": 0.342,
+     "end": 0.716,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 0.716,
+     "end": 0.968,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 0.968,
+   "end": 1.938,
+   "words": [
+    {
+     "text": "seu",
+     "start": 0.968,
+     "end": 1.251,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 1.251,
+     "end": 1.655,
+     "emph": false
+    },
+    {
+     "text": "tem",
+     "start": 1.655,
+     "end": 1.938,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.938,
+   "end": 2.311,
+   "words": [
+    {
+     "text": "seguro.",
+     "start": 1.938,
+     "end": 2.311,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.311,
+   "end": 3.311,
+   "words": [
+    {
+     "text": "A",
+     "start": 2.311,
+     "end": 2.534,
+     "emph": false
+    },
+    {
+     "text": "geladeira",
+     "start": 2.534,
+     "end": 2.998,
+     "emph": true
+    },
+    {
+     "text": "dele,",
+     "start": 2.998,
+     "end": 3.311,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.311,
+   "end": 4.528,
+   "words": [
+    {
+     "text": "provavelmente",
+     "start": 3.311,
+     "end": 3.895,
+     "emph": false
+    },
+    {
+     "text": "não.",
+     "start": 3.895,
+     "end": 4.528,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.528,
+   "end": 5.346,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 4.528,
+     "end": 4.811,
+     "emph": false
+    },
+    {
+     "text": "abre",
+     "start": 4.811,
+     "end": 5.124,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 5.124,
+     "end": 5.346,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.346,
+   "end": 6.467,
+   "words": [
+    {
+     "text": "boleto",
+     "start": 5.346,
+     "end": 5.72,
+     "emph": true
+    },
+    {
+     "text": "do",
+     "start": 5.72,
+     "end": 5.973,
+     "emph": false
+    },
+    {
+     "text": "condomínio,",
+     "start": 5.973,
+     "end": 6.467,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.467,
+   "end": 7.285,
+   "words": [
+    {
+     "text": "vê",
+     "start": 6.467,
+     "end": 6.719,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 6.719,
+     "end": 6.942,
+     "emph": false
+    },
+    {
+     "text": "linha",
+     "start": 6.942,
+     "end": 7.285,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.285,
+   "end": 7.911,
+   "words": [
+    {
+     "text": "do",
+     "start": 7.285,
+     "end": 7.538,
+     "emph": false
+    },
+    {
+     "text": "seguro,",
+     "start": 7.538,
+     "end": 7.911,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.911,
+   "end": 9.26,
+   "words": [
+    {
+     "text": "e",
+     "start": 7.911,
+     "end": 8.133,
+     "emph": false
+    },
+    {
+     "text": "fica",
+     "start": 8.133,
+     "end": 8.446,
+     "emph": false
+    },
+    {
+     "text": "tranquilo.",
+     "start": 8.446,
+     "end": 9.26,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 9.26,
+   "end": 10.169,
+   "words": [
+    {
+     "text": "Só",
+     "start": 9.26,
+     "end": 9.513,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 9.513,
+     "end": 9.796,
+     "emph": false
+    },
+    {
+     "text": "aquele",
+     "start": 9.796,
+     "end": 10.169,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.169,
+   "end": 11.018,
+   "words": [
+    {
+     "text": "seguro",
+     "start": 10.169,
+     "end": 10.543,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 10.543,
+     "end": 10.765,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 10.765,
+     "end": 11.018,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.018,
+   "end": 11.452,
+   "words": [
+    {
+     "text": "edifício.",
+     "start": 11.018,
+     "end": 11.452,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.452,
+   "end": 12.3,
+   "words": [
+    {
+     "text": "Os",
+     "start": 11.452,
+     "end": 11.704,
+     "emph": false
+    },
+    {
+     "text": "móveis",
+     "start": 11.704,
+     "end": 12.078,
+     "emph": true
+    },
+    {
+     "text": "e",
+     "start": 12.078,
+     "end": 12.3,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.3,
+   "end": 13.33,
+   "words": [
+    {
+     "text": "os",
+     "start": 12.3,
+     "end": 12.553,
+     "emph": false
+    },
+    {
+     "text": "aparelhos",
+     "start": 12.553,
+     "end": 13.017,
+     "emph": false
+    },
+    {
+     "text": "dele,",
+     "start": 13.017,
+     "end": 13.33,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.33,
+   "end": 13.926,
+   "words": [
+    {
+     "text": "em",
+     "start": 13.33,
+     "end": 13.582,
+     "emph": false
+    },
+    {
+     "text": "regra,",
+     "start": 13.582,
+     "end": 13.926,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.926,
+   "end": 15.184,
+   "words": [
+    {
+     "text": "ficam",
+     "start": 13.926,
+     "end": 14.269,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 14.269,
+     "end": 14.521,
+     "emph": false
+    },
+    {
+     "text": "fora.",
+     "start": 14.521,
+     "end": 15.184,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.184,
+   "end": 15.942,
+   "words": [
+    {
+     "text": "E",
+     "start": 15.184,
+     "end": 15.407,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 15.407,
+     "end": 15.69,
+     "emph": false
+    },
+    {
+     "text": "só",
+     "start": 15.69,
+     "end": 15.942,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.942,
+   "end": 17.002,
+   "words": [
+    {
+     "text": "vai",
+     "start": 15.942,
+     "end": 16.225,
+     "emph": false
+    },
+    {
+     "text": "descobrir",
+     "start": 16.225,
+     "end": 16.689,
+     "emph": true
+    },
+    {
+     "text": "isso",
+     "start": 16.689,
+     "end": 17.002,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.002,
+   "end": 18.201,
+   "words": [
+    {
+     "text": "no",
+     "start": 17.002,
+     "end": 17.255,
+     "emph": false
+    },
+    {
+     "text": "pior",
+     "start": 17.255,
+     "end": 17.568,
+     "emph": false
+    },
+    {
+     "text": "dia.",
+     "start": 17.568,
+     "end": 18.201,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 18.201,
+   "end": 19.14,
+   "words": [
+    {
+     "text": "Na",
+     "start": 18.201,
+     "end": 18.453,
+     "emph": false
+    },
+    {
+     "text": "entrega",
+     "start": 18.453,
+     "end": 18.857,
+     "emph": false
+    },
+    {
+     "text": "das",
+     "start": 18.857,
+     "end": 19.14,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 19.14,
+   "end": 19.513,
+   "words": [
+    {
+     "text": "chaves,",
+     "start": 19.14,
+     "end": 19.513,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 19.513,
+   "end": 20.392,
+   "words": [
+    {
+     "text": "avise",
+     "start": 19.513,
+     "end": 19.856,
+     "emph": true
+    },
+    {
+     "text": "em",
+     "start": 19.856,
+     "end": 20.109,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 20.109,
+     "end": 20.392,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.392,
+   "end": 20.735,
+   "words": [
+    {
+     "text": "frase:",
+     "start": 20.392,
+     "end": 20.735,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.735,
+   "end": 21.583,
+   "words": [
+    {
+     "text": "o",
+     "start": 20.735,
+     "end": 20.957,
+     "emph": false
+    },
+    {
+     "text": "seguro",
+     "start": 20.957,
+     "end": 21.331,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 21.331,
+     "end": 21.583,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.583,
+   "end": 22.673,
+   "words": [
+    {
+     "text": "condomínio",
+     "start": 21.583,
+     "end": 22.078,
+     "emph": false
+    },
+    {
+     "text": "cuida",
+     "start": 22.078,
+     "end": 22.421,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 22.421,
+     "end": 22.673,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.673,
+   "end": 23.047,
+   "words": [
+    {
+     "text": "prédio,",
+     "start": 22.673,
+     "end": 23.047,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.047,
+   "end": 23.805,
+   "words": [
+    {
+     "text": "e",
+     "start": 23.047,
+     "end": 23.269,
+     "emph": false
+    },
+    {
+     "text": "para",
+     "start": 23.269,
+     "end": 23.582,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 23.582,
+     "end": 23.805,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.805,
+   "end": 24.593,
+   "words": [
+    {
+     "text": "que",
+     "start": 23.805,
+     "end": 24.087,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 24.087,
+     "end": 24.31,
+     "emph": false
+    },
+    {
+     "text": "seu",
+     "start": 24.31,
+     "end": 24.593,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.593,
+   "end": 25.562,
+   "words": [
+    {
+     "text": "existe",
+     "start": 24.593,
+     "end": 24.966,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 24.966,
+     "end": 25.188,
+     "emph": false
+    },
+    {
+     "text": "seguro",
+     "start": 25.188,
+     "end": 25.562,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.562,
+   "end": 26.086,
+   "words": [
+    {
+     "text": "residencial.",
+     "start": 25.562,
+     "end": 26.086,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.086,
+   "end": 26.995,
+   "words": [
+    {
+     "text": "Ajude",
+     "start": 26.086,
+     "end": 26.43,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 26.43,
+     "end": 26.652,
+     "emph": false
+    },
+    {
+     "text": "pedir",
+     "start": 26.652,
+     "end": 26.995,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.995,
+   "end": 27.874,
+   "words": [
+    {
+     "text": "uma",
+     "start": 26.995,
+     "end": 27.278,
+     "emph": false
+    },
+    {
+     "text": "cópia",
+     "start": 27.278,
+     "end": 27.621,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 27.621,
+     "end": 27.874,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.874,
+   "end": 28.934,
+   "words": [
+    {
+     "text": "apólice",
+     "start": 27.874,
+     "end": 28.277,
+     "emph": true
+    },
+    {
+     "text": "ao",
+     "start": 28.277,
+     "end": 28.53,
+     "emph": false
+    },
+    {
+     "text": "síndico,",
+     "start": 28.53,
+     "end": 28.934,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.934,
+   "end": 29.903,
+   "words": [
+    {
+     "text": "porque",
+     "start": 28.934,
+     "end": 29.307,
+     "emph": false
+    },
+    {
+     "text": "cada",
+     "start": 29.307,
+     "end": 29.62,
+     "emph": true
+    },
+    {
+     "text": "uma",
+     "start": 29.62,
+     "end": 29.903,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.903,
+   "end": 30.872,
+   "words": [
+    {
+     "text": "cobre",
+     "start": 29.903,
+     "end": 30.246,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 30.246,
+     "end": 30.529,
+     "emph": false
+    },
+    {
+     "text": "coisa.",
+     "start": 30.529,
+     "end": 30.872,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.872,
+   "end": 31.66,
+   "words": [
+    {
+     "text": "E",
+     "start": 30.872,
+     "end": 31.095,
+     "emph": false
+    },
+    {
+     "text": "deixe",
+     "start": 31.095,
+     "end": 31.438,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 31.438,
+     "end": 31.66,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.66,
+   "end": 32.811,
+   "words": [
+    {
+     "text": "escolha",
+     "start": 31.66,
+     "end": 32.064,
+     "emph": true
+    },
+    {
+     "text": "da",
+     "start": 32.064,
+     "end": 32.316,
+     "emph": false
+    },
+    {
+     "text": "seguradora",
+     "start": 32.316,
+     "end": 32.811,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.811,
+   "end": 33.726,
+   "words": [
+    {
+     "text": "com",
+     "start": 32.811,
+     "end": 33.094,
+     "emph": false
+    },
+    {
+     "text": "ele.",
+     "start": 33.094,
+     "end": 33.726,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 33.726,
+   "end": 34.605,
+   "words": [
+    {
+     "text": "A",
+     "start": 33.726,
+     "end": 33.949,
+     "emph": false
+    },
+    {
+     "text": "chave",
+     "start": 33.949,
+     "end": 34.292,
+     "emph": true
+    },
+    {
+     "text": "abre",
+     "start": 34.292,
+     "end": 34.605,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 34.605,
+   "end": 35.171,
+   "words": [
+    {
+     "text": "a",
+     "start": 34.605,
+     "end": 34.827,
+     "emph": false
+    },
+    {
+     "text": "porta.",
+     "start": 34.827,
+     "end": 35.171,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 35.171,
+   "end": 36.079,
+   "words": [
+    {
+     "text": "O",
+     "start": 35.171,
+     "end": 35.393,
+     "emph": false
+    },
+    {
+     "text": "aviso",
+     "start": 35.393,
+     "end": 35.736,
+     "emph": true
+    },
+    {
+     "text": "cuida",
+     "start": 35.736,
+     "end": 36.079,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.079,
+   "end": 36.898,
+   "words": [
+    {
+     "text": "do",
+     "start": 36.079,
+     "end": 36.332,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 36.332,
+     "end": 36.615,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 36.615,
+     "end": 36.898,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.898,
+   "end": 37.716,
+   "words": [
+    {
+     "text": "vai",
+     "start": 36.898,
+     "end": 37.181,
+     "emph": false
+    },
+    {
+     "text": "pôr",
+     "start": 37.181,
+     "end": 37.463,
+     "emph": false
+    },
+    {
+     "text": "lá",
+     "start": 37.463,
+     "end": 37.716,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 37.716,
+   "end": 38.439,
+   "words": [
+    {
+     "text": "dentro.",
+     "start": 37.716,
+     "end": 38.439,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 38.439,
+   "end": 39.661,
+   "words": [
+    {
+     "text": "Se",
+     "start": 38.439,
+     "end": 38.692,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 38.692,
+     "end": 39.005,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 39.005,
+     "end": 39.227,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 39.227,
+     "end": 39.661,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 39.661,
+   "end": 40.468,
+   "words": [
+    {
+     "text": "comente",
+     "start": 39.661,
+     "end": 40.065,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 40.065,
+     "end": 40.468,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 40.468,
+   "end": 41.438,
+   "words": [
+    {
+     "text": "e",
+     "start": 40.468,
+     "end": 40.691,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 40.691,
+     "end": 41.095,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 41.095,
+     "end": 41.438,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 41.438,
+   "end": 42.926,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 41.438,
+     "end": 41.841,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 41.841,
+     "end": 42.426,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

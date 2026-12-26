@@ -1,0 +1,522 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0125-12",
+ "lote": "D0125",
+ "title": "E se o prédio tivesse uma caixa-preta?",
+ "outputDir": "ATIVO_D0125_12",
+ "deliverables": {
+  "final": "ATIVO_D0125_12_FINAL.mp4",
+  "narration": "ATIVO_D0125_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0125_12_legendas.srt",
+  "cover": "ATIVO_D0125_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-25/ATIVO-D0125-12_a_caixa_preta_do_predio.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se todo prédio tivesse uma caixa-preta, igual à do avião?",
+   "caption": "E se todo | *prédio* tivesse uma | caixa-preta, | igual à do | *avião?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "guarda",
+   "text": "Ela guardaria tudo o que aconteceu ali: o elevador que parou, a infiltração na garagem, a obra que ainda vem.",
+   "caption": "Ela guardaria tudo | o que aconteceu | ali: | o *elevador* que | parou, | a infiltração na | *garagem,* | a *obra* que | ainda vem.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "nome",
+   "text": "Pois essa caixa existe. O nome dela é ata de assembleia, e pouca gente abre antes de comprar.",
+   "caption": "Pois essa caixa | *existe.* | O nome dela | é *ata* de | assembleia, | e pouca gente | *abre* antes de | comprar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "É na ata que aparece a taxa extra que ainda não chegou no boleto.",
+   "caption": "É na ata | que aparece a | *taxa* extra que | ainda não chegou | no *boleto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes da proposta, peça ao proprietário as três últimas. Procure obra aprovada, taxa extra, e aquele assunto que volta em toda reunião. Achou alguma coisa? Conte ao cliente, com o valor e a data em que termina.",
+   "caption": "Antes da *proposta,* | peça ao proprietário | as *três* últimas. | Procure *obra* aprovada, | *taxa* extra, | e aquele *assunto* | que volta em | toda reunião. | Achou alguma coisa? | *Conte* ao cliente, | com o *valor* | e a *data* | em que termina.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "No avião, abrem a caixa depois. No prédio, dá para abrir antes.",
+   "caption": "No avião, | abrem a caixa | *depois.* | No prédio, | dá para abrir | *antes.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "guarda": 0.35,
+  "nome": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_predio": {
+   "seg": "s1",
+   "word": "prédio",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_aviao": {
+   "seg": "s1",
+   "word": "avião",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_elevador": {
+   "seg": "s2",
+   "word": "elevador",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_garagem": {
+   "seg": "s2",
+   "word": "garagem",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_obra": {
+   "seg": "s2",
+   "word": "obra",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_existe": {
+   "seg": "s3",
+   "word": "existe",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_ata": {
+   "seg": "s3",
+   "word": "ata",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_abre": {
+   "seg": "s3",
+   "word": "abre",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_taxa": {
+   "seg": "s4",
+   "word": "taxa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_boleto": {
+   "seg": "s4",
+   "word": "boleto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proposta": {
+   "seg": "s5",
+   "word": "proposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tres": {
+   "seg": "s5",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_obra": {
+   "seg": "s5",
+   "word": "obra",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_taxa": {
+   "seg": "s5",
+   "word": "taxa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_assunto": {
+   "seg": "s5",
+   "word": "assunto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conte": {
+   "seg": "s5",
+   "word": "Conte",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_valor": {
+   "seg": "s5",
+   "word": "valor",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_data": {
+   "seg": "s5",
+   "word": "data",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_depois": {
+   "seg": "s6",
+   "word": "depois",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_antes": {
+   "seg": "s6",
+   "word": "antes",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_predio",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_elevador",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_obra",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_ata",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_taxa",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_boleto",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_proposta",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_obra",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_assunto",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_valor",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_depois",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_aviao",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_taxa",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_depois",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "Hipótese autoral; prática recomendada em textos do SíndicoNet e do Correio Braziliense consultados em 26/12/2026 (decisões e problemas ficam registrados nas atas; taxa extra aprovada antes da venda pode sobrar para quem compra). Três atas é sugestão da ATIVO. Exemplos ilustrativos.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: o prédio inteiro com a caixa que se abre.",
+  "justificativaHorario": "12h: hipótese visual para o almoço, com um pedido para fazer à tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-01-25",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-01-25.json"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D"
+}
