@@ -133,10 +133,10 @@ export const Tabela: React.FC<SceneProps> = ({ t, tl }) => {
           {met > 0.01 ? <g opacity={met}>
             <Tr d="M90 60 H990 V760 H90 Z M90 200 H990 M90 386 H990 M90 573 H990 M410 60 V760 M730 60 V760" p={prog(t, ini, 0.6)} w={9} cor={C.muted} />
             {H.map(([x, k, at], i) => { const p = prog(t, at - 0.25, 0.25); return p < 0.02 ? null : <g key={k} opacity={p}><rect x={[94, 414, 734][i]} y={64} width={[312, 312, 252][i]} height={132} fill={aa(0.18)} /><Tt x={x} y={147} s={46} cor={A.hex}>{k}</Tt></g>; })}
-            {R.map(([a, b, d, at], i) => { const p = prog(t, at - 0.3, 0.3), q = prog(t, c.a_cobro - 0.15 + 0.18 * i, 0.25), y = 310 + i * 187; return <g key={a}><Tt x={250} y={y} s={54} o={p}>{a}</Tt><Tt x={570} y={y} s={54} o={p}>{b}</Tt>{q > 0.02 ? <g transform={`translate(856 ${y - 18}) scale(${q})`}><rect x={-92} y={-48} width={184} height={96} rx={20} fill={A.hex} /><Tt x={0} y={20} s={56} cor={DS.cor.acento.ink}>{d}</Tt></g> : null}</g>; })}
+            {R.map(([a, b, d, at], i) => { const p = prog(t, at - 0.3, 0.3), q = prog(t, c.a_cobro - 0.15 + 0.18 * i, 0.25), y = 310 + i * 187; return <g key={a}><Tt x={250} y={y} s={48} o={p}>{a}</Tt><Tt x={570} y={y} s={50} o={p}>{b}</Tt>{q > 0.02 ? <g transform={`translate(856 ${y - 18}) scale(${q})`}><rect x={-92} y={-48} width={184} height={96} rx={20} fill={A.hex} /><Tt x={0} y={20} s={56} cor={DS.cor.acento.ink}>{d}</Tt></g> : null}</g>; })}
           </g> : null}
           {des > 0.01 ? <g opacity={des}><g opacity={1 - 0.65 * volta} transform="translate(540 440) scale(0.86)"><Torres p={1} cor={C.muted} /></g><Tt x={540} y={520} s={52} cor={C.muted} o={1 - volta}>1926, sem resposta</Tt>
-            {volta > 0.02 ? <g opacity={volta}><Cx x={260} y={650} w={320} h={170} cor={A.hex}><Tt x={0} y={20} s={60} cor={A.hex}>seu cliente</Tt></Cx><Seta x1={920} x2={460} y={650} p={volta} cor={A.hex} /><Tt x={700} y={594} s={54} cor={A.hex}>resposta</Tt></g> : null}</g> : null}
+            {volta > 0.02 ? <g opacity={volta}><Cx x={280} y={650} w={390} h={170} cor={A.hex}><Tt x={0} y={20} s={58} cor={A.hex}>seu cliente</Tt></Cx><Seta x1={940} x2={520} y={650} p={volta} cor={A.hex} /><Tt x={730} y={594} s={54} cor={A.hex}>resposta</Tt></g> : null}</g> : null}
         </Prancha>
       </Camera>
       <TituloFolha p={prog(t, ini, 0.3) * (1 - prog(t, c.a_lista - 0.7, 0.2))} size={58}>E OS <G>SEUS</G> PEDIDOS?</TituloFolha>
