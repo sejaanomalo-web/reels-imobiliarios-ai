@@ -68,7 +68,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
   return [
     {
       id: "1 a porta do lado", a: 0, b: t2, clima: "neutra", vin: 0.8, push: 0.015, hits: [c.h_porta], punch: [{ at: c.h_porta, s: 1.04 }],
-      svg: (t) => (<><g transform={`translate(780 ${FLOOR})`}><Porta ab={prog(t, c.h_porta - 0.15, 0.45, ease.out)} s={0.92} /></g><Personagem t={t} x={330} y={FLOOR} s={0.84} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={t > c.h_porta ? 0.8 : -0.4} braco={100} /><Personagem t={t} x={110} y={FLOOR} s={0.84} v={CLI} seed={2} humor="feliz" olhar={t > c.h_porta ? 0.8 : 0.4} /></>),
+      svg: (t) => (<><g transform={`translate(780 ${FLOOR})`}><Porta ab={prog(t, c.h_porta - 0.15, 0.45, ease.out)} s={0.92} /></g><Personagem t={t} x={400} y={FLOOR} s={0.78} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={t > c.h_porta ? 0.8 : -0.4} braco={100} /><Personagem t={t} x={190} y={FLOOR} s={0.78} v={CLI} seed={2} humor="feliz" olhar={t > c.h_porta ? 0.8 : 0.4} /></>),
       selo: (t) => <Selo t={t} at={-0.0 + 0.02} texto="NO MEIO DA VISITA" size={58} />,
     },
     {
@@ -147,7 +147,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "16 bata na porta", a: t16, b: t17, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_bata], punch: [{ at: c.a_bata, s: 1.05 }],
-      svg: (t) => (<><g transform={`translate(700 ${FLOOR})`}><Porta ab={0} s={0.92} /></g><Personagem t={t} x={300} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.7} braco={88 + 10 * Math.max(0, Math.sin((t - c.a_bata) * 16)) * (t > c.a_bata - 0.2 && t < c.a_bata + 0.8 ? 1 : 0)} />{t > c.a_bata - 0.1 && t < c.a_bata + 0.9 ? <g transform="translate(560 760)"><Tx y={0} s={76} cor="#F4F4F2">toc, toc</Tx></g> : null}</>),
+      svg: (t) => (<><g transform={`translate(700 ${FLOOR})`}><Porta ab={0} s={0.92} /></g><Personagem t={t} x={300} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.7} braco={88 + 10 * Math.max(0, Math.sin((t - c.a_bata) * 16)) * (t > c.a_bata - 0.2 && t < c.a_bata + 0.8 ? 1 : 0)} />{t > c.a_bata - 0.1 && t < c.a_bata + 0.9 ? <g transform="translate(330 640)"><Tx y={0} s={76} cor="#F4F4F2">toc, toc</Tx></g> : null}</>),
       selo: (t) => <Selo t={t} at={t16 + 0.02} texto="DEPOIS DA VISITA" cor="green" size={56} />,
     },
     {

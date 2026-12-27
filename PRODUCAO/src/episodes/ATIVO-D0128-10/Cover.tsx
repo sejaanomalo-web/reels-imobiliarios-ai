@@ -17,7 +17,7 @@ export const D0128_10Cover: React.FC = () => (
       <Personagem t={0.5} x={250} y={1640} s={0.94} v={VIS.A} humor="espanto" olhar={0.6} />
     </svg>
     <div style={{ position: "absolute", left: 50, right: 50, top: 300, textAlign: "center", fontWeight: 800, fontSize: 92, lineHeight: 1.12, letterSpacing: "-0.04em", textTransform: "uppercase", WebkitTextStroke: "16px #0A0A0C", paintOrder: "stroke fill", color: "#fff" }}>
-      O vizinho perguntou<br /><span style={{ color: A.hex }}>o preço na visita</span>
+      O vizinho quis<br /><span style={{ color: A.hex }}>saber o preço</span>
     </div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 1640, display: "flex", justifyContent: "center" }}>
       <Img src={staticFile(BRAND.logo)} style={{ height: 64, filter: `drop-shadow(0 0 16px ${aa(0.4)})` }} />

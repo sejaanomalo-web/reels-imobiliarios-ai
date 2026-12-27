@@ -79,9 +79,8 @@ export const makeShots = (tl: Timeline): Shot[] => {
       flash: c.h_chutar,
     },
     {
-      id: "3 quatro torneiras", a: t3, b: t4, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.t_portal, c.t_placa, c.t_video, c.t_indicacao], punch: [{ at: c.t_portal, s: 1.03 }, { at: c.t_placa, s: 1.03 }, { at: c.t_video, s: 1.03 }, { at: c.t_indicacao, s: 1.03 }],
+      id: "3 quatro torneiras", a: t3, b: t4, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.t_portal, c.t_placa, c.t_video, c.t_indicacao], punch: [{ at: c.t_portal, s: 1.008 }, { at: c.t_placa, s: 1.008 }, { at: c.t_video, s: 1.008 }, { at: c.t_indicacao, s: 1.008 }],
       svg: (t) => (<><Quatro t={t} p={[prog(t, c.t_portal - 0.2, 0.2), prog(t, c.t_placa - 0.2, 0.2), prog(t, c.t_video - 0.2, 0.2), prog(t, c.t_indicacao - 0.25, 0.2)]} n={0.15 + 0.6 * prog(t, t3, 3.4, ease.linear)} /><Personagem t={t} x={540} y={FLOOR} s={0.86} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={130} /></>),
-      selo: (t) => <Selo t={t} at={t3 + 0.02} texto="VOCÊ ABRE TUDO" size={56} />,
     },
     {
       id: "4 mesmo balde", a: t4, b: t5, clima: "dilema", vin: 0.8, push: 0.015, hits: [c.t_balde], punch: [{ at: c.t_balde, s: 1.05 }],

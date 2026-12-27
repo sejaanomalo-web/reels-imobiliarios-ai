@@ -32,7 +32,7 @@ const Pino: React.FC<{ u: number; a: number; x0?: number; w?: number }> = ({ u, 
 /* ------------------------------------------------ 1 · a rua e a ladeira ------------------------------------------------ */
 export const Ladeira: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const fim = c.v_lista - 2.4;
+  const fim = c.p_dezesseis + 1.45;
   if (t > fim + 0.4) return null;
   const a = prog(t, c.h_curvas - 0.5, 1.1, ease.inOut), rua = 1 - prog(t, c.t_francisco - 0.55, 0.3), cor = prog(t, c.t_francisco - 0.3, 0.3) * (1 - prog(t, c.p_longo - 1.3, 0.3)), r2 = prog(t, c.p_longo - 1.0, 0.35), i2 = prog(t, c.t_ingreme - 0.3, 0.3), dz = prog(t, c.p_dezesseis - 0.25, 0.25), vt = prog(t, c.p_vinte - 0.3, 0.25);
   const sobe = prog(t, c.t_francisco + 0.6, 1.9, ease.out) * 0.42, desce = prog(t, c.t_subiam - 0.5, 1.0, ease.in) * 0.34, q = 0.1 + sobe - desce + (t > c.t_ingreme && t < c.t_subiam - 0.5 ? 0.004 * Math.sin(t * 34) : 0);
@@ -57,16 +57,16 @@ const DOCS = ["RG ou CNH", "CPF", "certidão civil", "renda 1", "renda 2", "rend
 /* ------------------------------------------------ 2 · doze numa mensagem só ------------------------------------------------ */
 export const Doze: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const ini = c.v_lista - 2.1;
+  const ini = c.v_lista - 0.95;
   const mg = prog(t, c.a_curvas - 0.75, 0.6, ease.linear);
   if (t < ini - 0.05 || mg >= 1) return null;
   const m = mergulho(mg, CARD, TELA), card = prog(t, c.a_curvas - 1.1, 0.25), lad = prog(t, c.a_ladeira - 0.4, 0.35), dep = prog(t, c.a_ladeira + 1.6, 0.3);
   return (
     <div style={{ position: "absolute", inset: 0, fontFamily: F.sans, opacity: prog(t, ini, 0.25) }}>
-      <Camera drift={5} t={t} keys={[{ t: ini, s: 1.0 }, { t: c.v_doze, s: 1.04, e: ease.inOut }, { t: c.a_ladeira, s: 1.0, e: ease.inOut }]}>
+      <Camera drift={5} t={t} keys={[{ t: ini, s: 1.0 }, { t: c.v_doze, s: 1.01, e: ease.inOut }, { t: c.a_ladeira, s: 1.0, e: ease.inOut }]}>
         <Prancha top={TOP} h={900}><g transform={m.transform} opacity={m.opacity}>
           <g opacity={m.outros * (1 - 0.85 * card)}>
-            {DOCS.map((k, i) => { const p = prog(t, c.v_lista - 1.6 + i * 0.2, 0.2), y = 712 - i * 60; return <g key={k} opacity={p}><rect x={110} y={y - 44} width={270 + i * 44} height={52} rx={12} fill={ESC} stroke={lad > 0.5 ? C.warn : C.muted} strokeWidth={6} /><Tt x={245} y={y - 4} s={40} cor={lad > 0.5 ? C.warn : C.text}>{k}</Tt></g>; })}
+            {DOCS.map((k, i) => { const p = prog(t, c.v_lista - 0.8 + i * 0.2, 0.2), y = 722 - i * 58; return <g key={k} opacity={p}><rect x={110} y={y - 44} width={270 + i * 44} height={52} rx={12} fill={ESC} stroke={lad > 0.5 ? C.warn : C.muted} strokeWidth={6} /><Tt x={245} y={y - 4} s={40} cor={lad > 0.5 ? C.warn : C.text}>{k}</Tt></g>; })}
             <g opacity={prog(t, c.v_doze - 0.2, 0.25) * (1 - lad)}><Tt x={850} y={540} s={210} cor={C.warn}>12</Tt></g><Tt x={850} y={640} s={50} cor={C.warn} o={prog(t, c.v_doze + 0.3, 0.3) * (1 - lad)}>de uma vez</Tt>
             <g opacity={lad}><Tr d="M400 730 L930 40" p={lad} w={13} cor={C.warn} /><g transform="translate(610 456) rotate(-52) translate(0 -36)"><Carro cor={C.warn} s={0.72} /></g></g><Tt x={850} y={600} s={54} cor={C.warn} o={dep}>“depois eu</Tt><Tt x={850} y={664} s={54} cor={C.warn} o={dep}>mando”</Tt></g>
           <g opacity={card}><rect x={CARD.x} y={CARD.y} width={CARD.w} height={CARD.h} rx={18} fill={ESC} stroke={A.hex} strokeWidth={9} /><Tt x={540} y={736} s={80} cor={A.hex}>curvas</Tt></g>
