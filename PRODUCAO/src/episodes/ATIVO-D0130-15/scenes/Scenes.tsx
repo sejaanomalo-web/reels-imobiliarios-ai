@@ -27,7 +27,7 @@ export const Filas: React.FC<P> = ({ t, tl }) => {
   const on = luz(t, -0.4, c.cta_quer - 0.2, 0.4, 0.45);
   if (on <= 0.001) return null;
   const w = (a: number, b: number) => prog(t, a, 0.35) * (1 - prog(t, b, 0.3));
-  const tres = 1 - prog(t, c.p_so - 1.6, 0.35), uma = w(c.p_so - 1.25, c.v_clientes - 1.6), cin = w(c.v_clientes - 1.2, c.a_lista - 2.1), lis = w(c.a_lista - 1.75, c.d_errada - 1.9), fim = prog(t, c.d_errada - 1.55, 0.35);
+  const tres = 1 - prog(t, c.p_so - 1.6, 0.35), uma = w(c.p_so - 1.25, c.v_clientes - 1.6), cin = w(c.v_clientes - 1.2, c.a_lista - 2.1), lis = w(c.a_lista - 1.75, c.d_errada - 1.25), fim = prog(t, c.d_errada - 1.1, 0.3);
   const tr = prog(t, c.h_trava - 0.2, 0.25), dem = prog(t, c.t_demorada - 0.3, 0.3), pr = prog(t, c.t_preso - 0.25, 0.25), seg = prog(t, c.p_demora - 0.25, 0.25), solta = prog(t, c.p_demora + 1.1, 0.3);
   const cic = Math.floor(t / 1.1), ld = passo(t, 1.1), al = cic % 2 ? 2 : 1;
   const IC: ["chat" | "aviao" | "casa" | "telefone" | "documento", number][] = [["chat", c.v_clientes + 1.0], ["aviao", c.v_clientes + 2.0], ["casa", c.v_clientes + 3.0], ["telefone", c.v_perdida - 0.5], ["documento", c.v_perdida + 0.75]];
@@ -77,8 +77,8 @@ export const Filas: React.FC<P> = ({ t, tl }) => {
       <TituloNoir t={t} at={c.p_so - 1.1} ate={c.v_clientes - 1.6} linhas={[{ texto: "UMA FILA SÓ", size: 92 }, { texto: "PARA TODOS", cor: "verde", size: 104 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.v_clientes - 1.0} ate={c.v_olha - 0.8} linhas={[{ texto: "OS SEUS CLIENTES", size: 76 }, { texto: "EM CINCO FILAS", cor: "verde", size: 88 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.v_olha - 0.5} ate={c.a_lista - 2.1} linhas={[{ texto: "E VOCÊ SÓ OLHA", size: 80 }, { texto: "PARA UMA", cor: "verde", size: 112 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.a_lista - 1.6} ate={c.d_errada - 1.9} linhas={[{ texto: "JUNTE TUDO", size: 92 }, { texto: "NUMA LISTA", cor: "verde", size: 108 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.d_errada - 1.4} ate={c.cta_quer - 0.2} linhas={[{ texto: "NA FILA ERRADA,", size: 80 }, { texto: "E ELE NEM SABE", cor: "verde", size: 88 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.a_lista - 1.6} ate={c.d_errada - 1.25} linhas={[{ texto: "JUNTE TUDO", size: 92 }, { texto: "NUMA LISTA", cor: "verde", size: 108 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.d_errada - 1.05} ate={c.cta_quer - 0.2} linhas={[{ texto: "NA FILA ERRADA,", size: 80 }, { texto: "E ELE NEM SABE", cor: "verde", size: 88 }]} top={270} respiro={20} />
     </div>
   );
 };
