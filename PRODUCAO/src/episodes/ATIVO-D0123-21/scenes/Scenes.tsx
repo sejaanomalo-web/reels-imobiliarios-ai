@@ -109,7 +109,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "9 por escrito", a: t9, b: t10, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_confirme, c.a_escrito], punch: [{ at: c.a_confirme, s: 1.05 }, { at: c.a_escrito, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t9} x={540} y={640}><Papel p={prog(t, c.a_escrito - 0.35, 0.5)} /></Pop><Personagem t={t} x={215} y={FLOOR} s={0.84} v={PROP} seed={5} humor="feliz" olhar={0.6} braco={110} /><Personagem t={t} x={865} y={FLOOR} s={0.84} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={-0.6} /></>),
+      svg: (t) => (<><Pop t={t} at={t9} x={540} y={672}><g transform="scale(0.86)"><Papel p={prog(t, c.a_escrito - 0.35, 0.5)} /></g></Pop><Personagem t={t} x={215} y={FLOOR} s={0.84} v={PROP} seed={5} humor="feliz" olhar={0.6} braco={110} /><Personagem t={t} x={865} y={FLOOR} s={0.84} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={-0.6} /></>),
       selo: (t) => <Selo t={t} at={t9 + 0.02} texto="1. POR ESCRITO" cor="green" size={56} />,
     },
     {
@@ -124,7 +124,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "12 de 520 para 490", a: t12, b: t13, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.a_baixou, c.a_noventa], punch: [{ at: c.a_baixou, s: 1.04 }, { at: c.a_noventa, s: 1.04 }],
-      svg: (t) => (<><Pop t={t} at={t12} x={540} y={530}><Etq k="520 mil" s={0.72} /><X p={prog(t, c.a_noventa - 1.0, 0.25)} w={210} h={80} /></Pop><Pop t={t} at={c.a_noventa - 0.55} x={540} y={750}><Etq k="490 mil" nova s={0.88} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={gesto(t, c.a_noventa - 0.5, 10, 130)} /></>),
+      svg: (t) => (<><Pop t={t} at={t12} x={540} y={548}><Etq k="520 mil" s={0.68} /><X p={prog(t, c.a_noventa - 1.0, 0.25)} w={196} h={66} /></Pop><Pop t={t} at={c.a_noventa - 0.55} x={540} y={750}><Etq k="490 mil" nova s={0.88} /></Pop><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0.2} braco={gesto(t, c.a_noventa - 0.5, 10, 130)} /></>),
       selo: (t) => <Selo t={t} at={t12 + 0.02} texto="OS DOIS VALORES" cor="green" size={56} />,
     },
     {

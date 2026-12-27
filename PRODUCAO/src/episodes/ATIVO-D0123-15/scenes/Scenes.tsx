@@ -61,7 +61,7 @@ export const Salao: React.FC<P> = ({ t, tl }) => {
             <Tx x={815} y={1080} s={56} cor={A.hex} o={s2 > 0 ? 0 : nuca * (1 - prog(t, c.t_unica - 0.6, 0.25))}>a nuca</Tx>
             <Tx x={815} y={1080} s={50} o={prog(t, c.t_unica - 0.3, 0.3) * (1 - prog(t, c.p_olhar - 0.6, 0.25))}>só com espelho</Tx>
             <Tx x={815} y={1080} s={56} cor={NOIR.vermelho} o={torto}>torto</Tx><Tx x={815} y={1080} s={56} cor={A.hex} o={prog(t, c.p_tempo - 0.05, 0.25) * (s2 > 0 ? 0 : 1)}>dá tempo</Tx>
-            <Tx x={470} y={760} s={50} cor={A.hex} o={segura}>a capa fica</Tx></g> : null}
+            <Tx x={815} y={1080} s={50} cor={A.hex} o={segura * (1 - torto) * (1 - prog(t, c.p_tempo - 0.3, 0.2))}>a capa fica</Tx></g> : null}
           {/* 4 · o proprietário de costas para o anúncio */}
           {vir > 0.01 ? <g opacity={vir}><Halo x={540} y={860} r={440} p={0.55} />
             <Celular x={740} y={870} w={400} h={600}><g opacity={1 - 0.75 * prog(t, c.v_nuca - 0.2, 0.3)}><Anun f={0} p={0} x={0} /></g></Celular>

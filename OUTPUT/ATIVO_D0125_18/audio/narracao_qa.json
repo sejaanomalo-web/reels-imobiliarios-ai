@@ -1,61 +1,66 @@
 [
   {
     "seg": "s1",
-    "seconds": 6.64,
+    "seconds": 6.73,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 6.96,
+    "seconds": 6.0,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 7.9,
+    "seconds": 7.8,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 4.45,
+    "seconds": 4.11,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 12.38,
-    "palavras_nao_reconhecidas": []
+    "seconds": 12.14,
+    "palavras_nao_reconhecidas": [
+      "herdou",
+      "ex",
+      "mulher",
+      "continua"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 4.3,
+    "seconds": 3.73,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.48,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 46.63,
-    "asr_match": 1.0,
-    "aligned_words": "141/141",
-    "words_per_min": 181,
-    "heard": "O primeiro viaduto de São Paulo começou a ser construído e parou um mês depois Por causa de uma casa Ela ficava bem no caminho e era do barão de Tatuí Ele não queria sair e a briga foi parar na Justiça O barão perdeu E o povo com pressa foi até lá de picareta O Viaduto do Chá abriu em mil oitocentos e noventa e dois Na sua venda quem para tudo também é o dono que ninguém consultou O irmão que herdou junto A ex mulher que continua na matrícula O marido que mora fora Na captação pergunte quem mais precisa assinar Confira os nomes na matrícula E fale com cada um antes de anunciar No viaduto era uma casa no caminho Na venda pode ser um nome Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 46.32,
+    "asr_match": 0.968,
+    "aligned_words": "136/141",
+    "words_per_min": 183,
+    "heard": "O primeiro viaduto de São Paulo começou a ser construído e parou um mês depois, por causa de uma casa. Ela ficava bem no caminho e era do Barão de Tatuí. Ele não queria sair e a briga foi parar na justiça. O Barão perdeu e o povo com pressa foi até lá de picareta. O viaduto do chá abriu em mil oitocentos e noventa e dois Na sua venda, quem para tudo também é o dono que ninguém consultou. O irmão que do junto, a ex-mulher que continuou na matrícula, o marido que mora fora. Na captação pergunte, quem mais precisa assinar? Confira os nomes da matrícula e fale com cada um antes de anunciar. No viaduto era uma casa no caminho. Na venda, pode ser um nome. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 46.63,
-      "wpm": 181
+      "seconds": 48.23,
+      "wpm": 175
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 24,
+      "max_s": 0.47
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 1.91,
     "final": {
-      "seconds": 46.63,
-      "wpm": 181
+      "seconds": 46.32,
+      "wpm": 183
     }
   }
 ]

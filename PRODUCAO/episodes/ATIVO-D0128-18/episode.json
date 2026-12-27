@@ -1,0 +1,521 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0128-18",
+ "lote": "D0128",
+ "title": "A rua que ficou torta de propósito",
+ "outputDir": "ATIVO_D0128_18",
+ "deliverables": {
+  "final": "ATIVO_D0128_18_FINAL.mp4",
+  "narration": "ATIVO_D0128_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0128_18_legendas.srt",
+  "cover": "ATIVO_D0128_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-28/ATIVO-D0128-18_a_rua_torta_de_proposito.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A rua era reta. E fizeram oito curvas nela, de propósito.",
+   "caption": "A rua era | *reta.* | E fizeram oito | *curvas* nela, | de propósito.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "ladeira",
+   "text": "São Francisco, mil novecentos e vinte e dois. A ladeira era tão íngreme que os carros da época não subiam.",
+   "caption": "São *Francisco,* | mil novecentos e | vinte e dois. | A ladeira era | tão *íngreme* que | os carros da | época não *subiam.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "curvas",
+   "text": "Com as curvas, o caminho ficou mais longo. Mas a inclinação caiu de vinte e sete para dezesseis por cento.",
+   "caption": "Com as curvas, | o caminho ficou | mais *longo.* | Mas a inclinação | caiu de *vinte* | e sete para | *dezesseis* por cento.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora lembre da lista que você manda para o cliente do financiamento. Doze documentos, numa mensagem só.",
+   "caption": "Agora lembre da | *lista* que você | manda para o | cliente do financiamento. | *Doze* documentos, | numa mensagem só.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "É uma ladeira reta. Ele olha, e deixa para depois. Então faça curvas. Hoje, só o documento com foto. Amanhã, o comprovante de renda. Depois, o de endereço. Um pedido por dia. E a cada foto que chega, responda: recebi, falta pouco.",
+   "caption": "É uma *ladeira* | reta. | Ele olha, | e deixa para | depois. | Então faça *curvas.* | *Hoje,* | só o documento | com foto. | *Amanhã,* | o comprovante de | renda. | Depois, | o de *endereço.* | Um pedido por | *dia.* | E a cada | foto que chega, | responda: | *recebi,* | falta pouco.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A lista continua a mesma. Só que agora dá para subir.",
+   "caption": "A lista continua | a *mesma.* | Só que agora | dá para *subir.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "ladeira": 0.35,
+  "curvas": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_reta": {
+   "seg": "s1",
+   "word": "reta",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_curvas": {
+   "seg": "s1",
+   "word": "curvas",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_francisco": {
+   "seg": "s2",
+   "word": "Francisco",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_ingreme": {
+   "seg": "s2",
+   "word": "íngreme",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_subiam": {
+   "seg": "s2",
+   "word": "subiam",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_longo": {
+   "seg": "s3",
+   "word": "longo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vinte": {
+   "seg": "s3",
+   "word": "vinte",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dezesseis": {
+   "seg": "s3",
+   "word": "dezesseis",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_lista": {
+   "seg": "s4",
+   "word": "lista",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_doze": {
+   "seg": "s4",
+   "word": "Doze",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ladeira": {
+   "seg": "s5",
+   "word": "ladeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_curvas": {
+   "seg": "s5",
+   "word": "curvas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_hoje": {
+   "seg": "s5",
+   "word": "Hoje",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_amanha": {
+   "seg": "s5",
+   "word": "Amanhã",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_endereco": {
+   "seg": "s5",
+   "word": "endereço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dia": {
+   "seg": "s5",
+   "word": "dia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_recebi": {
+   "seg": "s5",
+   "word": "recebi",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_mesma": {
+   "seg": "s6",
+   "word": "mesma",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_subir": {
+   "seg": "s6",
+   "word": "subir",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_reta",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_francisco",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_subiam",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_vinte",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_lista",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_doze",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_ladeira",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_hoje",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_endereco",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_recebi",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_subir",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_curvas",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_lista",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_mesma",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia (Lombard Street), SFChronicle e Jalopnik, consultados em 27/12/2026: trecho com inclinação de cerca de 27%, reduzida para cerca de 16% com oito curvas em 1922, a partir da ideia de Carl Henry, dono de terrenos na quadra. Doze documentos é número ilustrativo.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: ladeira em corte, porcentagem e curvas são desenho técnico.",
+  "justificativaHorario": "18h: história visual no fim do expediente.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-28",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-28.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

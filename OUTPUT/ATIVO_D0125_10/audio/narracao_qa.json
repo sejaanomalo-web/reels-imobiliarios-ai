@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.11,
+    "seconds": 4.58,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 6.07,
-    "palavras_nao_reconhecidas": []
+    "seconds": 6.08,
+    "palavras_nao_reconhecidas": [
+      "nem"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 3.45,
+    "seconds": 3.21,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 6.77,
+    "seconds": 5.19,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 13.97,
+    "seconds": 12.82,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 4.45,
+    "seconds": 5.22,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.43,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 42.81,
-    "asr_match": 1.0,
-    "aligned_words": "129/129",
-    "words_per_min": 181,
-    "heard": "Sete da manhã Chegou a flor Um lindo dia para você corretor É o cliente que visitou em novembro Todo dia ele manda a flor Do apartamento nem uma palavra E você responde com um joinha Até a próxima flor Pode ser que ele mande para a agenda inteira Ou pode ser o jeito dele de dizer ainda estou por aqui Então devolva o bom dia e emende uma pergunta leve e a casa nova ainda está nos planos Se ele disser que sim pergunte o que está faltando Se disser que agora não anote quando voltar ao assunto e deixe a flor em paz A conversa já está aberta todo dia às sete Falta você entrar nela Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 44.11,
+    "asr_match": 0.981,
+    "aligned_words": "126/129",
+    "words_per_min": 175,
+    "heard": "sete da manhã. Chegou a flor. Um lindo dia pra você, corretor. É o cliente que visitou em novembro. Todo dia ele manda a flor. Do apartamento, nenhuma palavra. E você responde com um joinha. Até a próxima flor. Pode ser que ele mande para a agenda inteira. Ou pode ser o jeito dele de dizer, ainda estou por aqui. Então devolva o bom dia e emende uma pergunta leve. E a casa nova, ainda está nos planos? Se ele disser que sim, pergunte o que está faltando. Se disser que agora não, anote quando voltar ao assunto. E deixe a flor em paz. A conversa já está aberta. Todo dia, às sete. Falta você entrar nela. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 42.81,
-      "wpm": 181
+      "seconds": 47.99,
+      "wpm": 161
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 26,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 3.88,
     "final": {
-      "seconds": 42.81,
-      "wpm": 181
+      "seconds": 44.11,
+      "wpm": 175
     }
   }
 ]

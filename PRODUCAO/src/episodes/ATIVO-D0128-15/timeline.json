@@ -1,0 +1,1312 @@
+{
+ "id": "ATIVO-D0128-15",
+ "title": "A ordem do sushi",
+ "fps": 30,
+ "duration": 46.96666666666667,
+ "durationInFrames": 1409,
+ "narrationEnd": 44.738,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.22
+  },
+  {
+   "id": "leve",
+   "start": 5.22,
+   "end": 11.255
+  },
+  {
+   "id": "antes",
+   "start": 11.255,
+   "end": 14.975
+  },
+  {
+   "id": "virada",
+   "start": 14.975,
+   "end": 20.28
+  },
+  {
+   "id": "acao",
+   "start": 20.28,
+   "end": 35.95
+  },
+  {
+   "id": "desfecho",
+   "start": 35.95,
+   "end": 40.15
+  },
+  {
+   "id": "cta",
+   "start": 40.15,
+   "end": 46.967
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "No balcão de sushi, o chef não costuma começar pelo peixe mais forte. E tem motivo.",
+   "start": 0.12,
+   "end": 5.04
+  },
+  {
+   "id": "s2",
+   "scene": "leve",
+   "text": "Primeiro vem o leve. Depois, o mais gordo. Se o forte chega antes, o leve perde a graça.",
+   "start": 5.4,
+   "end": 11.11
+  },
+  {
+   "id": "s3",
+   "scene": "antes",
+   "text": "O peixe é o mesmo. O que mudou foi o que veio antes dele.",
+   "start": 11.4,
+   "end": 14.71
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora olhe a sua tarde de visitas. A cobertura acima do orçamento ficou em primeiro.",
+   "start": 15.24,
+   "end": 20.04
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Depois dela, tudo parece pequeno. Então troque a ordem. Comece pelo que atende o pedido, e cabe no bolso. No meio, um com outro ponto forte. E o mais caro? Só se ele pedir, e por último. Antes de sair, conte a ordem e o motivo.",
+   "start": 20.52,
+   "end": 35.78
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O cliente não compara com o mercado. Compara com a última porta que abriu.",
+   "start": 36.12,
+   "end": 39.94
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 40.36,
+   "end": 44.738
+  }
+ ],
+ "cues": {
+  "h_sushi": 0.68,
+  "h_forte": 3.8,
+  "t_leve": 6.2,
+  "t_gordo": 7.8,
+  "t_graca": 10.92,
+  "p_mesmo": 12.12,
+  "p_antes": 14.36,
+  "v_visitas": 17.08,
+  "v_cobertura": 18.04,
+  "a_pequeno": 22.36,
+  "a_troque": 23.32,
+  "a_pedido": 25.72,
+  "a_meio": 27.72,
+  "a_caro": 30.52,
+  "a_ultimo": 32.6,
+  "a_motivo": 35.56,
+  "d_mercado": 37.64,
+  "d_porta": 39.32,
+  "cta_quer": 40.36,
+  "cta_comment": 41.48,
+  "cta_word": 42.04,
+  "cta_tiles": 42.76,
+  "cta_sys": 43.64,
+  "cta_leads": 43.24,
+  "cta_atend": 43.96,
+  "cta_direct": 43.96,
+  "cta_end": 44.738
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 0.68,
+   "words": [
+    {
+     "text": "No",
+     "start": 0.12,
+     "end": 0.28,
+     "emph": false
+    },
+    {
+     "text": "balcão",
+     "start": 0.28,
+     "end": 0.6,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 0.6,
+     "end": 0.68,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 0.68,
+   "end": 1.4,
+   "words": [
+    {
+     "text": "sushi,",
+     "start": 0.68,
+     "end": 1.09,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.4,
+   "end": 2.04,
+   "words": [
+    {
+     "text": "o",
+     "start": 1.4,
+     "end": 1.496,
+     "emph": false
+    },
+    {
+     "text": "chef",
+     "start": 1.496,
+     "end": 1.88,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 1.88,
+     "end": 2.04,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.04,
+   "end": 3.08,
+   "words": [
+    {
+     "text": "costuma",
+     "start": 2.04,
+     "end": 2.52,
+     "emph": false
+    },
+    {
+     "text": "começar",
+     "start": 2.52,
+     "end": 2.84,
+     "emph": false
+    },
+    {
+     "text": "pelo",
+     "start": 2.84,
+     "end": 3.08,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.08,
+   "end": 4.2,
+   "words": [
+    {
+     "text": "peixe",
+     "start": 3.08,
+     "end": 3.56,
+     "emph": false
+    },
+    {
+     "text": "mais",
+     "start": 3.56,
+     "end": 3.8,
+     "emph": false
+    },
+    {
+     "text": "forte.",
+     "start": 3.8,
+     "end": 4.07,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 4.2,
+   "end": 5.4,
+   "words": [
+    {
+     "text": "E",
+     "start": 4.2,
+     "end": 4.44,
+     "emph": false
+    },
+    {
+     "text": "tem",
+     "start": 4.44,
+     "end": 4.76,
+     "emph": false
+    },
+    {
+     "text": "motivo.",
+     "start": 4.76,
+     "end": 5.04,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.4,
+   "end": 6.2,
+   "words": [
+    {
+     "text": "Primeiro",
+     "start": 5.4,
+     "end": 5.47,
+     "emph": false
+    },
+    {
+     "text": "vem",
+     "start": 5.8,
+     "end": 6.04,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 6.04,
+     "end": 6.2,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.2,
+   "end": 6.84,
+   "words": [
+    {
+     "text": "leve.",
+     "start": 6.2,
+     "end": 6.44,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.84,
+   "end": 7.4,
+   "words": [
+    {
+     "text": "Depois,",
+     "start": 6.84,
+     "end": 6.95,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.4,
+   "end": 8.52,
+   "words": [
+    {
+     "text": "o",
+     "start": 7.4,
+     "end": 7.56,
+     "emph": false
+    },
+    {
+     "text": "mais",
+     "start": 7.56,
+     "end": 7.8,
+     "emph": false
+    },
+    {
+     "text": "gordo.",
+     "start": 7.8,
+     "end": 8.14,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.52,
+   "end": 9.24,
+   "words": [
+    {
+     "text": "Se",
+     "start": 8.52,
+     "end": 8.68,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 8.68,
+     "end": 8.92,
+     "emph": false
+    },
+    {
+     "text": "forte",
+     "start": 8.92,
+     "end": 9.24,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.24,
+   "end": 9.96,
+   "words": [
+    {
+     "text": "chega",
+     "start": 9.24,
+     "end": 9.56,
+     "emph": false
+    },
+    {
+     "text": "antes,",
+     "start": 9.56,
+     "end": 9.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.96,
+   "end": 10.84,
+   "words": [
+    {
+     "text": "o",
+     "start": 9.96,
+     "end": 10.04,
+     "emph": false
+    },
+    {
+     "text": "leve",
+     "start": 10.2,
+     "end": 10.52,
+     "emph": true
+    },
+    {
+     "text": "perde",
+     "start": 10.52,
+     "end": 10.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.84,
+   "end": 11.4,
+   "words": [
+    {
+     "text": "a",
+     "start": 10.84,
+     "end": 10.92,
+     "emph": false
+    },
+    {
+     "text": "graça.",
+     "start": 10.92,
+     "end": 11.11,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.4,
+   "end": 11.96,
+   "words": [
+    {
+     "text": "O",
+     "start": 11.4,
+     "end": 11.48,
+     "emph": false
+    },
+    {
+     "text": "peixe",
+     "start": 11.48,
+     "end": 11.88,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 11.88,
+     "end": 11.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.96,
+   "end": 12.6,
+   "words": [
+    {
+     "text": "o",
+     "start": 11.96,
+     "end": 12.12,
+     "emph": false
+    },
+    {
+     "text": "mesmo.",
+     "start": 12.12,
+     "end": 12.25,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.6,
+   "end": 13.48,
+   "words": [
+    {
+     "text": "O",
+     "start": 12.6,
+     "end": 12.76,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 12.76,
+     "end": 13.0,
+     "emph": false
+    },
+    {
+     "text": "mudou",
+     "start": 13.0,
+     "end": 13.3,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.48,
+   "end": 13.96,
+   "words": [
+    {
+     "text": "foi",
+     "start": 13.48,
+     "end": 13.64,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 13.64,
+     "end": 13.8,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 13.8,
+     "end": 13.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.96,
+   "end": 15.06,
+   "words": [
+    {
+     "text": "veio",
+     "start": 13.96,
+     "end": 14.36,
+     "emph": false
+    },
+    {
+     "text": "antes",
+     "start": 14.36,
+     "end": 14.6,
+     "emph": true
+    },
+    {
+     "text": "dele.",
+     "start": 14.6,
+     "end": 14.71,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.24,
+   "end": 16.28,
+   "words": [
+    {
+     "text": "Agora",
+     "start": 15.24,
+     "end": 15.8,
+     "emph": false
+    },
+    {
+     "text": "olhe",
+     "start": 15.8,
+     "end": 16.2,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 16.2,
+     "end": 16.28,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.28,
+   "end": 17.08,
+   "words": [
+    {
+     "text": "sua",
+     "start": 16.28,
+     "end": 16.52,
+     "emph": false
+    },
+    {
+     "text": "tarde",
+     "start": 16.52,
+     "end": 16.84,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 16.84,
+     "end": 17.08,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.08,
+   "end": 17.8,
+   "words": [
+    {
+     "text": "visitas.",
+     "start": 17.08,
+     "end": 17.52,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.8,
+   "end": 18.84,
+   "words": [
+    {
+     "text": "A",
+     "start": 17.8,
+     "end": 17.88,
+     "emph": false
+    },
+    {
+     "text": "cobertura",
+     "start": 18.04,
+     "end": 18.52,
+     "emph": true
+    },
+    {
+     "text": "acima",
+     "start": 18.52,
+     "end": 18.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.84,
+   "end": 19.72,
+   "words": [
+    {
+     "text": "do",
+     "start": 18.84,
+     "end": 19.0,
+     "emph": false
+    },
+    {
+     "text": "orçamento",
+     "start": 19.0,
+     "end": 19.4,
+     "emph": false
+    },
+    {
+     "text": "ficou",
+     "start": 19.4,
+     "end": 19.72,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.72,
+   "end": 20.52,
+   "words": [
+    {
+     "text": "em",
+     "start": 19.72,
+     "end": 19.88,
+     "emph": false
+    },
+    {
+     "text": "primeiro.",
+     "start": 19.88,
+     "end": 20.04,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.52,
+   "end": 21.64,
+   "words": [
+    {
+     "text": "Depois",
+     "start": 20.52,
+     "end": 21.0,
+     "emph": false
+    },
+    {
+     "text": "dela,",
+     "start": 21.0,
+     "end": 21.32,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.64,
+   "end": 23.0,
+   "words": [
+    {
+     "text": "tudo",
+     "start": 21.64,
+     "end": 21.88,
+     "emph": false
+    },
+    {
+     "text": "parece",
+     "start": 21.88,
+     "end": 22.36,
+     "emph": false
+    },
+    {
+     "text": "pequeno.",
+     "start": 22.36,
+     "end": 22.64,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.0,
+   "end": 23.96,
+   "words": [
+    {
+     "text": "Então",
+     "start": 23.0,
+     "end": 23.32,
+     "emph": false
+    },
+    {
+     "text": "troque",
+     "start": 23.32,
+     "end": 23.88,
+     "emph": true
+    },
+    {
+     "text": "a",
+     "start": 23.88,
+     "end": 23.96,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.96,
+   "end": 24.44,
+   "words": [
+    {
+     "text": "ordem.",
+     "start": 23.96,
+     "end": 24.13,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.44,
+   "end": 25.24,
+   "words": [
+    {
+     "text": "Comece",
+     "start": 24.44,
+     "end": 24.92,
+     "emph": false
+    },
+    {
+     "text": "pelo",
+     "start": 24.92,
+     "end": 25.08,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 25.08,
+     "end": 25.24,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.24,
+   "end": 26.2,
+   "words": [
+    {
+     "text": "atende",
+     "start": 25.24,
+     "end": 25.64,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 25.64,
+     "end": 25.72,
+     "emph": false
+    },
+    {
+     "text": "pedido,",
+     "start": 25.72,
+     "end": 26.01,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.2,
+   "end": 26.84,
+   "words": [
+    {
+     "text": "e",
+     "start": 26.2,
+     "end": 26.36,
+     "emph": false
+    },
+    {
+     "text": "cabe",
+     "start": 26.36,
+     "end": 26.76,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 26.76,
+     "end": 26.84,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.84,
+   "end": 27.48,
+   "words": [
+    {
+     "text": "bolso.",
+     "start": 26.84,
+     "end": 27.08,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.48,
+   "end": 28.28,
+   "words": [
+    {
+     "text": "No",
+     "start": 27.48,
+     "end": 27.72,
+     "emph": false
+    },
+    {
+     "text": "meio,",
+     "start": 27.72,
+     "end": 27.99,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.28,
+   "end": 29.08,
+   "words": [
+    {
+     "text": "um",
+     "start": 28.28,
+     "end": 28.52,
+     "emph": false
+    },
+    {
+     "text": "com",
+     "start": 28.52,
+     "end": 28.76,
+     "emph": false
+    },
+    {
+     "text": "outro",
+     "start": 28.76,
+     "end": 29.08,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.08,
+   "end": 29.96,
+   "words": [
+    {
+     "text": "ponto",
+     "start": 29.08,
+     "end": 29.4,
+     "emph": false
+    },
+    {
+     "text": "forte.",
+     "start": 29.4,
+     "end": 29.6,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.96,
+   "end": 30.52,
+   "words": [
+    {
+     "text": "E",
+     "start": 29.96,
+     "end": 30.12,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 30.12,
+     "end": 30.36,
+     "emph": false
+    },
+    {
+     "text": "mais",
+     "start": 30.36,
+     "end": 30.52,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.52,
+   "end": 31.0,
+   "words": [
+    {
+     "text": "caro?",
+     "start": 30.52,
+     "end": 30.73,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.0,
+   "end": 31.72,
+   "words": [
+    {
+     "text": "Só",
+     "start": 31.0,
+     "end": 31.07,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 31.32,
+     "end": 31.48,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 31.48,
+     "end": 31.72,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.72,
+   "end": 32.2,
+   "words": [
+    {
+     "text": "pedir,",
+     "start": 31.72,
+     "end": 31.89,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.2,
+   "end": 33.32,
+   "words": [
+    {
+     "text": "e",
+     "start": 32.2,
+     "end": 32.36,
+     "emph": false
+    },
+    {
+     "text": "por",
+     "start": 32.36,
+     "end": 32.6,
+     "emph": false
+    },
+    {
+     "text": "último.",
+     "start": 32.6,
+     "end": 32.87,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.32,
+   "end": 34.36,
+   "words": [
+    {
+     "text": "Antes",
+     "start": 33.32,
+     "end": 33.64,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 33.64,
+     "end": 33.8,
+     "emph": false
+    },
+    {
+     "text": "sair,",
+     "start": 33.8,
+     "end": 34.17,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.36,
+   "end": 35.24,
+   "words": [
+    {
+     "text": "conte",
+     "start": 34.36,
+     "end": 34.84,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 34.84,
+     "end": 34.92,
+     "emph": false
+    },
+    {
+     "text": "ordem",
+     "start": 34.92,
+     "end": 35.24,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.24,
+   "end": 36.12,
+   "words": [
+    {
+     "text": "e",
+     "start": 35.24,
+     "end": 35.4,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 35.4,
+     "end": 35.56,
+     "emph": false
+    },
+    {
+     "text": "motivo.",
+     "start": 35.56,
+     "end": 35.78,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.12,
+   "end": 36.92,
+   "words": [
+    {
+     "text": "O",
+     "start": 36.12,
+     "end": 36.2,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 36.36,
+     "end": 36.76,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 36.76,
+     "end": 36.92,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.92,
+   "end": 37.64,
+   "words": [
+    {
+     "text": "compara",
+     "start": 36.92,
+     "end": 37.32,
+     "emph": false
+    },
+    {
+     "text": "com",
+     "start": 37.32,
+     "end": 37.48,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 37.48,
+     "end": 37.64,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 37.64,
+   "end": 38.134,
+   "words": [
+    {
+     "text": "mercado.",
+     "start": 37.64,
+     "end": 37.82,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 38.134,
+   "end": 39.0,
+   "words": [
+    {
+     "text": "Compara",
+     "start": 38.134,
+     "end": 38.628,
+     "emph": false
+    },
+    {
+     "text": "com",
+     "start": 38.628,
+     "end": 38.84,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 38.84,
+     "end": 39.0,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 39.0,
+   "end": 39.8,
+   "words": [
+    {
+     "text": "última",
+     "start": 39.0,
+     "end": 39.32,
+     "emph": false
+    },
+    {
+     "text": "porta",
+     "start": 39.32,
+     "end": 39.56,
+     "emph": true
+    },
+    {
+     "text": "que",
+     "start": 39.56,
+     "end": 39.8,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 39.8,
+   "end": 40.36,
+   "words": [
+    {
+     "text": "abriu.",
+     "start": 39.8,
+     "end": 39.94,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 40.36,
+   "end": 41.48,
+   "words": [
+    {
+     "text": "Se",
+     "start": 40.36,
+     "end": 40.52,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 40.52,
+     "end": 40.68,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 40.68,
+     "end": 40.84,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 40.84,
+     "end": 41.3,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 41.48,
+   "end": 42.6,
+   "words": [
+    {
+     "text": "comente",
+     "start": 41.48,
+     "end": 42.04,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 42.04,
+     "end": 42.6,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 42.6,
+   "end": 43.64,
+   "words": [
+    {
+     "text": "e",
+     "start": 42.6,
+     "end": 42.76,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 42.76,
+     "end": 43.24,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 43.24,
+     "end": 43.64,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 43.64,
+   "end": 45.238,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 43.64,
+     "end": 43.96,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 43.96,
+     "end": 44.738,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
