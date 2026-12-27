@@ -93,12 +93,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "5 sofá velho", a: t5, b: t6, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.t_mato], punch: [{ at: c.t_mato, s: 1.05 }],
-      svg: (t) => (<><g transform="translate(760 560)"><RuaMapa t={t} cao={false} s={1.6} /></g><Personagem t={t} x={540} y={FLOOR} s={0.9} v={CLI} seed={2} humor="triste" olhar={0} /></>),
+      svg: (t) => (<><g transform="translate(720 650)"><RuaMapa t={t} cao={false} s={1.3} /></g><Personagem t={t} x={540} y={FLOOR} s={0.9} v={CLI} seed={2} humor="triste" olhar={0} /></>),
       selo: (t) => <Selo t={t} at={t5 + 0.02} texto="MATO E SOFÁ VELHO" cor="red" size={56} />,
     },
     {
       id: "6 cachorro", a: t6, b: t7, clima: "conflito", vin: 0.8, push: 0.015, hits: [c.t_cachorro], punch: [{ at: c.t_cachorro, s: 1.08 }],
-      svg: (t) => (<><g transform="translate(330 560)"><RuaMapa t={t} s={1.6} /></g><Personagem t={t} x={540} y={FLOOR} s={0.94} v={CLI} seed={2} humor="espanto" olhar={0} braco={165} bracoE={165} /></>),
+      svg: (t) => (<><g transform="translate(360 650)"><RuaMapa t={t} s={1.3} /></g><Personagem t={t} x={540} y={FLOOR} s={0.94} v={CLI} seed={2} humor="espanto" olhar={0} braco={165} bracoE={165} /></>),
       selo: (t) => <Selo t={t} at={t6 + 0.02} texto="E ESSE CACHORRO" cor="red" size={58} />,
       flash: c.t_cachorro,
     },
