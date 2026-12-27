@@ -1,0 +1,521 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0206-18",
+ "lote": "D0206",
+ "title": "A rede debaixo da ponte",
+ "outputDir": "ATIVO_D0206_18",
+ "deliverables": {
+  "final": "ATIVO_D0206_18_FINAL.mp4",
+  "narration": "ATIVO_D0206_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0206_18_legendas.srt",
+  "cover": "ATIVO_D0206_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-06/ATIVO-D0206-18_a_rede_debaixo_da_ponte.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Dezenove homens caíram desta ponte. E foram para casa.",
+   "caption": "Dezenove homens *caíram* | desta *ponte.* | E foram para | casa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "ponte",
+   "text": "São Francisco, 1936. Obra da ponte Golden Gate. O engenheiro mandou pôr uma rede debaixo de tudo. Era cara, e ninguém fazia aquilo.",
+   "caption": "São *Francisco,* | 1936. | Obra da ponte | Golden Gate. | O *engenheiro* mandou | pôr uma *rede* | debaixo de tudo. | Era cara, | e ninguém fazia | aquilo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "rede",
+   "text": "Quem caía, caía na rede. Dezenove vezes.",
+   "caption": "Quem *caía,* | *caía* na rede. | *Dezenove* vezes.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora, o seu cliente. Gostou da casa, gostou do preço, e não assina. Ele não tem medo da casa. Tem medo de cair.",
+   "caption": "Agora, | o seu *cliente.* | Gostou da casa, | gostou do *preço,* | e não *assina.* | Ele não tem | medo da casa. | Tem medo de | *cair.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então mostre a rede. Abra o contrato e responda três perguntas. E se o banco não aprovar? E se aparecer um problema no documento? E se o dono desistir? Leia com ele o que está escrito. Não está? Resolvam antes de assinar.",
+   "caption": "Então *mostre* a | rede. | Abra o contrato | e responda três | perguntas. | E se o | *banco* não aprovar? | E se aparecer | um problema no | *documento?* | E se o | *dono* desistir? | *Leia* com ele | o que está | escrito. | Não está? | Resolvam *antes* de | assinar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem vê a rede, atravessa.",
+   "caption": "Quem vê a | *rede,* | *atravessa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "ponte": 0.35,
+  "rede": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_ponte": {
+   "seg": "s1",
+   "word": "ponte",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cairam": {
+   "seg": "s1",
+   "word": "caíram",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_francisco": {
+   "seg": "s2",
+   "word": "Francisco",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_engenheiro": {
+   "seg": "s2",
+   "word": "engenheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_rede": {
+   "seg": "s2",
+   "word": "rede",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_caia": {
+   "seg": "s3",
+   "word": "caía",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dezenove": {
+   "seg": "s3",
+   "word": "Dezenove",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cliente": {
+   "seg": "s4",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_preco": {
+   "seg": "s4",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_assina": {
+   "seg": "s4",
+   "word": "assina",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cair": {
+   "seg": "s4",
+   "word": "cair",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mostre": {
+   "seg": "s5",
+   "word": "mostre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_banco": {
+   "seg": "s5",
+   "word": "banco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_documento": {
+   "seg": "s5",
+   "word": "documento",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dono": {
+   "seg": "s5",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_leia": {
+   "seg": "s5",
+   "word": "Leia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_antes": {
+   "seg": "s5",
+   "word": "antes",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_rede": {
+   "seg": "s6",
+   "word": "rede",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_atravessa": {
+   "seg": "s6",
+   "word": "atravessa",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_ponte",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_francisco",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_rede",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_dezenove",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_preco",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_assina",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_cair",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_banco",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_dono",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_antes",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_atravessa",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_cairam",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_cliente",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_rede",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "History.com, Smithsonian e Wikipedia (Half Way to Hell Club), consultados em 27/12/2026: rede de segurança de cerca de 130 mil dólares instalada sob a ponte Golden Gate; dezenove operários salvos entre 1936 e 1937; onze mortes na obra, dez delas quando um andaime rompeu a rede em fevereiro de 1937.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: ponte, rede e contrato são desenho de projeto.",
+  "justificativaHorario": "18h: história visual para o fim da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-02-06",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-02-06.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}

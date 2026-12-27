@@ -1,0 +1,1229 @@
+{
+ "id": "ATIVO-D0206-21",
+ "title": "A cadeira no quarto vazio",
+ "fps": 30,
+ "duration": 44.233333333333334,
+ "durationInFrames": 1327,
+ "narrationEnd": 42.001,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 3.438
+  },
+  {
+   "id": "foto",
+   "start": 3.438,
+   "end": 10.23
+  },
+  {
+   "id": "vazia",
+   "start": 10.23,
+   "end": 16.689
+  },
+  {
+   "id": "virada",
+   "start": 16.689,
+   "end": 22.119
+  },
+  {
+   "id": "acao",
+   "start": 22.119,
+   "end": 34.635
+  },
+  {
+   "id": "desfecho",
+   "start": 34.635,
+   "end": 38.014
+  },
+  {
+   "id": "cta",
+   "start": 38.014,
+   "end": 44.233
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Coloque uma cadeira no quarto vazio antes da foto.",
+   "start": 0.12,
+   "end": 3.438
+  },
+  {
+   "id": "s2",
+   "scene": "foto",
+   "text": "Você fotografou o piso, a parede, a janela. Tudo limpo, tudo pintado. E o cliente pergunta: mas é desse tamanho?",
+   "start": 3.438,
+   "end": 10.23
+  },
+  {
+   "id": "s3",
+   "scene": "vazia",
+   "text": "Ele não é chato. Na foto vazia, não tem nada para comparar. Pode ser um quarto. Pode ser um closet.",
+   "start": 10.23,
+   "end": 16.689
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Todo mundo sabe o tamanho de uma cadeira. Com ela na foto, o olho mede o resto.",
+   "start": 16.689,
+   "end": 22.119
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então leve uma dobrável no porta-malas. Coloque de lado, sem tampar a janela. Segure o celular na altura do peito e use a lente normal. A lente aberta estica tudo. Depois, escreva a medida embaixo da foto.",
+   "start": 22.119,
+   "end": 34.635
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Sem cadeira, o cliente adivinha. Com cadeira, ele mede.",
+   "start": 34.635,
+   "end": 38.014
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 38.014,
+   "end": 42.001
+  }
+ ],
+ "cues": {
+  "h_cadeira": 0.806,
+  "h_foto": 2.775,
+  "t_fotografou": 3.751,
+  "t_janela": 5.599,
+  "t_pintado": 6.942,
+  "t_tamanho": 9.476,
+  "p_chato": 11.018,
+  "p_comparar": 13.461,
+  "p_quarto": 14.744,
+  "p_closet": 15.966,
+  "v_tamanho": 17.881,
+  "v_olho": 20.577,
+  "a_dobravel": 23.058,
+  "a_lado": 25.087,
+  "a_janela": 26.279,
+  "a_peito": 28.53,
+  "a_normal": 29.944,
+  "a_aberta": 30.883,
+  "a_medida": 32.943,
+  "d_adivinha": 35.948,
+  "d_mede": 37.351,
+  "cta_quer": 38.014,
+  "cta_comment": 39.236,
+  "cta_word": 39.639,
+  "cta_tiles": 40.265,
+  "cta_sys": 41.012,
+  "cta_leads": 40.669,
+  "cta_atend": 41.416,
+  "cta_direct": 41.416,
+  "cta_end": 42.001
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.21,
+   "words": [
+    {
+     "text": "Coloque",
+     "start": 0.12,
+     "end": 0.524,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 0.524,
+     "end": 0.806,
+     "emph": false
+    },
+    {
+     "text": "cadeira",
+     "start": 0.806,
+     "end": 1.21,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.21,
+   "end": 2.179,
+   "words": [
+    {
+     "text": "no",
+     "start": 1.21,
+     "end": 1.463,
+     "emph": false
+    },
+    {
+     "text": "quarto",
+     "start": 1.463,
+     "end": 1.836,
+     "emph": false
+    },
+    {
+     "text": "vazio",
+     "start": 1.836,
+     "end": 2.179,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.179,
+   "end": 3.438,
+   "words": [
+    {
+     "text": "antes",
+     "start": 2.179,
+     "end": 2.523,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 2.523,
+     "end": 2.775,
+     "emph": false
+    },
+    {
+     "text": "foto.",
+     "start": 2.775,
+     "end": 3.438,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.438,
+   "end": 4.468,
+   "words": [
+    {
+     "text": "Você",
+     "start": 3.438,
+     "end": 3.751,
+     "emph": false
+    },
+    {
+     "text": "fotografou",
+     "start": 3.751,
+     "end": 4.245,
+     "emph": true
+    },
+    {
+     "text": "o",
+     "start": 4.245,
+     "end": 4.468,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.468,
+   "end": 4.781,
+   "words": [
+    {
+     "text": "piso,",
+     "start": 4.468,
+     "end": 4.781,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.781,
+   "end": 5.377,
+   "words": [
+    {
+     "text": "a",
+     "start": 4.781,
+     "end": 5.003,
+     "emph": false
+    },
+    {
+     "text": "parede,",
+     "start": 5.003,
+     "end": 5.377,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.377,
+   "end": 5.973,
+   "words": [
+    {
+     "text": "a",
+     "start": 5.377,
+     "end": 5.599,
+     "emph": false
+    },
+    {
+     "text": "janela.",
+     "start": 5.599,
+     "end": 5.973,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.973,
+   "end": 6.629,
+   "words": [
+    {
+     "text": "Tudo",
+     "start": 5.973,
+     "end": 6.286,
+     "emph": false
+    },
+    {
+     "text": "limpo,",
+     "start": 6.286,
+     "end": 6.629,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.629,
+   "end": 7.345,
+   "words": [
+    {
+     "text": "tudo",
+     "start": 6.629,
+     "end": 6.942,
+     "emph": false
+    },
+    {
+     "text": "pintado.",
+     "start": 6.942,
+     "end": 7.345,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.345,
+   "end": 8.194,
+   "words": [
+    {
+     "text": "E",
+     "start": 7.345,
+     "end": 7.568,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 7.568,
+     "end": 7.79,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 7.79,
+     "end": 8.194,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.194,
+   "end": 8.628,
+   "words": [
+    {
+     "text": "pergunta:",
+     "start": 8.194,
+     "end": 8.628,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.628,
+   "end": 9.476,
+   "words": [
+    {
+     "text": "mas",
+     "start": 8.628,
+     "end": 8.91,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 8.91,
+     "end": 9.133,
+     "emph": false
+    },
+    {
+     "text": "desse",
+     "start": 9.133,
+     "end": 9.476,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.476,
+   "end": 10.23,
+   "words": [
+    {
+     "text": "tamanho?",
+     "start": 9.476,
+     "end": 10.23,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.23,
+   "end": 11.018,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 10.23,
+     "end": 10.513,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 10.513,
+     "end": 10.795,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 10.795,
+     "end": 11.018,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.018,
+   "end": 11.361,
+   "words": [
+    {
+     "text": "chato.",
+     "start": 11.018,
+     "end": 11.361,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.361,
+   "end": 12.27,
+   "words": [
+    {
+     "text": "Na",
+     "start": 11.361,
+     "end": 11.614,
+     "emph": false
+    },
+    {
+     "text": "foto",
+     "start": 11.614,
+     "end": 11.927,
+     "emph": false
+    },
+    {
+     "text": "vazia,",
+     "start": 11.927,
+     "end": 12.27,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.27,
+   "end": 13.148,
+   "words": [
+    {
+     "text": "não",
+     "start": 12.27,
+     "end": 12.553,
+     "emph": false
+    },
+    {
+     "text": "tem",
+     "start": 12.553,
+     "end": 12.835,
+     "emph": false
+    },
+    {
+     "text": "nada",
+     "start": 12.835,
+     "end": 13.148,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.148,
+   "end": 13.895,
+   "words": [
+    {
+     "text": "para",
+     "start": 13.148,
+     "end": 13.461,
+     "emph": false
+    },
+    {
+     "text": "comparar.",
+     "start": 13.461,
+     "end": 13.895,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.895,
+   "end": 14.744,
+   "words": [
+    {
+     "text": "Pode",
+     "start": 13.895,
+     "end": 14.208,
+     "emph": false
+    },
+    {
+     "text": "ser",
+     "start": 14.208,
+     "end": 14.491,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 14.491,
+     "end": 14.744,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.744,
+   "end": 15.117,
+   "words": [
+    {
+     "text": "quarto.",
+     "start": 14.744,
+     "end": 15.117,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.117,
+   "end": 15.966,
+   "words": [
+    {
+     "text": "Pode",
+     "start": 15.117,
+     "end": 15.43,
+     "emph": false
+    },
+    {
+     "text": "ser",
+     "start": 15.43,
+     "end": 15.713,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 15.713,
+     "end": 15.966,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.966,
+   "end": 16.689,
+   "words": [
+    {
+     "text": "closet.",
+     "start": 15.966,
+     "end": 16.689,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.689,
+   "end": 17.658,
+   "words": [
+    {
+     "text": "Todo",
+     "start": 16.689,
+     "end": 17.002,
+     "emph": false
+    },
+    {
+     "text": "mundo",
+     "start": 17.002,
+     "end": 17.345,
+     "emph": false
+    },
+    {
+     "text": "sabe",
+     "start": 17.345,
+     "end": 17.658,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.658,
+   "end": 18.537,
+   "words": [
+    {
+     "text": "o",
+     "start": 17.658,
+     "end": 17.881,
+     "emph": false
+    },
+    {
+     "text": "tamanho",
+     "start": 17.881,
+     "end": 18.284,
+     "emph": true
+    },
+    {
+     "text": "de",
+     "start": 18.284,
+     "end": 18.537,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.537,
+   "end": 19.223,
+   "words": [
+    {
+     "text": "uma",
+     "start": 18.537,
+     "end": 18.82,
+     "emph": false
+    },
+    {
+     "text": "cadeira.",
+     "start": 18.82,
+     "end": 19.223,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.223,
+   "end": 20.042,
+   "words": [
+    {
+     "text": "Com",
+     "start": 19.223,
+     "end": 19.506,
+     "emph": false
+    },
+    {
+     "text": "ela",
+     "start": 19.506,
+     "end": 19.789,
+     "emph": false
+    },
+    {
+     "text": "na",
+     "start": 19.789,
+     "end": 20.042,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 20.042,
+   "end": 20.355,
+   "words": [
+    {
+     "text": "foto,",
+     "start": 20.042,
+     "end": 20.355,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 20.355,
+   "end": 21.203,
+   "words": [
+    {
+     "text": "o",
+     "start": 20.355,
+     "end": 20.577,
+     "emph": false
+    },
+    {
+     "text": "olho",
+     "start": 20.577,
+     "end": 20.89,
+     "emph": true
+    },
+    {
+     "text": "mede",
+     "start": 20.89,
+     "end": 21.203,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 21.203,
+   "end": 22.119,
+   "words": [
+    {
+     "text": "o",
+     "start": 21.203,
+     "end": 21.425,
+     "emph": false
+    },
+    {
+     "text": "resto.",
+     "start": 21.425,
+     "end": 22.119,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.119,
+   "end": 23.058,
+   "words": [
+    {
+     "text": "Então",
+     "start": 22.119,
+     "end": 22.462,
+     "emph": false
+    },
+    {
+     "text": "leve",
+     "start": 22.462,
+     "end": 22.775,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 22.775,
+     "end": 23.058,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.058,
+   "end": 24.431,
+   "words": [
+    {
+     "text": "dobrável",
+     "start": 23.058,
+     "end": 23.492,
+     "emph": true
+    },
+    {
+     "text": "no",
+     "start": 23.492,
+     "end": 23.744,
+     "emph": false
+    },
+    {
+     "text": "porta-malas.",
+     "start": 23.744,
+     "end": 24.431,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.431,
+   "end": 25.4,
+   "words": [
+    {
+     "text": "Coloque",
+     "start": 24.431,
+     "end": 24.834,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 24.834,
+     "end": 25.087,
+     "emph": false
+    },
+    {
+     "text": "lado,",
+     "start": 25.087,
+     "end": 25.4,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.4,
+   "end": 26.279,
+   "words": [
+    {
+     "text": "sem",
+     "start": 25.4,
+     "end": 25.683,
+     "emph": false
+    },
+    {
+     "text": "tampar",
+     "start": 25.683,
+     "end": 26.056,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 26.056,
+     "end": 26.279,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.279,
+   "end": 26.652,
+   "words": [
+    {
+     "text": "janela.",
+     "start": 26.279,
+     "end": 26.652,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.652,
+   "end": 27.651,
+   "words": [
+    {
+     "text": "Segure",
+     "start": 26.652,
+     "end": 27.025,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 27.025,
+     "end": 27.248,
+     "emph": false
+    },
+    {
+     "text": "celular",
+     "start": 27.248,
+     "end": 27.651,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.651,
+   "end": 28.53,
+   "words": [
+    {
+     "text": "na",
+     "start": 27.651,
+     "end": 27.904,
+     "emph": false
+    },
+    {
+     "text": "altura",
+     "start": 27.904,
+     "end": 28.277,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 28.277,
+     "end": 28.53,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.53,
+   "end": 29.379,
+   "words": [
+    {
+     "text": "peito",
+     "start": 28.53,
+     "end": 28.873,
+     "emph": true
+    },
+    {
+     "text": "e",
+     "start": 28.873,
+     "end": 29.096,
+     "emph": false
+    },
+    {
+     "text": "use",
+     "start": 29.096,
+     "end": 29.379,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.379,
+   "end": 30.318,
+   "words": [
+    {
+     "text": "a",
+     "start": 29.379,
+     "end": 29.601,
+     "emph": false
+    },
+    {
+     "text": "lente",
+     "start": 29.601,
+     "end": 29.944,
+     "emph": false
+    },
+    {
+     "text": "normal.",
+     "start": 29.944,
+     "end": 30.318,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.318,
+   "end": 31.257,
+   "words": [
+    {
+     "text": "A",
+     "start": 30.318,
+     "end": 30.54,
+     "emph": false
+    },
+    {
+     "text": "lente",
+     "start": 30.54,
+     "end": 30.883,
+     "emph": false
+    },
+    {
+     "text": "aberta",
+     "start": 30.883,
+     "end": 31.257,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.257,
+   "end": 31.943,
+   "words": [
+    {
+     "text": "estica",
+     "start": 31.257,
+     "end": 31.63,
+     "emph": false
+    },
+    {
+     "text": "tudo.",
+     "start": 31.63,
+     "end": 31.943,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.943,
+   "end": 32.316,
+   "words": [
+    {
+     "text": "Depois,",
+     "start": 31.943,
+     "end": 32.316,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.316,
+   "end": 33.316,
+   "words": [
+    {
+     "text": "escreva",
+     "start": 32.316,
+     "end": 32.72,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 32.72,
+     "end": 32.943,
+     "emph": false
+    },
+    {
+     "text": "medida",
+     "start": 32.943,
+     "end": 33.316,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.316,
+   "end": 34.635,
+   "words": [
+    {
+     "text": "embaixo",
+     "start": 33.316,
+     "end": 33.72,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 33.72,
+     "end": 33.972,
+     "emph": false
+    },
+    {
+     "text": "foto.",
+     "start": 33.972,
+     "end": 34.635,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 34.635,
+   "end": 35.322,
+   "words": [
+    {
+     "text": "Sem",
+     "start": 34.635,
+     "end": 34.918,
+     "emph": false
+    },
+    {
+     "text": "cadeira,",
+     "start": 34.918,
+     "end": 35.322,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 35.322,
+   "end": 36.381,
+   "words": [
+    {
+     "text": "o",
+     "start": 35.322,
+     "end": 35.544,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 35.544,
+     "end": 35.948,
+     "emph": false
+    },
+    {
+     "text": "adivinha.",
+     "start": 35.948,
+     "end": 36.381,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.381,
+   "end": 37.068,
+   "words": [
+    {
+     "text": "Com",
+     "start": 36.381,
+     "end": 36.664,
+     "emph": false
+    },
+    {
+     "text": "cadeira,",
+     "start": 36.664,
+     "end": 37.068,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 37.068,
+   "end": 38.014,
+   "words": [
+    {
+     "text": "ele",
+     "start": 37.068,
+     "end": 37.351,
+     "emph": false
+    },
+    {
+     "text": "mede.",
+     "start": 37.351,
+     "end": 38.014,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 38.014,
+   "end": 39.236,
+   "words": [
+    {
+     "text": "Se",
+     "start": 38.014,
+     "end": 38.266,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 38.266,
+     "end": 38.579,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 38.579,
+     "end": 38.802,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 38.802,
+     "end": 39.236,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 39.236,
+   "end": 40.043,
+   "words": [
+    {
+     "text": "comente",
+     "start": 39.236,
+     "end": 39.639,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 39.639,
+     "end": 40.043,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 40.043,
+   "end": 41.012,
+   "words": [
+    {
+     "text": "e",
+     "start": 40.043,
+     "end": 40.265,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 40.265,
+     "end": 40.669,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 40.669,
+     "end": 41.012,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 41.012,
+   "end": 42.501,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 41.012,
+     "end": 41.416,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 41.416,
+     "end": 42.001,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

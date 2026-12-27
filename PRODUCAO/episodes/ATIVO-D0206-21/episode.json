@@ -1,0 +1,549 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0206-21",
+ "lote": "D0206",
+ "title": "A cadeira no quarto vazio",
+ "outputDir": "ATIVO_D0206_21",
+ "deliverables": {
+  "final": "ATIVO_D0206_21_FINAL.mp4",
+  "narration": "ATIVO_D0206_21_NARRACAO.wav",
+  "subtitles": "ATIVO_D0206_21_legendas.srt",
+  "cover": "ATIVO_D0206_21_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-06/ATIVO-D0206-21_a_cadeira_no_quarto_vazio.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Coloque uma cadeira no quarto vazio antes da foto.",
+   "caption": "Coloque uma *cadeira* | no quarto vazio | antes da *foto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "foto",
+   "text": "Você fotografou o piso, a parede, a janela. Tudo limpo, tudo pintado. E o cliente pergunta: mas é desse tamanho?",
+   "caption": "Você *fotografou* o | piso, | a parede, | a *janela.* | Tudo limpo, | tudo *pintado.* | E o cliente | pergunta: | mas é desse | *tamanho?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "vazia",
+   "text": "Ele não é chato. Na foto vazia, não tem nada para comparar. Pode ser um quarto. Pode ser um closet.",
+   "caption": "Ele não é | *chato.* | Na foto vazia, | não tem nada | para *comparar.* | Pode ser um | *quarto.* | Pode ser um | *closet.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Todo mundo sabe o tamanho de uma cadeira. Com ela na foto, o olho mede o resto.",
+   "caption": "Todo mundo sabe | o *tamanho* de | uma cadeira. | Com ela na | foto, | o *olho* mede | o resto.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então leve uma dobrável no porta-malas. Coloque de lado, sem tampar a janela. Segure o celular na altura do peito e use a lente normal. A lente aberta estica tudo. Depois, escreva a medida embaixo da foto.",
+   "caption": "Então leve uma | *dobrável* no porta-malas. | Coloque de *lado,* | sem tampar a | *janela.* | Segure o celular | na altura do | *peito* e use | a lente *normal.* | A lente *aberta* | estica tudo. | Depois, | escreva a *medida* | embaixo da foto.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Sem cadeira, o cliente adivinha. Com cadeira, ele mede.",
+   "caption": "Sem cadeira, | o cliente *adivinha.* | Com cadeira, | ele *mede.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "foto": 0.35,
+  "vazia": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_cadeira": {
+   "seg": "s1",
+   "word": "cadeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_foto": {
+   "seg": "s1",
+   "word": "foto",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_fotografou": {
+   "seg": "s2",
+   "word": "fotografou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_janela": {
+   "seg": "s2",
+   "word": "janela",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_pintado": {
+   "seg": "s2",
+   "word": "pintado",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tamanho": {
+   "seg": "s2",
+   "word": "tamanho",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_chato": {
+   "seg": "s3",
+   "word": "chato",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_comparar": {
+   "seg": "s3",
+   "word": "comparar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_quarto": {
+   "seg": "s3",
+   "word": "quarto",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_closet": {
+   "seg": "s3",
+   "word": "closet",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_tamanho": {
+   "seg": "s4",
+   "word": "tamanho",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_olho": {
+   "seg": "s4",
+   "word": "olho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dobravel": {
+   "seg": "s5",
+   "word": "dobrável",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lado": {
+   "seg": "s5",
+   "word": "lado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_janela": {
+   "seg": "s5",
+   "word": "janela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_peito": {
+   "seg": "s5",
+   "word": "peito",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_normal": {
+   "seg": "s5",
+   "word": "normal",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aberta": {
+   "seg": "s5",
+   "word": "aberta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_medida": {
+   "seg": "s5",
+   "word": "medida",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_adivinha": {
+   "seg": "s6",
+   "word": "adivinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_mede": {
+   "seg": "s6",
+   "word": "mede",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_cadeira",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_fotografou",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_pintado",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_chato",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_quarto",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_tamanho",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_dobravel",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_janela",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_normal",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_medida",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_mede",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_foto",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_tamanho",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_adivinha",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T02.",
+  "trilhaPlanejada": "T02"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "Attention, Perception & Psychophysics (Springer) e estudo no PubMed Central (PMC8479574), consultados em 27/12/2026: um objeto de tamanho conhecido ajuda a julgar tamanho, principalmente quando a imagem tem poucas outras pistas.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "cartoon: caras, exagero e objetos do dia a dia.",
+  "justificativaHorario": "21h: sábado à noite, uma ideia barata para as fotos da semana.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cliente em 21/12). arco emocional.",
+  "data": "2027-02-06",
+  "slot": "21:00",
+  "arquivo": "PRODUCAO/grade/2027-02-06.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}
