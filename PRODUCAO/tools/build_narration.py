@@ -13,7 +13,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import numeros_pt
 from tts_common import synth, trim_silence, write_wav, transcribe, norm, resample, ROOT, MODELS
 
-EP = next((a for a in sys.argv[1:] if not a.startswith("-") and os.path.isfile(os.path.join(ROOT, "episodes", a, "episode.json"))), "EP001")
+EP = next((a for a in sys.argv[1:] if not a.startswith("-") and os.path.isfile(os.path.join(ROOT, "episodes", a, "episode.json"))), None)
+if EP is None:  # sem isto, um episódio ainda não criado caía no EP001 e sobrescrevia a entrega dele
+    raise SystemExit("episódio não encontrado em episodes/: " + " ".join(sys.argv[1:]))
 REPO = os.path.dirname(ROOT)
 ep = json.load(open(os.path.join(ROOT, "episodes", EP, "episode.json")))
 preset = json.load(open(os.path.join(REPO, "VOZ", "voice_preset.json")))
