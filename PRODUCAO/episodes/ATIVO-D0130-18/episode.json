@@ -1,0 +1,521 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0130-18",
+ "lote": "D0130",
+ "title": "O site que foi bater de porta em porta",
+ "outputDir": "ATIVO_D0130_18",
+ "deliverables": {
+  "final": "ATIVO_D0130_18_FINAL.mp4",
+  "narration": "ATIVO_D0130_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0130_18_legendas.srt",
+  "cover": "ATIVO_D0130_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-01-30/ATIVO-D0130-18_de_porta_em_porta.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Eles tinham um site. E foram bater de porta em porta. Por quê?",
+   "caption": "Eles tinham um | *site.* | E foram bater | de *porta* em | *porta.* | Por quê?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "ruins",
+   "text": "Era dois mil e nove. O Airbnb faturava uns duzentos dólares por semana. E os donos do site repararam numa coisa: as fotos dos apartamentos eram ruins.",
+   "caption": "Era dois mil | e nove. | O Airbnb *faturava* | uns duzentos dólares | por semana. | E os donos | do site repararam | numa coisa: | as *fotos* dos | apartamentos eram ruins.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "casa",
+   "text": "Eles não mandaram um manual. Foram até Nova York, alugaram uma câmera e fotografaram casa por casa. O faturamento da semana dobrou.",
+   "caption": "Eles não mandaram | um *manual.* | Foram até Nova | *York,* | alugaram uma *câmera* | e fotografaram casa | por casa. | O faturamento da | semana *dobrou.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora pense naquele anúncio parado há sessenta dias. Você já mudou o texto. Já pagou destaque. Só não voltou lá.",
+   "caption": "Agora pense naquele | anúncio *parado* há | sessenta dias. | Você já mudou | o texto. | Já pagou *destaque.* | Só não *voltou* | lá.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então escolha três anúncios parados. Marque com o dono ainda esta semana. E refaça as fotos no lugar, com calma. Pergunte o que mudou desde a última vez. Às vezes tem pintura nova, vaga nova, vizinho novo. E o anúncio não sabe.",
+   "caption": "Então escolha *três* | anúncios parados. | Marque com o | *dono* ainda esta | semana. | E *refaça* as | fotos no lugar, | com calma. | Pergunte o que | *mudou* desde a | última vez. | Às vezes tem | *pintura* nova, | vaga nova, | vizinho novo. | E o anúncio | não *sabe.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Eles eram donos de um site. E a solução estava atrás da porta.",
+   "caption": "Eles eram *donos* | de um site. | E a solução | estava *atrás* da | porta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "ruins": 0.35,
+  "casa": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_site": {
+   "seg": "s1",
+   "word": "site",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_porta": {
+   "seg": "s1",
+   "word": "porta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_faturava": {
+   "seg": "s2",
+   "word": "faturava",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_fotos": {
+   "seg": "s2",
+   "word": "fotos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_manual": {
+   "seg": "s3",
+   "word": "manual",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_york": {
+   "seg": "s3",
+   "word": "York",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_camera": {
+   "seg": "s3",
+   "word": "câmera",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dobrou": {
+   "seg": "s3",
+   "word": "dobrou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_parado": {
+   "seg": "s4",
+   "word": "parado",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_destaque": {
+   "seg": "s4",
+   "word": "destaque",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_voltou": {
+   "seg": "s4",
+   "word": "voltou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tres": {
+   "seg": "s5",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dono": {
+   "seg": "s5",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_refaca": {
+   "seg": "s5",
+   "word": "refaça",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mudou": {
+   "seg": "s5",
+   "word": "mudou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pintura": {
+   "seg": "s5",
+   "word": "pintura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sabe": {
+   "seg": "s5",
+   "word": "sabe",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_donos": {
+   "seg": "s6",
+   "word": "donos",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_atras": {
+   "seg": "s6",
+   "word": "atrás",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_site",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_faturava",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_manual",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_camera",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_parado",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_destaque",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_voltou",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_dono",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_mudou",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_sabe",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_atras",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_porta",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_parado",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_donos",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "First Round Review (caso Airbnb: receita de cerca de US$ 200 por semana, fotos refeitas pessoalmente, receita semanal dobrada para US$ 400), Paul Graham (ensaio The Airbnbs) e TechCrunch, consultados em 27/12/2026. Fontes divergem sobre o preço da câmera, que não é citado.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: mapa de quarteirões, rota de porta em porta e barras são desenho técnico.",
+  "justificativaHorario": "18h: história visual no fim das visitas.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-01-30",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-01-30.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}
