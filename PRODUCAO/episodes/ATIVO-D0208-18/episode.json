@@ -1,0 +1,520 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0208-18",
+ "lote": "D0208",
+ "title": "A placa de oito lados",
+ "outputDir": "ATIVO_D0208_18",
+ "deliverables": {
+  "final": "ATIVO_D0208_18_FINAL.mp4",
+  "narration": "ATIVO_D0208_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0208_18_legendas.srt",
+  "cover": "ATIVO_D0208_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-08/ATIVO-D0208-18_a_placa_de_oito_lados.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A placa de PARE tem oito lados por um motivo.",
+   "caption": "A *placa* de | PARE tem oito | *lados* por um | motivo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "noite",
+   "text": "Estados Unidos, 1923. As placas não refletiam luz. De noite, ninguém conseguia ler.",
+   "caption": "Estados *Unidos,* | 1923. | As placas não | refletiam *luz.* | De noite, | ninguém conseguia *ler.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "regra",
+   "text": "Então criaram uma regra: quanto mais lados, maior o perigo. Oito lados: pare. O motorista não precisava ler. Bastava ver a forma.",
+   "caption": "Então criaram uma | *regra:* | quanto mais lados, | maior o *perigo.* | *Oito* lados: | pare. | O motorista não | precisava *ler.* | Bastava ver a | *forma.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora, os seus anúncios. Tampe o seu nome. Alguém sabe que são seus?",
+   "caption": "Agora, | os seus *anúncios.* | *Tampe* o seu | nome. | Alguém *sabe* que | são seus?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Escolha três coisas que não mudam nunca. A ordem das fotos. O jeito da primeira frase. E a cor do seu post. Repita em todos, por um mês.",
+   "caption": "Escolha *três* coisas | que não mudam | nunca. | A *ordem* das | fotos. | O jeito da | primeira *frase.* | E a *cor* | do seu post. | *Repita* em todos, | por um mês.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Primeiro, reconhecem a forma. Depois, leem o nome.",
+   "caption": "Primeiro, | reconhecem a *forma.* | Depois, | leem o *nome.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "noite": 0.35,
+  "regra": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_placa": {
+   "seg": "s1",
+   "word": "placa",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_lados": {
+   "seg": "s1",
+   "word": "lados",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_unidos": {
+   "seg": "s2",
+   "word": "Unidos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_luz": {
+   "seg": "s2",
+   "word": "luz",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_ler": {
+   "seg": "s2",
+   "word": "ler",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_regra": {
+   "seg": "s3",
+   "word": "regra",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_perigo": {
+   "seg": "s3",
+   "word": "perigo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_oito": {
+   "seg": "s3",
+   "word": "Oito",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_ler": {
+   "seg": "s3",
+   "word": "ler",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_forma": {
+   "seg": "s3",
+   "word": "forma",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_anuncios": {
+   "seg": "s4",
+   "word": "anúncios",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_tampe": {
+   "seg": "s4",
+   "word": "Tampe",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_sabe": {
+   "seg": "s4",
+   "word": "sabe",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tres": {
+   "seg": "s5",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ordem": {
+   "seg": "s5",
+   "word": "ordem",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_frase": {
+   "seg": "s5",
+   "word": "frase",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cor": {
+   "seg": "s5",
+   "word": "cor",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_repita": {
+   "seg": "s5",
+   "word": "Repita",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_forma": {
+   "seg": "s6",
+   "word": "forma",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_nome": {
+   "seg": "s6",
+   "word": "nome",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_placa",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_unidos",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_ler",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_perigo",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_ler",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_anuncios",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_sabe",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_ordem",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cor",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_forma",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_lados",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_anuncios",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_forma",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "História das placas de trânsito dos Estados Unidos (99% Invisible, Mental Floss; leitura de 28/12/2026): em 1923 a associação de departamentos rodoviários do vale do Mississippi propôs placas em que mais lados significavam mais perigo, com o octógono para a parada; como não refletiam luz, a forma aj",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: o octógono e as formas são desenho de projeto.",
+  "justificativaHorario": "18h: história curta de uma placa que todo mundo viu na estrada do feriado.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-02-08",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-02-08.json"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0"
+}

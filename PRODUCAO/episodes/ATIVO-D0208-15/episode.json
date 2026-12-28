@@ -1,0 +1,546 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0208-15",
+ "lote": "D0208",
+ "title": "O mestre-sala na visita",
+ "outputDir": "ATIVO_D0208_15",
+ "deliverables": {
+  "final": "ATIVO_D0208_15_FINAL.mp4",
+  "narration": "ATIVO_D0208_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0208_15_legendas.srt",
+  "cover": "ATIVO_D0208_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-08/ATIVO-D0208-15_o_mestre_sala_na_visita.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "No Carnaval, tem um homem que dança para você olhar para outra pessoa.",
+   "caption": "No *Carnaval,* | tem um homem | que *dança* para | você olhar para | outra *pessoa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "funcao",
+   "text": "É o mestre-sala. A função dele está no manual dos jurados: cortejar a porta-bandeira, proteger e apresentar a bandeira da escola.",
+   "caption": "É o mestre-sala. | A *função* dele | está no manual | dos jurados: | *cortejar* a porta-bandeira, | *proteger* e *apresentar* | a bandeira da | escola.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "brilha",
+   "text": "Ele gira, faz reverência, abre espaço. E quem brilha é a bandeira.",
+   "caption": "Ele *gira,* | faz *reverência,* | abre *espaço.* | E quem *brilha* | é a bandeira.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora lembre da sua última visita. Quem entrou primeiro na sala? Você. Quem ficou na frente da janela? Você.",
+   "caption": "Agora lembre da | sua última *visita.* | Quem *entrou* primeiro | na sala? | Você. | Quem ficou na | frente da *janela?* | Você.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na próxima, seja o mestre-sala. Abra a porta e deixe o cliente entrar antes. Fique ao lado da janela, nunca na frente. Mostre com a mão aberta e dê um passo para trás.",
+   "caption": "Na *próxima,* | seja o mestre-sala. | Abra a *porta* | e deixe o | cliente *entrar* antes. | Fique ao *lado* | da janela, | nunca na frente. | Mostre com a | *mão* aberta e | dê um *passo* | para trás.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A bandeira é o imóvel. Abra espaço.",
+   "caption": "A *bandeira* é | o imóvel. | Abra *espaço.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "funcao": 0.35,
+  "brilha": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_carnaval": {
+   "seg": "s1",
+   "word": "Carnaval",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_danca": {
+   "seg": "s1",
+   "word": "dança",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_pessoa": {
+   "seg": "s1",
+   "word": "pessoa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_funcao": {
+   "seg": "s2",
+   "word": "função",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cortejar": {
+   "seg": "s2",
+   "word": "cortejar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_proteger": {
+   "seg": "s2",
+   "word": "proteger",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_apresentar": {
+   "seg": "s2",
+   "word": "apresentar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_gira": {
+   "seg": "s3",
+   "word": "gira",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_reverencia": {
+   "seg": "s3",
+   "word": "reverência",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_espaco": {
+   "seg": "s3",
+   "word": "espaço",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_brilha": {
+   "seg": "s3",
+   "word": "brilha",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_visita": {
+   "seg": "s4",
+   "word": "visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_entrou": {
+   "seg": "s4",
+   "word": "entrou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_janela": {
+   "seg": "s4",
+   "word": "janela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proxima": {
+   "seg": "s5",
+   "word": "próxima",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_porta": {
+   "seg": "s5",
+   "word": "porta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_entrar": {
+   "seg": "s5",
+   "word": "entrar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lado": {
+   "seg": "s5",
+   "word": "lado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mao": {
+   "seg": "s5",
+   "word": "mão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_passo": {
+   "seg": "s5",
+   "word": "passo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_bandeira": {
+   "seg": "s6",
+   "word": "bandeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_espaco": {
+   "seg": "s6",
+   "word": "espaço",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_carnaval",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_pessoa",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_cortejar",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_apresentar",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_reverencia",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_brilha",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_entrou",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_proxima",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_entrar",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_mao",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_bandeira",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_espaco",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_danca",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_visita",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_bandeira",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Liesa, Manual do Julgador, Carnaval 2026, consultado em 28/12/2026: a função do mestre-sala é cortejar a porta-bandeira, proteger e apresentar o pavilhão da escola, com gestos de reverência.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: a bandeira acesa no escuro é o único ponto de luz.",
+  "justificativaHorario": "15h: tarde de desfile, assunto do dia visto por outro lado.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-02-08",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-02-08.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
