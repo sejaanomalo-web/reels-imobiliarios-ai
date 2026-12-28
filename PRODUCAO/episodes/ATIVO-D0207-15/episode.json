@@ -1,0 +1,578 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0207-15",
+ "lote": "D0207",
+ "title": "O bico do trem-bala",
+ "outputDir": "ATIVO_D0207_15",
+ "deliverables": {
+  "final": "ATIVO_D0207_15_FINAL.mp4",
+  "narration": "ATIVO_D0207_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0207_15_legendas.srt",
+  "cover": "ATIVO_D0207_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-07/ATIVO-D0207-15_o_bico_do_trem_bala.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Um passarinho consertou o trem-bala do Japão.",
+   "caption": "Um *passarinho* *consertou* | o trem-bala do | Japão.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "tunel",
+   "text": "O trem entrava no túnel rápido demais. Empurrava o ar. E, do outro lado, saía um estrondo. Os vizinhos reclamavam.",
+   "caption": "O trem entrava | no *túnel* rápido | demais. | Empurrava o *ar.* | E, | do outro lado, | saía um *estrondo.* | Os *vizinhos* reclamavam.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "passaro",
+   "text": "Um engenheiro gostava de observar pássaros. E lembrou do martim-pescador. Ele mergulha com tudo e quase não espirra água. O segredo é o bico. Então o trem ganhou um bico.",
+   "caption": "Um *engenheiro* gostava | de observar pássaros. | E *lembrou* do | martim-pescador. | Ele *mergulha* com | tudo e quase | não *espirra* água. | O segredo é | o *bico.* | Então o trem | *ganhou* um *bico.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Notícia ruim também faz estrondo, quando entra de frente. O dono recusou. Assim, seco, no meio do dia.",
+   "caption": "Notícia *ruim* também | faz estrondo, | quando entra de | *frente.* | O dono *recusou.* | Assim, | *seco,* | no meio do | dia.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Dê um bico para ela. Primeiro, um aviso: tenho uma notícia chata, pode falar agora? Depois, o fato, numa frase só. E, por último, o que vocês fazem amanhã. Nessa ordem.",
+   "caption": "Dê um *bico* | para ela. | Primeiro, | um *aviso:* | tenho uma notícia | *chata,* | pode falar agora? | Depois, | o *fato,* | numa *frase* só. | E, | por último, | o que vocês | fazem *amanhã.* | Nessa *ordem.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A notícia é a mesma. O estrondo, não.",
+   "caption": "A notícia é | a *mesma.* | O *estrondo,* | não.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "tunel": 0.35,
+  "passaro": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_passarinho": {
+   "seg": "s1",
+   "word": "passarinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_consertou": {
+   "seg": "s1",
+   "word": "consertou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tunel": {
+   "seg": "s2",
+   "word": "túnel",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_ar": {
+   "seg": "s2",
+   "word": "ar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_estrondo": {
+   "seg": "s2",
+   "word": "estrondo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vizinhos": {
+   "seg": "s2",
+   "word": "vizinhos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_engenheiro": {
+   "seg": "s3",
+   "word": "engenheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lembrou": {
+   "seg": "s3",
+   "word": "lembrou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_mergulha": {
+   "seg": "s3",
+   "word": "mergulha",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_espirra": {
+   "seg": "s3",
+   "word": "espirra",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_bico": {
+   "seg": "s3",
+   "word": "bico",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_ganhou": {
+   "seg": "s3",
+   "word": "ganhou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_ruim": {
+   "seg": "s4",
+   "word": "ruim",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_frente": {
+   "seg": "s4",
+   "word": "frente",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_recusou": {
+   "seg": "s4",
+   "word": "recusou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_seco": {
+   "seg": "s4",
+   "word": "seco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bico": {
+   "seg": "s5",
+   "word": "bico",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aviso": {
+   "seg": "s5",
+   "word": "aviso",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chata": {
+   "seg": "s5",
+   "word": "chata",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fato": {
+   "seg": "s5",
+   "word": "fato",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_frase": {
+   "seg": "s5",
+   "word": "frase",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_amanha": {
+   "seg": "s5",
+   "word": "amanhã",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ordem": {
+   "seg": "s5",
+   "word": "ordem",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_mesma": {
+   "seg": "s6",
+   "word": "mesma",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_estrondo": {
+   "seg": "s6",
+   "word": "estrondo",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_passarinho",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_tunel",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_estrondo",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_engenheiro",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_mergulha",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_bico",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_ruim",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_recusou",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_seco",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_bico",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_chata",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_frase",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_ordem",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_estrondo",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_consertou",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_ruim",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_mesma",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Trellis, Interesting Engineering e Ferrovial, consultados em 28/12/2026: Eiji Nakatsu, engenheiro da JR West e observador de pássaros, inspirou o nariz do trem-bala série 500 no bico do martim-pescador para reduzir o estrondo dos túneis; o trem entrou em serviço em 1997.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: a linha do bico vira a linha do trem no escuro.",
+  "justificativaHorario": "15h: curiosidade para a tarde de domingo.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-02-07",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-02-07.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}
