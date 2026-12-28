@@ -27,7 +27,7 @@ export const Passe: React.FC<P> = ({ t, tl }) => {
   const on = luz(t, -0.4, c.cta_quer - 0.2, 0.4, 0.45);
   if (on <= 0.001) return null;
   const w = (a: number, b: number) => prog(t, a, 0.35) * (1 - prog(t, b, 0.3));
-  const bal = 1 - prog(t, c.p_cozinhou - 1.9, 0.35), olho = w(c.p_cozinhou - 1.55, c.v_proposta - 1.1), pro = w(c.v_proposta - 0.75, c.a_monte - 0.5), con = w(c.a_monte - 0.15, c.a_sozinho - 0.45), so = w(c.a_sozinho - 0.15, c.d_cozinha - 1.0), fim = prog(t, c.d_cozinha - 0.65, 0.35);
+  const bal = 1 - prog(t, c.p_cozinhou - 1.35, 0.3), olho = w(c.p_cozinhou - 1.2, c.v_proposta - 1.1), pro = w(c.v_proposta - 0.75, c.a_monte - 0.5), con = w(c.a_monte - 0.15, c.a_sozinho - 0.45), so = w(c.a_sozinho - 0.15, c.d_cozinha - 1.0), fim = prog(t, c.d_cozinha - 0.65, 0.35);
   const chega = prog(t, 0.1, 1.5, ease.out), volta = prog(t, c.t_molho + 0.1, 0.3, ease.inOut) * (1 - prog(t, c.t_suja - 1.0, 0.3, ease.inOut)), vai = prog(t, c.t_vai - 0.5, 0.7, ease.in);
   const molho = t < c.t_molho - 0.5 ? 1 : prog(t, c.t_suja - 1.1, 0.1), suja = prog(t, c.t_suja - 0.4, 0.2) * (1 - prog(t, c.t_suja + 0.35, 0.3)), px = -80 + 620 * chega - 330 * volta + 640 * vai;
   const lab = prog(t, c.t_balcao - 0.4, 0.3), err = prog(t, c.v_errado - 0.6, 0.2), voa = prog(t, c.v_mandou - 0.2, 0.9, ease.inOut);
@@ -72,8 +72,8 @@ export const Passe: React.FC<P> = ({ t, tl }) => {
         </svg>
       </CamNoir>
       <TituloNoir t={t} at={0.02} ate={c.t_balcao - 1.6} linhas={[{ texto: "O PRATO PARA.", size: 88 }, { texto: "ALGUÉM OLHA", cor: "verde", size: 96 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.t_balcao - 1.2} ate={c.p_cozinhou - 1.9} linhas={[{ texto: "ENTRE COZINHA E SALÃO:", size: 64 }, { texto: "O PASSE", cor: "verde", size: 116 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.p_cozinhou - 1.5} ate={c.v_proposta - 1.1} linhas={[{ texto: "QUEM FEZ", size: 92 }, { texto: "NÃO ENXERGA", cor: "verde", size: 96 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.t_balcao - 1.2} ate={c.p_cozinhou - 1.4} linhas={[{ texto: "ENTRE COZINHA E SALÃO:", size: 64 }, { texto: "O PASSE", cor: "verde", size: 116 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.p_cozinhou - 1.05} ate={c.v_proposta - 1.1} linhas={[{ texto: "QUEM FEZ", size: 92 }, { texto: "NÃO ENXERGA", cor: "verde", size: 96 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.v_proposta - 0.7} ate={c.a_monte - 0.5} linhas={[{ texto: "A SUA PROPOSTA", size: 84 }, { texto: "FOI DIRETO", cor: "verde", size: 100 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_monte - 0.1} ate={c.a_nome - 0.9} linhas={[{ texto: "MONTE O", size: 84 }, { texto: "SEU PASSE", cor: "verde", size: 108 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_nome - 0.5} ate={c.a_sozinho - 0.45} linhas={[{ texto: "EM VOZ ALTA:", size: 88 }, { texto: "QUATRO ITENS", cor: "verde", size: 96 }]} top={270} respiro={20} />

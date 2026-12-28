@@ -1,61 +1,64 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.65,
-    "palavras_nao_reconhecidas": []
+    "seconds": 4.26,
+    "palavras_nao_reconhecidas": [
+      "duas",
+      "quarenta"
+    ]
   },
   {
     "seg": "s2",
-    "seconds": 6.49,
+    "seconds": 6.62,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 7.07,
+    "seconds": 7.62,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 5.72,
+    "seconds": 5.8,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 11.92,
+    "seconds": 13.9,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.71,
+    "seconds": 4.21,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.49,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 43.56,
-    "asr_match": 1.0,
-    "aligned_words": "128/128",
-    "words_per_min": 176,
-    "heard": "A visita é às três São duas e quarenta E ele já está na porta Você no trânsito Ele na calçada Fala com o porteiro Fala com a vizinha Fala com o moço da banca Quando você chega correndo ele já sabe de tudo Da obra da infiltração do terceiro da briga no salão de festas Quem chega antes não quer te apressar Está com vontade Só ficou vinte minutos sem companhia Então cuide desses vinte minutos Na véspera mande três linhas Onde parar o carro Onde sentar O que olhar Por exemplo chegou antes Tem uma padaria na esquina Dê uma volta na praça E me avise Cliente adiantado não é pressa É interesse esperando companhia Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 49.77,
+    "asr_match": 0.984,
+    "aligned_words": "125/128",
+    "words_per_min": 154,
+    "heard": "A visita é às três. São 2h40 e ele já está na porta. Você no trânsito, ele na calçada. Fala com o porteiro, fala com a vizinha, fala com o moço da banca. Quando você chega, correndo, ele já sabe de tudo. Da obra, da infiltração do terceiro, da briga no salão de festas. Quem chega antes não quer te apressar. Está com vontade. Só ficou vinte minutos sem companhia. Então cuide desses vinte minutos. Na véspera, mande três linhas. Onde parar o carro, onde sentar, o que olhar. Por exemplo, chegou antes, tem uma padaria na esquina. Dê uma volta na praça e me avise. Cliente adiantado não é pressa. É interesse esperando companhia. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 43.56,
-      "wpm": 176
+      "seconds": 53.36,
+      "wpm": 144
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 28,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 3.59,
     "final": {
-      "seconds": 43.56,
-      "wpm": 176
+      "seconds": 49.77,
+      "wpm": 154
     }
   }
 ]

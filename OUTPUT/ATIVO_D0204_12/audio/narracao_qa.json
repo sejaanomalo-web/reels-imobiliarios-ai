@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.91,
+    "seconds": 5.41,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 7.47,
-    "palavras_nao_reconhecidas": []
+    "seconds": 9.51,
+    "palavras_nao_reconhecidas": [
+      "duas"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 3.81,
+    "seconds": 3.69,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 6.34,
+    "seconds": 6.23,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 10.97,
+    "seconds": 11.94,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.36,
+    "seconds": 2.87,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.46,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 40.85,
-    "asr_match": 1.0,
-    "aligned_words": "118/118",
-    "words_per_min": 173,
-    "heard": "E se vinte corretores tivessem o mesmo imóvel As mesmas fotos O mesmo preço O cliente abre a lista Vinte anúncios iguais Três quartos duas vagas ótima localização Ele chama o primeiro Ou qualquer um E isso nem é hipótese Sem exclusividade acontece toda semana O imóvel é igual para os vinte O que muda é o trabalho E o trabalho não aparece no anúncio Então mostre Três linhas logo no começo Condomínio conferido no boleto deste mês Matrícula lida ontem Chave comigo visita hoje até as seis Mas só escreva o que você fez de verdade Vinte têm o mesmo imóvel Um já fez o trabalho Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 46.38,
+    "asr_match": 0.983,
+    "aligned_words": "116/118",
+    "words_per_min": 153,
+    "heard": "E se vinte corretores tivessem o mesmo imóvel, as mesmas fotos, o mesmo preço. O cliente abre a lista. vinte anúncios iguais. tres quartos, dois vagas, ótima localização. Ele chama o primeiro. Ou qualquer um. E isso nem é hipótese. Sem exclusividade acontece toda semana. O imóvel é igual para os vinte O que muda é o trabalho. E o trabalho não aparece no anúncio. Então mostre. Três linhas. Logo no começo. Condomínio conferido no boleto deste mês. Matrícula lida ontem. Chave comigo, visita hoje até à seis Mas só escreva o que você fez de verdade. vinte tem o mesmo imóvel. Um já fez o trabalho. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 40.85,
-      "wpm": 173
+      "seconds": 48.9,
+      "wpm": 145
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 22,
+      "max_s": 0.57
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.52,
     "final": {
-      "seconds": 40.85,
-      "wpm": 173
+      "seconds": 46.38,
+      "wpm": 153
     }
   }
 ]

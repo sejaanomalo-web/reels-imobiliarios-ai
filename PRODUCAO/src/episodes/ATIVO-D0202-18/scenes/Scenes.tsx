@@ -64,7 +64,7 @@ export const Segura: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
   const ini = c.v_piso - 0.65, fim = c.cta_quer - 0.2;
   if (t < ini - 0.05 || t > fim + 0.4) return null;
-  const casa = 1 - prog(t, c.a_informado - 1.9, 0.3), fic = prog(t, c.a_informado - 1.55, 0.3) * (1 - prog(t, c.d_pintura - 0.6, 0.25)), pf = prog(t, c.d_pintura - 0.35, 0.35);
+  const casa = 1 - prog(t, c.a_informado - 1.9, 0.3), fic = prog(t, c.a_informado - 1.55, 0.3) * (1 - prog(t, c.d_pintura - 0.25, 0.25)), pf = prog(t, c.d_pintura - 0.1, 0.3);
   const bo = prog(t, ini + 0.2, 0.3) * (1 - prog(t, c.a_tres - 0.5, 0.3)), sg = prog(t, c.v_segura - 0.5, 0.25) * (1 - prog(t, c.a_tres - 0.5, 0.3)), tel = prog(t, c.a_telhado - 0.3, 0.2), fia = prog(t, c.a_fiacao - 0.3, 0.2), can = prog(t, c.a_canos - 0.3, 0.2);
   const Q3: [string, number, number][] = [["telhado", tel, 200], ["fiação", fia, 380], ["canos", can, 560]];
   return (
@@ -80,8 +80,8 @@ export const Segura: React.FC<SceneProps> = ({ t, tl }) => {
       </Camera>
       <TituloFolha p={prog(t, ini, 0.3) * (1 - prog(t, c.a_tres - 0.6, 0.2))} size={58}>TUDO <G>PINTADO</G></TituloFolha>
       <TituloFolha p={prog(t, c.a_tres - 0.3, 0.3) * (1 - prog(t, c.a_informado - 1.9, 0.2))} size={58}>PERGUNTE <G>TRÊS ANOS</G></TituloFolha>
-      <TituloFolha p={prog(t, c.a_informado - 1.55, 0.3) * (1 - prog(t, c.d_pintura - 0.6, 0.2))} size={58}>NA <G>FICHA</G></TituloFolha>
-      <TituloFolha p={prog(t, c.d_pintura - 0.35, 0.3) * (1 - prog(t, fim, 0.2))} size={58}>O QUE <G>VENDE A CASA</G></TituloFolha>
+      <TituloFolha p={prog(t, c.a_informado - 1.55, 0.3) * (1 - prog(t, c.d_pintura - 0.25, 0.2))} size={58}>NA <G>FICHA</G></TituloFolha>
+      <TituloFolha p={prog(t, c.d_pintura - 0.05, 0.3) * (1 - prog(t, fim, 0.2))} size={58}>O QUE <G>VENDE A CASA</G></TituloFolha>
     </div>
   );
 };

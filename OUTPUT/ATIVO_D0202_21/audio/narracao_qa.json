@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 3.88,
+    "seconds": 4.0,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.4,
+    "seconds": 7.86,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 5.12,
-    "palavras_nao_reconhecidas": []
+    "seconds": 4.74,
+    "palavras_nao_reconhecidas": [
+      "está"
+    ]
   },
   {
     "seg": "s4",
-    "seconds": 6.03,
+    "seconds": 5.45,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 12.39,
+    "seconds": 14.17,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 4.47,
+    "seconds": 3.91,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.45,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 41.28,
-    "asr_match": 1.0,
-    "aligned_words": "116/116",
-    "words_per_min": 169,
-    "heard": "Três pessoas o mesmo dia a mesma pergunta Tem algo errado Aceita cachorro Aceita Oi aceita cachorro Aceita Boa tarde ele aceita cachorro Aceita gente Dá vontade de falar leia o anúncio Aí você abre o anúncio E não está lá Três perguntaram E quem não perguntou Esse passou para o próximo imóvel e você nem ficou sabendo Faça assim um caderno ou uma nota no celular Cada pergunta um risquinho Repetiu outro risquinho No terceiro a resposta vai para o anúncio logo no começo Aceita cachorro Condomínio de seiscentos Uma vaga coberta Pergunta repetida não é preguiça É o anúncio pedindo para ser corrigido Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 46.53,
+    "asr_match": 0.983,
+    "aligned_words": "114/116",
+    "words_per_min": 150,
+    "heard": "Três pessoas, o mesmo dia, a mesma pergunta. Tem algo errado. Aceita cachorro? Aceita. Oi, aceita cachorro? Aceita. Boa tarde. Ele aceita cachorro. Aceita, gente. Dá vontade de falar, leia o anúncio. Aí você abre o anúncio e não tá lá. Três perguntaram. E quem não perguntou? Esse passou para o próximo imóvel e você nem ficou sabendo. Faça assim, um caderno ou uma nota no celular. Cada pergunta um risquinho. Repetiu, outro risquinho. No terceiro, a resposta vai para o anúncio, logo no começo. Aceita cachorro. Condomínio de seiscentos Uma vaga coberta. Pergunta repetida não é preguiça. É um anúncio pedindo para ser corrigido. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 41.28,
-      "wpm": 169
+      "seconds": 50.35,
+      "wpm": 138
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 31,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 3.82,
     "final": {
-      "seconds": 41.28,
-      "wpm": 169
+      "seconds": 46.53,
+      "wpm": 150
     }
   }
 ]

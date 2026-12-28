@@ -34,16 +34,16 @@ export const Lista8: React.FC<{ on: (n: string) => number; x: (n: string) => num
 /* ------------------------------------------------ 1 · o chalé ------------------------------------------------ */
 export const Encantada: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const mg = prog(t, c.v_lista - 1.5, 0.6, ease.linear);
+  const mg = prog(t, c.v_lista - 1.15, 0.6, ease.linear);
   if (mg >= 1) return null;
-  const m = mergulho(mg, CARD, TELA), card = prog(t, c.v_lista - 1.9, 0.25);
+  const m = mergulho(mg, CARD, TELA), card = prog(t, c.v_lista - 1.4, 0.22);
   const esc = prog(t, c.t_escada - 0.3, 0.3) * (1 - prog(t, c.t_comida - 0.55, 0.3)), ho = prog(t, c.t_comida - 0.25, 0.3);
   return (
     <div style={{ position: "absolute", inset: 0, fontFamily: F.sans }}>
       <Camera drift={6} t={t} keys={[{ t: 0, s: 1.04 }, { t: c.h_dumont, s: 1.0, e: ease.inOut }, { t: c.h_cozinha, s: 1.02, e: ease.inOut }, { t: c.t_petropolis, s: 1.0, e: ease.inOut }, { t: c.t_escada, s: 1.02, e: ease.inOut }, { t: c.t_pe, s: 1.0, e: ease.inOut }, { t: c.t_comida, s: 1.02, e: ease.inOut }, { t: c.t_hotel, s: 1.0, e: ease.inOut }, { t: c.p_faltava, s: 1.02, e: ease.inOut }, { t: c.p_nada, s: 1.0, e: ease.inOut }]}>
         <Prancha top={TOP} h={900}><g transform={m.transform} opacity={m.opacity}>
           <g opacity={m.outros * (1 - 0.94 * card)}>
-            <g opacity={1 - esc}><Chale p={prog(t, -0.3, 0.5)} coz={prog(t, c.h_cozinha - 0.35, 0.2) * (1 - prog(t, c.t_petropolis - 0.2, 0.3))} /><Tt x={230} y={240} s={76} cor={A.hex} o={prog(t, c.t_petropolis + 0.2, 0.25) * (1 - ho)}>1918</Tt><Hotel o={ho} k={prog(t, c.t_hotel - 0.6, 1.1, ease.inOut)} /><g opacity={prog(t, c.p_faltava - 0.4, 0.25) * (1 - prog(t, c.p_nada - 0.9, 0.2))}><Tt x={230} y={240} s={56} cor={C.warn}>falta algo?</Tt></g><Tt x={230} y={240} s={64} cor={A.hex} o={prog(t, c.p_nada - 0.4, 0.2)}>para ele, não</Tt></g>
+            <g opacity={1 - esc}><Chale p={prog(t, -0.3, 0.5)} coz={prog(t, c.h_cozinha - 0.35, 0.2) * (1 - prog(t, c.t_petropolis - 0.2, 0.3))} /><Tt x={230} y={240} s={76} cor={A.hex} o={prog(t, c.t_petropolis + 0.2, 0.25) * (1 - ho)}>1918</Tt><Hotel o={ho} k={prog(t, c.t_hotel - 0.6, 1.1, ease.inOut)} /><g opacity={prog(t, c.p_faltava - 0.4, 0.25) * (1 - prog(t, c.p_nada - 0.9, 0.2))}><Tt x={230} y={240} s={56} cor={C.warn}>falta algo?</Tt></g><Tt x={250} y={240} s={48} cor={A.hex} o={prog(t, c.p_nada - 0.4, 0.2)}>para ele, não</Tt></g>
             {esc > 0.01 ? <g opacity={esc}><Recorte n={5 * prog(t, c.t_pe - 0.5, 1.0, ease.linear)} /><Tt x={210} y={420} s={56} cor={A.hex} o={prog(t, c.t_pe - 0.2, 0.2)}>pé direito</Tt><Tt x={210} y={486} s={56} cor={A.hex} o={prog(t, c.t_pe - 0.2, 0.2)}>primeiro</Tt></g> : null}
           </g>
           <g opacity={card}><rect x={CARD.x} y={CARD.y} width={CARD.w} height={CARD.h} rx={18} fill={ESC} stroke={A.hex} strokeWidth={9} /><Tt x={540} y={688} s={58} cor={C.text}>a lista dele</Tt></g>
@@ -51,7 +51,7 @@ export const Encantada: React.FC<SceneProps> = ({ t, tl }) => {
       </Camera>
       <TituloFolha p={prog(t, -0.4, 0.4) * (1 - prog(t, c.t_escada - 0.45, 0.2))} size={58}>A CASA DE <G>SANTOS DUMONT</G></TituloFolha>
       <TituloFolha p={prog(t, c.t_escada - 0.15, 0.3) * (1 - prog(t, c.t_comida - 0.5, 0.2))} size={58}>A <G>ESCADA</G></TituloFolha>
-      <TituloFolha p={prog(t, c.t_comida - 0.2, 0.3) * (1 - prog(t, c.v_lista - 1.8, 0.2))} size={58}>A COMIDA <G>VINHA DE FORA</G></TituloFolha>
+      <TituloFolha p={prog(t, c.t_comida - 0.2, 0.3) * (1 - prog(t, c.v_lista - 1.35, 0.2))} size={58}>A COMIDA <G>VINHA DE FORA</G></TituloFolha>
     </div>
   );
 };
@@ -59,7 +59,7 @@ export const Encantada: React.FC<SceneProps> = ({ t, tl }) => {
 /* ------------------------------------------------ 2 · a lista ------------------------------------------------ */
 export const Cortes: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
-  const ini = c.v_lista - 1.1, fim = c.cta_quer - 0.2;
+  const ini = c.v_lista - 0.75, fim = c.cta_quer - 0.2;
   if (t < ini - 0.05 || t > fim + 0.4) return null;
   const pl = 1 - prog(t, c.a_abre - 0.5, 0.22), ab = prog(t, c.a_abre - 0.4, 0.25) * (1 - prog(t, c.d_tudo - 0.95, 0.22)), pf = prog(t, c.d_tudo - 0.85, 0.3);
   const acende = (n: string) => n === "jantar" ? Math.max(prog(t, c.v_jantar - 0.25, 0.15) * (1 - prog(t, c.v_usa - 0.8, 0.2)), 0) : n.startsWith("quarto") ? prog(t, c.v_quartos - 0.25 + Number(n.slice(-1)) * 0.08, 0.12) * (1 - prog(t, c.v_usa - 0.8, 0.2)) : n.startsWith("vaga") ? prog(t, c.v_vagas - 0.25 + Number(n.slice(-1)) * 0.08, 0.12) * (1 - prog(t, c.v_usa - 0.8, 0.2)) : 0;

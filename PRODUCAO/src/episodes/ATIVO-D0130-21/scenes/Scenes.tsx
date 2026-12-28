@@ -56,7 +56,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
   const t12 = c.a_abra - 0.7;
   const t13 = c.a_existe - 1.3;
   const t14 = c.a_restam - 1.75;
-  const t15 = c.a_suba - 1.2;
+  const t15 = Math.max(c.a_suba - 0.75, c.a_restam + 0.5);
   const t16 = c.a_menos - 1.0;
   const t17 = c.a_comeca - 1.35;
   const t18 = c.d_vale - 1.05;

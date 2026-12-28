@@ -30,7 +30,7 @@ export const Museu: React.FC<P> = ({ t, tl }) => {
   const on = luz(t, -0.4, c.cta_quer - 0.2, 0.4, 0.45);
   if (on <= 0.001) return null;
   const w = (a: number, b: number) => prog(t, a, 0.35) * (1 - prog(t, b, 0.3));
-  const sala = 1 - prog(t, c.t_mapa - 1.0, 0.35), mapa = w(c.t_mapa - 0.65, c.p_saida - 0.7), saida = w(c.p_saida - 0.35, c.v_porta - 3.0), porta = w(c.v_porta - 2.65, c.v_varanda - 1.6), apto = w(c.v_varanda - 1.25, c.a_mensagem - 1.1), msg = w(c.a_mensagem - 0.75, c.d_boca - 0.7), fim = prog(t, c.d_boca - 0.35, 0.35);
+  const sala = 1 - prog(t, c.t_mapa - 1.0, 0.35), mapa = w(c.t_mapa - 0.65, c.p_saida - 0.7), saida = w(c.p_saida - 0.35, c.v_porta - 3.0), porta = w(c.v_porta - 2.65, c.v_varanda - 1.6), apto = w(c.v_varanda - 1.25, c.a_mensagem - 1.1), msg = w(c.a_mensagem - 0.75, c.d_boca - 0.35), fim = prog(t, c.d_boca - 0.2, 0.3);
   const an = prog(t, 0.0, 1.5, ease.inOut), obs = prog(t, c.h_pes - 1.6, 0.4), pes = prog(t, c.h_pes - 0.6, 0.6), nota = prog(t, c.t_estudo - 0.2, 0.3);
   const cam = prog(t, c.t_mapa - 0.4, 2.2, ease.linear), acao = prog(t, c.a_pes - 0.4, 0.35), ap = prog(t, c.a_parou - 0.25, 0.25), av = prog(t, c.a_voltou - 0.4, 0.4, ease.inOut), ad = prog(t, c.a_direto - 0.25, 0.25), cb = prog(t, c.a_mensagem + 0.6, 0.3), cp = prog(t, c.a_cabeca - 1.2, 0.3), pf = prog(t, c.d_pe - 0.4, 0.9, ease.inOut);
   return (
@@ -82,8 +82,8 @@ export const Museu: React.FC<P> = ({ t, tl }) => {
       <TituloNoir t={t} at={c.v_porta - 2.6} ate={c.v_varanda - 1.6} linhas={[{ texto: "O SEU CLIENTE", size: 84 }, { texto: "FAZ IGUAL", cor: "verde", size: 104 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.v_varanda - 1.2} ate={c.a_pes - 0.8} linhas={[{ texto: "4 MINUTOS", size: 92 }, { texto: "NA VARANDA", cor: "verde", size: 100 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_pes - 0.5} ate={c.a_mensagem - 1.1} linhas={[{ texto: "NA VISITA,", size: 84 }, { texto: "OLHE OS PÉS", cor: "verde", size: 100 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.a_mensagem - 0.7} ate={c.d_boca - 0.7} linhas={[{ texto: "COMECE", size: 92 }, { texto: "POR ALI", cor: "verde", size: 112 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.d_boca - 0.3} ate={c.cta_quer - 0.2} linhas={[{ texto: "A BOCA DIZ UMA", size: 80 }, { texto: "COISA. O PÉ, OUTRA", cor: "verde", size: 80 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.a_mensagem - 0.7} ate={c.d_boca - 0.4} linhas={[{ texto: "COMECE", size: 92 }, { texto: "POR ALI", cor: "verde", size: 112 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.d_boca - 0.15} ate={c.cta_quer - 0.2} linhas={[{ texto: "A BOCA DIZ UMA", size: 80 }, { texto: "COISA. O PÉ, OUTRA", cor: "verde", size: 80 }]} top={270} respiro={20} />
     </div>
   );
 };

@@ -1,61 +1,66 @@
 [
   {
     "seg": "s1",
-    "seconds": 2.76,
+    "seconds": 2.18,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 6.7,
-    "palavras_nao_reconhecidas": []
+    "seconds": 6.17,
+    "palavras_nao_reconhecidas": [
+      "está"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 5.39,
+    "seconds": 4.86,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 6.12,
+    "seconds": 4.74,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 12.01,
-    "palavras_nao_reconhecidas": []
+    "seconds": 11.07,
+    "palavras_nao_reconhecidas": [
+      "Recolha",
+      "está"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 3.6,
+    "seconds": 3.64,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.4,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 40.57,
-    "asr_match": 1.0,
-    "aligned_words": "120/120",
-    "words_per_min": 177,
-    "heard": "E se o imóvel vazio pudesse te ligar Oi sou eu o dois quartos da Rua Sete Faz quarenta dias que ninguém entra aqui A torneira está pingando A correspondência já trava a porta E o ralo secou o cheiro subiu Você vem quando Só que ele não liga Quem descobre tudo isso é o cliente Na sua frente com a porta aberta Então faça uma ida por mês sem cliente Quinze minutos Abra as janelas Abra as torneiras e dê descarga Recolha as cartas Tire uma foto e mande para o proprietário passei aqui hoje está tudo bem Imóvel vazio não reclama Ele espera a visita e mostra Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 38.96,
+    "asr_match": 0.967,
+    "aligned_words": "116/120",
+    "words_per_min": 185,
+    "heard": "E se o imóvel vazio pudesse te ligar? Oi, sou eu, o dois quartos da Rua sete Faz quarenta dias que ninguém entra aqui, a torneira tá pingando. A correspondência já trava a porta e o ralo secou. O cheiro subiu. Você vem quando? Só que ele não liga. Quem descobre tudo isso é o cliente, na sua frente, com a porta aberta. Então faça uma ida por mês sem cliente. quinze minutos. Abra as janelas, abre as torneiras e dê descarga, recolhe as cartas, tire uma foto e mande para o proprietário. Passei aqui hoje, tá tudo bem. Imóvel vazio não reclama. Ele espera a visita e mostra. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 40.57,
-      "wpm": 177
+      "seconds": 41.19,
+      "wpm": 175
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 22,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.23,
     "final": {
-      "seconds": 40.57,
-      "wpm": 177
+      "seconds": 38.96,
+      "wpm": 185
     }
   }
 ]

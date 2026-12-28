@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.39,
+    "seconds": 3.66,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 4.39,
+    "seconds": 3.98,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 5.66,
+    "seconds": 5.65,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 4.73,
+    "seconds": 3.98,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 12.86,
-    "palavras_nao_reconhecidas": []
+    "seconds": 12.98,
+    "palavras_nao_reconhecidas": [
+      "2020"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 4.33,
+    "seconds": 4.39,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 3.85,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 40.35,
-    "asr_match": 1.0,
-    "aligned_words": "122/122",
-    "words_per_min": 181,
-    "heard": "Troque a ordem desta frase e o imóvel muda na cabeça do cliente O apartamento é lindo mas não tem elevador O que ficou A escada Agora ao contrário Não tem elevador mas o condomínio é trezentos O que ficou Os trezentos É a mesma escada Você não escondeu nada Só mudou quem fala por último Pegue um imóvel que tem um porém Primeiro o porém No meio o mas No fim o ganho com número É longe do centro mas são três quartos pelo preço de dois O prédio é antigo mas a fiação é de 2020 Antes do mas a pessoa escuta Depois do mas ela leva para casa Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 40.25,
+    "asr_match": 0.976,
+    "aligned_words": "121/122",
+    "words_per_min": 182,
+    "heard": "Troque a ordem desta frase e o imóvel muda na cabeça do cliente. O apartamento é lindo, mas não tem elevador. O que ficou? A escada. Agora ao contrário, não tem elevador, mas o condomínio é trezentos O que ficou? Os trezentos É a mesma escada. Você não escondeu nada. Só mudou quem fala por último. Pegue um imóvel que tem um porém. Primeiro, o porém. No meio, o MAS. No fim, o ganho. Com o número. É longe do centro, mas são tres quartos pelo preço de dois. O prédio é antigo, mas a fiação é de dois mil e vinte Antes do MAS, a pessoa escuta. Depois do MAS, ela leva para casa. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 40.35,
-      "wpm": 181
+      "seconds": 41.66,
+      "wpm": 176
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 19,
+      "max_s": 0.48
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 1.41,
     "final": {
-      "seconds": 40.35,
-      "wpm": 181
+      "seconds": 40.25,
+      "wpm": 182
     }
   }
 ]

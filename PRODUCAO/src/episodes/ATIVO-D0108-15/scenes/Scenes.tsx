@@ -115,7 +115,7 @@ export const Terca: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
   const ini = c.a_historia - 0.6, fim = c.d_quartos - 0.75;
   if (t < ini - 0.05 || t > fim + 0.4) return null;
-  const bal = prog(t, c.a_conta - 0.35, 0.3) * (1 - prog(t, c.a_reuniao - 0.85, 0.3)), casa = prog(t, c.a_reuniao - 0.65, 0.7, ease.inOut);
+  const bal = prog(t, c.a_historia - 0.2, 0.3) * (1 - prog(t, c.a_reuniao - 0.85, 0.3)), casa = prog(t, c.a_reuniao - 0.65, 0.7, ease.inOut);
   const rota = 0.33 * prog(t, c.a_reuniao - 0.2, 0.7, ease.inOut) + 0.34 * prog(t, c.a_crianca - 0.35, 0.7, ease.inOut) + 0.33 * prog(t, c.a_moto - 0.5, 0.7, ease.inOut);
   const nota = prog(t, c.a_anote - 0.3, 0.3);
   const cozinha = prog(t, c.a_reuniao - 0.15, 0.3), crianca = prog(t, c.a_crianca - 0.1, 0.3), moto = prog(t, c.a_moto - 0.25, 0.3);

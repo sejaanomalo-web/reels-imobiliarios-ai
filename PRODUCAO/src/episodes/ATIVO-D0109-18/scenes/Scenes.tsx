@@ -32,8 +32,8 @@ export const Teste: React.FC<P> = ({ t, tl }) => {
   if (on <= 0.001) return null;
   const e1 = 1 - prog(t, c.p_mensagem - 0.85, 0.35);
   const e3 = prog(t, c.p_mensagem - 0.65, 0.35) * (1 - prog(t, c.v_ninguem - 0.85, 0.3));
-  const e4 = prog(t, c.v_ninguem - 0.7, 0.35) * (1 - prog(t, c.a_caminho - 1.1, 0.3));
-  const e5 = prog(t, c.a_caminho - 0.95, 0.35);
+  const e4 = prog(t, c.v_ninguem - 0.7, 0.35) * (1 - prog(t, c.a_caminho - 0.75, 0.25));
+  const e5 = prog(t, c.a_caminho - 0.75, 0.3);
   /* gancho: resultado do teste; depois rebobina e mostra o que cada site fazia */
   const vai = prog(t, c.h_lento - 0.7, 0.7, ease.inOut), volta = prog(t, c.t_sites - 0.5, 0.35);
   const rapido = t < c.t_sites - 0.3 ? 4 : t > c.t_hora - 0.2 ? 4 : 0;
@@ -77,7 +77,7 @@ export const Teste: React.FC<P> = ({ t, tl }) => {
           ) : null}
           {/* 5 e 6 · 22 casas, os cortes e as três */}
           {e5 > 0.01 ? (
-            <g opacity={e5}><Halo x={540} y={840} r={420} p={0.35 + 0.35 * fica} cor={fica > 0.5 ? A.hex : "#FFFFFF"} /><Grade p={(i) => i === 0 ? prog(t, c.a_caminho - 0.5, 0.3) : prog(t, c.a_vinte - 0.55 + i * 0.045, 0.22)} corte={cortes} fica={fica} fora={fora} /></g>
+            <g opacity={e5}><Halo x={540} y={840} r={420} p={0.35 + 0.35 * fica} cor={fica > 0.5 ? A.hex : "#FFFFFF"} /><Grade p={(i) => i === 0 ? prog(t, c.a_caminho - 0.65, 0.25) : prog(t, c.a_vinte - 0.55 + i * 0.045, 0.22)} corte={cortes} fica={fica} fora={fora} /></g>
           ) : null}
         </svg>
         <Pilula t={t} at={0.1} ate={c.p_mensagem - 0.9} x={310} y={524} texto="RÁPIDO" tom="branco" size={36} />
@@ -95,8 +95,8 @@ export const Teste: React.FC<P> = ({ t, tl }) => {
       <TituloNoir t={t} at={c.t_demorava - 0.35} ate={c.p_mensagem - 0.95} linhas={[{ texto: "O OUTRO", size: 80 }, { texto: "MOSTRAVA A BUSCA", cor: "verde", size: 74 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.p_mensagem - 0.45} ate={c.p_links - 0.75} linhas={[{ texto: "VOCÊ LEVOU", size: 80 }, { texto: "A TARDE TODA", cor: "verde", size: 84 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.p_links - 0.25} ate={c.v_ninguem - 0.95} linhas={[{ texto: "ELE SÓ VIU", size: 80 }, { texto: "TRÊS LINKS", cor: "vermelho", size: 96 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.v_ninguem - 0.45} ate={c.a_caminho - 1.2} linhas={[{ texto: "NINGUÉM VIU?", size: 80 }, { texto: "NÃO ACONTECEU", cor: "vermelho", size: 82 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.a_caminho - 0.7} ate={c.a_vaga - 0.85} linhas={[{ texto: "CONTE", size: 80 }, { texto: "O CAMINHO", cor: "verde", size: 100 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.v_ninguem - 0.45} ate={c.a_caminho - 0.85} linhas={[{ texto: "NINGUÉM VIU?", size: 80 }, { texto: "NÃO ACONTECEU", cor: "vermelho", size: 82 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.a_caminho - 0.5} ate={c.a_vaga - 0.85} linhas={[{ texto: "CONTE", size: 80 }, { texto: "O CAMINHO", cor: "verde", size: 100 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_vaga - 0.35} ate={c.a_tres - 0.8} linhas={[{ texto: "CONTE", size: 80 }, { texto: "OS CORTES", cor: "vermelho", size: 100 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_tres - 0.3} ate={c.a_verdade - 1.45} linhas={[{ texto: "SOBRARAM", size: 80 }, { texto: "ESTES TRÊS", cor: "verde", size: 96 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_verdade - 0.95} ate={c.d_fora - 0.95} linhas={[{ texto: "SÓ O QUE VOCÊ", size: 80 }, { texto: "FEZ DE VERDADE", cor: "verde", size: 80 }]} top={270} respiro={20} />

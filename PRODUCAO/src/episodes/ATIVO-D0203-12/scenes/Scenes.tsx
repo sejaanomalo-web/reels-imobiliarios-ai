@@ -85,7 +85,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
   const pisca = t < c.t_apagou - 0.4 ? (t > c.h_todos - 0.4 && Math.sin(t * 23) > 0.2 ? 0 : 1) : 0;
   const volta = prog(t, c.v_mostra - 0.5, 0.2) * (1 - prog(t, c.a_teste - 0.6, 0.3)), pain = 1 - prog(t, c.a_teste - 0.3, 0.4, ease.inOut), painF = prog(t, c.d_portal - 0.9, 0.4, ease.out);
   const povo = 1 - prog(t, c.p_telefone - 1.4, 0.4), eu = prog(t, 0.0, 0.3) * (1 - prog(t, c.a_teste + 0.2, 0.35)), cel = prog(t, c.p_telefone - 0.6, 0.4, ease.out) * (1 - prog(t, c.v_mostra - 0.7, 0.3)), estr = prog(t, c.v_mostra + 0.2, 0.4) * (1 - prog(t, c.v_quem - 0.4, 0.3)), ami = prog(t, c.v_quem - 0.2, 0.5) * (1 - prog(t, c.a_teste - 1.0, 0.35));
-  const dez = prog(t, c.a_teste + 0.35, 1.2, ease.linear), n = 4 * prog(t, c.a_nomes - 0.2, 1.8, ease.linear) + prog(t, c.a_sumiu + 0.3, 0.2) + 5 * prog(t, c.d_portal - 0.4, 1.8, ease.linear), al = prog(t, c.a_quarto - 0.4, 0.2) * (1 - prog(t, c.a_sumiu + 0.2, 0.2)), liga = prog(t, c.a_ligue - 0.4, 0.35) * (1 - prog(t, c.d_portal - 1.2, 0.3));
+  const dez = prog(t, c.a_teste - 0.15, 1.1, ease.linear), n = 4 * prog(t, c.a_nomes - 0.2, 1.8, ease.linear) + prog(t, c.a_sumiu + 0.3, 0.2) + 5 * prog(t, c.d_portal - 0.4, 1.8, ease.linear), al = prog(t, c.a_quarto - 0.4, 0.2) * (1 - prog(t, c.a_sumiu + 0.2, 0.2)), liga = prog(t, c.a_ligue - 0.4, 0.35) * (1 - prog(t, c.d_portal - 1.2, 0.3));
   return (
     <>
       <Poeira t={t} centro={[0, 2, 0]} n={26} />

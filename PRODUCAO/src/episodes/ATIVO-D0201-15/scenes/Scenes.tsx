@@ -27,7 +27,7 @@ export const Exame: React.FC<P> = ({ t, tl }) => {
   const on = luz(t, -0.4, c.cta_quer - 0.2, 0.4, 0.45);
   if (on <= 0.001) return null;
   const w = (a: number, b: number) => prog(t, a, 0.35) * (1 - prog(t, b, 0.3));
-  const len = 1 - prog(t, c.t_borrada - 1.7, 0.35), exa = w(c.t_borrada - 1.35, c.p_grau - 1.8), gra = w(c.p_grau - 1.45, c.v_cliente - 0.9), cli = w(c.v_cliente - 0.55, c.a_duas - 0.8), fot = w(c.a_duas - 0.45, c.a_motivos - 0.6), mot = w(c.a_motivos - 0.25, c.a_faz - 1.6), tanto = w(c.a_faz - 1.25, c.d_explicar - 1.4), fim = prog(t, c.d_explicar - 1.05, 0.35);
+  const len = 1 - prog(t, c.t_borrada - 1.7, 0.35), exa = w(c.t_borrada - 1.35, c.p_grau - 1.8), gra = w(c.p_grau - 1.45, c.v_cliente - 0.9), cli = w(c.v_cliente - 0.55, c.a_duas - 0.8), fot = w(c.a_duas - 0.45, c.a_motivos - 0.6), mot = w(c.a_motivos - 0.25, c.a_busca + 0.5), tanto = w(c.a_busca + 0.75, c.d_explicar - 1.4), fim = prog(t, c.d_explicar - 1.05, 0.35);
   const lado = t < 0.9 ? 0 : t < 1.8 ? 1 : Math.floor(t / 0.9) % 2, bl = 22 - 8 * prog(t, c.t_lente, 0.3) - 6 * prog(t, c.t_dois - 0.1, 0.3) - 4 * prog(t, c.t_tres - 0.1, 0.3) - 4 * prog(t, c.t_nitida - 0.4, 0.4);
   const E: [number, number] = t < c.t_dois - 0.5 ? [t % 1.2 < 0.6 ? 1 : 0, t % 1.2 < 0.6 ? 0 : 1] : t < c.t_tres - 0.6 ? [0, 1] : [t % 1 < 0.5 ? 1 : 0, t % 1 < 0.5 ? 0 : 1], tr = t > c.t_tres - 0.6;
   const g1 = prog(t, c.a_ganhou - 0.3, 0.2), s1 = prog(t, c.a_perdeu - 0.2, 0.35, ease.in), n1 = prog(t, c.a_perdeu + 0.35, 0.3, ease.out), rod = Math.min(3, 1 + Math.floor(prog(t, c.a_perdeu + 0.6, 2.2, ease.linear) * 2.99));
@@ -77,8 +77,8 @@ export const Exame: React.FC<P> = ({ t, tl }) => {
       <TituloNoir t={t} at={c.p_grau - 1.4} ate={c.v_cliente - 0.9} linhas={[{ texto: "NINGUÉM PERGUNTOU", size: 72 }, { texto: "O SEU GRAU", cor: "verde", size: 100 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.v_cliente - 0.5} ate={c.a_duas - 0.8} linhas={[{ texto: "ELE NÃO SABE", size: 88 }, { texto: "EXPLICAR", cor: "verde", size: 108 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_duas - 0.4} ate={c.a_motivos - 0.6} linhas={[{ texto: "MANDE DUAS FOTOS:", size: 74 }, { texto: "UM OU DOIS?", cor: "verde", size: 100 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.a_motivos - 0.2} ate={c.a_faz - 1.6} linhas={[{ texto: "ANOTE", size: 96 }, { texto: "OS MOTIVOS", cor: "verde", size: 100 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.a_faz - 1.2} ate={c.d_explicar - 1.4} linhas={[{ texto: "“TANTO FAZ”", size: 92 }, { texto: "TAMBÉM SERVE", cor: "verde", size: 92 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.a_motivos - 0.2} ate={c.a_busca + 0.4} linhas={[{ texto: "ANOTE", size: 96 }, { texto: "OS MOTIVOS", cor: "verde", size: 100 }]} top={270} respiro={20} />
+      <TituloNoir t={t} at={c.a_busca + 0.85} ate={c.d_explicar - 1.4} linhas={[{ texto: "“TANTO FAZ”", size: 92 }, { texto: "TAMBÉM SERVE", cor: "verde", size: 92 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.d_explicar - 1.0} ate={c.cta_quer - 0.2} linhas={[{ texto: "ELE SABIA", size: 92 }, { texto: "ESCOLHER", cor: "verde", size: 116 }]} top={270} respiro={20} />
     </div>
   );

@@ -120,7 +120,7 @@ export const Triagem: React.FC<SceneProps> = ({ t, tl }) => {
   const c = tl.cues;
   const ini = c.a_triagem - 0.65, fim = c.d_prazo - 1.15;
   if (t < ini - 0.05 || t > fim + 0.4) return null;
-  const q = prog(t, c.a_quando - 0.3, 0.3) * (1 - prog(t, c.a_trinta - 1.35, 0.3)), l = prog(t, c.a_trinta - 1.15, 0.35), s = prog(t, c.a_trinta - 0.2, 0.7, ease.inOut), an = prog(t, c.a_ano - 0.2, 0.3), nn = prog(t, c.a_ninguem - 0.3, 0.3);
+  const q = prog(t, c.a_triagem + 0.05, 0.3) * (1 - prog(t, c.a_trinta - 1.35, 0.3)), l = prog(t, c.a_trinta - 1.15, 0.35), s = prog(t, c.a_trinta - 0.2, 0.7, ease.inOut), an = prog(t, c.a_ano - 0.2, 0.3), nn = prog(t, c.a_ninguem - 0.3, 0.3);
   const Y = [90 + 400 * s, 290, 490 - 400 * s];
   return (
     <div style={{ position: "absolute", inset: 0, fontFamily: F.sans, opacity: Math.min(prog(t, ini, 0.25), 1 - prog(t, fim, 0.35)) }}>

@@ -29,7 +29,7 @@ export const Laranja: React.FC<P> = ({ t, tl }) => {
   const on = luz(t, -0.4, c.cta_quer - 0.2, 0.4, 0.45);
   if (on <= 0.001) return null;
   const w = (a: number, b: number) => prog(t, a, 0.35) * (1 - prog(t, b, 0.3));
-  const voo = 1 - prog(t, c.t_encontrada - 0.95, 0.25), mar = w(c.t_encontrada - 0.7, c.v_conversa - 1.0), con = w(c.v_conversa - 0.75, c.a_junte - 0.9), uni = w(c.a_junte - 0.55, c.d_acha - 1.4), fim = prog(t, c.d_acha - 1.05, 0.35);
+  const voo = 1 - prog(t, c.t_encontrada - 0.95, 0.25), mar = w(c.t_encontrada - 0.7, c.v_conversa - 1.0), con = w(c.v_conversa - 0.75, c.a_junte - 0.9), uni = w(c.a_junte - 0.55, c.d_acha - 0.75), fim = prog(t, c.d_acha - 0.6, 0.3);
   const viva = prog(t, c.h_laranja - 0.15, 0.12), pin = prog(t, c.a_fixar - 0.15, 0.2, ease.out), sobe = prog(t, c.a_topo - 0.7, 0.5, ease.inOut), acha = (a: number) => prog(t, a - 0.25, 0.15) * (1 - prog(t, a + 0.75, 0.3));
   return (
     <div style={{ position: "absolute", inset: 0, opacity: on }}>
@@ -71,8 +71,8 @@ export const Laranja: React.FC<P> = ({ t, tl }) => {
       <TituloNoir t={t} at={c.t_encontrada - 0.65} ate={c.v_conversa - 1.0} linhas={[{ texto: "FEITA PARA", size: 88 }, { texto: "SER ACHADA", cor: "verde", size: 104 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.v_conversa - 0.7} ate={c.a_junte - 0.9} linhas={[{ texto: "ESTÁ TUDO LÁ.", size: 88 }, { texto: "MAS ONDE?", cor: "verde", size: 108 }]} top={270} respiro={20} />
       <TituloNoir t={t} at={c.a_junte - 0.5} ate={c.a_fixar - 0.6} linhas={[{ texto: "UMA MENSAGEM", size: 84 }, { texto: "SÓ", cor: "verde", size: 120 }]} top={270} respiro={20} />
-      <TituloNoir t={t} at={c.a_fixar - 0.3} ate={c.d_acha - 1.4} linhas={[{ texto: "FIXADA", size: 92 }, { texto: "NO TOPO", cor: "verde", size: 112 }]} top={250} respiro={20} />
-      <TituloNoir t={t} at={c.d_acha - 1.0} ate={c.cta_quer - 0.2} linhas={[{ texto: "FÁCIL", size: 88 }, { texto: "DE ACHAR", cor: "verde", size: 112 }]} top={250} respiro={20} />
+      <TituloNoir t={t} at={c.a_fixar - 0.3} ate={c.d_acha - 0.8} linhas={[{ texto: "FIXADA", size: 92 }, { texto: "NO TOPO", cor: "verde", size: 112 }]} top={250} respiro={20} />
+      <TituloNoir t={t} at={c.d_acha - 0.35} ate={c.cta_quer - 0.2} linhas={[{ texto: "FÁCIL", size: 88 }, { texto: "DE ACHAR", cor: "verde", size: 112 }]} top={250} respiro={20} />
     </div>
   );
 };

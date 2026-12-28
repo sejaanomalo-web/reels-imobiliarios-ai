@@ -53,7 +53,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
   const t8 = c.p_extensao - 1.5;
   const t9 = c.p_oitavo - 0.35;
   const t10 = c.p_incendio - 1.5;
-  const t11 = c.v_eletrico - 1.2;
+  const t11 = Math.max(c.v_eletrico - 0.7, c.p_incendio + 0.5);
   const t12 = c.v_quarto - 1.2;
   const t13 = c.v_serve - 1.2;
   const t14 = c.a_tres - 0.4;
