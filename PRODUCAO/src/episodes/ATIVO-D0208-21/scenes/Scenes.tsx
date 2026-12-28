@@ -60,18 +60,18 @@ export const makeShots = (tl: Timeline): Shot[] => {
   return [
     {
       id: "1 peça para ele desenhar", a: 0, b: t2, clima: "evento", vin: 0.8, push: 0.015, hits: [c.h_visita, c.h_desenhar], punch: [{ at: c.h_visita, s: 1.03 }, { at: c.h_desenhar, s: 1.03 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={0.4 + 1.8 * prog(t, 0.2, 2.6, ease.linear)} m t={t} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={CLI} seed={2} humor="feliz" olhar={0} braco={150} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={0.4 + 1.8 * prog(t, 0.2, 2.6, ease.linear)} m t={t} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={CLI} seed={2} humor="feliz" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={-0.0 + 0.02} texto="PEÇA PARA ELE DESENHAR" cor="green" size={52} />,
       flash: c.h_visita - 0.05,
     },
     {
       id: "2 guardanapo e caneta", a: t2, b: t3, clima: "neutra", vin: 0.8, push: 0.015, hits: [c.t_guardanapo], punch: [{ at: c.t_guardanapo, s: 1.04 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Kit /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={150} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Kit /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t2 + 0.02} texto="SÓ PRECISA DISSO" size={62} />,
     },
     {
       id: "3 sem régua", a: t3, b: t4, clima: "neutra", vin: 0.8, push: 0.015, hits: [c.t_regua], punch: [{ at: c.t_regua, s: 1.05 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Regua p={prog(t, c.t_regua - 0.15, 0.25)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={gesto(t, t3, 12, 150)} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Regua p={prog(t, c.t_regua - 0.15, 0.25)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={gesto(t, t3, 12, 150)} /></>),
       selo: (t) => <Selo t={t} at={t3 + 0.02} texto="SEM RÉGUA" size={64} />,
     },
     {
@@ -81,32 +81,32 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "5 e desenha", a: t5, b: t6, clima: "evento", vin: 0.8, push: 0.015, hits: [c.t_desenhar], punch: [{ at: c.t_desenhar, s: 1.03 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={0.2 + 1.2 * prog(t, t5, 1.6, ease.linear)} m t={t} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={CLI} seed={2} humor="neutro" olhar={0} braco={130} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={0.2 + 1.2 * prog(t, t5, 1.6, ease.linear)} m t={t} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={CLI} seed={2} humor="neutro" olhar={0} braco={130} /></>),
       selo: (t) => <Selo t={t} at={t5 + 0.02} texto="E VAI DESENHAR" cor="green" size={62} />,
     },
     {
       id: "6 o que faz primeiro", a: t6, b: t7, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.p_primeiro], punch: [{ at: c.p_primeiro, s: 1.04 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0} braco={150} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t6 + 0.02} texto="O QUE VEM PRIMEIRO" size={58} />,
     },
     {
       id: "7 grande demais", a: t7, b: t8, clima: "evento", vin: 0.8, push: 0.015, hits: [c.p_grande, c.p_varanda], punch: [{ at: c.p_grande, s: 1.02 }, { at: c.p_varanda, s: 1.02 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={1 + 2 * prog(t, c.p_grande - 0.5, 1.6, ease.linear)} v={prog(t, c.p_varanda - 0.25, 0.25)} m={t < c.p_varanda - 0.3} t={t} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0} braco={150} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={1 + 2 * prog(t, c.p_grande - 0.5, 1.6, ease.linear)} v={prog(t, c.p_varanda - 0.25, 0.25)} m={t < c.p_grande + 0.2} t={t} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t7 + 0.02} texto="O QUE SAI GRANDE" cor="green" size={60} />,
     },
     {
       id: "8 o quarto sumiu", a: t8, b: t9, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.v_esqueceu, c.v_sumiu], punch: [{ at: c.v_esqueceu, s: 1.03 }, { at: c.v_sumiu, s: 1.03 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={3} q={prog(t, c.v_sumiu - 0.35, 0.2)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0} braco={130} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={3} q={prog(t, c.v_sumiu - 0.35, 0.2)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0} braco={130} /></>),
       selo: (t) => <Selo t={t} at={t8 + 0.02} texto="O QUE ELE ESQUECEU" cor="red" size={58} />,
     },
     {
       id: "9 por onde começar", a: t9, b: t10, clima: "solucao", vin: 0.8, push: 0.015, hits: [c.a_comecar], punch: [{ at: c.a_comecar, s: 1.05 }],
-      svg: (t) => (<><Pop t={t} at={t9} x={540} y={610}><g transform="scale(0.98)"><Cartao k="COMECE AQUI" on={true} s={96} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={1.0} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={150} /></>),
+      svg: (t) => (<><Pop t={t} at={t9} x={540} y={610}><g transform="scale(0.98)"><Cartao k="COMECE AQUI" on={true} s={86} /></g></Pop><Personagem t={t} x={540} y={FLOOR} s={1.0} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t9 + 0.02} texto="VOCÊ JÁ SABE" cor="green" size={64} />,
     },
     {
       id: "10 o que ficou grande", a: t10, b: t11, clima: "solucao", vin: 0.8, push: 0.015, hits: [c.a_grande], punch: [{ at: c.a_grande, s: 1.04 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={3} v={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={150} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={3} v={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t10 + 0.02} texto="O QUE FICOU GRANDE" cor="green" size={58} />,
     },
     {
@@ -116,7 +116,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "12 o que sumiu", a: t12, b: t13, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.a_sumiu], punch: [{ at: c.a_sumiu, s: 1.04 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={3} q={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0} braco={150} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={3} q={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="neutro" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t12 + 0.02} texto="DEPOIS, O QUE SUMIU" size={58} />,
     },
     {
@@ -126,12 +126,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "14 deixe com ele", a: t14, b: t15, clima: "ganho", vin: 0.8, push: 0.015, hits: [c.a_deixe + 0.7], punch: [{ at: c.a_deixe + 0.7, s: 1.04 }],
-      svg: (t) => (<><g transform="translate(540 630)"><Guard n={4} v={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={CLI} seed={2} humor="feliz" olhar={0} braco={160} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Guard n={4} v={1} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={CLI} seed={2} humor="feliz" olhar={0} braco={160} /></>),
       selo: (t) => <Selo t={t} at={t14 + 0.02} texto="DEIXE COM ELE" cor="green" size={64} />,
     },
     {
       id: "15 medidas e vontade", a: t15, b: tFim, clima: "ganho", vin: 0.74, push: 0.015, hits: [c.d_medidas, c.d_vontade], punch: [{ at: c.d_medidas, s: 1.02 }, { at: c.d_vontade, s: 1.02 }],
-      svg: (t) => (<><Holofote x={540} chao={FLOOR} w={960} cor={aa(1)} p={0.75} /><g transform="translate(540 630)"><Dois2 a={prog(t, c.d_vontade - 0.3, 0.2)} /></g><Personagem t={t} x={330} y={FLOOR} s={0.92} v={CLI} seed={2} humor="feliz" olhar={0.6} braco={160} /><Personagem t={t} x={750} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={-0.6} braco={150} /></>),
+      svg: (t) => (<><Holofote x={540} chao={FLOOR} w={960} cor={aa(1)} p={0.75} /><g transform="translate(540 648)"><Dois2 a={prog(t, c.d_vontade - 0.3, 0.2)} /></g><Personagem t={t} x={330} y={FLOOR} s={0.92} v={CLI} seed={2} humor="feliz" olhar={0.6} braco={160} /><Personagem t={t} x={750} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={-0.6} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t15 + 0.02} texto="ANÚNCIO E DESENHO" cor="green" size={58} />,
     },
   ];
