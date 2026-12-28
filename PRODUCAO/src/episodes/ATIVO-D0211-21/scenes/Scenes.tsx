@@ -61,7 +61,7 @@ export const makeShots = (tl: Timeline): Shot[] => {
   return [
     {
       id: "1 trinta segundos", a: 0, b: t2, clima: "evento", vin: 0.8, push: 0.015, hits: [c.h_trinta], punch: [{ at: c.h_trinta, s: 1.03 }],
-      svg: (t) => (<><g transform="translate(540 620)"><Rel s={30 - 4 * prog(t, 0, 2.2, ease.linear)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0} fala braco={150} /></>),
+      svg: (t) => (<><g transform="translate(540 655)"><Rel s={30 - 4 * prog(t, 0, 2.2, ease.linear)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0} fala braco={150} /></>),
       selo: (t) => <Selo t={t} at={-0.0 + 0.02} texto="30 SEGUNDOS" cor="green" size={72} />,
       flash: c.h_trinta - 0.05,
     },
@@ -72,12 +72,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "3 procura", a: t3, b: t4, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.t_conversa, c.t_galeria, c.t_caderno], punch: [{ at: c.t_conversa, s: 1.02 }, { at: c.t_galeria, s: 1.02 }, { at: c.t_caderno, s: 1.02 }],
-      svg: (t) => (<><g transform="translate(540 648)"><Procura n={(t > c.t_conversa - 0.3 ? 1 : 0) + (t > c.t_galeria - 0.25 ? 1 : 0) + (t > c.t_caderno - 0.25 ? 1 : 0)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0} braco={gesto(t, t3, 12, 150)} /></>),
+      svg: (t) => (<><g transform="translate(540 648)"><Procura n={(t > c.t_conversa - 0.9 ? 1 : 0) + (t > c.t_galeria - 0.25 ? 1 : 0) + (t > c.t_caderno - 0.25 ? 1 : 0)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="espanto" olhar={0} braco={gesto(t, t3, 12, 150)} /></>),
       selo: (t) => <Selo t={t} at={t3 + 0.02} texto="VALENDO!" size={76} />,
     },
     {
       id: "4 acabou", a: t4, b: t5, clima: "conflito", vin: 0.8, push: 0.015, hits: [c.t_acabou], punch: [{ at: c.t_acabou, s: 1.04 }],
-      svg: (t) => (<><g transform="translate(540 620)"><Rel s={0} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} braco={30} /></>),
+      svg: (t) => (<><g transform="translate(540 655)"><Rel s={0} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} braco={30} /></>),
       selo: (t) => <Selo t={t} at={t4 + 0.02} texto="ACABOU O TEMPO" cor="red" size={66} />,
     },
     {
@@ -117,12 +117,12 @@ export const makeShots = (tl: Timeline): Shot[] => {
     },
     {
       id: "12 não acha", a: t12, b: t13, clima: "conflito", vin: 0.8, push: 0.015, hits: [c.d_acha], punch: [{ at: c.d_acha, s: 1.05 }],
-      svg: (t) => (<><g transform="translate(540 620)"><Rel s={0} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} braco={30} /></>),
+      svg: (t) => (<><g transform="translate(540 655)"><Rel s={0} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="triste" olhar={0} braco={30} /></>),
       selo: (t) => <Selo t={t} at={t12 + 0.02} texto="SE VOCÊ NÃO ACHA" cor="red" size={62} />,
     },
     {
       id: "13 como se não tivesse", a: t13, b: tFim, clima: "ganho", vin: 0.74, push: 0.015, hits: [c.d_tivesse], punch: [{ at: c.d_tivesse, s: 1.03 }],
-      svg: (t) => (<><Holofote x={540} chao={FLOOR} w={960} cor={aa(1)} p={0.75} /><g transform="translate(540 620)"><Rel s={23} ok /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={160} /></>),
+      svg: (t) => (<><Holofote x={540} chao={FLOOR} w={960} cor={aa(1)} p={0.75} /><g transform="translate(540 655)"><Rel s={23} ok /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.A} seed={3} acentos={ac} humor="feliz" olhar={0} braco={160} /></>),
       selo: (t) => <Selo t={t} at={t13 + 0.02} texto="ACHOU EM 7 SEGUNDOS" cor="green" size={58} />,
     },
   ];
