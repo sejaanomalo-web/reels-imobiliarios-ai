@@ -33,7 +33,7 @@ export const Veneza: React.FC<SceneProps> = ({ t, tl }) => {
   const mg = prog(t, c.v_piso - 1.1, 0.6, ease.linear);
   if (mg >= 1) return null;
   const m = mergulho(mg, CARD, TELA), card = prog(t, c.v_piso - 1.45, 0.25);
-  const ig = 1 - prog(t, c.t_veneza - 0.5, 0.3), obra = prog(t, c.t_veneza - 0.2, 0.35) * (1 - prog(t, c.p_apodreceu - 1.3, 0.3)), mad = prog(t, c.p_apodreceu - 1.0, 0.35) * (1 - prog(t, c.v_fotografa - 1.4, 0.3)), foto = prog(t, c.v_fotografa - 1.1, 0.35);
+  const ig = 1 - prog(t, c.t_veneza - 0.12, 0.25), obra = prog(t, c.t_veneza - 0.12, 0.25) * (1 - prog(t, c.p_apodreceu - 1.3, 0.3)), mad = prog(t, c.p_apodreceu - 1.0, 0.35) * (1 - prog(t, c.v_fotografa - 1.4, 0.3)), foto = prog(t, c.v_fotografa - 1.1, 0.35);
   const lm = prog(t, c.t_lama - 0.4, 0.4), tr = prog(t, c.t_enfiaram, 2.6, ease.linear), pe = prog(t, c.t_pedra - 0.5, 0.35, ease.out), ci = prog(t, c.t_cidade - 0.6, 0.6), ox = prog(t, c.p_oxigenio - 0.4, 0.3), an = prog(t, c.p_devagar - 0.3, 1.6, ease.linear);
   return (
     <div style={{ position: "absolute", inset: 0, fontFamily: F.sans }}>
@@ -41,7 +41,7 @@ export const Veneza: React.FC<SceneProps> = ({ t, tl }) => {
         <Prancha top={TOP} h={900}><g transform={m.transform} opacity={m.opacity}>
           <g opacity={m.outros * (1 - 0.94 * card)}>
             {ig > 0.01 ? <g opacity={ig}><g transform="translate(540 430)"><Igreja p={prog(t, -0.4, 0.6)} /></g><path d="M80 440 H1000" stroke={C.muted} strokeWidth={9} /><Troncos x={300} y={458} w={480} h={150} n={19} p={prog(t, 0.5, 1.5, ease.linear)} /><Troncos x={300} y={600} w={480} h={110} n={19} p={prog(t, 1.2, 1.5, ease.linear)} /><Tt x={540} y={782} s={70} cor={A.hex} o={prog(t, 1.4, 0.3)}>+ de 1 milhão</Tt></g> : null}
-            {obra > 0.01 ? <g opacity={obra}><rect x={90} y={420} width={900} height={340} fill="#59606E" opacity={0.45 * lm} /><path d="M90 420 H990" stroke={C.muted} strokeWidth={9} /><Tt x={210} y={730} s={56} cor={C.text} o={lm}>lama</Tt><Troncos x={130} y={440} w={820} h={230} n={24} p={tr} />
+            {obra > 0.01 ? <g opacity={obra}><rect x={90} y={420} width={900} height={340} fill="#59606E" opacity={0.3 + 0.2 * lm} /><g opacity={0.28 * (1 - ci) * (1 - pe)} transform="translate(540 414) scale(0.78)"><Igreja /></g><path d="M90 420 H990" stroke={C.muted} strokeWidth={9} /><Tt x={210} y={730} s={56} cor={C.text} o={lm}>lama</Tt><Troncos x={130} y={440} w={820} h={230} n={24} p={tr} />
               {pe > 0.01 ? <rect x={110} y={376 - 40 * (1 - pe)} width={860} height={52} rx={6} fill={C.text} opacity={pe} /> : null}{pe > 0.5 ? <Tt x={540} y={416} s={44} cor={DS.cor.fundo.base}>pedra</Tt> : null}
               <g opacity={ci}><g transform="translate(540 370) scale(0.72)"><Igreja p={ci} /></g><Tr d="M130 370 V230 H230 V190 H330 V370 M230 230 V370 M750 370 V200 H850 V250 H950 V370 M850 250 V370" p={ci} cor={C.text} w={10} fill={ESC} /><path d="M170 270 V300 M280 230 V260 M280 290 V320 M800 240 V270 M800 300 V330 M900 290 V320" {...LJ} stroke={C.muted} strokeWidth={10} /></g></g> : null}
             {mad > 0.01 ? <g opacity={mad}><rect x={90} y={190} width={900} height={190} fill="#3A4A60" opacity={0.55} /><rect x={90} y={380} width={900} height={330} fill="#59606E" opacity={0.45} /><path d="M90 190 q56 -22 112 0 t112 0 t112 0 t112 0 t112 0 t112 0 t112 0 t112 0" {...LJ} stroke={C.text} strokeWidth={9} /><Tt x={230} y={306} s={60}>água</Tt><Tt x={225} y={670} s={60}>lama</Tt><Troncos x={400} y={240} w={300} h={420} n={4} p={1} cor={C.text} />
@@ -51,8 +51,8 @@ export const Veneza: React.FC<SceneProps> = ({ t, tl }) => {
           <g opacity={card}><rect x={CARD.x} y={CARD.y} width={CARD.w} height={CARD.h} rx={18} fill={ESC} stroke={C.warn} strokeWidth={9} /><Tt x={540} y={688} s={62} cor={C.text}>seu imóvel</Tt></g>
         </g></Prancha>
       </Camera>
-      <TituloFolha p={prog(t, -0.4, 0.4) * (1 - prog(t, c.t_veneza - 0.5, 0.2))} size={58}>EM CIMA <G>DE TRONCOS</G></TituloFolha>
-      <TituloFolha p={prog(t, c.t_veneza - 0.2, 0.3) * (1 - prog(t, c.p_apodreceu - 1.3, 0.2))} size={58}>VENEZA, <G>POR BAIXO</G></TituloFolha>
+      <TituloFolha p={prog(t, -0.4, 0.4) * (1 - prog(t, c.t_veneza - 0.25, 0.2))} size={58}>EM CIMA <G>DE TRONCOS</G></TituloFolha>
+      <TituloFolha p={prog(t, c.t_veneza - 0.03, 0.25) * (1 - prog(t, c.p_apodreceu - 1.3, 0.2))} size={58}>VENEZA, <G>POR BAIXO</G></TituloFolha>
       <TituloFolha p={prog(t, c.p_apodreceu - 1.0, 0.3) * (1 - prog(t, c.v_fotografa - 1.4, 0.2))} size={58}>ESTRAGA, MAS <G>DEVAGAR</G></TituloFolha>
       <TituloFolha p={prog(t, c.v_fotografa - 1.1, 0.3) * (1 - prog(t, c.v_piso - 1.4, 0.2))} size={58}>NA FOTO, <G>SÓ A IGREJA</G></TituloFolha>
     </div>
