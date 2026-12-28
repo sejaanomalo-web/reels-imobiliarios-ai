@@ -1,0 +1,578 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0213-18",
+ "lote": "D0213",
+ "title": "O templo cortado em mil pedaços",
+ "outputDir": "ATIVO_D0213_18",
+ "deliverables": {
+  "final": "ATIVO_D0213_18_FINAL.mp4",
+  "narration": "ATIVO_D0213_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0213_18_legendas.srt",
+  "cover": "ATIVO_D0213_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-13/ATIVO-D0213-18_o_templo_cortado_em_mil_pedacos.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Um templo de três mil anos foi cortado em mais de mil pedaços. De propósito.",
+   "caption": "Um *templo* de | três mil anos | foi *cortado* em | mais de mil | pedaços. | De *propósito.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "represa",
+   "text": "Uma represa ia encher o vale do Nilo. Abu Simbel ficaria debaixo da água.",
+   "caption": "Uma *represa* ia | encher o vale | do Nilo. | Abu Simbel ficaria | debaixo da *água.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "remontar",
+   "text": "Nos anos sessenta, uma equipe cortou, numerou e remontou tudo, sessenta e cinco metros mais alto.",
+   "caption": "Nos anos sessenta, | uma equipe *cortou,* | *numerou* e *remontou* | tudo, | sessenta e cinco | metros mais *alto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "E manteve o principal: duas vezes por ano, o sol ainda entra até o fundo.",
+   "caption": "E manteve o | *principal:* | duas vezes por | ano, | o *sol* ainda | entra até o | *fundo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "A compra do seu cliente também pode precisar mudar. O banco aprovou menos, ou o bairro ficou caro. Separe as peças com ele: a vaga, a varanda, a escola perto, o segundo quarto. Qual pode ir embora? E qual não pode? Essa é o sol dele.",
+   "caption": "A *compra* do | seu cliente também | pode precisar mudar. | O *banco* aprovou | menos, | ou o *bairro* | ficou caro. | Separe as *peças* | com ele: | a *vaga,* | a *varanda,* | a *escola* perto, | o *segundo* quarto. | Qual pode ir | *embora?* | E qual não | pode? | Essa é o | *sol* dele.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Mude o bairro. Mude o tamanho. Só não mexa no sol.",
+   "caption": "Mude o *bairro.* | Mude o *tamanho.* | Só não mexa | no *sol.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "represa": 0.35,
+  "remontar": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_templo": {
+   "seg": "s1",
+   "word": "templo",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_cortado": {
+   "seg": "s1",
+   "word": "cortado",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_proposito": {
+   "seg": "s1",
+   "word": "propósito",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_represa": {
+   "seg": "s2",
+   "word": "represa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_agua": {
+   "seg": "s2",
+   "word": "água",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cortou": {
+   "seg": "s3",
+   "word": "cortou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_numerou": {
+   "seg": "s3",
+   "word": "numerou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_remontou": {
+   "seg": "s3",
+   "word": "remontou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_alto": {
+   "seg": "s3",
+   "word": "alto",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_principal": {
+   "seg": "s4",
+   "word": "principal",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_sol": {
+   "seg": "s4",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_fundo": {
+   "seg": "s4",
+   "word": "fundo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_compra": {
+   "seg": "s5",
+   "word": "compra",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_banco": {
+   "seg": "s5",
+   "word": "banco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bairro": {
+   "seg": "s5",
+   "word": "bairro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pecas": {
+   "seg": "s5",
+   "word": "peças",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vaga": {
+   "seg": "s5",
+   "word": "vaga",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_varanda": {
+   "seg": "s5",
+   "word": "varanda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escola": {
+   "seg": "s5",
+   "word": "escola",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_segundo": {
+   "seg": "s5",
+   "word": "segundo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_embora": {
+   "seg": "s5",
+   "word": "embora",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sol": {
+   "seg": "s5",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_bairro": {
+   "seg": "s6",
+   "word": "bairro",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_tamanho": {
+   "seg": "s6",
+   "word": "tamanho",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_sol": {
+   "seg": "s6",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_templo",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_proposito",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_agua",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_numerou",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_alto",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_principal",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_sol",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_compra",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_bairro",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_vaga",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_escola",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_embora",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_bairro",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_sol",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_cortado",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_principal",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_bairro",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "UNESCO e National Geographic sobre o salvamento dos templos da Núbia; o total de blocos varia entre 1.035 e 1.042 conforme o autor.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: cortes, numeração e cota são a própria história do templo.",
+  "justificativaHorario": "18h: história grande para o fim da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-02-13",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-02-13.json"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0"
+}

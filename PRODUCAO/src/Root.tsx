@@ -1000,6 +1000,26 @@ import { D0211_15, timeline as d0211_15 } from "./episodes/ATIVO-D0211-15/Episod
 import { D0211_15Cover } from "./episodes/ATIVO-D0211-15/Cover";
 import { D0211_18, timeline as d0211_18 } from "./episodes/ATIVO-D0211-18/Episode";
 import { D0211_18Cover } from "./episodes/ATIVO-D0211-18/Cover";
+import { D0212_10, timeline as d0212_10 } from "./episodes/ATIVO-D0212-10/Episode";
+import { D0212_10Cover } from "./episodes/ATIVO-D0212-10/Cover";
+import { D0212_12, timeline as d0212_12 } from "./episodes/ATIVO-D0212-12/Episode";
+import { D0212_12Cover } from "./episodes/ATIVO-D0212-12/Cover";
+import { D0212_15, timeline as d0212_15 } from "./episodes/ATIVO-D0212-15/Episode";
+import { D0212_15Cover } from "./episodes/ATIVO-D0212-15/Cover";
+import { D0212_18, timeline as d0212_18 } from "./episodes/ATIVO-D0212-18/Episode";
+import { D0212_18Cover } from "./episodes/ATIVO-D0212-18/Cover";
+import { D0212_21, timeline as d0212_21 } from "./episodes/ATIVO-D0212-21/Episode";
+import { D0212_21Cover } from "./episodes/ATIVO-D0212-21/Cover";
+import { D0213_10, timeline as d0213_10 } from "./episodes/ATIVO-D0213-10/Episode";
+import { D0213_10Cover } from "./episodes/ATIVO-D0213-10/Cover";
+import { D0213_12, timeline as d0213_12 } from "./episodes/ATIVO-D0213-12/Episode";
+import { D0213_12Cover } from "./episodes/ATIVO-D0213-12/Cover";
+import { D0213_15, timeline as d0213_15 } from "./episodes/ATIVO-D0213-15/Episode";
+import { D0213_15Cover } from "./episodes/ATIVO-D0213-15/Cover";
+import { D0213_18, timeline as d0213_18 } from "./episodes/ATIVO-D0213-18/Episode";
+import { D0213_18Cover } from "./episodes/ATIVO-D0213-18/Cover";
+import { D0213_21, timeline as d0213_21 } from "./episodes/ATIVO-D0213-21/Episode";
+import { D0213_21Cover } from "./episodes/ATIVO-D0213-21/Cover";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -2014,6 +2034,26 @@ export const RemotionRoot: React.FC = () => (
       <Still id="ATIVO-D1231-21-Capa" component={D1231_21Cover} width={VIDEO.width} height={VIDEO.height} />
       <Composition id="ATIVO-D1230-08" component={D1230_08} width={VIDEO.width} height={VIDEO.height} fps={d1230_08.fps} durationInFrames={d1230_08.durationInFrames} defaultProps={{ withAudio: true }} />
       <Still id="ATIVO-D1230-08-Capa" component={D1230_08Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0213-21" component={D0213_21} width={VIDEO.width} height={VIDEO.height} fps={d0213_21.fps} durationInFrames={d0213_21.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0213-21-Capa" component={D0213_21Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0213-18" component={D0213_18} width={VIDEO.width} height={VIDEO.height} fps={d0213_18.fps} durationInFrames={d0213_18.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0213-18-Capa" component={D0213_18Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0213-15" component={D0213_15} width={VIDEO.width} height={VIDEO.height} fps={d0213_15.fps} durationInFrames={d0213_15.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0213-15-Capa" component={D0213_15Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0213-12" component={D0213_12} width={VIDEO.width} height={VIDEO.height} fps={d0213_12.fps} durationInFrames={d0213_12.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0213-12-Capa" component={D0213_12Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0213-10" component={D0213_10} width={VIDEO.width} height={VIDEO.height} fps={d0213_10.fps} durationInFrames={d0213_10.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0213-10-Capa" component={D0213_10Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0212-21" component={D0212_21} width={VIDEO.width} height={VIDEO.height} fps={d0212_21.fps} durationInFrames={d0212_21.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0212-21-Capa" component={D0212_21Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0212-18" component={D0212_18} width={VIDEO.width} height={VIDEO.height} fps={d0212_18.fps} durationInFrames={d0212_18.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0212-18-Capa" component={D0212_18Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0212-15" component={D0212_15} width={VIDEO.width} height={VIDEO.height} fps={d0212_15.fps} durationInFrames={d0212_15.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0212-15-Capa" component={D0212_15Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0212-12" component={D0212_12} width={VIDEO.width} height={VIDEO.height} fps={d0212_12.fps} durationInFrames={d0212_12.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0212-12-Capa" component={D0212_12Cover} width={VIDEO.width} height={VIDEO.height} />
+      <Composition id="ATIVO-D0212-10" component={D0212_10} width={VIDEO.width} height={VIDEO.height} fps={d0212_10.fps} durationInFrames={d0212_10.durationInFrames} defaultProps={{ withAudio: true }} />
+      <Still id="ATIVO-D0212-10-Capa" component={D0212_10Cover} width={VIDEO.width} height={VIDEO.height} />
       <Composition id="ATIVO-D0211-18" component={D0211_18} width={VIDEO.width} height={VIDEO.height} fps={d0211_18.fps} durationInFrames={d0211_18.durationInFrames} defaultProps={{ withAudio: true }} />
       <Still id="ATIVO-D0211-18-Capa" component={D0211_18Cover} width={VIDEO.width} height={VIDEO.height} />
       <Composition id="ATIVO-D0211-15" component={D0211_15} width={VIDEO.width} height={VIDEO.height} fps={d0211_15.fps} durationInFrames={d0211_15.durationInFrames} defaultProps={{ withAudio: true }} />
