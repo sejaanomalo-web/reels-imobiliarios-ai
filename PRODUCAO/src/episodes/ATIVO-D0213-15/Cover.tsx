@@ -12,7 +12,7 @@ export const D0213_15Cover: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#050505", fontFamily: F.sans }}>
     <FundoNoir t={2} quente={0.6} verde={0.3} />
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-      <g transform="translate(540 1040) scale(1.65)"><Tec k={0} um={1} /></g>
+      <g transform="translate(540 980) scale(1.45)"><Tec k={0} um={1} /></g>
     </svg>
     <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", textShadow: SOMBRA }}>
       <div style={{ fontWeight: 800, fontSize: 80, lineHeight: 1.0, letterSpacing: "-0.03em", color: C.text }}>Por que o um</div>

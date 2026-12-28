@@ -1,0 +1,524 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0214-21",
+ "lote": "D0214",
+ "title": "O cliente preferido",
+ "outputDir": "ATIVO_D0214_21",
+ "deliverables": {
+  "final": "ATIVO_D0214_21_FINAL.mp4",
+  "narration": "ATIVO_D0214_21_NARRACAO.wav",
+  "subtitles": "ATIVO_D0214_21_legendas.srt",
+  "cover": "ATIVO_D0214_21_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-14/ATIVO-D0214-21_o_cliente_preferido.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Você tem um cliente preferido. E os outros percebem.",
+   "caption": "Você tem um | cliente *preferido.* | E os outros | *percebem.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "preferido",
+   "text": "Para ele, você responde em dois minutos. Manda áudio rindo. Sabe até o nome do cachorro.",
+   "caption": "Para ele, | você responde em | dois *minutos.* | Manda *áudio* rindo. | Sabe até o | nome do *cachorro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "outro",
+   "text": "Para o outro, é uma frase: vou ver e te falo. E passa um dia. Passam três.",
+   "caption": "Para o outro, | é uma *frase:* | vou ver e | te falo. | E passa um | *dia.* | Passam *três.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Os dois querem comprar um imóvel. Quem mudou foi você.",
+   "caption": "Os dois querem | *comprar* um imóvel. | Quem *mudou* foi | você.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Hoje, escreva três coisas que você faz só para o preferido. Pode ser a resposta rápida, a pergunta sobre a família, a foto que você tirou pensando nele. Agora escolha o cliente que te dá mais preguiça. Amanhã cedo, faça uma dessas três por ele.",
+   "caption": "Hoje, | *escreva* três coisas | que você faz | só para o | preferido. | Pode ser a | resposta *rápida,* | a pergunta sobre | a *família,* | a *foto* que | você tirou pensando | nele. | Agora escolha o | cliente que te | dá mais *preguiça.* | Amanhã *cedo,* | faça uma dessas | três por ele.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Talvez o cliente difícil só nunca tenha sido o preferido de alguém.",
+   "caption": "Talvez o cliente | *difícil* só nunca | tenha sido o | preferido de *alguém.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "preferido": 0.35,
+  "outro": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_preferido": {
+   "seg": "s1",
+   "word": "preferido",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_percebem": {
+   "seg": "s1",
+   "word": "percebem",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_minutos": {
+   "seg": "s2",
+   "word": "minutos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_audio": {
+   "seg": "s2",
+   "word": "áudio",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cachorro": {
+   "seg": "s2",
+   "word": "cachorro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_frase": {
+   "seg": "s3",
+   "word": "frase",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dia": {
+   "seg": "s3",
+   "word": "dia",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_tres": {
+   "seg": "s3",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_comprar": {
+   "seg": "s4",
+   "word": "comprar",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_mudou": {
+   "seg": "s4",
+   "word": "mudou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escreva": {
+   "seg": "s5",
+   "word": "escreva",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_rapida": {
+   "seg": "s5",
+   "word": "rápida",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_familia": {
+   "seg": "s5",
+   "word": "família",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_foto": {
+   "seg": "s5",
+   "word": "foto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_preguica": {
+   "seg": "s5",
+   "word": "preguiça",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cedo": {
+   "seg": "s5",
+   "word": "cedo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_dificil": {
+   "seg": "s6",
+   "word": "difícil",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_alguem": {
+   "seg": "s6",
+   "word": "alguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_preferido",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_minutos",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_cachorro",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_dia",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_comprar",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_mudou",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_escreva",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_familia",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_preguica",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_dificil",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_percebem",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_comprar",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_dificil",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T02.",
+  "trilhaPlanejada": "T02"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "Exercício autoral. Sem dado estatístico.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "cartoon: susto na chuva e cara de culpa pedem personagem.",
+  "justificativaHorario": "21h: reflexão curta para começar a semana.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cliente em 21/12). arco emocional.",
+  "data": "2027-02-14",
+  "slot": "21:00",
+  "arquivo": "PRODUCAO/grade/2027-02-14.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
