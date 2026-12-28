@@ -7,7 +7,7 @@
 - **Modelo audiovisual:** **Planta técnica** (elevação do palácio de vidro de Londres em arcos; dentro, três novidades em linha, MÁQUINA, JOIA, TELESCÓPIO, e no canto uma porta com fila; a fila cresce; moeda; quatro itens, ASSENTO LIMPO, TOALHA, PENTE, ENGRAXATE; virada: todos os visitantes viram para a porta; método: planta da tarde com três casas numa linha, sol e relógio; três paradas acesas, ÁGUA, BANHEIRO, CADEIRA; final: cliente que olha a sala em vez do relógio).
 - **Proposta:** na Grande Exposição de 1851, em Londres, centenas de milhares de pessoas pagaram um pêni para usar o banheiro de George Jennings; o conforto básico vem antes da novidade; numa tarde de visitas, oferecer água, banheiro e um lugar para sentar.
 - **Recompensa:** as perguntas do começo do roteiro e os três itens: água no carro, banheiro que funciona e onde sentar.
-- **Fontes e limitações:** The National Archives (Reino Unido) e Historic England, consultados em 28/12/2026: banheiros pagos de George Jennings na exposição de 1851; o número de pagantes varia entre as fontes, de 675 mil a 827 mil.
+- **Fontes e limitações:** Texto do National Archives sobre desenho de vasos sanitários e página Spending a penny, do Historic England. Pagantes: entre 675 mil e 827 mil, conforme o autor.
 
 ## GANCHOS (etapa 04 + script-creator 02 — 3 mecanismos, teste dos 4 erros e contrafactuais)
 | # | Mecanismo | FALA | Primeiro quadro | Pergunta implícita | Risco / teste dos 4 erros |
@@ -75,7 +75,7 @@ Os números variam de 675 mil a 827 mil pagantes, conforme a fonte. Em qualquer 
 
 Dizem que a expressão inglesa to spend a penny, gastar um pêni, vem dessa cobrança.
 
-Em imóvel vazio, confira se a água está ligada antes de oferecer o banheiro. Descobrir na hora é pior.
+Em imóvel vazio, confira se a água está ligada antes de oferecer o banheiro. Descobrir na hora, com o cliente esperando, é bem pior.
 
 Com criança pequena, idoso ou gestante, pergunte antes de sair do escritório. A pergunta feita cedo não constrange ninguém.
 

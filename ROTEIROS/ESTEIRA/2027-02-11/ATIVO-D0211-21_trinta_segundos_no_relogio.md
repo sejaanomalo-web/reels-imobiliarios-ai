@@ -71,7 +71,7 @@ TRILHA: SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cli
 ```
 📲 Comente "SISTEMA" e conheça uma solução personalizada para organizar seus imóveis, leads e atendimentos.
 
-Faça de verdade, com o relógio do celular. Quem só imagina o teste sempre passa.
+Faça de verdade, com o relógio do celular. Quem só imagina o teste sempre passa. Quem liga o relógio descobre onde trava.
 
 O lugar pode ser uma planilha, um caderno ou um sistema. O que importa é ser um só e abrir rápido.
 
