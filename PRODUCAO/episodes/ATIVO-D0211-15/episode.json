@@ -1,0 +1,521 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0211-15",
+ "lote": "D0211",
+ "title": "A mesinha da pizza",
+ "outputDir": "ATIVO_D0211_15",
+ "deliverables": {
+  "final": "ATIVO_D0211_15_FINAL.mp4",
+  "narration": "ATIVO_D0211_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0211_15_legendas.srt",
+  "cover": "ATIVO_D0211_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-11/ATIVO-D0211-15_a_mesinha_da_pizza.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Aquela mesinha no meio da pizza tem inventora e tem patente.",
+   "caption": "Aquela *mesinha* no | meio da pizza | tem inventora e | tem *patente.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "tampa",
+   "text": "Carmela Vitale, Nova York, 1985. O vapor amolecia a caixa, a tampa cedia e grudava no queijo.",
+   "caption": "*Carmela* Vitale, | Nova York, | 1985. | O *vapor* amolecia | a caixa, | a tampa cedia | e *grudava* no | queijo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "pernas",
+   "text": "Três perninhas de plástico resolveram. A pizza continuou igual. Mudou o que a pessoa via quando abria.",
+   "caption": "Três *perninhas* de | plástico resolveram. | A pizza continuou | *igual.* | Mudou o que | a pessoa via | quando *abria.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "E o imóvel que você manda? Como ele chega na tela do cliente?",
+   "caption": "E o *imóvel* | que você manda? | Como ele chega | na *tela* do | cliente?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Faça o teste: mande primeiro para você mesmo e abra no celular. A foto veio cortada? O link caiu numa página de login? Chegaram quinze arquivos sem nome? Arrume e teste outra vez. Só depois, envie para ele.",
+   "caption": "Faça o *teste:* | mande primeiro para | você *mesmo* e | abra no celular. | A foto veio | *cortada?* | O link caiu | numa página de | *login?* | Chegaram *quinze* arquivos | sem nome? | *Arrume* e *teste* | outra vez. | Só depois, | *envie* para ele.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Sair bonito não basta. Tem que chegar inteiro.",
+   "caption": "Sair *bonito* não | basta. | Tem que chegar | *inteiro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "tampa": 0.35,
+  "pernas": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_mesinha": {
+   "seg": "s1",
+   "word": "mesinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_patente": {
+   "seg": "s1",
+   "word": "patente",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_carmela": {
+   "seg": "s2",
+   "word": "Carmela",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vapor": {
+   "seg": "s2",
+   "word": "vapor",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_grudava": {
+   "seg": "s2",
+   "word": "grudava",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_perninhas": {
+   "seg": "s3",
+   "word": "perninhas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_igual": {
+   "seg": "s3",
+   "word": "igual",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_abria": {
+   "seg": "s3",
+   "word": "abria",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_imovel": {
+   "seg": "s4",
+   "word": "imóvel",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_tela": {
+   "seg": "s4",
+   "word": "tela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_teste": {
+   "seg": "s5",
+   "word": "teste",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mesmo": {
+   "seg": "s5",
+   "word": "mesmo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cortada": {
+   "seg": "s5",
+   "word": "cortada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_login": {
+   "seg": "s5",
+   "word": "login",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quinze": {
+   "seg": "s5",
+   "word": "quinze",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_arrume": {
+   "seg": "s5",
+   "word": "Arrume",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_envie": {
+   "seg": "s5",
+   "word": "envie",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_bonito": {
+   "seg": "s6",
+   "word": "bonito",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_inteiro": {
+   "seg": "s6",
+   "word": "inteiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_mesinha",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_carmela",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_grudava",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_igual",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_imovel",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_tela",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_teste",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_cortada",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_quinze",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_envie",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_inteiro",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_patente",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_imovel",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_bonito",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Mental Floss, Snopes e registro da patente US 4.498.586 (Carmela Vitale, concedida em 12/02/1985), consultados em 28/12/2026.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: a caixa em corte mostra a tampa cedendo.",
+  "justificativaHorario": "15h: curiosidade rápida no meio da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-02-11",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-02-11.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
