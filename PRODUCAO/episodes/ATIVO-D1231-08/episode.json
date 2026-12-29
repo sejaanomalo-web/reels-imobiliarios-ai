@@ -1,0 +1,520 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D1231-08",
+ "lote": "D1231",
+ "title": "O aumento no boleto",
+ "outputDir": "ATIVO_D1231_08",
+ "deliverables": {
+  "final": "ATIVO_D1231_08_FINAL.mp4",
+  "narration": "ATIVO_D1231_08_NARRACAO.wav",
+  "subtitles": "ATIVO_D1231_08_legendas.srt",
+  "cover": "ATIVO_D1231_08_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2026-12-31/ATIVO-D1231-08_o_aumento_no_boleto.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-29",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Tem aluguel que vai subir quase sete por cento em janeiro. E o inquilino ainda não sabe.",
+   "caption": "Tem *aluguel* que | vai subir quase | *sete* por cento | em janeiro. | E o *inquilino* | ainda não sabe.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "conta",
+   "text": "O IGP-M fechou dois mil e vinte e seis em seis vírgula setenta e três por cento. Num aluguel de dois mil reais, são cerca de cento e trinta e cinco a mais por mês.",
+   "caption": "O IGP-M *fechou* | dois mil e | vinte e seis | em seis vírgula | *setenta* e três | por cento. | Num aluguel de | dois mil *reais,* | são cerca de | cento e *trinta* | e cinco a | mais por mês.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "antes",
+   "text": "E tem um detalhe. Em dois mil e vinte e cinco, esse mesmo índice fechou negativo. Quem reajustou em janeiro passado quase não sentiu.",
+   "caption": "E tem um | detalhe. | Em dois mil | e vinte e | cinco, | esse *mesmo* índice | fechou *negativo.* | Quem reajustou em | janeiro passado quase | não *sentiu.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora essa pessoa vai abrir o boleto achando que o valor é o de sempre.",
+   "caption": "Agora essa pessoa | vai abrir o | *boleto* achando que | o valor é | o de *sempre.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então, hoje, separe os contratos que usam o IGP-M e fazem aniversário em janeiro. Confira a cláusula, faça a conta e mande o cálculo por escrito, antes da cobrança.",
+   "caption": "Então, | hoje, | *separe* os contratos | que usam o | IGP-M e fazem | aniversário em *janeiro.* | Confira a *cláusula,* | faça a *conta* | e mande o | cálculo por *escrito,* | antes da cobrança.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Aumento explicado abre uma conversa. Aumento surpresa abre uma mudança.",
+   "caption": "Aumento *explicado* abre | uma conversa. | Aumento *surpresa* abre | uma *mudança.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "conta": 0.35,
+  "antes": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_aluguel": {
+   "seg": "s1",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sete": {
+   "seg": "s1",
+   "word": "sete",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_inquilino": {
+   "seg": "s1",
+   "word": "inquilino",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_fechou": {
+   "seg": "s2",
+   "word": "fechou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_setenta": {
+   "seg": "s2",
+   "word": "setenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_reais": {
+   "seg": "s2",
+   "word": "reais",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_trinta": {
+   "seg": "s2",
+   "word": "trinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_mesmo": {
+   "seg": "s3",
+   "word": "mesmo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_negativo": {
+   "seg": "s3",
+   "word": "negativo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_sentiu": {
+   "seg": "s3",
+   "word": "sentiu",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_boleto": {
+   "seg": "s4",
+   "word": "boleto",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_sempre": {
+   "seg": "s4",
+   "word": "sempre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_separe": {
+   "seg": "s5",
+   "word": "separe",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_janeiro": {
+   "seg": "s5",
+   "word": "janeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_clausula": {
+   "seg": "s5",
+   "word": "cláusula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conta": {
+   "seg": "s5",
+   "word": "conta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escrito": {
+   "seg": "s5",
+   "word": "escrito",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_explicado": {
+   "seg": "s6",
+   "word": "explicado",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_surpresa": {
+   "seg": "s6",
+   "word": "surpresa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_mudanca": {
+   "seg": "s6",
+   "word": "mudança",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_aluguel",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_inquilino",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_setenta",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_trinta",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_negativo",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_boleto",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_separe",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_clausula",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_escrito",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_surpresa",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_sete",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_boleto",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_explicado",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica",
+ "grade": {
+  "territorio": "agora",
+  "origem": "pesquisa",
+  "origemRef": "FGV IBRE, divulgação de 29/12/2026: IGP-M de dezembro +0,43% e alta de 6,73% em 2026 (Canal Rural e Tribuna do Sertão, 29/12/2026), confirmada pela série 189 do Banco Central lida em 29/12/2026; em 2025 o índice fechou em -1,05%. Conta própria: 2.000 x 1,0673 = 2.134,60, ou R$ 134,60 a mais por mês,",
+  "dataFato": "2026-12-29",
+  "pushPull": "push",
+  "justificativaModelo": "planta técnica: cota, linha do zero e porta em planta são a linguagem do assunto.",
+  "justificativaHorario": "08h: notícia útil para começar o dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2026-12-31",
+  "slot": "08:00",
+  "arquivo": "PRODUCAO/grade/2026-12-31.json"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0"
+}
