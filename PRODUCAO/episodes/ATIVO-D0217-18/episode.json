@@ -1,0 +1,527 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0217-18",
+ "lote": "D0217",
+ "title": "Cobogó é o nome de três homens",
+ "outputDir": "ATIVO_D0217_18",
+ "deliverables": {
+  "final": "ATIVO_D0217_18_FINAL.mp4",
+  "narration": "ATIVO_D0217_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0217_18_legendas.srt",
+  "cover": "ATIVO_D0217_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-17/ATIVO-D0217-18_cobogo_e_o_nome_de_tres_homens.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Cobogó parece palavra antiga. É o nome de três homens.",
+   "caption": "Cobogó parece *palavra* | antiga. | É o nome | de *três* homens.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "nomes",
+   "text": "Recife, mil novecentos e vinte e nove. Coimbra, Boeckmann e Góis. Co, bo, gó.",
+   "caption": "*Recife,* | mil novecentos e | vinte e nove. | *Coimbra,* | Boeckmann e Góis. | *Co,* | bo, | gó.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "bloco",
+   "text": "Eles patentearam um bloco cheio de furos. Naquele calor, a parede tinha que deixar passar o vento e a luz. Mas sem mostrar a casa inteira para a rua.",
+   "caption": "Eles patentearam um | *bloco* cheio de | furos. | Naquele calor, | a parede tinha | que deixar passar | o *vento* e | a *luz.* | Mas sem mostrar | a casa inteira | para a *rua.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Entre o dono e o comprador, essa parede é você.",
+   "caption": "Entre o dono | e o comprador, | essa *parede* é | você.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "O dono te conta que está se separando, e que tem pressa. Aí o comprador pergunta: por que ele quer vender? O que é do imóvel, passa: a reforma, a dívida, o vazamento. O que é da vida dele, para em você. Por isso, na captação, pergunte ao dono: o que eu posso contar? E anote a resposta.",
+   "caption": "O dono te | conta que está | se *separando,* | e que tem | *pressa.* | Aí o comprador | pergunta: | por que ele | quer *vender?* | O que é | do *imóvel,* | passa: | a *reforma,* | a dívida, | o vazamento. | O que é | da *vida* dele, | para em você. | Por isso, | na captação, | pergunte ao dono: | o que eu | posso *contar?* | E *anote* a | resposta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Deixe passar a luz. Segure o segredo.",
+   "caption": "Deixe passar a | *luz.* | Segure o *segredo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "nomes": 0.35,
+  "bloco": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_palavra": {
+   "seg": "s1",
+   "word": "palavra",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_tres": {
+   "seg": "s1",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_recife": {
+   "seg": "s2",
+   "word": "Recife",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_coimbra": {
+   "seg": "s2",
+   "word": "Coimbra",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_co": {
+   "seg": "s2",
+   "word": "Co",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_bloco": {
+   "seg": "s3",
+   "word": "bloco",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vento": {
+   "seg": "s3",
+   "word": "vento",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_luz": {
+   "seg": "s3",
+   "word": "luz",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_rua": {
+   "seg": "s3",
+   "word": "rua",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_parede": {
+   "seg": "s4",
+   "word": "parede",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_separando": {
+   "seg": "s5",
+   "word": "separando",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pressa": {
+   "seg": "s5",
+   "word": "pressa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vender": {
+   "seg": "s5",
+   "word": "vender",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_imovel": {
+   "seg": "s5",
+   "word": "imóvel",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_reforma": {
+   "seg": "s5",
+   "word": "reforma",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vida": {
+   "seg": "s5",
+   "word": "vida",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_contar": {
+   "seg": "s5",
+   "word": "contar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anote": {
+   "seg": "s5",
+   "word": "anote",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_luz": {
+   "seg": "s6",
+   "word": "luz",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_segredo": {
+   "seg": "s6",
+   "word": "segredo",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_palavra",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_recife",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_co",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_vento",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_rua",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_parede",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_separando",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_vender",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_reforma",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_contar",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_luz",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_tres",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_parede",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_luz",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Correio Braziliense, Folha de Pernambuco e tese da UFRJ sobre a patente de 1929 no Recife; a grafia varia entre Góis e Góes. Código Civil, art. 723 (informações que o corretor deve prestar).",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: o bloco vazado e as setas de vento, luz e olhar são desenho de prancha.",
+  "justificativaHorario": "18h: história brasileira para o fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-02-17",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-02-17.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}
