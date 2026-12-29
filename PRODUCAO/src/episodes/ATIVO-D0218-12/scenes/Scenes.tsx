@@ -82,7 +82,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
   const c = tl.cues;
   const cena = 1 - prog(t, c.cta_quer + 0.3, 0.4);
   const g = (a: number, b: number) => prog(t, a, 0.35, ease.out) * (1 - prog(t, b - 0.2, 0.25));
-  const iN = c.t_quinhentos - 1.2, iO = c.p_numero - 1.3, iV = c.v_mesma - 1.0, iA = c.a_recusar - 1.1, iD = c.d_sozinho - 0.7;
+  const iN = c.t_quinhentos - 1.2, iO = c.p_numero - 1.3, iV = c.v_mesma - 1.0, iA = c.a_recusar - 1.1, iD = c.d_sozinho - 0.5;
   const s1 = 1 - prog(t, iN - 0.2, 0.25), s2 = g(iN, iO), s3 = g(iO, iV), s4 = g(iV, iA), s5 = g(iA, iD), s6 = prog(t, iD, 0.4, ease.out);
   const pq = prog(t, c.h_porque - 0.4, 0.5, ease.out), ch = prog(t, c.t_cinquenta - 0.7, 0.6, ease.inOut), mu = prog(t, c.p_ofensa - 0.5, 0.6, ease.out);
   const vi = prog(t, c.v_vista - 0.35, 0.35, ease.out), rf = prog(t, c.v_reforma - 0.35, 0.35, ease.out);
@@ -97,7 +97,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
         {s2 > 0.01 ? <group scale={[1, s2, 1]}><Par d={1.8} k={0.03} dono="pe" esp="aponta" /><group position={[0.55, 0.03, -0.2]}><Val h={2.0} on /></group>{ch > 0.01 ? <group position={[-1.3 + 0.8 * ch, 0.03, -0.2]} scale={ch}><Val h={1.65} /></group> : null}</group> : null}
         {s3 > 0.01 ? <group scale={[1, s3, 1]}><Par d={1.65} k={0.03} dono="bracos" esp="pe" /><group position={[-0.72, 0.03, -0.35]}><Val h={1.65} al={mu > 0.3} /></group><group position={[0.35, 0.03, -0.1]}><Mur h={mu} /></group></group> : null}
         {s4 > 0.01 ? <group scale={[1, s4, 1]}><Par d={1.75} k={0.03} dono={rf > 0.5 ? "aponta" : "pe"} esp="aponta" /><group position={[0, 0.03, -0.25]}><Base n={[vi, rf]} /><group position={[0, 0.32 * (vi + rf), 0]}><Val h={1.65} on={vi > 0.5} /></group></group></group> : null}
-        {s5 > 0.01 ? <group scale={[1, s5, 1]}><Par d={1.8} k={0.03} dono="pe" esp={t > c.a_perguntas - 0.4 ? "aponta" : "pe"} />{1 - q[0] > 0.02 && t < c.a_perguntas ? <group position={[0, 0.03, -0.1]}><Mur h={0.32 * (1 - prog(t, c.a_perguntas - 0.5, 0.4))} /></group> : null}<group position={[-0.05 - 0.5 * pal, 0.03, -0.25]}><Base n={q} /><group position={[0, alt, 0]}><Val h={1.2} on={q[2] > 0.5} /></group></group>{pal > 0.01 ? <group position={[0.75, 0.03, -0.1]} rotation={[0, 0, -1.2 * prog(t, c.a_palpite - 0.15, 0.45, ease.in)]} scale={pal}><Val h={1.2} al /></group> : null}</group> : null}
+        {s5 > 0.01 ? <group scale={[1, s5, 1]}><Par d={1.8} k={0.03} dono="pe" esp={t > c.a_perguntas - 0.4 ? "aponta" : "pe"} />{1 - q[0] > 0.02 && t < c.a_perguntas ? <group position={[0.85, 0.03, -0.1]}><Mur h={0.5 * (1 - prog(t, c.a_perguntas - 0.5, 0.4))} /></group> : null}<group position={[-0.05 - 0.5 * pal, 0.03, -0.25]}><Base n={q} /><group position={[0, alt, 0]}><Val h={1.2} on={q[2] > 0.5} /></group></group>{pal > 0.01 ? <group position={[0.75, 0.03, -0.1]} rotation={[0, 0, -1.2 * prog(t, c.a_palpite - 0.15, 0.45, ease.in)]} scale={pal}><Val h={1.2} al /></group> : null}</group> : null}
         {s6 > 0.01 ? <group scale={[1, s6, 1]}><group position={[0, 0.03, -0.1]}><Pte p={prog(t, c.d_conversa - 0.9, 0.8, ease.inOut)} /></group><Par d={1.45 - 0.55 * prog(t, c.d_conversa - 0.3, 0.7, ease.inOut)} k={0.74} dono="aponta" esp="aponta" /></group> : null}
         <ConeLuz pos={[0, 0.05, 0.2]} alt={6} raio={2.0} p={0.4} verde={s6 > 0.5 ? 0.6 : 0} />
       </group>

@@ -39,7 +39,7 @@ export const Folha1: React.FC<SceneProps> = ({ t, tl }) => {
   const mg = prog(t, X - 0.8, 0.5, ease.linear);
   if (mg >= 1) return null;
   const m = mergulho(mg, CARD, TELA), card = prog(t, X - 1.05, 0.2);
-  const an = c.t_andares - 0.9, ma = c.p_coladas - 1.5, la = c.p_ladeira - 0.55, el = c.p_lacerda - 2.6, ds = c.v_distancia - 0.9, w = (a: number, b: number) => prog(t, a, 0.25) * (1 - prog(t, b - 0.1, 0.22));
+  const an = c.t_andares - 0.9, ma = c.p_coladas - 1.5, la = c.p_ladeira - 0.55, el = c.p_lacerda - 3.0, ds = c.v_distancia - 0.9, w = (a: number, b: number) => prog(t, a, 0.25) * (1 - prog(t, b - 0.1, 0.22));
   const s1 = w(-0.4, an), s2 = w(an, ma), s3 = w(ma, la), s4 = w(la, el), s5 = w(el, ds), s6 = prog(t, ds, 0.25), cota = prog(t, c.t_paredao - 0.3, 0.4);
   const zig = prog(t, c.p_ladeira - 0.4, 1.6, ease.inOut), sub = prog(t, c.v_subida - 0.5, 0.4, ease.inOut);
   return (
