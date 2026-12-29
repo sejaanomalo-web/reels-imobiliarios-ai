@@ -1,0 +1,537 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0301-10",
+ "lote": "D0301",
+ "title": "Alugo agora, compro depois",
+ "outputDir": "ATIVO_D0301_10",
+ "deliverables": {
+  "final": "ATIVO_D0301_10_FINAL.mp4",
+  "narration": "ATIVO_D0301_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0301_10_legendas.srt",
+  "cover": "ATIVO_D0301_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-01/ATIVO-D0301-10_alugo_agora_compro_depois.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O cliente amou o apartamento. E falou: posso alugar agora, e comprar depois?",
+   "caption": "O cliente amou | o *apartamento.* | E falou: | posso *alugar* agora, | e *comprar* depois?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "claro",
+   "text": "Você disse: claro! O dono também. E ninguém escreveu nada.",
+   "caption": "Você disse: | *claro!* | O *dono* também. | E ninguém *escreveu* | nada.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "subiu",
+   "text": "Um ano depois, ele quer comprar. Só que o preço subiu. E ele pergunta: e o aluguel que eu já paguei, não conta?",
+   "caption": "Um *ano* depois, | ele quer comprar. | Só que o | preço *subiu.* | E ele pergunta: | e o *aluguel* | que eu já | paguei, | não conta?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Cada um lembrava de uma conversa diferente.",
+   "caption": "Cada um lembrava | de uma *conversa* | diferente.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Se os dois querem, dá para fazer. Mas quatro coisas entram no contrato, antes da chave. Um: o preço da compra. Dois: até que dia ele vale. Três: se uma parte do aluguel desconta, e quanto. Quatro: o que acontece se ele desistir, ou se o banco negar. Aí peça para um advogado ler. E pergunte no cartório como registrar.",
+   "caption": "Se os dois | querem, | dá para fazer. | Mas *quatro* coisas | entram no contrato, | antes da chave. | Um: | o *preço* da | compra. | Dois: | até que *dia* | ele vale. | Três: | se uma parte | do aluguel *desconta,* | e quanto. | Quatro: | o que acontece | se ele *desistir,* | ou se o | banco negar. | Aí peça para | um *advogado* ler. | E pergunte no | *cartório* como registrar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Depois a gente vê é onde a briga começa.",
+   "caption": "*Depois* a gente | vê é onde | a *briga* começa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "claro": 0.35,
+  "subiu": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_apartamento": {
+   "seg": "s1",
+   "word": "apartamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_alugar": {
+   "seg": "s1",
+   "word": "alugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_comprar": {
+   "seg": "s1",
+   "word": "comprar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_claro": {
+   "seg": "s2",
+   "word": "claro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dono": {
+   "seg": "s2",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_escreveu": {
+   "seg": "s2",
+   "word": "escreveu",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_ano": {
+   "seg": "s3",
+   "word": "ano",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_subiu": {
+   "seg": "s3",
+   "word": "subiu",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_aluguel": {
+   "seg": "s3",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_conversa": {
+   "seg": "s4",
+   "word": "conversa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quatro": {
+   "seg": "s5",
+   "word": "quatro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_preco": {
+   "seg": "s5",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dia": {
+   "seg": "s5",
+   "word": "dia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_desconta": {
+   "seg": "s5",
+   "word": "desconta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_desistir": {
+   "seg": "s5",
+   "word": "desistir",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_advogado": {
+   "seg": "s5",
+   "word": "advogado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cartorio": {
+   "seg": "s5",
+   "word": "cartório",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_depois": {
+   "seg": "s6",
+   "word": "Depois",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_briga": {
+   "seg": "s6",
+   "word": "briga",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_apartamento",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_comprar",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_dono",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_ano",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_aluguel",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_conversa",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_quatro",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_dia",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_desistir",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_cartorio",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_briga",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_alugar",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_conversa",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_depois",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "Creci da Paraíba, modelo de locação com opção de compra; Jus.com.br, artigo sobre aluguel com intenção de compra; Migalhas, sobre levar a locação ao registro de imóveis.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: o pedido do cliente e a certidão esquecida pedem cara, gesto e papel grande.",
+  "justificativaHorario": "10h: pedido de cliente que chega logo na segunda-feira de manhã.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-03-01",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-03-01.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
