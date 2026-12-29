@@ -28,7 +28,7 @@ export const Volante: React.FC<P> = ({ t, tl }) => {
   const on = luz(t, -0.4, c.cta_quer - 0.2, 0.4, 0.45);
   if (on <= 0.001) return null;
   const w = (a: number, b: number) => prog(t, a, 0.3) * (1 - prog(t, b, 0.25));
-  const met = c.t_numero - 0.6, tem = c.p_tempo - 2.0, mes = c.v_igual - 1.2, fre = c.a_fresta - 1.4, fim = c.d_forca - 0.9;
+  const met = c.t_numero - 0.35, tem = c.p_tempo - 2.0, mes = c.v_igual - 1.2, fre = c.a_fresta - 1.4, fim = c.d_forca - 0.9;
   const s1 = w(-0.5, met - 0.2), s2 = w(met, tem - 0.2), s3 = w(tem, mes - 0.2), s4 = w(mes, fre - 0.2), s5 = w(fre, fim - 0.2), s6 = prog(t, fim, 0.3);
   const li = (k: number) => prog(t, k - 0.3, 0.3), num = Math.round(23 - 7 * prog(t, 0.1, Math.max(0.6, c.h_dezesseis - 0.1), ease.linear)), giro = 0.25 + 0.25 * li(c.v_anuncio) + 0.25 * li(c.v_mensagem) + 0.25 * li(c.v_hora), fec = prog(t, c.a_feche - 0.3, 0.4, ease.inOut), fj = prog(t, c.d_janela - 0.6, 0.45, ease.inOut);
   return (

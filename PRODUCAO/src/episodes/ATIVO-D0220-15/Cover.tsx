@@ -13,7 +13,7 @@ export const D0220_15Cover: React.FC = () => (
     <FundoNoir t={2} quente={0.6} verde={0.3} />
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <g transform="translate(430 800) scale(1.12)"><Arc t={0.4} /></g>
-      <g transform="translate(790 1190) scale(1.25)"><Ctl n={16} v={1} /></g>
+      <g transform="translate(800 1110) scale(1.2)"><Ctl n={16} v={1} /></g>
     </svg>
     <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", textShadow: SOMBRA }}>
       <div style={{ fontWeight: 800, fontSize: 80, lineHeight: 1.0, letterSpacing: "-0.03em", color: C.text }}>16 graus não gela</div>
