@@ -22,7 +22,7 @@ export const D0306_18: React.FC<{ withAudio?: boolean }> = ({ withAudio = true }
   const tl = timeline;
   const c = tl.cues;
   const solucao = prog(t, c.cta_comment - 0.3, 0.8, ease.inOut);
-  const tensao = prog(t, c.a_miuda - 0.4, 0.4) * (1 - prog(t, c.a_memorial - 1.0, 0.5, ease.inOut));
+  const tensao = prog(t, c.a_miuda - 0.4, 0.4) * (1 - prog(t, c.a_memorial - 0.7, 0.5, ease.inOut));
   const ctaIn = prog(t, c.cta_quer - 0.1, 0.5, ease.out);
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg0 }}>
