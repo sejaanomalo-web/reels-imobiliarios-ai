@@ -1,0 +1,559 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0224-18",
+ "lote": "D0224",
+ "title": "A igreja pronta sem missa",
+ "outputDir": "ATIVO_D0224_18",
+ "deliverables": {
+  "final": "ATIVO_D0224_18_FINAL.mp4",
+  "narration": "ATIVO_D0224_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0224_18_legendas.srt",
+  "cover": "ATIVO_D0224_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-24/ATIVO-D0224-18_a_igreja_pronta_sem_missa.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Esta igreja ficou pronta. E passou mais de quinze anos sem uma missa.",
+   "caption": "Esta igreja ficou | *pronta.* | E passou mais | de quinze anos | sem uma *missa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "pampulha",
+   "text": "É a da Pampulha, em Belo Horizonte. Oscar Niemeyer desenhou, Candido Portinari pintou. Terminou em mil novecentos e quarenta e três.",
+   "caption": "É a da | *Pampulha,* | em Belo Horizonte. | Oscar *Niemeyer* desenhou, | Candido *Portinari* pintou. | Terminou em mil | novecentos e *quarenta* | e três.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "recusa",
+   "text": "Só que o arcebispo não aceitou as curvas, nem o cachorro pintado no altar. A primeira missa foi em mil novecentos e cinquenta e nove.",
+   "caption": "Só que o | arcebispo não aceitou | as *curvas,* | nem o *cachorro* | pintado no altar. | A *primeira* missa | foi em mil | novecentos e *cinquenta* | e nove.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Estar pronta era uma coisa. Estar liberada era outra.",
+   "caption": "Estar *pronta* era | uma coisa. | Estar *liberada* era | outra.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Com casa também acontece. Tem parede, tem telhado, tem gente morando. E falta um papel da prefeitura: o habite-se. Sem ele, a construção não entra na matrícula, e o banco costuma travar o financiamento. Então, antes de anunciar, compare três medidas: a da casa, a da matrícula, e a do habite-se. Se uma não bater, avise o dono, e vá à prefeitura antes de aparecer comprador.",
+   "caption": "Com *casa* também | acontece. | Tem parede, | tem *telhado,* | tem gente morando. | E falta um | papel da *prefeitura:* | o habite-se. | Sem ele, | a *construção* não | entra na *matrícula,* | e o *banco* | costuma travar o | financiamento. | Então, | antes de anunciar, | compare três *medidas:* | a da *casa,* | a da *matrícula,* | e a do | habite-se. | Se uma não | *bater,* | avise o dono, | e vá à | *prefeitura* antes de | aparecer *comprador.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Casa pronta, a gente vê. Casa liberada, a gente confere.",
+   "caption": "Casa pronta, | a gente *vê.* | Casa liberada, | a gente *confere.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "pampulha": 0.35,
+  "recusa": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_pronta": {
+   "seg": "s1",
+   "word": "pronta",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_missa": {
+   "seg": "s1",
+   "word": "missa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_pampulha": {
+   "seg": "s2",
+   "word": "Pampulha",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_niemeyer": {
+   "seg": "s2",
+   "word": "Niemeyer",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_portinari": {
+   "seg": "s2",
+   "word": "Portinari",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_quarenta": {
+   "seg": "s2",
+   "word": "quarenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_curvas": {
+   "seg": "s3",
+   "word": "curvas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cachorro": {
+   "seg": "s3",
+   "word": "cachorro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_primeira": {
+   "seg": "s3",
+   "word": "primeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cinquenta": {
+   "seg": "s3",
+   "word": "cinquenta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_pronta": {
+   "seg": "s4",
+   "word": "pronta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_liberada": {
+   "seg": "s4",
+   "word": "liberada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_casa": {
+   "seg": "s5",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_telhado": {
+   "seg": "s5",
+   "word": "telhado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prefeitura": {
+   "seg": "s5",
+   "word": "prefeitura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_construcao": {
+   "seg": "s5",
+   "word": "construção",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_banco": {
+   "seg": "s5",
+   "word": "banco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_medidas": {
+   "seg": "s5",
+   "word": "medidas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_matricula": {
+   "seg": "s5",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bater": {
+   "seg": "s5",
+   "word": "bater",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_comprador": {
+   "seg": "s5",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_ve": {
+   "seg": "s6",
+   "word": "vê",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_confere": {
+   "seg": "s6",
+   "word": "confere",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_pronta",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_pampulha",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_portinari",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_curvas",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_primeira",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_pronta",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_casa",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_prefeitura",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_banco",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_matricula",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_comprador",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_ve",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_confere",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_missa",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_pronta",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_ve",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Prefeitura de Belo Horizonte, para a construção entre 1942 e 1943 e a primeira missa em 11 de abril de 1959; enciclopédia Wikipedia em inglês, para a recusa do arcebispo; Serasa, Jusbrasil e QuintoAndar, para habite-se, averbação e financiamento.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: a fachada de curvas e as três medidas são desenho de prancha.",
+  "justificativaHorario": "18h: história com data e lugar no fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-02-24",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-02-24.json"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0"
+}

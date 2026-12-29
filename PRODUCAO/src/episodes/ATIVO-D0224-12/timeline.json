@@ -1,0 +1,1380 @@
+{
+ "id": "ATIVO-D0224-12",
+ "title": "E se o seu cliente ganhasse na loteria?",
+ "fps": 30,
+ "duration": 50.43333333333333,
+ "durationInFrames": 1513,
+ "narrationEnd": 48.228,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 3.823
+  },
+  {
+   "id": "preco",
+   "start": 3.823,
+   "end": 8.928
+  },
+  {
+   "id": "sobra",
+   "start": 8.928,
+   "end": 17.76
+  },
+  {
+   "id": "virada",
+   "start": 17.76,
+   "end": 20.795
+  },
+  {
+   "id": "acao",
+   "start": 20.795,
+   "end": 40.832
+  },
+  {
+   "id": "desfecho",
+   "start": 40.832,
+   "end": 44.241
+  },
+  {
+   "id": "cta",
+   "start": 44.241,
+   "end": 50.433
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o seu cliente ganhasse na loteria hoje à noite?",
+   "start": 0.12,
+   "end": 3.823
+  },
+  {
+   "id": "s2",
+   "scene": "preco",
+   "text": "Amanhã ele acorda, e o preço sumiu do problema. Pode comprar a casa que quiser.",
+   "start": 3.823,
+   "end": 8.928
+  },
+  {
+   "id": "s3",
+   "scene": "sobra",
+   "text": "Ele muda de bairro? Não. A mãe dele mora a duas ruas dali. Quer piscina? Nem pensou nisso. Ele quer uma cozinha onde caiba a família inteira.",
+   "start": 8.928,
+   "end": 17.76
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O dinheiro mudou tudo. Menos essas duas coisas.",
+   "start": 17.76,
+   "end": 20.795
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então faça essa pergunta na próxima conversa, em tom de brincadeira: se o preço não importasse, o que você mudaria na sua busca? O que ele trocar rápido, era só costume. O que ele não largar, você sublinha. Aí volte para o valor de verdade, e procure primeiro por essas duas coisas. Varanda, andar e acabamento entram depois, para desempatar.",
+   "start": 20.795,
+   "end": 40.832
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Comece pelo que ele não trocaria por dinheiro nenhum.",
+   "start": 40.832,
+   "end": 44.241
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 44.241,
+   "end": 48.228
+  }
+ ],
+ "cues": {
+  "h_cliente": 1.1,
+  "h_loteria": 2.19,
+  "t_preco": 5.297,
+  "t_comprar": 6.983,
+  "p_bairro": 9.777,
+  "p_mae": 10.655,
+  "p_piscina": 13.039,
+  "p_cozinha": 15.32,
+  "p_familia": 16.603,
+  "v_dinheiro": 17.982,
+  "v_menos": 19.072,
+  "a_pergunta": 21.765,
+  "a_importasse": 25.702,
+  "a_mudaria": 27.014,
+  "a_trocar": 29.085,
+  "a_largar": 31.841,
+  "a_valor": 34.093,
+  "a_primeiro": 35.718,
+  "a_varanda": 37.465,
+  "a_desempatar": 39.988,
+  "d_trocaria": 42.367,
+  "d_nenhum": 43.518,
+  "cta_quer": 44.241,
+  "cta_comment": 45.463,
+  "cta_word": 45.867,
+  "cta_tiles": 46.493,
+  "cta_sys": 47.24,
+  "cta_leads": 46.896,
+  "cta_atend": 47.643,
+  "cta_direct": 47.643,
+  "cta_end": 48.228
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 0.817,
+   "words": [
+    {
+     "text": "E",
+     "start": 0.12,
+     "end": 0.342,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 0.342,
+     "end": 0.595,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 0.595,
+     "end": 0.817,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 0.817,
+   "end": 1.938,
+   "words": [
+    {
+     "text": "seu",
+     "start": 0.817,
+     "end": 1.1,
+     "emph": false
+    },
+    {
+     "text": "cliente",
+     "start": 1.1,
+     "end": 1.504,
+     "emph": true
+    },
+    {
+     "text": "ganhasse",
+     "start": 1.504,
+     "end": 1.938,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.938,
+   "end": 2.907,
+   "words": [
+    {
+     "text": "na",
+     "start": 1.938,
+     "end": 2.19,
+     "emph": false
+    },
+    {
+     "text": "loteria",
+     "start": 2.19,
+     "end": 2.594,
+     "emph": true
+    },
+    {
+     "text": "hoje",
+     "start": 2.594,
+     "end": 2.907,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.907,
+   "end": 3.823,
+   "words": [
+    {
+     "text": "à",
+     "start": 2.907,
+     "end": 3.129,
+     "emph": false
+    },
+    {
+     "text": "noite?",
+     "start": 3.129,
+     "end": 3.823,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.823,
+   "end": 4.852,
+   "words": [
+    {
+     "text": "Amanhã",
+     "start": 3.823,
+     "end": 4.196,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 4.196,
+     "end": 4.479,
+     "emph": false
+    },
+    {
+     "text": "acorda,",
+     "start": 4.479,
+     "end": 4.852,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.852,
+   "end": 5.64,
+   "words": [
+    {
+     "text": "e",
+     "start": 4.852,
+     "end": 5.075,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 5.075,
+     "end": 5.297,
+     "emph": false
+    },
+    {
+     "text": "preço",
+     "start": 5.297,
+     "end": 5.64,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.64,
+   "end": 6.67,
+   "words": [
+    {
+     "text": "sumiu",
+     "start": 5.64,
+     "end": 5.983,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 5.983,
+     "end": 6.236,
+     "emph": false
+    },
+    {
+     "text": "problema.",
+     "start": 6.236,
+     "end": 6.67,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.67,
+   "end": 7.609,
+   "words": [
+    {
+     "text": "Pode",
+     "start": 6.67,
+     "end": 6.983,
+     "emph": false
+    },
+    {
+     "text": "comprar",
+     "start": 6.983,
+     "end": 7.387,
+     "emph": true
+    },
+    {
+     "text": "a",
+     "start": 7.387,
+     "end": 7.609,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.609,
+   "end": 8.928,
+   "words": [
+    {
+     "text": "casa",
+     "start": 7.609,
+     "end": 7.922,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 7.922,
+     "end": 8.205,
+     "emph": false
+    },
+    {
+     "text": "quiser.",
+     "start": 8.205,
+     "end": 8.928,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 8.928,
+   "end": 9.777,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 8.928,
+     "end": 9.211,
+     "emph": false
+    },
+    {
+     "text": "muda",
+     "start": 9.211,
+     "end": 9.524,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 9.524,
+     "end": 9.777,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 9.777,
+   "end": 10.15,
+   "words": [
+    {
+     "text": "bairro?",
+     "start": 9.777,
+     "end": 10.15,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.15,
+   "end": 10.433,
+   "words": [
+    {
+     "text": "Não.",
+     "start": 10.15,
+     "end": 10.433,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.433,
+   "end": 11.251,
+   "words": [
+    {
+     "text": "A",
+     "start": 10.433,
+     "end": 10.655,
+     "emph": false
+    },
+    {
+     "text": "mãe",
+     "start": 10.655,
+     "end": 10.938,
+     "emph": true
+    },
+    {
+     "text": "dele",
+     "start": 10.938,
+     "end": 11.251,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.251,
+   "end": 12.1,
+   "words": [
+    {
+     "text": "mora",
+     "start": 11.251,
+     "end": 11.564,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 11.564,
+     "end": 11.787,
+     "emph": false
+    },
+    {
+     "text": "duas",
+     "start": 11.787,
+     "end": 12.1,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.1,
+   "end": 12.726,
+   "words": [
+    {
+     "text": "ruas",
+     "start": 12.1,
+     "end": 12.413,
+     "emph": false
+    },
+    {
+     "text": "dali.",
+     "start": 12.413,
+     "end": 12.726,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.726,
+   "end": 13.442,
+   "words": [
+    {
+     "text": "Quer",
+     "start": 12.726,
+     "end": 13.039,
+     "emph": false
+    },
+    {
+     "text": "piscina?",
+     "start": 13.039,
+     "end": 13.442,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.442,
+   "end": 14.442,
+   "words": [
+    {
+     "text": "Nem",
+     "start": 13.442,
+     "end": 13.725,
+     "emph": false
+    },
+    {
+     "text": "pensou",
+     "start": 13.725,
+     "end": 14.099,
+     "emph": false
+    },
+    {
+     "text": "nisso.",
+     "start": 14.099,
+     "end": 14.442,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.442,
+   "end": 15.32,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 14.442,
+     "end": 14.725,
+     "emph": false
+    },
+    {
+     "text": "quer",
+     "start": 14.725,
+     "end": 15.038,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 15.038,
+     "end": 15.32,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.32,
+   "end": 16.38,
+   "words": [
+    {
+     "text": "cozinha",
+     "start": 15.32,
+     "end": 15.724,
+     "emph": true
+    },
+    {
+     "text": "onde",
+     "start": 15.724,
+     "end": 16.037,
+     "emph": false
+    },
+    {
+     "text": "caiba",
+     "start": 16.037,
+     "end": 16.38,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 16.38,
+   "end": 17.76,
+   "words": [
+    {
+     "text": "a",
+     "start": 16.38,
+     "end": 16.603,
+     "emph": false
+    },
+    {
+     "text": "família",
+     "start": 16.603,
+     "end": 17.006,
+     "emph": true
+    },
+    {
+     "text": "inteira.",
+     "start": 17.006,
+     "end": 17.76,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.76,
+   "end": 18.759,
+   "words": [
+    {
+     "text": "O",
+     "start": 17.76,
+     "end": 17.982,
+     "emph": false
+    },
+    {
+     "text": "dinheiro",
+     "start": 17.982,
+     "end": 18.416,
+     "emph": true
+    },
+    {
+     "text": "mudou",
+     "start": 18.416,
+     "end": 18.759,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.759,
+   "end": 19.072,
+   "words": [
+    {
+     "text": "tudo.",
+     "start": 18.759,
+     "end": 19.072,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.072,
+   "end": 20.072,
+   "words": [
+    {
+     "text": "Menos",
+     "start": 19.072,
+     "end": 19.416,
+     "emph": true
+    },
+    {
+     "text": "essas",
+     "start": 19.416,
+     "end": 19.759,
+     "emph": false
+    },
+    {
+     "text": "duas",
+     "start": 19.759,
+     "end": 20.072,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 20.072,
+   "end": 20.795,
+   "words": [
+    {
+     "text": "coisas.",
+     "start": 20.072,
+     "end": 20.795,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.795,
+   "end": 21.765,
+   "words": [
+    {
+     "text": "Então",
+     "start": 20.795,
+     "end": 21.138,
+     "emph": false
+    },
+    {
+     "text": "faça",
+     "start": 21.138,
+     "end": 21.451,
+     "emph": false
+    },
+    {
+     "text": "essa",
+     "start": 21.451,
+     "end": 21.765,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.765,
+   "end": 22.855,
+   "words": [
+    {
+     "text": "pergunta",
+     "start": 21.765,
+     "end": 22.198,
+     "emph": true
+    },
+    {
+     "text": "na",
+     "start": 22.198,
+     "end": 22.451,
+     "emph": false
+    },
+    {
+     "text": "próxima",
+     "start": 22.451,
+     "end": 22.855,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.855,
+   "end": 23.288,
+   "words": [
+    {
+     "text": "conversa,",
+     "start": 22.855,
+     "end": 23.288,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.288,
+   "end": 24.076,
+   "words": [
+    {
+     "text": "em",
+     "start": 23.288,
+     "end": 23.541,
+     "emph": false
+    },
+    {
+     "text": "tom",
+     "start": 23.541,
+     "end": 23.824,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 23.824,
+     "end": 24.076,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.076,
+   "end": 24.601,
+   "words": [
+    {
+     "text": "brincadeira:",
+     "start": 24.076,
+     "end": 24.601,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.601,
+   "end": 25.419,
+   "words": [
+    {
+     "text": "se",
+     "start": 24.601,
+     "end": 24.853,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 24.853,
+     "end": 25.076,
+     "emph": false
+    },
+    {
+     "text": "preço",
+     "start": 25.076,
+     "end": 25.419,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.419,
+   "end": 26.196,
+   "words": [
+    {
+     "text": "não",
+     "start": 25.419,
+     "end": 25.702,
+     "emph": false
+    },
+    {
+     "text": "importasse,",
+     "start": 25.702,
+     "end": 26.196,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.196,
+   "end": 27.014,
+   "words": [
+    {
+     "text": "o",
+     "start": 26.196,
+     "end": 26.419,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 26.419,
+     "end": 26.701,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 26.701,
+     "end": 27.014,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.014,
+   "end": 27.953,
+   "words": [
+    {
+     "text": "mudaria",
+     "start": 27.014,
+     "end": 27.418,
+     "emph": true
+    },
+    {
+     "text": "na",
+     "start": 27.418,
+     "end": 27.671,
+     "emph": false
+    },
+    {
+     "text": "sua",
+     "start": 27.671,
+     "end": 27.953,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.953,
+   "end": 28.297,
+   "words": [
+    {
+     "text": "busca?",
+     "start": 27.953,
+     "end": 28.297,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.297,
+   "end": 29.085,
+   "words": [
+    {
+     "text": "O",
+     "start": 28.297,
+     "end": 28.519,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 28.519,
+     "end": 28.802,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 28.802,
+     "end": 29.085,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.085,
+   "end": 29.832,
+   "words": [
+    {
+     "text": "trocar",
+     "start": 29.085,
+     "end": 29.458,
+     "emph": true
+    },
+    {
+     "text": "rápido,",
+     "start": 29.458,
+     "end": 29.832,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.832,
+   "end": 30.771,
+   "words": [
+    {
+     "text": "era",
+     "start": 29.832,
+     "end": 30.114,
+     "emph": false
+    },
+    {
+     "text": "só",
+     "start": 30.114,
+     "end": 30.367,
+     "emph": false
+    },
+    {
+     "text": "costume.",
+     "start": 30.367,
+     "end": 30.771,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.771,
+   "end": 31.559,
+   "words": [
+    {
+     "text": "O",
+     "start": 30.771,
+     "end": 30.993,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 30.993,
+     "end": 31.276,
+     "emph": false
+    },
+    {
+     "text": "ele",
+     "start": 31.276,
+     "end": 31.559,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.559,
+   "end": 32.215,
+   "words": [
+    {
+     "text": "não",
+     "start": 31.559,
+     "end": 31.841,
+     "emph": false
+    },
+    {
+     "text": "largar,",
+     "start": 31.841,
+     "end": 32.215,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.215,
+   "end": 32.962,
+   "words": [
+    {
+     "text": "você",
+     "start": 32.215,
+     "end": 32.528,
+     "emph": false
+    },
+    {
+     "text": "sublinha.",
+     "start": 32.528,
+     "end": 32.962,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.962,
+   "end": 33.871,
+   "words": [
+    {
+     "text": "Aí",
+     "start": 32.962,
+     "end": 33.214,
+     "emph": false
+    },
+    {
+     "text": "volte",
+     "start": 33.214,
+     "end": 33.558,
+     "emph": false
+    },
+    {
+     "text": "para",
+     "start": 33.558,
+     "end": 33.871,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.871,
+   "end": 34.689,
+   "words": [
+    {
+     "text": "o",
+     "start": 33.871,
+     "end": 34.093,
+     "emph": false
+    },
+    {
+     "text": "valor",
+     "start": 34.093,
+     "end": 34.436,
+     "emph": true
+    },
+    {
+     "text": "de",
+     "start": 34.436,
+     "end": 34.689,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.689,
+   "end": 35.092,
+   "words": [
+    {
+     "text": "verdade,",
+     "start": 34.689,
+     "end": 35.092,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.092,
+   "end": 36.152,
+   "words": [
+    {
+     "text": "e",
+     "start": 35.092,
+     "end": 35.315,
+     "emph": false
+    },
+    {
+     "text": "procure",
+     "start": 35.315,
+     "end": 35.718,
+     "emph": false
+    },
+    {
+     "text": "primeiro",
+     "start": 35.718,
+     "end": 36.152,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 36.152,
+   "end": 37.091,
+   "words": [
+    {
+     "text": "por",
+     "start": 36.152,
+     "end": 36.435,
+     "emph": false
+    },
+    {
+     "text": "essas",
+     "start": 36.435,
+     "end": 36.778,
+     "emph": false
+    },
+    {
+     "text": "duas",
+     "start": 36.778,
+     "end": 37.091,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 37.091,
+   "end": 37.465,
+   "words": [
+    {
+     "text": "coisas.",
+     "start": 37.091,
+     "end": 37.465,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 37.465,
+   "end": 37.868,
+   "words": [
+    {
+     "text": "Varanda,",
+     "start": 37.465,
+     "end": 37.868,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 37.868,
+   "end": 38.928,
+   "words": [
+    {
+     "text": "andar",
+     "start": 37.868,
+     "end": 38.212,
+     "emph": false
+    },
+    {
+     "text": "e",
+     "start": 38.212,
+     "end": 38.434,
+     "emph": false
+    },
+    {
+     "text": "acabamento",
+     "start": 38.434,
+     "end": 38.928,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 38.928,
+   "end": 39.675,
+   "words": [
+    {
+     "text": "entram",
+     "start": 38.928,
+     "end": 39.302,
+     "emph": false
+    },
+    {
+     "text": "depois,",
+     "start": 39.302,
+     "end": 39.675,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 39.675,
+   "end": 40.832,
+   "words": [
+    {
+     "text": "para",
+     "start": 39.675,
+     "end": 39.988,
+     "emph": false
+    },
+    {
+     "text": "desempatar.",
+     "start": 39.988,
+     "end": 40.832,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 40.832,
+   "end": 41.802,
+   "words": [
+    {
+     "text": "Comece",
+     "start": 40.832,
+     "end": 41.206,
+     "emph": false
+    },
+    {
+     "text": "pelo",
+     "start": 41.206,
+     "end": 41.519,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 41.519,
+     "end": 41.802,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 41.802,
+   "end": 42.801,
+   "words": [
+    {
+     "text": "ele",
+     "start": 41.802,
+     "end": 42.084,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 42.084,
+     "end": 42.367,
+     "emph": false
+    },
+    {
+     "text": "trocaria",
+     "start": 42.367,
+     "end": 42.801,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 42.801,
+   "end": 44.241,
+   "words": [
+    {
+     "text": "por",
+     "start": 42.801,
+     "end": 43.084,
+     "emph": false
+    },
+    {
+     "text": "dinheiro",
+     "start": 43.084,
+     "end": 43.518,
+     "emph": false
+    },
+    {
+     "text": "nenhum.",
+     "start": 43.518,
+     "end": 44.241,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 44.241,
+   "end": 45.463,
+   "words": [
+    {
+     "text": "Se",
+     "start": 44.241,
+     "end": 44.494,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 44.494,
+     "end": 44.807,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 44.807,
+     "end": 45.029,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 45.029,
+     "end": 45.463,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 45.463,
+   "end": 46.27,
+   "words": [
+    {
+     "text": "comente",
+     "start": 45.463,
+     "end": 45.867,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 45.867,
+     "end": 46.27,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 46.27,
+   "end": 47.24,
+   "words": [
+    {
+     "text": "e",
+     "start": 46.27,
+     "end": 46.493,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 46.493,
+     "end": 46.896,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 46.896,
+     "end": 47.24,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 47.24,
+   "end": 48.728,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 47.24,
+     "end": 47.643,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 47.643,
+     "end": 48.228,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
