@@ -1,61 +1,64 @@
 [
   {
     "seg": "s1",
-    "seconds": 3.58,
+    "seconds": 2.8,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 8.18,
-    "palavras_nao_reconhecidas": []
+    "seconds": 9.31,
+    "palavras_nao_reconhecidas": [
+      "quero",
+      "aí"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 4.54,
+    "seconds": 4.44,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 3.14,
+    "seconds": 3.29,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 11.05,
+    "seconds": 11.76,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 2.88,
+    "seconds": 2.42,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.64,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 37.37,
-    "asr_match": 1.0,
-    "aligned_words": "109/109",
-    "words_per_min": 175,
-    "heard": "E se o seu cliente tivesse cem mil reais a mais Pergunte isso para ele Parece brincadeira Só que quase ninguém responde quero um imóvel mais caro Ele responde aí eu queria uma varanda Outro diz queria morar perto da minha mãe Outro queria mais uma vaga Pronto Os cem mil não existem A varanda sim Agora procure a varanda no preço de hoje Tem com varanda em outro bairro Tem com varanda sem reforma Mostre as duas trocas lado a lado E deixe ele escolher do que abre mão Ele não ficou mais rico Ficou mais claro Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 41.12,
+    "asr_match": 0.986,
+    "aligned_words": "107/109",
+    "words_per_min": 159,
+    "heard": "E se o seu cliente tivesse cem mil reais a mais, pergunte isso para ele. Parece brincadeira. Só que quase ninguém responde, quer um imóvel mais caro. Ele responde, eu queria uma varanda. Outro diz, queria morar perto da minha mãe. Outro queria mais uma vaga. Pronto. Os cem mil não existem. A varanda, sim. Agora procure a varanda no preço de hoje. Tem com varanda em outro bairro. Tem com varanda sem reforma. Mostre as duas trocas, lado a lado, e deixe ele escolher do que abre mão. Ele não ficou mais rico, ficou mais claro. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 37.37,
-      "wpm": 175
+      "seconds": 43.85,
+      "wpm": 149
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 23,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.73,
     "final": {
-      "seconds": 37.37,
-      "wpm": 175
+      "seconds": 41.12,
+      "wpm": 159
     }
   }
 ]

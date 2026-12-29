@@ -1,61 +1,65 @@
 [
   {
     "seg": "s1",
-    "seconds": 1.95,
+    "seconds": 1.62,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.83,
-    "palavras_nao_reconhecidas": []
+    "seconds": 6.55,
+    "palavras_nao_reconhecidas": [
+      "1914"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 6.95,
+    "seconds": 8.07,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 6.3,
+    "seconds": 7.3,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 11.58,
-    "palavras_nao_reconhecidas": []
+    "seconds": 14.8,
+    "palavras_nao_reconhecidas": [
+      "abra"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 2.91,
+    "seconds": 3.07,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.57,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 39.51,
-    "asr_match": 1.0,
-    "aligned_words": "117/117",
-    "words_per_min": 178,
-    "heard": "Tem navio que sobe escada Canal do Panamá 1914 No meio do caminho tem um lago vinte e seis metros acima do mar O navio entra numa caixa A porta fecha A água sobe e ele sobe junto Três caixas Ninguém empurra para cima Agora o seu cliente Ele gostou da visita e você já pergunta vamos fechar Para ele é uma parede Faça três degraus Um voltar ao imóvel com quem decide junto Dois a conta inteira por escrito Três a proposta com prazo para responder E só abra a próxima porta quando a de trás fechar Ninguém pula vinte e seis metros Mas sobe Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 48.57,
+    "asr_match": 0.97,
+    "aligned_words": "115/117",
+    "words_per_min": 145,
+    "heard": "Tem navio que sobe escada. Canal do Panamá. mil novecentos e quatorze No meio do caminho tem um lago, vinte e seis metros acima do mar. O navio entra numa caixa. A porta fecha. A água sobe e ele sobe junto. Três caixas. Ninguém empurra para cima. Agora, o seu cliente. Ele gostou da visita. E você já pergunta, vamos fechar? Para ele, é uma parede. Faça três degraus. um Voltar ao imóvel com quem decide junto. dois A conta inteira, por escrito. tres A proposta. Com prazo para responder. E só abre a próxima porta quando a de trás fechar. Ninguém pula vinte e seis metros. Mas sobe. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 39.51,
-      "wpm": 178
+      "seconds": 54.5,
+      "wpm": 129
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 33,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 5.93,
     "final": {
-      "seconds": 39.51,
-      "wpm": 178
+      "seconds": 48.57,
+      "wpm": 145
     }
   }
 ]

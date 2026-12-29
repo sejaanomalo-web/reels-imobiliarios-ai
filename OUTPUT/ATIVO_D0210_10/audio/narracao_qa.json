@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.28,
+    "seconds": 5.16,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.14,
+    "seconds": 5.58,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 4.67,
+    "seconds": 4.43,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 3.26,
-    "palavras_nao_reconhecidas": []
+    "seconds": 2.77,
+    "palavras_nao_reconhecidas": [
+      "Olhe"
+    ]
   },
   {
     "seg": "s5",
-    "seconds": 13.63,
+    "seconds": 15.09,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.72,
+    "seconds": 3.14,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.31,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 39.68,
-    "asr_match": 1.0,
-    "aligned_words": "116/116",
-    "words_per_min": 175,
-    "heard": "O cliente mostra o celular a inteligência artificial falou que vale trezentos e oitenta Você responde isso aí não sabe nada Pronto Agora é você contra o celular dele E o celular não discute não fica nervoso e mora no bolso do cliente Então não brigue com a resposta Olhe a pergunta Peça para ver o que ele escreveu Dois quartos o bairro quanto vale Só isso Faltou o andar o sol a reforma e a vaga Complete com ele ali na hora Mudou Depois mostre três vendas parecidas com a data de cada uma Resposta boa precisa de uma pergunta que conheça o imóvel Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 42.15,
+    "asr_match": 0.983,
+    "aligned_words": "114/116",
+    "words_per_min": 165,
+    "heard": "O cliente mostra o celular. A inteligência artificial falou que vale trezentos e oitenta Você responde, isso aí não sabe nada. Pronto. Agora é você contra o celular dele. E o celular não discute, não fica nervoso e mora no bolso do cliente. Então não brigue com a resposta. Olha a pergunta. Peça para ver o que ele escreveu. Dois quartos, um bairro, quanto vale? Só isso. Faltou o andar, o sol, a reforma e a vaga. Complete com ele, ali, na hora. Mudou? Depois, mostre três vendas parecidas, com a data de cada uma. Resposta boa precisa de uma pergunta que conheça o imóvel. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 39.68,
-      "wpm": 175
+      "seconds": 43.97,
+      "wpm": 158
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 21,
+      "max_s": 0.45
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 1.82,
     "final": {
-      "seconds": 39.68,
-      "wpm": 175
+      "seconds": 42.15,
+      "wpm": 165
     }
   }
 ]

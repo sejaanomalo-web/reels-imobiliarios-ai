@@ -1,61 +1,64 @@
 [
   {
     "seg": "s1",
-    "seconds": 3.01,
+    "seconds": 2.79,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 6.88,
+    "seconds": 6.29,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 10.39,
+    "seconds": 10.34,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 6.2,
+    "seconds": 6.36,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 10.11,
-    "palavras_nao_reconhecidas": []
+    "seconds": 10.28,
+    "palavras_nao_reconhecidas": [
+      "para",
+      "tenho"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 2.7,
+    "seconds": 2.57,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.48,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 43.27,
-    "asr_match": 1.0,
-    "aligned_words": "127/127",
-    "words_per_min": 176,
-    "heard": "Um passarinho consertou o trem bala do Japão O trem entrava no túnel rápido demais Empurrava o ar E do outro lado saía um estrondo Os vizinhos reclamavam Um engenheiro gostava de observar pássaros E lembrou do martim pescador Ele mergulha com tudo e quase não espirra água O segredo é o bico Então o trem ganhou um bico Notícia ruim também faz estrondo quando entra de frente O dono recusou Assim seco no meio do dia Dê um bico para ela Primeiro um aviso tenho uma notícia chata pode falar agora Depois o fato numa frase só E por último o que vocês fazem amanhã Nessa ordem A notícia é a mesma O estrondo não Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 45.36,
+    "asr_match": 0.98,
+    "aligned_words": "125/127",
+    "words_per_min": 168,
+    "heard": "Um passarinho consertou o trem bala do Japão. O trem entrava no túnel rápido demais, empurrava o ar e do outro lado saía um estrondo. Os vizinhos reclamavam. Um engenheiro gostava de observar pássaros e lembrou do Martim Pescador. Ele mergulha com tudo e quase não espirra a água. O segredo é o bico. Então o trem ganhou um bico. Notícia ruim também faz estrondo. Quando entra de frente. O dono recusou. Assim, seco, no meio do dia. Dê um bico pra ela. Primeiro, um aviso. Tem uma notícia chata, pode falar agora? Depois, o fato, numa frase só. E por último, o que vocês fazem amanhã. Nessa ordem. A notícia é a mesma. O estrondo, não. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 43.27,
-      "wpm": 176
+      "seconds": 47.64,
+      "wpm": 160
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 21,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.28,
     "final": {
-      "seconds": 43.27,
-      "wpm": 176
+      "seconds": 45.36,
+      "wpm": 168
     }
   }
 ]
