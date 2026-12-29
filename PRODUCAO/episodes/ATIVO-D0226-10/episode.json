@@ -1,0 +1,530 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0226-10",
+ "lote": "D0226",
+ "title": "O favor na escritura",
+ "outputDir": "ATIVO_D0226_10",
+ "deliverables": {
+  "final": "ATIVO_D0226_10_FINAL.mp4",
+  "narration": "ATIVO_D0226_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0226_10_legendas.srt",
+  "cover": "ATIVO_D0226_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-26/ATIVO-D0226-10_o_favor_na_escritura.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O dono gostou da proposta. Só pediu um favor: um valor menor na escritura.",
+   "caption": "O dono gostou | da proposta. | Só pediu um | *favor:* | um valor *menor* | na escritura.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "papel",
+   "text": "Vendeu por quinhentos mil. Quer escrever trezentos. O resto, o comprador paga por fora.",
+   "caption": "Vendeu por *quinhentos* | mil. | Quer escrever *trezentos.* | O resto, | o comprador paga | por *fora.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "sorriso",
+   "text": "Ele diz que todo mundo faz. E o comprador até sorri, porque o imposto de agora fica menor.",
+   "caption": "Ele diz que | *todo* mundo faz. | E o comprador | até *sorri,* | porque o *imposto* | de agora fica | menor.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Só que a conta fica guardada no nome de quem compra.",
+   "caption": "Só que a | conta fica *guardada* | no nome de | quem compra.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Faça a conta com ele, no papel. Um dia, ele revende pelos mesmos quinhentos. No documento, parece que lucrou duzentos mil. E o imposto pode chegar a trinta mil reais. Se der briga, o que foi pago por fora não aparece em lugar nenhum. Então responda sem bronca: com isso eu não posso ajudar, a escritura leva o valor real. E, se a dúvida é o imposto, chame um contador.",
+   "caption": "Faça a *conta* | com ele, | no papel. | Um dia, | ele *revende* pelos | mesmos quinhentos. | No documento, | parece que *lucrou* | duzentos mil. | E o *imposto* | pode chegar a | trinta mil reais. | Se der *briga,* | o que foi | pago por fora | não aparece em | lugar nenhum. | Então responda sem | *bronca:* | com isso eu | não posso ajudar, | a escritura leva | o valor *real.* | E, | se a dúvida | é o *imposto,* | chame um *contador.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O preço escondido sempre acha alguém para pagar.",
+   "caption": "O preço *escondido* | sempre acha alguém | para *pagar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "papel": 0.35,
+  "sorriso": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_favor": {
+   "seg": "s1",
+   "word": "favor",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_menor": {
+   "seg": "s1",
+   "word": "menor",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_quinhentos": {
+   "seg": "s2",
+   "word": "quinhentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_trezentos": {
+   "seg": "s2",
+   "word": "trezentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_fora": {
+   "seg": "s2",
+   "word": "fora",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_todo": {
+   "seg": "s3",
+   "word": "todo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_sorri": {
+   "seg": "s3",
+   "word": "sorri",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_imposto": {
+   "seg": "s3",
+   "word": "imposto",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_guardada": {
+   "seg": "s4",
+   "word": "guardada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conta": {
+   "seg": "s5",
+   "word": "conta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_revende": {
+   "seg": "s5",
+   "word": "revende",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lucrou": {
+   "seg": "s5",
+   "word": "lucrou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_imposto": {
+   "seg": "s5",
+   "word": "imposto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_briga": {
+   "seg": "s5",
+   "word": "briga",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bronca": {
+   "seg": "s5",
+   "word": "bronca",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_real": {
+   "seg": "s5",
+   "word": "real",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_contador": {
+   "seg": "s5",
+   "word": "contador",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_escondido": {
+   "seg": "s6",
+   "word": "escondido",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_pagar": {
+   "seg": "s6",
+   "word": "pagar",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_favor",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_quinhentos",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_fora",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_sorri",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_guardada",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_revende",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_imposto",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_bronca",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_contador",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_pagar",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_menor",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_guardada",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_escondido",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "Migalhas e CNB São Paulo, artigo de Werner Damasio sobre declarar valor menor; Portal do RI, dez motivos para escriturar pelo valor do negócio; alíquota de quinze por cento sobre o ganho de capital. Valores fictícios, sem os redutores nem as isenções da lei.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: o cochicho do dono e a conversa dos irmãos pedem cara e gesto.",
+  "justificativaHorario": "10h: cena de fechamento na manhã de sexta.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-02-26",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-02-26.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}

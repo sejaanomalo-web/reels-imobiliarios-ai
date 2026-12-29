@@ -1,0 +1,514 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0226-18",
+ "lote": "D0226",
+ "title": "O prédio que esperou a torre",
+ "outputDir": "ATIVO_D0226_18",
+ "deliverables": {
+  "final": "ATIVO_D0226_18_FINAL.mp4",
+  "narration": "ATIVO_D0226_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0226_18_legendas.srt",
+  "cover": "ATIVO_D0226_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-26/ATIVO-D0226-18_o_predio_que_esperou_a_torre.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Este prédio ficou pronto em mil novecentos e vinte e oito. O resto dele, só em dois mil e seis.",
+   "caption": "Este prédio ficou | *pronto* em mil | novecentos e vinte | e oito. | O *resto* dele, | só em dois | mil e seis.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "base",
+   "text": "Fica em Nova York. Nasceu com seis andares, já como base de uma torre.",
+   "caption": "Fica em Nova | *York.* | Nasceu com seis | andares, | já como *base* | de uma *torre.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "crise",
+   "text": "Aí veio a crise de vinte e nove, e a torre não subiu. A base esperou setenta e oito anos.",
+   "caption": "Aí veio a | *crise* de vinte | e nove, | e a torre | não *subiu.* | A base *esperou* | setenta e oito | anos.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Mas a torre estava prevista desde o primeiro projeto.",
+   "caption": "Mas a torre | estava *prevista* desde | o primeiro projeto.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Agora, pense naquela frase de anúncio: laje pronta para subir mais um andar. Pronta segundo quem? Pergunte ao dono três coisas. Existe projeto? Algum engenheiro calculou o peso? A prefeitura deixa construir mais ali? Se faltar uma resposta, não prometa o segundo andar. Escreva só o que existe: casa com laje. E anote o que falta conferir.",
+   "caption": "Agora, | pense naquela frase | de anúncio: | *laje* pronta para | subir mais um | *andar.* | Pronta segundo quem? | Pergunte ao dono | três coisas. | Existe *projeto?* | Algum *engenheiro* calculou | o peso? | A *prefeitura* deixa | construir mais ali? | Se faltar uma | resposta, | não *prometa* o | segundo *andar.* | *Escreva* só o | que existe: | casa com *laje.* | E anote o | que falta *conferir.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Espaço para crescer precisa de prova.",
+   "caption": "Espaço para *crescer* | precisa de *prova.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "base": 0.35,
+  "crise": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_pronto": {
+   "seg": "s1",
+   "word": "pronto",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_resto": {
+   "seg": "s1",
+   "word": "resto",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_york": {
+   "seg": "s2",
+   "word": "York",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_base": {
+   "seg": "s2",
+   "word": "base",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_torre": {
+   "seg": "s2",
+   "word": "torre",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_crise": {
+   "seg": "s3",
+   "word": "crise",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_subiu": {
+   "seg": "s3",
+   "word": "subiu",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_esperou": {
+   "seg": "s3",
+   "word": "esperou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_prevista": {
+   "seg": "s4",
+   "word": "prevista",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_laje": {
+   "seg": "s5",
+   "word": "laje",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_andar": {
+   "seg": "s5",
+   "word": "andar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_projeto": {
+   "seg": "s5",
+   "word": "projeto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_engenheiro": {
+   "seg": "s5",
+   "word": "engenheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prefeitura": {
+   "seg": "s5",
+   "word": "prefeitura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prometa": {
+   "seg": "s5",
+   "word": "prometa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escreva": {
+   "seg": "s5",
+   "word": "Escreva",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conferir": {
+   "seg": "s5",
+   "word": "conferir",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_crescer": {
+   "seg": "s6",
+   "word": "crescer",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_prova": {
+   "seg": "s6",
+   "word": "prova",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_pronto",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_york",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_torre",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_subiu",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_prevista",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_andar",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_engenheiro",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_prometa",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_conferir",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_prova",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_resto",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_prevista",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_crescer",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Wikipedia em inglês e WSP, engenharia da obra, para a base de 1928 e a torre de 2006 projetada pelo escritório de Norman Foster; ArchDaily. A fala usa seis andares da base e setenta e oito anos de espera.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: a torre tracejada sobre a base e o andar sobre a laje são desenho de prancha.",
+  "justificativaHorario": "18h: história de prédio no fim do dia.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-02-26",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-02-26.json"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica"
+}
