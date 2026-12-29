@@ -1,0 +1,603 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0222-15",
+ "lote": "D0222",
+ "title": "O semáforo de quem confunde as cores",
+ "outputDir": "ATIVO_D0222_15",
+ "deliverables": {
+  "final": "ATIVO_D0222_15_FINAL.mp4",
+  "narration": "ATIVO_D0222_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0222_15_legendas.srt",
+  "cover": "ATIVO_D0222_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-02-22/ATIVO-D0222-15_o_semaforo_de_quem_confunde_as_cores.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Para um em cada doze homens, o vermelho e o verde do semáforo podem ser quase iguais.",
+   "caption": "Para um em | cada *doze* homens, | o vermelho e | o *verde* do | semáforo podem ser | quase *iguais.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "posicao",
+   "text": "É o daltonismo. E eles dirigem. Sabe como? Pela posição. Vermelho em cima, verde embaixo.",
+   "caption": "É o *daltonismo.* | E eles *dirigem.* | Sabe como? | Pela *posição.* | Vermelho em *cima,* | verde *embaixo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "pistas",
+   "text": "São duas pistas para o mesmo aviso: a cor e o lugar. Quem perde uma, ainda tem a outra.",
+   "caption": "São duas *pistas* | para o mesmo | aviso: | a cor e | o *lugar.* | Quem perde uma, | ainda tem a | *outra.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora olhe a tabela de unidades do lançamento. Verde, livre. Vermelho, vendido. E nada escrito.",
+   "caption": "Agora olhe a | *tabela* de unidades | do lançamento. | Verde, | *livre.* | Vermelho, | *vendido.* | E nada *escrito.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "O cliente que confunde as cores aponta justo para o que já foi vendido. E às vezes fica sem graça de explicar. Então escreva em cada quadradinho: livre, vendido, reservado. Faça igual na planta colorida e no mapa. E tem um teste rápido: deixe a tela do celular em preto e branco. Ainda dá para entender? Pode mandar.",
+   "caption": "O cliente que | confunde as cores | *aponta* justo para | o que já | foi *vendido.* | E às vezes | fica sem *graça* | de explicar. | Então *escreva* em | cada quadradinho: | *livre,* | *vendido,* | *reservado.* | Faça igual na | *planta* colorida e | no *mapa.* | E tem um | *teste* rápido: | deixe a tela | do celular em | *preto* e branco. | Ainda dá para | *entender?* | Pode mandar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Cor chama a atenção. Palavra tira a dúvida.",
+   "caption": "*Cor* chama a | atenção. | *Palavra* tira a | dúvida.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "posicao": 0.35,
+  "pistas": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_doze": {
+   "seg": "s1",
+   "word": "doze",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_verde": {
+   "seg": "s1",
+   "word": "verde",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_iguais": {
+   "seg": "s1",
+   "word": "iguais",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_daltonismo": {
+   "seg": "s2",
+   "word": "daltonismo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dirigem": {
+   "seg": "s2",
+   "word": "dirigem",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_posicao": {
+   "seg": "s2",
+   "word": "posição",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cima": {
+   "seg": "s2",
+   "word": "cima",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_embaixo": {
+   "seg": "s2",
+   "word": "embaixo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pistas": {
+   "seg": "s3",
+   "word": "pistas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lugar": {
+   "seg": "s3",
+   "word": "lugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_outra": {
+   "seg": "s3",
+   "word": "outra",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_tabela": {
+   "seg": "s4",
+   "word": "tabela",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_livre": {
+   "seg": "s4",
+   "word": "livre",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_vendido": {
+   "seg": "s4",
+   "word": "vendido",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_escrito": {
+   "seg": "s4",
+   "word": "escrito",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aponta": {
+   "seg": "s5",
+   "word": "aponta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vendido": {
+   "seg": "s5",
+   "word": "vendido",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_graca": {
+   "seg": "s5",
+   "word": "graça",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escreva": {
+   "seg": "s5",
+   "word": "escreva",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_livre": {
+   "seg": "s5",
+   "word": "livre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_reservado": {
+   "seg": "s5",
+   "word": "reservado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_planta": {
+   "seg": "s5",
+   "word": "planta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mapa": {
+   "seg": "s5",
+   "word": "mapa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_teste": {
+   "seg": "s5",
+   "word": "teste",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_preto": {
+   "seg": "s5",
+   "word": "preto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_entender": {
+   "seg": "s5",
+   "word": "entender",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_cor": {
+   "seg": "s6",
+   "word": "Cor",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_palavra": {
+   "seg": "s6",
+   "word": "Palavra",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_doze",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_iguais",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_dirigem",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_cima",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_pistas",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_outra",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_livre",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_escrito",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_vendido",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_escreva",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_reservado",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_mapa",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_preto",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_cor",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_palavra",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_verde",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_tabela",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_cor",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Conselho Federal de Medicina e All About Vision para a proporção de homens com daltonismo; Portal do Trânsito para a leitura do semáforo pela posição das luzes.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: semáforo, bonecos e quadradinhos são formas simples.",
+  "justificativaHorario": "15h: curiosidade sobre um objeto que todo mundo vê na rua.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-02-22",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-02-22.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}
