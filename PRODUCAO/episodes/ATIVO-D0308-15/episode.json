@@ -1,0 +1,520 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0308-15",
+ "lote": "D0308",
+ "title": "Por que o piloto não fala B?",
+ "outputDir": "ATIVO_D0308_15",
+ "deliverables": {
+  "final": "ATIVO_D0308_15_FINAL.mp4",
+  "narration": "ATIVO_D0308_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0308_15_legendas.srt",
+  "cover": "ATIVO_D0308_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-08/ATIVO-D0308-15_o_piloto_nao_fala_b.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que o piloto não fala B? Ele fala Bravo.",
+   "caption": "Por que o | *piloto* não fala | B? | Ele fala *Bravo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "som",
+   "text": "Porque, no rádio, B, D e T têm quase o mesmo som. Então cada letra ganhou uma palavra, testada com gente de trinta e uma nacionalidades.",
+   "caption": "Porque, | no *rádio,* | B, | D e T | têm quase o | mesmo som. | Então cada letra | ganhou uma *palavra,* | testada com gente | de trinta e | uma *nacionalidades.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "escrita",
+   "text": "Até a escrita mudou. Alfa ficou com F, e Juliett com dois tês, para ninguém ler errado.",
+   "caption": "Até a escrita | mudou. | *Alfa* ficou com | F, | e *Juliett* com | dois tês, | para ninguém ler | errado.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Agora, o nome do seu cliente. É Luiz com Z, ou com S?",
+   "caption": "Agora, | o nome do | seu cliente. | É *Luiz* com | Z, | ou com S?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Você ouviu no telefone, e escreveu do seu jeito. O erro foi para a proposta, para o contrato, e para a escritura. Aí o cartório compara com o documento, e pode devolver tudo. Então peça a foto do documento, e copie letra por letra. Nome, sobrenome, e número. Mande de volta por escrito, e pergunte: está igual? E, se a pessoa casou e mudou de nome, peça também a certidão.",
+   "caption": "Você ouviu no | *telefone,* | e escreveu do | seu jeito. | O erro foi | para a *proposta,* | para o *contrato,* | e para a | *escritura.* | Aí o *cartório* | compara com o | documento, | e pode *devolver* | tudo. | Então peça a | *foto* do documento, | e copie *letra* | por *letra.* | Nome, | sobrenome, | e número. | Mande de volta | por *escrito,* | e pergunte: | está igual? | E, | se a pessoa | *casou* e mudou | de nome, | peça também a | *certidão.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Nome de cliente não se escreve de ouvido.",
+   "caption": "Nome de cliente | não se escreve | de *ouvido.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "som": 0.35,
+  "escrita": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_piloto": {
+   "seg": "s1",
+   "word": "piloto",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_bravo": {
+   "seg": "s1",
+   "word": "Bravo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_radio": {
+   "seg": "s2",
+   "word": "rádio",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_palavra": {
+   "seg": "s2",
+   "word": "palavra",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_nacionalidad": {
+   "seg": "s2",
+   "word": "nacionalidades",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_alfa": {
+   "seg": "s3",
+   "word": "Alfa",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_juliett": {
+   "seg": "s3",
+   "word": "Juliett",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_luiz": {
+   "seg": "s4",
+   "word": "Luiz",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_telefone": {
+   "seg": "s5",
+   "word": "telefone",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proposta": {
+   "seg": "s5",
+   "word": "proposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_contrato": {
+   "seg": "s5",
+   "word": "contrato",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escritura": {
+   "seg": "s5",
+   "word": "escritura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cartorio": {
+   "seg": "s5",
+   "word": "cartório",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_devolver": {
+   "seg": "s5",
+   "word": "devolver",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_foto": {
+   "seg": "s5",
+   "word": "foto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_letra": {
+   "seg": "s5",
+   "word": "letra",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escrito": {
+   "seg": "s5",
+   "word": "escrito",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_casou": {
+   "seg": "s5",
+   "word": "casou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_certidao": {
+   "seg": "s5",
+   "word": "certidão",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_ouvido": {
+   "seg": "s6",
+   "word": "ouvido",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_piloto",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_radio",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_nacionalidad",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_juliett",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_telefone",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_contrato",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cartorio",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_foto",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_escrito",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_certidao",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_bravo",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_luiz",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_ouvido",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "BYU Design Review e enciclopédia sobre o alfabeto fonético de 1956; Jus, retificação de nome por erro de grafia; IRIB, correção de escritura.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: letra, onda de som e documento em linha fina deixam a troca clara.",
+  "justificativaHorario": "15h: curiosidade no meio da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-03-08",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-03-08.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
