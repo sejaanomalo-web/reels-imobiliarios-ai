@@ -1,0 +1,1352 @@
+{
+ "id": "ATIVO-D0302-21",
+ "title": "A vaga que ficou para trás",
+ "fps": 30,
+ "duration": 49.9,
+ "durationInFrames": 1497,
+ "narrationEnd": 47.682,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.064
+  },
+  {
+   "id": "todo",
+   "start": 5.064,
+   "end": 9.008
+  },
+  {
+   "id": "separada",
+   "start": 9.008,
+   "end": 14.608
+  },
+  {
+   "id": "virada",
+   "start": 14.608,
+   "end": 17.775
+  },
+  {
+   "id": "acao",
+   "start": 17.775,
+   "end": 40.124
+  },
+  {
+   "id": "desfecho",
+   "start": 40.124,
+   "end": 43.695
+  },
+  {
+   "id": "cta",
+   "start": 43.695,
+   "end": 49.9
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Ele comprou o apartamento. Dois anos depois, descobriu que a vaga não era dele.",
+   "start": 0.12,
+   "end": 5.064
+  },
+  {
+   "id": "s2",
+   "scene": "todo",
+   "text": "Ele estacionava lá todo dia. O porteiro até conhecia o carro.",
+   "start": 5.064,
+   "end": 9.008
+  },
+  {
+   "id": "s3",
+   "scene": "separada",
+   "text": "Só que, naquele prédio, a vaga tinha uma matrícula só dela. E ninguém colocou na escritura.",
+   "start": 9.008,
+   "end": 14.608
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "No papel, a vaga continuava com o antigo dono.",
+   "start": 14.608,
+   "end": 17.775
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Existem três tipos de vaga. Uma tem matrícula própria. Outra vem escrita na matrícula do apartamento. E a terceira é do prédio: todo mundo usa. Então, antes do anúncio, leia a matrícula, e procure a palavra vaga. Não achou? Pergunte ao dono se existe outra matrícula. E pergunte ao síndico como a garagem funciona. São duas? As duas entram na proposta, e as duas entram na escritura.",
+   "start": 17.775,
+   "end": 40.124
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Procure a vaga no papel, antes de procurar na garagem.",
+   "start": 40.124,
+   "end": 43.695
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 43.695,
+   "end": 47.682
+  }
+ ],
+ "cues": {
+  "h_apartamento": 1.029,
+  "h_vaga": 3.522,
+  "t_estacionava": 5.346,
+  "t_porteiro": 6.942,
+  "p_matricula": 11.482,
+  "p_escritura": 13.794,
+  "v_antigo": 16.738,
+  "a_tres": 18.179,
+  "a_propria": 20.43,
+  "a_apartamento": 22.833,
+  "a_terceira": 23.802,
+  "a_leia": 27.366,
+  "a_palavra": 29.214,
+  "a_dono": 31.243,
+  "a_sindico": 33.898,
+  "a_proposta": 37.462,
+  "a_escritura": 39.31,
+  "d_papel": 41.316,
+  "d_garagem": 42.941,
+  "cta_quer": 43.695,
+  "cta_comment": 44.917,
+  "cta_word": 45.32,
+  "cta_tiles": 45.946,
+  "cta_sys": 46.693,
+  "cta_leads": 46.35,
+  "cta_atend": 47.097,
+  "cta_direct": 47.097,
+  "cta_end": 47.682
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.029,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 0.12,
+     "end": 0.403,
+     "emph": false
+    },
+    {
+     "text": "comprou",
+     "start": 0.403,
+     "end": 0.806,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 0.806,
+     "end": 1.029,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.029,
+   "end": 1.553,
+   "words": [
+    {
+     "text": "apartamento.",
+     "start": 1.029,
+     "end": 1.553,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.553,
+   "end": 2.553,
+   "words": [
+    {
+     "text": "Dois",
+     "start": 1.553,
+     "end": 1.866,
+     "emph": false
+    },
+    {
+     "text": "anos",
+     "start": 1.866,
+     "end": 2.179,
+     "emph": false
+    },
+    {
+     "text": "depois,",
+     "start": 2.179,
+     "end": 2.553,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.553,
+   "end": 3.522,
+   "words": [
+    {
+     "text": "descobriu",
+     "start": 2.553,
+     "end": 3.017,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 3.017,
+     "end": 3.3,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 3.3,
+     "end": 3.522,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.522,
+   "end": 4.401,
+   "words": [
+    {
+     "text": "vaga",
+     "start": 3.522,
+     "end": 3.835,
+     "emph": true
+    },
+    {
+     "text": "não",
+     "start": 3.835,
+     "end": 4.118,
+     "emph": false
+    },
+    {
+     "text": "era",
+     "start": 4.118,
+     "end": 4.401,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 4.401,
+   "end": 5.064,
+   "words": [
+    {
+     "text": "dele.",
+     "start": 4.401,
+     "end": 5.064,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.064,
+   "end": 6.124,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 5.064,
+     "end": 5.346,
+     "emph": false
+    },
+    {
+     "text": "estacionava",
+     "start": 5.346,
+     "end": 5.871,
+     "emph": true
+    },
+    {
+     "text": "lá",
+     "start": 5.871,
+     "end": 6.124,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.124,
+   "end": 6.719,
+   "words": [
+    {
+     "text": "todo",
+     "start": 6.124,
+     "end": 6.437,
+     "emph": false
+    },
+    {
+     "text": "dia.",
+     "start": 6.437,
+     "end": 6.719,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.719,
+   "end": 7.658,
+   "words": [
+    {
+     "text": "O",
+     "start": 6.719,
+     "end": 6.942,
+     "emph": false
+    },
+    {
+     "text": "porteiro",
+     "start": 6.942,
+     "end": 7.376,
+     "emph": true
+    },
+    {
+     "text": "até",
+     "start": 7.376,
+     "end": 7.658,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.658,
+   "end": 9.008,
+   "words": [
+    {
+     "text": "conhecia",
+     "start": 7.658,
+     "end": 8.092,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 8.092,
+     "end": 8.315,
+     "emph": false
+    },
+    {
+     "text": "carro.",
+     "start": 8.315,
+     "end": 9.008,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 9.008,
+   "end": 9.543,
+   "words": [
+    {
+     "text": "Só",
+     "start": 9.008,
+     "end": 9.26,
+     "emph": false
+    },
+    {
+     "text": "que,",
+     "start": 9.26,
+     "end": 9.543,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 9.543,
+   "end": 10.32,
+   "words": [
+    {
+     "text": "naquele",
+     "start": 9.543,
+     "end": 9.947,
+     "emph": false
+    },
+    {
+     "text": "prédio,",
+     "start": 9.947,
+     "end": 10.32,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.32,
+   "end": 11.199,
+   "words": [
+    {
+     "text": "a",
+     "start": 10.32,
+     "end": 10.543,
+     "emph": false
+    },
+    {
+     "text": "vaga",
+     "start": 10.543,
+     "end": 10.856,
+     "emph": false
+    },
+    {
+     "text": "tinha",
+     "start": 10.856,
+     "end": 11.199,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.199,
+   "end": 12.198,
+   "words": [
+    {
+     "text": "uma",
+     "start": 11.199,
+     "end": 11.482,
+     "emph": false
+    },
+    {
+     "text": "matrícula",
+     "start": 11.482,
+     "end": 11.946,
+     "emph": true
+    },
+    {
+     "text": "só",
+     "start": 11.946,
+     "end": 12.198,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.198,
+   "end": 12.511,
+   "words": [
+    {
+     "text": "dela.",
+     "start": 12.198,
+     "end": 12.511,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.511,
+   "end": 13.541,
+   "words": [
+    {
+     "text": "E",
+     "start": 12.511,
+     "end": 12.734,
+     "emph": false
+    },
+    {
+     "text": "ninguém",
+     "start": 12.734,
+     "end": 13.137,
+     "emph": false
+    },
+    {
+     "text": "colocou",
+     "start": 13.137,
+     "end": 13.541,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.541,
+   "end": 14.608,
+   "words": [
+    {
+     "text": "na",
+     "start": 13.541,
+     "end": 13.794,
+     "emph": false
+    },
+    {
+     "text": "escritura.",
+     "start": 13.794,
+     "end": 14.608,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 14.608,
+   "end": 15.204,
+   "words": [
+    {
+     "text": "No",
+     "start": 14.608,
+     "end": 14.86,
+     "emph": false
+    },
+    {
+     "text": "papel,",
+     "start": 14.86,
+     "end": 15.204,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.204,
+   "end": 16.233,
+   "words": [
+    {
+     "text": "a",
+     "start": 15.204,
+     "end": 15.426,
+     "emph": false
+    },
+    {
+     "text": "vaga",
+     "start": 15.426,
+     "end": 15.739,
+     "emph": false
+    },
+    {
+     "text": "continuava",
+     "start": 15.739,
+     "end": 16.233,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.233,
+   "end": 17.112,
+   "words": [
+    {
+     "text": "com",
+     "start": 16.233,
+     "end": 16.516,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 16.516,
+     "end": 16.738,
+     "emph": false
+    },
+    {
+     "text": "antigo",
+     "start": 16.738,
+     "end": 17.112,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.112,
+   "end": 17.775,
+   "words": [
+    {
+     "text": "dono.",
+     "start": 17.112,
+     "end": 17.775,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 17.775,
+   "end": 18.835,
+   "words": [
+    {
+     "text": "Existem",
+     "start": 17.775,
+     "end": 18.179,
+     "emph": false
+    },
+    {
+     "text": "três",
+     "start": 18.179,
+     "end": 18.492,
+     "emph": true
+    },
+    {
+     "text": "tipos",
+     "start": 18.492,
+     "end": 18.835,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 18.835,
+   "end": 19.4,
+   "words": [
+    {
+     "text": "de",
+     "start": 18.835,
+     "end": 19.087,
+     "emph": false
+    },
+    {
+     "text": "vaga.",
+     "start": 19.087,
+     "end": 19.4,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 19.4,
+   "end": 20.43,
+   "words": [
+    {
+     "text": "Uma",
+     "start": 19.4,
+     "end": 19.683,
+     "emph": false
+    },
+    {
+     "text": "tem",
+     "start": 19.683,
+     "end": 19.966,
+     "emph": false
+    },
+    {
+     "text": "matrícula",
+     "start": 19.966,
+     "end": 20.43,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.43,
+   "end": 20.834,
+   "words": [
+    {
+     "text": "própria.",
+     "start": 20.43,
+     "end": 20.834,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.834,
+   "end": 21.863,
+   "words": [
+    {
+     "text": "Outra",
+     "start": 20.834,
+     "end": 21.177,
+     "emph": false
+    },
+    {
+     "text": "vem",
+     "start": 21.177,
+     "end": 21.46,
+     "emph": false
+    },
+    {
+     "text": "escrita",
+     "start": 21.46,
+     "end": 21.863,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.863,
+   "end": 22.833,
+   "words": [
+    {
+     "text": "na",
+     "start": 21.863,
+     "end": 22.116,
+     "emph": false
+    },
+    {
+     "text": "matrícula",
+     "start": 22.116,
+     "end": 22.58,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 22.58,
+     "end": 22.833,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.833,
+   "end": 23.357,
+   "words": [
+    {
+     "text": "apartamento.",
+     "start": 22.833,
+     "end": 23.357,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.357,
+   "end": 24.236,
+   "words": [
+    {
+     "text": "E",
+     "start": 23.357,
+     "end": 23.579,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 23.579,
+     "end": 23.802,
+     "emph": false
+    },
+    {
+     "text": "terceira",
+     "start": 23.802,
+     "end": 24.236,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.236,
+   "end": 25.084,
+   "words": [
+    {
+     "text": "é",
+     "start": 24.236,
+     "end": 24.458,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 24.458,
+     "end": 24.711,
+     "emph": false
+    },
+    {
+     "text": "prédio:",
+     "start": 24.711,
+     "end": 25.084,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.084,
+   "end": 26.023,
+   "words": [
+    {
+     "text": "todo",
+     "start": 25.084,
+     "end": 25.397,
+     "emph": false
+    },
+    {
+     "text": "mundo",
+     "start": 25.397,
+     "end": 25.74,
+     "emph": false
+    },
+    {
+     "text": "usa.",
+     "start": 25.74,
+     "end": 26.023,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.023,
+   "end": 26.366,
+   "words": [
+    {
+     "text": "Então,",
+     "start": 26.023,
+     "end": 26.366,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.366,
+   "end": 27.366,
+   "words": [
+    {
+     "text": "antes",
+     "start": 26.366,
+     "end": 26.71,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 26.71,
+     "end": 26.962,
+     "emph": false
+    },
+    {
+     "text": "anúncio,",
+     "start": 26.962,
+     "end": 27.366,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.366,
+   "end": 28.365,
+   "words": [
+    {
+     "text": "leia",
+     "start": 27.366,
+     "end": 27.679,
+     "emph": true
+    },
+    {
+     "text": "a",
+     "start": 27.679,
+     "end": 27.901,
+     "emph": false
+    },
+    {
+     "text": "matrícula,",
+     "start": 27.901,
+     "end": 28.365,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.365,
+   "end": 29.214,
+   "words": [
+    {
+     "text": "e",
+     "start": 28.365,
+     "end": 28.588,
+     "emph": false
+    },
+    {
+     "text": "procure",
+     "start": 28.588,
+     "end": 28.991,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 28.991,
+     "end": 29.214,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.214,
+   "end": 29.93,
+   "words": [
+    {
+     "text": "palavra",
+     "start": 29.214,
+     "end": 29.617,
+     "emph": true
+    },
+    {
+     "text": "vaga.",
+     "start": 29.617,
+     "end": 29.93,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.93,
+   "end": 30.556,
+   "words": [
+    {
+     "text": "Não",
+     "start": 29.93,
+     "end": 30.213,
+     "emph": false
+    },
+    {
+     "text": "achou?",
+     "start": 30.213,
+     "end": 30.556,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.556,
+   "end": 31.556,
+   "words": [
+    {
+     "text": "Pergunte",
+     "start": 30.556,
+     "end": 30.99,
+     "emph": false
+    },
+    {
+     "text": "ao",
+     "start": 30.99,
+     "end": 31.243,
+     "emph": false
+    },
+    {
+     "text": "dono",
+     "start": 31.243,
+     "end": 31.556,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.556,
+   "end": 32.525,
+   "words": [
+    {
+     "text": "se",
+     "start": 31.556,
+     "end": 31.809,
+     "emph": false
+    },
+    {
+     "text": "existe",
+     "start": 31.809,
+     "end": 32.182,
+     "emph": false
+    },
+    {
+     "text": "outra",
+     "start": 32.182,
+     "end": 32.525,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.525,
+   "end": 32.989,
+   "words": [
+    {
+     "text": "matrícula.",
+     "start": 32.525,
+     "end": 32.989,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.989,
+   "end": 33.898,
+   "words": [
+    {
+     "text": "E",
+     "start": 32.989,
+     "end": 33.212,
+     "emph": false
+    },
+    {
+     "text": "pergunte",
+     "start": 33.212,
+     "end": 33.645,
+     "emph": false
+    },
+    {
+     "text": "ao",
+     "start": 33.645,
+     "end": 33.898,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.898,
+   "end": 34.837,
+   "words": [
+    {
+     "text": "síndico",
+     "start": 33.898,
+     "end": 34.302,
+     "emph": true
+    },
+    {
+     "text": "como",
+     "start": 34.302,
+     "end": 34.615,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 34.615,
+     "end": 34.837,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.837,
+   "end": 35.675,
+   "words": [
+    {
+     "text": "garagem",
+     "start": 34.837,
+     "end": 35.241,
+     "emph": false
+    },
+    {
+     "text": "funciona.",
+     "start": 35.241,
+     "end": 35.675,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.675,
+   "end": 36.27,
+   "words": [
+    {
+     "text": "São",
+     "start": 35.675,
+     "end": 35.957,
+     "emph": false
+    },
+    {
+     "text": "duas?",
+     "start": 35.957,
+     "end": 36.27,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 36.27,
+   "end": 37.209,
+   "words": [
+    {
+     "text": "As",
+     "start": 36.27,
+     "end": 36.523,
+     "emph": false
+    },
+    {
+     "text": "duas",
+     "start": 36.523,
+     "end": 36.836,
+     "emph": false
+    },
+    {
+     "text": "entram",
+     "start": 36.836,
+     "end": 37.209,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 37.209,
+   "end": 37.896,
+   "words": [
+    {
+     "text": "na",
+     "start": 37.209,
+     "end": 37.462,
+     "emph": false
+    },
+    {
+     "text": "proposta,",
+     "start": 37.462,
+     "end": 37.896,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 37.896,
+   "end": 38.684,
+   "words": [
+    {
+     "text": "e",
+     "start": 37.896,
+     "end": 38.118,
+     "emph": false
+    },
+    {
+     "text": "as",
+     "start": 38.118,
+     "end": 38.371,
+     "emph": false
+    },
+    {
+     "text": "duas",
+     "start": 38.371,
+     "end": 38.684,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 38.684,
+   "end": 40.124,
+   "words": [
+    {
+     "text": "entram",
+     "start": 38.684,
+     "end": 39.057,
+     "emph": false
+    },
+    {
+     "text": "na",
+     "start": 39.057,
+     "end": 39.31,
+     "emph": false
+    },
+    {
+     "text": "escritura.",
+     "start": 39.31,
+     "end": 40.124,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 40.124,
+   "end": 41.063,
+   "words": [
+    {
+     "text": "Procure",
+     "start": 40.124,
+     "end": 40.528,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 40.528,
+     "end": 40.75,
+     "emph": false
+    },
+    {
+     "text": "vaga",
+     "start": 40.75,
+     "end": 41.063,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 41.063,
+   "end": 41.659,
+   "words": [
+    {
+     "text": "no",
+     "start": 41.063,
+     "end": 41.316,
+     "emph": false
+    },
+    {
+     "text": "papel,",
+     "start": 41.316,
+     "end": 41.659,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 41.659,
+   "end": 42.689,
+   "words": [
+    {
+     "text": "antes",
+     "start": 41.659,
+     "end": 42.002,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 42.002,
+     "end": 42.255,
+     "emph": false
+    },
+    {
+     "text": "procurar",
+     "start": 42.255,
+     "end": 42.689,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 42.689,
+   "end": 43.695,
+   "words": [
+    {
+     "text": "na",
+     "start": 42.689,
+     "end": 42.941,
+     "emph": false
+    },
+    {
+     "text": "garagem.",
+     "start": 42.941,
+     "end": 43.695,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 43.695,
+   "end": 44.917,
+   "words": [
+    {
+     "text": "Se",
+     "start": 43.695,
+     "end": 43.947,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 43.947,
+     "end": 44.26,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 44.26,
+     "end": 44.483,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 44.483,
+     "end": 44.917,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 44.917,
+   "end": 45.724,
+   "words": [
+    {
+     "text": "comente",
+     "start": 44.917,
+     "end": 45.32,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 45.32,
+     "end": 45.724,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 45.724,
+   "end": 46.693,
+   "words": [
+    {
+     "text": "e",
+     "start": 45.724,
+     "end": 45.946,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 45.946,
+     "end": 46.35,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 46.35,
+     "end": 46.693,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 46.693,
+   "end": 48.182,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 46.693,
+     "end": 47.097,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 47.097,
+     "end": 47.682,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

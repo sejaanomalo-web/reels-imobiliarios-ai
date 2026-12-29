@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.06,
+    "seconds": 4.26,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 4.97,
+    "seconds": 5.76,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 3.85,
+    "seconds": 4.19,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 3.08,
+    "seconds": 2.56,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 12.48,
-    "palavras_nao_reconhecidas": []
+    "seconds": 14.86,
+    "palavras_nao_reconhecidas": [
+      "os"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 4.05,
+    "seconds": 3.06,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.79,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 37.48,
-    "asr_match": 1.0,
-    "aligned_words": "108/108",
-    "words_per_min": 173,
-    "heard": "Trinta segundos no relógio Qual é o condomínio do último imóvel que você mostrou Valendo Você abre a conversa depois a galeria depois o caderno Acabou o tempo Mais duas onde está a chave E quando vence a autorização Você sabe tudo isso Só não sabe onde está Faça o teste com os seus três últimos imóveis Três perguntas trinta segundos cada O que não apareceu escreva num lugar só sempre na mesma ordem valor condomínio chave e prazo E repita daqui a uma semana Se você não acha em trinta segundos é como se não tivesse Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 41.67,
+    "asr_match": 0.995,
+    "aligned_words": "107/108",
+    "words_per_min": 156,
+    "heard": "trinta segundos no relógio. Qual é o condomínio do último imóvel que você mostrou? Valendo. Você abre a conversa, depois a galeria, depois o caderno. Acabou o tempo. Mais duas. Onde está a chave e quando vence a autorização? Você sabe tudo isso, só não sabe onde está. Faça o teste com seus três últimos imóveis. Três perguntas, trinta segundos cada. O que não apareceu, escreva num lugar só, sempre na mesma ordem. Valor, condomínio, chave e prazo. E repita daqui a uma semana. Se você não acha em trinta segundos, é como se não tivesse. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 37.48,
-      "wpm": 173
+      "seconds": 44.08,
+      "wpm": 147
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 22,
+      "max_s": 0.53
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.41,
     "final": {
-      "seconds": 37.48,
-      "wpm": 173
+      "seconds": 41.67,
+      "wpm": 156
     }
   }
 ]
