@@ -1,0 +1,543 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0305-21",
+ "lote": "D0305",
+ "title": "Um mês de graça sai mais barato",
+ "outputDir": "ATIVO_D0305_21",
+ "deliverables": {
+  "final": "ATIVO_D0305_21_FINAL.mp4",
+  "narration": "ATIVO_D0305_21_NARRACAO.wav",
+  "subtitles": "ATIVO_D0305_21_legendas.srt",
+  "cover": "ATIVO_D0305_21_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-05/ATIVO-D0305-21_um_mes_de_graca.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O inquilino pediu duzentos reais de desconto. Ofereça um mês de graça.",
+   "caption": "O inquilino pediu | *duzentos* reais de | desconto. | Ofereça um mês | de *graça.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "conta",
+   "text": "Parece loucura, mas faça a conta. O aluguel é dois mil, e o contrato, de trinta meses.",
+   "caption": "Parece *loucura,* | mas faça a | conta. | O *aluguel* é | dois mil, | e o contrato, | de *trinta* meses.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "pilhas",
+   "text": "Duzentos a menos, trinta vezes, dá seis mil. Um mês de graça dá dois mil.",
+   "caption": "*Duzentos* a menos, | trinta vezes, | dá *seis* mil. | Um mês de | *graça* dá dois | mil.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "E tem mais. O reajuste do ano que vem cai sobre os dois mil, e não sobre mil e oitocentos.",
+   "caption": "E tem mais. | O *reajuste* do | ano que vem | cai sobre os | dois mil, | e não sobre | mil e *oitocentos.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "O inquilino ganha bem no mês da mudança, quando tem frete, caução e cortina para pagar. Então mostre ao dono as duas contas na mesma folha. Se ele topar, escreva no contrato: o aluguel é dois mil, e o primeiro mês não será cobrado. Escreva também o que continua valendo: condomínio, luz e IPTU. A parede precisa de tinta? Esse mês pode ser a troca. Só não ofereça a quem não consegue pagar os dois mil depois.",
+   "caption": "O inquilino ganha | bem no mês | da *mudança,* | quando tem *frete,* | caução e cortina | para pagar. | Então mostre ao | dono as duas | contas na mesma | *folha.* | Se ele topar, | escreva no *contrato:* | o aluguel é | dois mil, | e o primeiro | mês não será | *cobrado.* | Escreva também o | que continua valendo: | *condomínio,* | luz e IPTU. | A parede precisa | de *tinta?* | Esse mês pode | ser a troca. | Só não ofereça | a quem não | *consegue* pagar os | dois mil depois.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Desconto se repete todo mês. Mês de graça acaba.",
+   "caption": "Desconto se *repete* | todo mês. | Mês de graça | *acaba.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "conta": 0.35,
+  "pilhas": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_duzentos": {
+   "seg": "s1",
+   "word": "duzentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_graca": {
+   "seg": "s1",
+   "word": "graça",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_loucura": {
+   "seg": "s2",
+   "word": "loucura",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_aluguel": {
+   "seg": "s2",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_trinta": {
+   "seg": "s2",
+   "word": "trinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_duzentos": {
+   "seg": "s3",
+   "word": "Duzentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_seis": {
+   "seg": "s3",
+   "word": "seis",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_graca": {
+   "seg": "s3",
+   "word": "graça",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_reajuste": {
+   "seg": "s4",
+   "word": "reajuste",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_oitocentos": {
+   "seg": "s4",
+   "word": "oitocentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mudanca": {
+   "seg": "s5",
+   "word": "mudança",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_frete": {
+   "seg": "s5",
+   "word": "frete",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_folha": {
+   "seg": "s5",
+   "word": "folha",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_contrato": {
+   "seg": "s5",
+   "word": "contrato",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cobrado": {
+   "seg": "s5",
+   "word": "cobrado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_condominio": {
+   "seg": "s5",
+   "word": "condomínio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tinta": {
+   "seg": "s5",
+   "word": "tinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_consegue": {
+   "seg": "s5",
+   "word": "consegue",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_repete": {
+   "seg": "s6",
+   "word": "repete",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_acaba": {
+   "seg": "s6",
+   "word": "acaba",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_duzentos",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_loucura",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_trinta",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_seis",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_reajuste",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_oitocentos",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_mudanca",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_folha",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cobrado",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_tinta",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_repete",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_graca",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_reajuste",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_repete",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T02.",
+  "trilhaPlanejada": "T02"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "QuintoAndar, guia sobre carência no aluguel: não é direito automático, só existe se estiver no contrato; conta de exemplo com aluguel de dois mil.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "cartoon: o casal com dois cofrinhos e o mês aceso no calendário pedem cara, gesto e papel grande.",
+  "justificativaHorario": "21h: conta pronta para mandar ao dono no dia seguinte.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cliente em 21/12). arco emocional.",
+  "data": "2027-03-05",
+  "slot": "21:00",
+  "arquivo": "PRODUCAO/grade/2027-03-05.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
