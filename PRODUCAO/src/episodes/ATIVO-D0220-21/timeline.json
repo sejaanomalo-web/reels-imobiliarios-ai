@@ -1,0 +1,1313 @@
+{
+ "id": "ATIVO-D0220-21",
+ "title": "Antes de anunciar, leia o elevador",
+ "fps": 30,
+ "duration": 46.666666666666664,
+ "durationInFrames": 1400,
+ "narrationEnd": 44.453,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 3.276
+  },
+  {
+   "id": "papel",
+   "start": 3.276,
+   "end": 9.502
+  },
+  {
+   "id": "cliente",
+   "start": 9.502,
+   "end": 15.264
+  },
+  {
+   "id": "virada",
+   "start": 15.264,
+   "end": 19.815
+  },
+  {
+   "id": "acao",
+   "start": 19.815,
+   "end": 36.107
+  },
+  {
+   "id": "desfecho",
+   "start": 36.107,
+   "end": 40.466
+  },
+  {
+   "id": "cta",
+   "start": 40.466,
+   "end": 46.667
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Vai anunciar um apartamento? Antes, leia o elevador.",
+   "start": 0.12,
+   "end": 3.276
+  },
+  {
+   "id": "s2",
+   "scene": "papel",
+   "text": "Aquele papel na parede conta o que ninguém lembra de contar. Quinta, sem água. Março, obra na fachada.",
+   "start": 3.276,
+   "end": 9.502
+  },
+  {
+   "id": "s3",
+   "scene": "cliente",
+   "text": "E adivinha quem lê primeiro? O cliente. No meio da visita, subindo em silêncio do seu lado.",
+   "start": 9.502,
+   "end": 15.264
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ele nem se assusta com a obra. Ele se assusta com a sua surpresa.",
+   "start": 15.264,
+   "end": 19.815
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então, chegue dez minutos antes, e leia todos os avisos. Fotografe, sem pegar o nome de ninguém. Depois, pergunte ao síndico: quando começa? Quanto dura? E o morador paga a mais por isso? No elevador, fale antes do papel: está vendo? Vão reformar a fachada. Eu já perguntei tudo.",
+   "start": 19.815,
+   "end": 36.107
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem mora no prédio nem lê mais. Quem vai comprar lê cada linha.",
+   "start": 36.107,
+   "end": 40.466
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 40.466,
+   "end": 44.453
+  }
+ ],
+ "cues": {
+  "h_apartamento": 1.089,
+  "h_elevador": 2.492,
+  "t_papel": 3.65,
+  "t_agua": 7.527,
+  "t_fachada": 8.748,
+  "p_cliente": 11.38,
+  "p_silencio": 13.632,
+  "v_obra": 16.991,
+  "v_surpresa": 19.031,
+  "a_dez": 20.532,
+  "a_avisos": 22.693,
+  "a_fotografe": 23.066,
+  "a_sindico": 26.408,
+  "a_comeca": 27.185,
+  "a_dura": 27.931,
+  "a_mais": 29.628,
+  "a_papel": 32.133,
+  "a_fachada": 34.071,
+  "a_tudo": 35.444,
+  "d_mora": 36.42,
+  "d_linha": 39.773,
+  "cta_quer": 40.466,
+  "cta_comment": 41.688,
+  "cta_word": 42.091,
+  "cta_tiles": 42.717,
+  "cta_sys": 43.464,
+  "cta_leads": 43.121,
+  "cta_atend": 43.868,
+  "cta_direct": 43.868,
+  "cta_end": 44.453
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.089,
+   "words": [
+    {
+     "text": "Vai",
+     "start": 0.12,
+     "end": 0.403,
+     "emph": false
+    },
+    {
+     "text": "anunciar",
+     "start": 0.403,
+     "end": 0.837,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 0.837,
+     "end": 1.089,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.089,
+   "end": 1.614,
+   "words": [
+    {
+     "text": "apartamento?",
+     "start": 1.089,
+     "end": 1.614,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.614,
+   "end": 1.957,
+   "words": [
+    {
+     "text": "Antes,",
+     "start": 1.614,
+     "end": 1.957,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.957,
+   "end": 3.276,
+   "words": [
+    {
+     "text": "leia",
+     "start": 1.957,
+     "end": 2.27,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 2.27,
+     "end": 2.492,
+     "emph": false
+    },
+    {
+     "text": "elevador.",
+     "start": 2.492,
+     "end": 3.276,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 3.276,
+   "end": 4.245,
+   "words": [
+    {
+     "text": "Aquele",
+     "start": 3.276,
+     "end": 3.65,
+     "emph": false
+    },
+    {
+     "text": "papel",
+     "start": 3.65,
+     "end": 3.993,
+     "emph": true
+    },
+    {
+     "text": "na",
+     "start": 3.993,
+     "end": 4.245,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.245,
+   "end": 5.184,
+   "words": [
+    {
+     "text": "parede",
+     "start": 4.245,
+     "end": 4.619,
+     "emph": false
+    },
+    {
+     "text": "conta",
+     "start": 4.619,
+     "end": 4.962,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 4.962,
+     "end": 5.184,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.184,
+   "end": 6.244,
+   "words": [
+    {
+     "text": "que",
+     "start": 5.184,
+     "end": 5.467,
+     "emph": false
+    },
+    {
+     "text": "ninguém",
+     "start": 5.467,
+     "end": 5.871,
+     "emph": false
+    },
+    {
+     "text": "lembra",
+     "start": 5.871,
+     "end": 6.244,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.244,
+   "end": 6.87,
+   "words": [
+    {
+     "text": "de",
+     "start": 6.244,
+     "end": 6.497,
+     "emph": false
+    },
+    {
+     "text": "contar.",
+     "start": 6.497,
+     "end": 6.87,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.87,
+   "end": 7.244,
+   "words": [
+    {
+     "text": "Quinta,",
+     "start": 6.87,
+     "end": 7.244,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.244,
+   "end": 7.84,
+   "words": [
+    {
+     "text": "sem",
+     "start": 7.244,
+     "end": 7.527,
+     "emph": false
+    },
+    {
+     "text": "água.",
+     "start": 7.527,
+     "end": 7.84,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.84,
+   "end": 8.183,
+   "words": [
+    {
+     "text": "Março,",
+     "start": 7.84,
+     "end": 8.183,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.183,
+   "end": 9.502,
+   "words": [
+    {
+     "text": "obra",
+     "start": 8.183,
+     "end": 8.496,
+     "emph": false
+    },
+    {
+     "text": "na",
+     "start": 8.496,
+     "end": 8.748,
+     "emph": false
+    },
+    {
+     "text": "fachada.",
+     "start": 8.748,
+     "end": 9.502,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 9.502,
+   "end": 10.471,
+   "words": [
+    {
+     "text": "E",
+     "start": 9.502,
+     "end": 9.725,
+     "emph": false
+    },
+    {
+     "text": "adivinha",
+     "start": 9.725,
+     "end": 10.158,
+     "emph": false
+    },
+    {
+     "text": "quem",
+     "start": 10.158,
+     "end": 10.471,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.471,
+   "end": 11.158,
+   "words": [
+    {
+     "text": "lê",
+     "start": 10.471,
+     "end": 10.724,
+     "emph": false
+    },
+    {
+     "text": "primeiro?",
+     "start": 10.724,
+     "end": 11.158,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.158,
+   "end": 11.784,
+   "words": [
+    {
+     "text": "O",
+     "start": 11.158,
+     "end": 11.38,
+     "emph": false
+    },
+    {
+     "text": "cliente.",
+     "start": 11.38,
+     "end": 11.784,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.784,
+   "end": 12.602,
+   "words": [
+    {
+     "text": "No",
+     "start": 11.784,
+     "end": 12.036,
+     "emph": false
+    },
+    {
+     "text": "meio",
+     "start": 12.036,
+     "end": 12.349,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 12.349,
+     "end": 12.602,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.602,
+   "end": 12.975,
+   "words": [
+    {
+     "text": "visita,",
+     "start": 12.602,
+     "end": 12.975,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.975,
+   "end": 14.066,
+   "words": [
+    {
+     "text": "subindo",
+     "start": 12.975,
+     "end": 13.379,
+     "emph": false
+    },
+    {
+     "text": "em",
+     "start": 13.379,
+     "end": 13.632,
+     "emph": false
+    },
+    {
+     "text": "silêncio",
+     "start": 13.632,
+     "end": 14.066,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.066,
+   "end": 15.264,
+   "words": [
+    {
+     "text": "do",
+     "start": 14.066,
+     "end": 14.318,
+     "emph": false
+    },
+    {
+     "text": "seu",
+     "start": 14.318,
+     "end": 14.601,
+     "emph": false
+    },
+    {
+     "text": "lado.",
+     "start": 14.601,
+     "end": 15.264,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.264,
+   "end": 16.082,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 15.264,
+     "end": 15.547,
+     "emph": false
+    },
+    {
+     "text": "nem",
+     "start": 15.547,
+     "end": 15.83,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 15.83,
+     "end": 16.082,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.082,
+   "end": 16.991,
+   "words": [
+    {
+     "text": "assusta",
+     "start": 16.082,
+     "end": 16.486,
+     "emph": false
+    },
+    {
+     "text": "com",
+     "start": 16.486,
+     "end": 16.769,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 16.769,
+     "end": 16.991,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.991,
+   "end": 17.304,
+   "words": [
+    {
+     "text": "obra.",
+     "start": 16.991,
+     "end": 17.304,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.304,
+   "end": 18.243,
+   "words": [
+    {
+     "text": "Ele",
+     "start": 17.304,
+     "end": 17.587,
+     "emph": false
+    },
+    {
+     "text": "se",
+     "start": 17.587,
+     "end": 17.84,
+     "emph": false
+    },
+    {
+     "text": "assusta",
+     "start": 17.84,
+     "end": 18.243,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.243,
+   "end": 19.031,
+   "words": [
+    {
+     "text": "com",
+     "start": 18.243,
+     "end": 18.526,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 18.526,
+     "end": 18.748,
+     "emph": false
+    },
+    {
+     "text": "sua",
+     "start": 18.748,
+     "end": 19.031,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.031,
+   "end": 19.815,
+   "words": [
+    {
+     "text": "surpresa.",
+     "start": 19.031,
+     "end": 19.815,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 19.815,
+   "end": 20.158,
+   "words": [
+    {
+     "text": "Então,",
+     "start": 19.815,
+     "end": 20.158,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 20.158,
+   "end": 21.218,
+   "words": [
+    {
+     "text": "chegue",
+     "start": 20.158,
+     "end": 20.532,
+     "emph": false
+    },
+    {
+     "text": "dez",
+     "start": 20.532,
+     "end": 20.814,
+     "emph": true
+    },
+    {
+     "text": "minutos",
+     "start": 20.814,
+     "end": 21.218,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.218,
+   "end": 21.561,
+   "words": [
+    {
+     "text": "antes,",
+     "start": 21.218,
+     "end": 21.561,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.561,
+   "end": 22.44,
+   "words": [
+    {
+     "text": "e",
+     "start": 21.561,
+     "end": 21.784,
+     "emph": false
+    },
+    {
+     "text": "leia",
+     "start": 21.784,
+     "end": 22.097,
+     "emph": false
+    },
+    {
+     "text": "todos",
+     "start": 22.097,
+     "end": 22.44,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.44,
+   "end": 23.066,
+   "words": [
+    {
+     "text": "os",
+     "start": 22.44,
+     "end": 22.693,
+     "emph": false
+    },
+    {
+     "text": "avisos.",
+     "start": 22.693,
+     "end": 23.066,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.066,
+   "end": 23.53,
+   "words": [
+    {
+     "text": "Fotografe,",
+     "start": 23.066,
+     "end": 23.53,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.53,
+   "end": 24.378,
+   "words": [
+    {
+     "text": "sem",
+     "start": 23.53,
+     "end": 23.813,
+     "emph": false
+    },
+    {
+     "text": "pegar",
+     "start": 23.813,
+     "end": 24.156,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 24.156,
+     "end": 24.378,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.378,
+   "end": 25.348,
+   "words": [
+    {
+     "text": "nome",
+     "start": 24.378,
+     "end": 24.691,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 24.691,
+     "end": 24.944,
+     "emph": false
+    },
+    {
+     "text": "ninguém.",
+     "start": 24.944,
+     "end": 25.348,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.348,
+   "end": 25.721,
+   "words": [
+    {
+     "text": "Depois,",
+     "start": 25.348,
+     "end": 25.721,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.721,
+   "end": 26.811,
+   "words": [
+    {
+     "text": "pergunte",
+     "start": 25.721,
+     "end": 26.155,
+     "emph": false
+    },
+    {
+     "text": "ao",
+     "start": 26.155,
+     "end": 26.408,
+     "emph": false
+    },
+    {
+     "text": "síndico:",
+     "start": 26.408,
+     "end": 26.811,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.811,
+   "end": 27.558,
+   "words": [
+    {
+     "text": "quando",
+     "start": 26.811,
+     "end": 27.185,
+     "emph": false
+    },
+    {
+     "text": "começa?",
+     "start": 27.185,
+     "end": 27.558,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.558,
+   "end": 28.245,
+   "words": [
+    {
+     "text": "Quanto",
+     "start": 27.558,
+     "end": 27.931,
+     "emph": false
+    },
+    {
+     "text": "dura?",
+     "start": 27.931,
+     "end": 28.245,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.245,
+   "end": 29.093,
+   "words": [
+    {
+     "text": "E",
+     "start": 28.245,
+     "end": 28.467,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 28.467,
+     "end": 28.689,
+     "emph": false
+    },
+    {
+     "text": "morador",
+     "start": 28.689,
+     "end": 29.093,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.093,
+   "end": 29.941,
+   "words": [
+    {
+     "text": "paga",
+     "start": 29.093,
+     "end": 29.406,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 29.406,
+     "end": 29.628,
+     "emph": false
+    },
+    {
+     "text": "mais",
+     "start": 29.628,
+     "end": 29.941,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.941,
+   "end": 30.537,
+   "words": [
+    {
+     "text": "por",
+     "start": 29.941,
+     "end": 30.224,
+     "emph": false
+    },
+    {
+     "text": "isso?",
+     "start": 30.224,
+     "end": 30.537,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.537,
+   "end": 31.224,
+   "words": [
+    {
+     "text": "No",
+     "start": 30.537,
+     "end": 30.79,
+     "emph": false
+    },
+    {
+     "text": "elevador,",
+     "start": 30.79,
+     "end": 31.224,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.224,
+   "end": 32.133,
+   "words": [
+    {
+     "text": "fale",
+     "start": 31.224,
+     "end": 31.537,
+     "emph": false
+    },
+    {
+     "text": "antes",
+     "start": 31.537,
+     "end": 31.88,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 31.88,
+     "end": 32.133,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.133,
+   "end": 32.476,
+   "words": [
+    {
+     "text": "papel:",
+     "start": 32.133,
+     "end": 32.476,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.476,
+   "end": 33.132,
+   "words": [
+    {
+     "text": "está",
+     "start": 32.476,
+     "end": 32.789,
+     "emph": false
+    },
+    {
+     "text": "vendo?",
+     "start": 32.789,
+     "end": 33.132,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.132,
+   "end": 34.071,
+   "words": [
+    {
+     "text": "Vão",
+     "start": 33.132,
+     "end": 33.415,
+     "emph": false
+    },
+    {
+     "text": "reformar",
+     "start": 33.415,
+     "end": 33.849,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 33.849,
+     "end": 34.071,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.071,
+   "end": 34.475,
+   "words": [
+    {
+     "text": "fachada.",
+     "start": 34.071,
+     "end": 34.475,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.475,
+   "end": 35.444,
+   "words": [
+    {
+     "text": "Eu",
+     "start": 34.475,
+     "end": 34.727,
+     "emph": false
+    },
+    {
+     "text": "já",
+     "start": 34.727,
+     "end": 34.98,
+     "emph": false
+    },
+    {
+     "text": "perguntei",
+     "start": 34.98,
+     "end": 35.444,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.444,
+   "end": 36.107,
+   "words": [
+    {
+     "text": "tudo.",
+     "start": 35.444,
+     "end": 36.107,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.107,
+   "end": 36.986,
+   "words": [
+    {
+     "text": "Quem",
+     "start": 36.107,
+     "end": 36.42,
+     "emph": false
+    },
+    {
+     "text": "mora",
+     "start": 36.42,
+     "end": 36.733,
+     "emph": true
+    },
+    {
+     "text": "no",
+     "start": 36.733,
+     "end": 36.986,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 36.986,
+   "end": 37.894,
+   "words": [
+    {
+     "text": "prédio",
+     "start": 36.986,
+     "end": 37.359,
+     "emph": false
+    },
+    {
+     "text": "nem",
+     "start": 37.359,
+     "end": 37.642,
+     "emph": false
+    },
+    {
+     "text": "lê",
+     "start": 37.642,
+     "end": 37.894,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 37.894,
+   "end": 38.207,
+   "words": [
+    {
+     "text": "mais.",
+     "start": 37.894,
+     "end": 38.207,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 38.207,
+   "end": 39.207,
+   "words": [
+    {
+     "text": "Quem",
+     "start": 38.207,
+     "end": 38.52,
+     "emph": false
+    },
+    {
+     "text": "vai",
+     "start": 38.52,
+     "end": 38.803,
+     "emph": false
+    },
+    {
+     "text": "comprar",
+     "start": 38.803,
+     "end": 39.207,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 39.207,
+   "end": 40.466,
+   "words": [
+    {
+     "text": "lê",
+     "start": 39.207,
+     "end": 39.459,
+     "emph": false
+    },
+    {
+     "text": "cada",
+     "start": 39.459,
+     "end": 39.773,
+     "emph": false
+    },
+    {
+     "text": "linha.",
+     "start": 39.773,
+     "end": 40.466,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 40.466,
+   "end": 41.688,
+   "words": [
+    {
+     "text": "Se",
+     "start": 40.466,
+     "end": 40.718,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 40.718,
+     "end": 41.031,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 41.031,
+     "end": 41.254,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 41.254,
+     "end": 41.688,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 41.688,
+   "end": 42.495,
+   "words": [
+    {
+     "text": "comente",
+     "start": 41.688,
+     "end": 42.091,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 42.091,
+     "end": 42.495,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 42.495,
+   "end": 43.464,
+   "words": [
+    {
+     "text": "e",
+     "start": 42.495,
+     "end": 42.717,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 42.717,
+     "end": 43.121,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 43.121,
+     "end": 43.464,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 43.464,
+   "end": 44.953,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 43.464,
+     "end": 43.868,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 43.868,
+     "end": 44.453,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
