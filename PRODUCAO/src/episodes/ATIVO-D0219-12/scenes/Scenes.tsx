@@ -84,10 +84,10 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
   const c = tl.cues;
   const cena = 1 - prog(t, c.cta_quer + 0.3, 0.4);
   const g = (a: number, b: number) => prog(t, a, 0.35, ease.out) * (1 - prog(t, b - 0.2, 0.25));
-  const iC = c.t_condominio - 0.6, iP = c.p_proposta - 1.2, iV = c.v_preco - 1.4, iA = c.a_mostre - 0.7, iD = c.d_barulho - 1.6;
+  const iC = c.t_condominio - 0.6, iP = c.p_proposta - 1.2, iV = c.v_preco - 0.95, iA = c.a_mostre - 0.4, iD = c.d_barulho - 1.6;
   const s1 = 1 - prog(t, iC - 0.2, 0.25), s2 = g(iC, iP), s3 = g(iP, iV), s4 = g(iV, iA), s5 = g(iA, iD), s6 = prog(t, iD, 0.4, ease.out);
   const tx = prog(t, c.h_taximetro - 0.5, 0.4, ease.out), dj = (c.t_jardim - c.t_condominio) / 3, corre = (x: number) => Math.floor(((t - x) * 4) % 9);
-  const mes = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => prog(t, c.a_oito - 0.35 + i * 0.13, 0.25, ease.out)), pil = 1.9 * 10 * (mes.reduce((a, b) => a + b, 0) / 8) * 0.96, bx = prog(t, c.p_abaixo - 0.4, 0.45, ease.inOut);
+  const mes = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => prog(t, c.a_oito - 0.35 + i * 0.13, 0.25, ease.out)), pil = 18 * (mes.reduce((a, b) => a + b, 0) / 8), bx = prog(t, c.p_abaixo - 0.4, 0.45, ease.inOut);
   return (
     <>
       <Poeira t={t} centro={[0, 2, 0]} n={26} />
@@ -102,7 +102,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
           <Boneco pos={[-1.85, 0.03, 0.4]} rot={0.6} escala={0.76} surge={1} gravata acende={0.5} mat="aceso" pose="aponta" />
           <Boneco pos={[1.85, 0.03, 0.4]} rot={-0.6} escala={0.76} surge={1} gravata={false} acende={0.5} mat={t > c.a_sabe - 0.3 ? "aceso" : "argila"} pose={t > c.a_dele - 0.4 ? "bracos" : "pe"} />
           <group position={[0.1, 0.03, -0.35]}><Pil n={Math.max(2 * prog(t, c.a_gasto - 0.5, 0.3), pil)} r={0.3} /></group>
-          <group position={[0.95, 0.03, -0.35]} scale={[1, Math.max(0.001, prog(t, c.a_diferenca - 0.7, 0.4, ease.out)), 1]}><Cb p={[0, 0.95, 0]} a={[0.6, 1.9, 0.5]} cor={DS.cor.alerta.hex} b={0.4} /></group>
+          <group position={[0.95, 0.03, -0.35]} visible={t > c.a_diferenca - 0.68} scale={[1, Math.max(0.001, prog(t, c.a_diferenca - 0.7, 0.4, ease.out)), 1]}><Cb p={[0, 0.95, 0]} a={[0.6, 1.9, 0.5]} cor={DS.cor.alerta.hex} b={0.4} /></group>
           {mes.map((q, i) => <group key={i} position={[-0.98 + i * 0.29, 0.03, 1.0]} scale={0.86}><Fol q={q} /></group>)}
         </group> : null}
         {s6 > 0.01 ? <group scale={[1, s6, 1]}><Casa pos={[-0.35, 0.03, -0.5]} escala={1.35} rot={0.12} surge={1} mat="grafite" /><group position={[1.0, 0.03, 0.2]} scale={1.1}><Tax on={1} v={corre(iD)} /></group></group> : null}
@@ -129,8 +129,8 @@ export const placas = (t: number, c: Record<string, number>, _tl: Timeline): Pla
     { id: "b2", pos: T, texto: "R$ 1.200 POR MÊS (EXEMPLO)", tom: "acento", p: ate(c.t_mil - 0.5, c.p_proposta - 1.4) },
     { id: "c1", pos: T, texto: "CHEGA UMA PROPOSTA", tom: "neutra", p: ate(c.p_proposta - 0.9, c.p_abaixo - 0.6) },
     { id: "c2", pos: T, texto: "R$ 10 MIL ABAIXO", tom: "alerta", p: ate(c.p_abaixo - 0.4, c.p_espero - 0.9) },
-    { id: "c3", pos: T, texto: "“EU ESPERO”", tom: "neutra", p: ate(c.p_espero - 0.7, c.v_preco - 1.6) },
-    { id: "v1", pos: T, texto: "ESPERAR TAMBÉM TEM PREÇO", tom: "acento", p: ate(c.v_preco - 1.1, c.v_conta - 1.3) },
+    { id: "c3", pos: T, texto: "“EU ESPERO”", tom: "neutra", p: ate(c.p_espero - 0.7, c.v_preco - 1.15) },
+    { id: "v1", pos: T, texto: "ESPERAR TAMBÉM TEM PREÇO", tom: "acento", p: ate(c.v_preco - 0.95, c.v_conta - 1.3) },
     { id: "v2", pos: T, texto: "E NINGUÉM MANDA A CONTA", tom: "alerta", p: ate(c.v_conta - 1.1, c.a_mostre - 0.9) },
     { id: "d1", pos: T, texto: "1. O GASTO DE UM MÊS", tom: "acento", p: ate(c.a_gasto - 0.9, c.a_meses - 1.1) },
     { id: "d2", pos: T, texto: "2. QUANTOS MESES?", tom: "acento", p: ate(c.a_meses - 0.9, c.a_oito - 0.5) },
