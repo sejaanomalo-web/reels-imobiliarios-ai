@@ -22,7 +22,7 @@
 ### GANCHO
 FALA: Janela de avião já foi quase quadrada. Aí, dois aviões se partiram no ar.
 ### TAKE 01
-FALA: Foi em mil novecentos e cinquenta e quatro. Puseram um avião igual dentro de um tanque de água, e simularam milhares de voos. Ele rasgou no canto de uma janela.
+FALA: Foi em mil novecentos e cinquenta e quatro. Puseram um avião igual dentro de um tanque de água, e simularam um voo atrás do outro. Até que ele rasgou, no canto de uma janela.
 ### TAKE 02
 FALA: É no canto que a força se junta. Por isso, hoje, a janela é redonda.
 ### VIRADA
