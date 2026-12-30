@@ -1,0 +1,530 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0321-10",
+ "lote": "D0321",
+ "title": "Ele foi e deixou tudo",
+ "outputDir": "ATIVO_D0321_10",
+ "deliverables": {
+  "final": "ATIVO_D0321_10_FINAL.mp4",
+  "narration": "ATIVO_D0321_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0321_10_legendas.srt",
+  "cover": "ATIVO_D0321_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-21/ATIVO-D0321-10_ele_foi_e_deixou_tudo.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O inquilino devolveu a chave. E deixou um sofá, uma bicicleta e seis caixas.",
+   "caption": "O inquilino devolveu | a *chave.* | E deixou um | *sofá,* | uma bicicleta e | seis *caixas.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "rua",
+   "text": "O dono quer jogar tudo na rua. Hoje. Já tem gente querendo visitar.",
+   "caption": "O dono quer | jogar tudo na | *rua.* | Hoje. | Já tem gente | querendo *visitar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "dono",
+   "text": "Calma. Deixar para trás não é o mesmo que dar. Aquilo ainda tem dono. E, se sumir, a cobrança pode vir.",
+   "caption": "Calma. | Deixar para trás | não é o | mesmo que *dar.* | Aquilo ainda tem | dono. | E, | se *sumir,* | a cobrança pode | vir.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Então não pergunte: posso jogar fora? Pergunte: como eu provo que avisei?",
+   "caption": "Então não pergunte: | posso *jogar* fora? | Pergunte: | como eu provo | que *avisei?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Primeiro, filme tudo, sem mexer, e faça uma lista. Depois, mande para o inquilino, por escrito: ficaram estas coisas, e você tem até tal dia para buscar. Se ele não responder, mande também uma carta registrada. Enquanto isso, junte tudo num canto seco. Não venda, não dê, e não ande na bicicleta. O prazo passou, e ele sumiu? Aí, quem diz o próximo passo é um advogado. E, no contrato novo, já escreva uma linha com o prazo para retirar o que ficar.",
+   "caption": "Primeiro, | *filme* tudo, | sem mexer, | e faça uma | *lista.* | Depois, | mande para o | inquilino, | por *escrito:* | ficaram estas coisas, | e você tem | até tal dia | para buscar. | Se ele não | responder, | mande também uma | carta *registrada.* | Enquanto isso, | junte tudo num | *canto* seco. | Não venda, | não dê, | e não ande | na *bicicleta.* | O prazo passou, | e ele sumiu? | Aí, | quem diz o | próximo passo é | um *advogado.* | E, | no contrato novo, | já escreva uma | *linha* com o | prazo para retirar | o que ficar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "A chave voltou. O sofá ainda é dele.",
+   "caption": "A chave *voltou.* | O sofá ainda | é *dele.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "rua": 0.35,
+  "dono": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_chave": {
+   "seg": "s1",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sofa": {
+   "seg": "s1",
+   "word": "sofá",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_caixas": {
+   "seg": "s1",
+   "word": "caixas",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_rua": {
+   "seg": "s2",
+   "word": "rua",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_visitar": {
+   "seg": "s2",
+   "word": "visitar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dar": {
+   "seg": "s3",
+   "word": "dar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_sumir": {
+   "seg": "s3",
+   "word": "sumir",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_jogar": {
+   "seg": "s4",
+   "word": "jogar",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_avisei": {
+   "seg": "s4",
+   "word": "avisei",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_filme": {
+   "seg": "s5",
+   "word": "filme",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lista": {
+   "seg": "s5",
+   "word": "lista",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escrito": {
+   "seg": "s5",
+   "word": "escrito",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_registrada": {
+   "seg": "s5",
+   "word": "registrada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_canto": {
+   "seg": "s5",
+   "word": "canto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bicicleta": {
+   "seg": "s5",
+   "word": "bicicleta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_advogado": {
+   "seg": "s5",
+   "word": "advogado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_linha": {
+   "seg": "s5",
+   "word": "linha",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_voltou": {
+   "seg": "s6",
+   "word": "voltou",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_dele": {
+   "seg": "s6",
+   "word": "dele",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_chave",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_caixas",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_visitar",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_sumir",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_avisei",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_lista",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_registrada",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_bicicleta",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_linha",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_dele",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_sofa",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_jogar",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_voltou",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "Diário das Leis, seção de perguntas do boletim BDI de 2014 a respeito de bens deixados por locatário; Diario de Pernambuco, matéria de imóvel que parecia vazio; história de exemplo.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: sala abandonada e papel errado pedem cara e gesto.",
+  "justificativaHorario": "10h: fim de mês chegando, com troca de inquilino.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-03-21",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-03-21.json"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo"
+}
