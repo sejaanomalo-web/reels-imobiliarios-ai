@@ -1,0 +1,1563 @@
+{
+ "id": "ATIVO-D0309-15",
+ "title": "O que cada número do CEP conta?",
+ "fps": 30,
+ "duration": 54.8,
+ "durationInFrames": 1644,
+ "narrationEnd": 52.575,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 4.731
+  },
+  {
+   "id": "regiao",
+   "start": 4.731,
+   "end": 10.554
+  },
+  {
+   "id": "perto",
+   "start": 10.554,
+   "end": 17.164
+  },
+  {
+   "id": "virada",
+   "start": 17.164,
+   "end": 21.553
+  },
+  {
+   "id": "acao",
+   "start": 21.553,
+   "end": 44.512
+  },
+  {
+   "id": "desfecho",
+   "start": 44.512,
+   "end": 48.588
+  },
+  {
+   "id": "cta",
+   "start": 48.588,
+   "end": 54.8
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O primeiro número do CEP conta em que parte do Brasil a casa está.",
+   "start": 0.12,
+   "end": 4.731
+  },
+  {
+   "id": "s2",
+   "scene": "regiao",
+   "text": "Começa com oito? Paraná ou Santa Catarina. Com nove? Rio Grande do Sul. Com três? Minas Gerais.",
+   "start": 4.731,
+   "end": 10.554
+  },
+  {
+   "id": "s3",
+   "scene": "perto",
+   "text": "Os outros vão chegando mais perto. Região, cidade, bairro. E os três do final, em geral, já mostram a rua.",
+   "start": 10.554,
+   "end": 17.164
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Só que existe um papel que pode ter parado no tempo: a matrícula.",
+   "start": 17.164,
+   "end": 21.553
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "A rua mudou de nome, a cidade cresceu, e no cartório ficou o endereço antigo. Aí o banco compara os papéis, e o financiamento trava. Então, antes da proposta, ponha três papéis lado a lado: a matrícula, o carnê do IPTU, e a conta de luz. O nome da rua é igual? E o número? Se não for, peça na prefeitura a certidão da mudança. E leve ao cartório, para corrigir a matrícula.",
+   "start": 21.553,
+   "end": 44.512
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O carteiro acha a casa pelo CEP. O cartório acha pelo papel.",
+   "start": 44.512,
+   "end": 48.588
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 48.588,
+   "end": 52.575
+  }
+ ],
+ "cues": {
+  "h_numero": 0.776,
+  "h_brasil": 3.16,
+  "t_oito": 5.388,
+  "t_nove": 7.387,
+  "t_tres": 9.174,
+  "p_perto": 12.209,
+  "p_cidade": 12.926,
+  "p_rua": 16.531,
+  "v_matricula": 20.739,
+  "a_mudou": 22.058,
+  "a_cartorio": 24.442,
+  "a_banco": 26.723,
+  "a_trava": 29.126,
+  "a_tres": 31.185,
+  "a_iptu": 34.225,
+  "a_luz": 35.578,
+  "a_igual": 37.155,
+  "a_certidao": 40.416,
+  "a_corrigir": 43.041,
+  "d_cep": 46.329,
+  "d_papel": 47.894,
+  "cta_quer": 48.588,
+  "cta_comment": 49.81,
+  "cta_word": 50.213,
+  "cta_tiles": 50.839,
+  "cta_sys": 51.586,
+  "cta_leads": 51.243,
+  "cta_atend": 51.99,
+  "cta_direct": 51.99,
+  "cta_end": 52.575
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.15,
+   "words": [
+    {
+     "text": "O",
+     "start": 0.12,
+     "end": 0.342,
+     "emph": false
+    },
+    {
+     "text": "primeiro",
+     "start": 0.342,
+     "end": 0.776,
+     "emph": false
+    },
+    {
+     "text": "número",
+     "start": 0.776,
+     "end": 1.15,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.15,
+   "end": 2.028,
+   "words": [
+    {
+     "text": "do",
+     "start": 1.15,
+     "end": 1.402,
+     "emph": false
+    },
+    {
+     "text": "CEP",
+     "start": 1.402,
+     "end": 1.685,
+     "emph": false
+    },
+    {
+     "text": "conta",
+     "start": 1.685,
+     "end": 2.028,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.028,
+   "end": 2.907,
+   "words": [
+    {
+     "text": "em",
+     "start": 2.028,
+     "end": 2.281,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 2.281,
+     "end": 2.564,
+     "emph": false
+    },
+    {
+     "text": "parte",
+     "start": 2.564,
+     "end": 2.907,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.907,
+   "end": 3.755,
+   "words": [
+    {
+     "text": "do",
+     "start": 2.907,
+     "end": 3.16,
+     "emph": false
+    },
+    {
+     "text": "Brasil",
+     "start": 3.16,
+     "end": 3.533,
+     "emph": true
+    },
+    {
+     "text": "a",
+     "start": 3.533,
+     "end": 3.755,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.755,
+   "end": 4.731,
+   "words": [
+    {
+     "text": "casa",
+     "start": 3.755,
+     "end": 4.068,
+     "emph": false
+    },
+    {
+     "text": "está.",
+     "start": 4.068,
+     "end": 4.731,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.731,
+   "end": 5.701,
+   "words": [
+    {
+     "text": "Começa",
+     "start": 4.731,
+     "end": 5.105,
+     "emph": false
+    },
+    {
+     "text": "com",
+     "start": 5.105,
+     "end": 5.388,
+     "emph": false
+    },
+    {
+     "text": "oito?",
+     "start": 5.388,
+     "end": 5.701,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.701,
+   "end": 6.67,
+   "words": [
+    {
+     "text": "Paraná",
+     "start": 5.701,
+     "end": 6.074,
+     "emph": false
+    },
+    {
+     "text": "ou",
+     "start": 6.074,
+     "end": 6.327,
+     "emph": false
+    },
+    {
+     "text": "Santa",
+     "start": 6.327,
+     "end": 6.67,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.67,
+   "end": 7.104,
+   "words": [
+    {
+     "text": "Catarina.",
+     "start": 6.67,
+     "end": 7.104,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.104,
+   "end": 7.7,
+   "words": [
+    {
+     "text": "Com",
+     "start": 7.104,
+     "end": 7.387,
+     "emph": false
+    },
+    {
+     "text": "nove?",
+     "start": 7.387,
+     "end": 7.7,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.7,
+   "end": 8.608,
+   "words": [
+    {
+     "text": "Rio",
+     "start": 7.7,
+     "end": 7.982,
+     "emph": false
+    },
+    {
+     "text": "Grande",
+     "start": 7.982,
+     "end": 8.356,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 8.356,
+     "end": 8.608,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.608,
+   "end": 8.891,
+   "words": [
+    {
+     "text": "Sul.",
+     "start": 8.608,
+     "end": 8.891,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.891,
+   "end": 9.487,
+   "words": [
+    {
+     "text": "Com",
+     "start": 8.891,
+     "end": 9.174,
+     "emph": false
+    },
+    {
+     "text": "três?",
+     "start": 9.174,
+     "end": 9.487,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.487,
+   "end": 10.554,
+   "words": [
+    {
+     "text": "Minas",
+     "start": 9.487,
+     "end": 9.83,
+     "emph": false
+    },
+    {
+     "text": "Gerais.",
+     "start": 9.83,
+     "end": 10.554,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 10.554,
+   "end": 11.463,
+   "words": [
+    {
+     "text": "Os",
+     "start": 10.554,
+     "end": 10.806,
+     "emph": false
+    },
+    {
+     "text": "outros",
+     "start": 10.806,
+     "end": 11.18,
+     "emph": false
+    },
+    {
+     "text": "vão",
+     "start": 11.18,
+     "end": 11.463,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.463,
+   "end": 12.553,
+   "words": [
+    {
+     "text": "chegando",
+     "start": 11.463,
+     "end": 11.896,
+     "emph": false
+    },
+    {
+     "text": "mais",
+     "start": 11.896,
+     "end": 12.209,
+     "emph": false
+    },
+    {
+     "text": "perto.",
+     "start": 12.209,
+     "end": 12.553,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.553,
+   "end": 12.926,
+   "words": [
+    {
+     "text": "Região,",
+     "start": 12.553,
+     "end": 12.926,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.926,
+   "end": 13.299,
+   "words": [
+    {
+     "text": "cidade,",
+     "start": 12.926,
+     "end": 13.299,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.299,
+   "end": 13.673,
+   "words": [
+    {
+     "text": "bairro.",
+     "start": 13.299,
+     "end": 13.673,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.673,
+   "end": 14.461,
+   "words": [
+    {
+     "text": "E",
+     "start": 13.673,
+     "end": 13.895,
+     "emph": false
+    },
+    {
+     "text": "os",
+     "start": 13.895,
+     "end": 14.148,
+     "emph": false
+    },
+    {
+     "text": "três",
+     "start": 14.148,
+     "end": 14.461,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 14.461,
+   "end": 15.057,
+   "words": [
+    {
+     "text": "do",
+     "start": 14.461,
+     "end": 14.714,
+     "emph": false
+    },
+    {
+     "text": "final,",
+     "start": 14.714,
+     "end": 15.057,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.057,
+   "end": 15.653,
+   "words": [
+    {
+     "text": "em",
+     "start": 15.057,
+     "end": 15.309,
+     "emph": false
+    },
+    {
+     "text": "geral,",
+     "start": 15.309,
+     "end": 15.653,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 15.653,
+   "end": 16.531,
+   "words": [
+    {
+     "text": "já",
+     "start": 15.653,
+     "end": 15.905,
+     "emph": false
+    },
+    {
+     "text": "mostram",
+     "start": 15.905,
+     "end": 16.309,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 16.309,
+     "end": 16.531,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 16.531,
+   "end": 17.164,
+   "words": [
+    {
+     "text": "rua.",
+     "start": 16.531,
+     "end": 17.164,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.164,
+   "end": 18.073,
+   "words": [
+    {
+     "text": "Só",
+     "start": 17.164,
+     "end": 17.417,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 17.417,
+     "end": 17.699,
+     "emph": false
+    },
+    {
+     "text": "existe",
+     "start": 17.699,
+     "end": 18.073,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.073,
+   "end": 18.952,
+   "words": [
+    {
+     "text": "um",
+     "start": 18.073,
+     "end": 18.326,
+     "emph": false
+    },
+    {
+     "text": "papel",
+     "start": 18.326,
+     "end": 18.669,
+     "emph": false
+    },
+    {
+     "text": "que",
+     "start": 18.669,
+     "end": 18.952,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.952,
+   "end": 19.921,
+   "words": [
+    {
+     "text": "pode",
+     "start": 18.952,
+     "end": 19.265,
+     "emph": false
+    },
+    {
+     "text": "ter",
+     "start": 19.265,
+     "end": 19.547,
+     "emph": false
+    },
+    {
+     "text": "parado",
+     "start": 19.547,
+     "end": 19.921,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.921,
+   "end": 20.517,
+   "words": [
+    {
+     "text": "no",
+     "start": 19.921,
+     "end": 20.173,
+     "emph": false
+    },
+    {
+     "text": "tempo:",
+     "start": 20.173,
+     "end": 20.517,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 20.517,
+   "end": 21.553,
+   "words": [
+    {
+     "text": "a",
+     "start": 20.517,
+     "end": 20.739,
+     "emph": false
+    },
+    {
+     "text": "matrícula.",
+     "start": 20.739,
+     "end": 21.553,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 21.553,
+   "end": 22.402,
+   "words": [
+    {
+     "text": "A",
+     "start": 21.553,
+     "end": 21.775,
+     "emph": false
+    },
+    {
+     "text": "rua",
+     "start": 21.775,
+     "end": 22.058,
+     "emph": false
+    },
+    {
+     "text": "mudou",
+     "start": 22.058,
+     "end": 22.402,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.402,
+   "end": 22.967,
+   "words": [
+    {
+     "text": "de",
+     "start": 22.402,
+     "end": 22.654,
+     "emph": false
+    },
+    {
+     "text": "nome,",
+     "start": 22.654,
+     "end": 22.967,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.967,
+   "end": 23.967,
+   "words": [
+    {
+     "text": "a",
+     "start": 22.967,
+     "end": 23.19,
+     "emph": false
+    },
+    {
+     "text": "cidade",
+     "start": 23.19,
+     "end": 23.563,
+     "emph": false
+    },
+    {
+     "text": "cresceu,",
+     "start": 23.563,
+     "end": 23.967,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.967,
+   "end": 24.875,
+   "words": [
+    {
+     "text": "e",
+     "start": 23.967,
+     "end": 24.189,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 24.189,
+     "end": 24.442,
+     "emph": false
+    },
+    {
+     "text": "cartório",
+     "start": 24.442,
+     "end": 24.875,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.875,
+   "end": 25.875,
+   "words": [
+    {
+     "text": "ficou",
+     "start": 24.875,
+     "end": 25.219,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 25.219,
+     "end": 25.441,
+     "emph": false
+    },
+    {
+     "text": "endereço",
+     "start": 25.441,
+     "end": 25.875,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.875,
+   "end": 26.248,
+   "words": [
+    {
+     "text": "antigo.",
+     "start": 25.875,
+     "end": 26.248,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.248,
+   "end": 27.067,
+   "words": [
+    {
+     "text": "Aí",
+     "start": 26.248,
+     "end": 26.501,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 26.501,
+     "end": 26.723,
+     "emph": false
+    },
+    {
+     "text": "banco",
+     "start": 26.723,
+     "end": 27.067,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.067,
+   "end": 28.096,
+   "words": [
+    {
+     "text": "compara",
+     "start": 27.067,
+     "end": 27.47,
+     "emph": false
+    },
+    {
+     "text": "os",
+     "start": 27.47,
+     "end": 27.723,
+     "emph": false
+    },
+    {
+     "text": "papéis,",
+     "start": 27.723,
+     "end": 28.096,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.096,
+   "end": 29.126,
+   "words": [
+    {
+     "text": "e",
+     "start": 28.096,
+     "end": 28.319,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 28.319,
+     "end": 28.541,
+     "emph": false
+    },
+    {
+     "text": "financiamento",
+     "start": 28.541,
+     "end": 29.126,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.126,
+   "end": 29.469,
+   "words": [
+    {
+     "text": "trava.",
+     "start": 29.126,
+     "end": 29.469,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.469,
+   "end": 29.812,
+   "words": [
+    {
+     "text": "Então,",
+     "start": 29.469,
+     "end": 29.812,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.812,
+   "end": 30.842,
+   "words": [
+    {
+     "text": "antes",
+     "start": 29.812,
+     "end": 30.156,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 30.156,
+     "end": 30.408,
+     "emph": false
+    },
+    {
+     "text": "proposta,",
+     "start": 30.408,
+     "end": 30.842,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.842,
+   "end": 31.872,
+   "words": [
+    {
+     "text": "ponha",
+     "start": 30.842,
+     "end": 31.185,
+     "emph": false
+    },
+    {
+     "text": "três",
+     "start": 31.185,
+     "end": 31.498,
+     "emph": true
+    },
+    {
+     "text": "papéis",
+     "start": 31.498,
+     "end": 31.872,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.872,
+   "end": 32.72,
+   "words": [
+    {
+     "text": "lado",
+     "start": 31.872,
+     "end": 32.185,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 32.185,
+     "end": 32.407,
+     "emph": false
+    },
+    {
+     "text": "lado:",
+     "start": 32.407,
+     "end": 32.72,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.72,
+   "end": 33.407,
+   "words": [
+    {
+     "text": "a",
+     "start": 32.72,
+     "end": 32.943,
+     "emph": false
+    },
+    {
+     "text": "matrícula,",
+     "start": 32.943,
+     "end": 33.407,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.407,
+   "end": 34.225,
+   "words": [
+    {
+     "text": "o",
+     "start": 33.407,
+     "end": 33.629,
+     "emph": false
+    },
+    {
+     "text": "carnê",
+     "start": 33.629,
+     "end": 33.972,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 33.972,
+     "end": 34.225,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.225,
+   "end": 34.538,
+   "words": [
+    {
+     "text": "IPTU,",
+     "start": 34.225,
+     "end": 34.538,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.538,
+   "end": 35.326,
+   "words": [
+    {
+     "text": "e",
+     "start": 34.538,
+     "end": 34.76,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 34.76,
+     "end": 34.983,
+     "emph": false
+    },
+    {
+     "text": "conta",
+     "start": 34.983,
+     "end": 35.326,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.326,
+   "end": 35.861,
+   "words": [
+    {
+     "text": "de",
+     "start": 35.326,
+     "end": 35.578,
+     "emph": false
+    },
+    {
+     "text": "luz.",
+     "start": 35.578,
+     "end": 35.861,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.861,
+   "end": 36.649,
+   "words": [
+    {
+     "text": "O",
+     "start": 35.861,
+     "end": 36.084,
+     "emph": false
+    },
+    {
+     "text": "nome",
+     "start": 36.084,
+     "end": 36.397,
+     "emph": false
+    },
+    {
+     "text": "da",
+     "start": 36.397,
+     "end": 36.649,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 36.649,
+   "end": 37.498,
+   "words": [
+    {
+     "text": "rua",
+     "start": 36.649,
+     "end": 36.932,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 36.932,
+     "end": 37.155,
+     "emph": false
+    },
+    {
+     "text": "igual?",
+     "start": 37.155,
+     "end": 37.498,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 37.498,
+   "end": 38.316,
+   "words": [
+    {
+     "text": "E",
+     "start": 37.498,
+     "end": 37.72,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 37.72,
+     "end": 37.943,
+     "emph": false
+    },
+    {
+     "text": "número?",
+     "start": 37.943,
+     "end": 38.316,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 38.316,
+   "end": 39.134,
+   "words": [
+    {
+     "text": "Se",
+     "start": 38.316,
+     "end": 38.569,
+     "emph": false
+    },
+    {
+     "text": "não",
+     "start": 38.569,
+     "end": 38.851,
+     "emph": false
+    },
+    {
+     "text": "for,",
+     "start": 38.851,
+     "end": 39.134,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 39.134,
+   "end": 40.194,
+   "words": [
+    {
+     "text": "peça",
+     "start": 39.134,
+     "end": 39.447,
+     "emph": false
+    },
+    {
+     "text": "na",
+     "start": 39.447,
+     "end": 39.7,
+     "emph": false
+    },
+    {
+     "text": "prefeitura",
+     "start": 39.7,
+     "end": 40.194,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 40.194,
+   "end": 41.103,
+   "words": [
+    {
+     "text": "a",
+     "start": 40.194,
+     "end": 40.416,
+     "emph": false
+    },
+    {
+     "text": "certidão",
+     "start": 40.416,
+     "end": 40.85,
+     "emph": true
+    },
+    {
+     "text": "da",
+     "start": 40.85,
+     "end": 41.103,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 41.103,
+   "end": 41.507,
+   "words": [
+    {
+     "text": "mudança.",
+     "start": 41.103,
+     "end": 41.507,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 41.507,
+   "end": 42.295,
+   "words": [
+    {
+     "text": "E",
+     "start": 41.507,
+     "end": 41.729,
+     "emph": false
+    },
+    {
+     "text": "leve",
+     "start": 41.729,
+     "end": 42.042,
+     "emph": false
+    },
+    {
+     "text": "ao",
+     "start": 42.042,
+     "end": 42.295,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 42.295,
+   "end": 42.728,
+   "words": [
+    {
+     "text": "cartório,",
+     "start": 42.295,
+     "end": 42.728,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 42.728,
+   "end": 43.698,
+   "words": [
+    {
+     "text": "para",
+     "start": 42.728,
+     "end": 43.041,
+     "emph": false
+    },
+    {
+     "text": "corrigir",
+     "start": 43.041,
+     "end": 43.475,
+     "emph": true
+    },
+    {
+     "text": "a",
+     "start": 43.475,
+     "end": 43.698,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 43.698,
+   "end": 44.512,
+   "words": [
+    {
+     "text": "matrícula.",
+     "start": 43.698,
+     "end": 44.512,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 44.512,
+   "end": 45.481,
+   "words": [
+    {
+     "text": "O",
+     "start": 44.512,
+     "end": 44.734,
+     "emph": false
+    },
+    {
+     "text": "carteiro",
+     "start": 44.734,
+     "end": 45.168,
+     "emph": false
+    },
+    {
+     "text": "acha",
+     "start": 45.168,
+     "end": 45.481,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 45.481,
+   "end": 46.329,
+   "words": [
+    {
+     "text": "a",
+     "start": 45.481,
+     "end": 45.703,
+     "emph": false
+    },
+    {
+     "text": "casa",
+     "start": 45.703,
+     "end": 46.016,
+     "emph": false
+    },
+    {
+     "text": "pelo",
+     "start": 46.016,
+     "end": 46.329,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 46.329,
+   "end": 46.612,
+   "words": [
+    {
+     "text": "CEP.",
+     "start": 46.329,
+     "end": 46.612,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 46.612,
+   "end": 47.581,
+   "words": [
+    {
+     "text": "O",
+     "start": 46.612,
+     "end": 46.835,
+     "emph": false
+    },
+    {
+     "text": "cartório",
+     "start": 46.835,
+     "end": 47.268,
+     "emph": false
+    },
+    {
+     "text": "acha",
+     "start": 47.268,
+     "end": 47.581,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 47.581,
+   "end": 48.588,
+   "words": [
+    {
+     "text": "pelo",
+     "start": 47.581,
+     "end": 47.894,
+     "emph": false
+    },
+    {
+     "text": "papel.",
+     "start": 47.894,
+     "end": 48.588,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 48.588,
+   "end": 49.81,
+   "words": [
+    {
+     "text": "Se",
+     "start": 48.588,
+     "end": 48.84,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 48.84,
+     "end": 49.153,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 49.153,
+     "end": 49.376,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 49.376,
+     "end": 49.81,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 49.81,
+   "end": 50.617,
+   "words": [
+    {
+     "text": "comente",
+     "start": 49.81,
+     "end": 50.213,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 50.213,
+     "end": 50.617,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 50.617,
+   "end": 51.586,
+   "words": [
+    {
+     "text": "e",
+     "start": 50.617,
+     "end": 50.839,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 50.839,
+     "end": 51.243,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 51.243,
+     "end": 51.586,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 51.586,
+   "end": 53.075,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 51.586,
+     "end": 51.99,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 51.99,
+     "end": 52.575,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}

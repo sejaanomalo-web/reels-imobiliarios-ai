@@ -1,61 +1,65 @@
 [
   {
     "seg": "s1",
-    "seconds": 2.69,
+    "seconds": 2.94,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 4.42,
+    "seconds": 4.52,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 8.58,
-    "palavras_nao_reconhecidas": []
+    "seconds": 11.11,
+    "palavras_nao_reconhecidas": [
+      "xis"
+    ]
   },
   {
     "seg": "s4",
-    "seconds": 3.88,
+    "seconds": 3.48,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 14.84,
-    "palavras_nao_reconhecidas": []
+    "seconds": 15.14,
+    "palavras_nao_reconhecidas": [
+      "para"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 4.03,
+    "seconds": 3.62,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.44,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 42.44,
-    "asr_match": 1.0,
-    "aligned_words": "125/125",
-    "words_per_min": 177,
-    "heard": "Na Holanda um moinho parado também fala O moleiro travava as pás numa posição e a vila entendia de longe Uma pá um pouco antes do topo alegria casamento filho que nasceu Um pouco depois luto Em cruz volto logo Em xis parei por mais tempo Ninguém ia de porta em porta O recado já estava combinado Combine um código com o seu cliente ocupado Diga assim quando eu te mandar um imóvel responde só com um número Um quero visitar Dois fiquei na dúvida Três não é para mim Ele responde na fila do mercado E quando vier o dois você liga Resposta curta também é resposta quando os dois sabem o código Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 47.72,
+    "asr_match": 0.984,
+    "aligned_words": "123/125",
+    "words_per_min": 157,
+    "heard": "Na Holanda, um moinho parado também fala. O Moleiro travava as pás numa posição e a vila entendia de longe. Uma pá um pouco antes do topo. Alegria, casamento, filho que nasceu. Um pouco depois, luto. Em cruz, volto logo. Em X, parei por mais tempo. Ninguém ia de porta em porta. O recado já estava combinado. Combine um código com o seu cliente ocupado. Diga assim, quando eu te mandar um imóvel, responde só com um número. Um, quero visitar. Dois, fiquei na dúvida. Três, não é pra mim. Ele responde na fila do mercado. E quando vier o dois você liga. Resposta curta também é resposta, quando os dois sabem o código. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 42.44,
-      "wpm": 177
+      "seconds": 49.97,
+      "wpm": 150
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 35,
+      "max_s": 0.48
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.25,
     "final": {
-      "seconds": 42.44,
-      "wpm": 177
+      "seconds": 47.72,
+      "wpm": 157
     }
   }
 ]

@@ -1,61 +1,64 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.23,
+    "seconds": 3.9,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.45,
+    "seconds": 5.6,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 6.73,
+    "seconds": 5.44,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 4.38,
+    "seconds": 3.49,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 18.9,
-    "palavras_nao_reconhecidas": []
+    "seconds": 17.65,
+    "palavras_nao_reconhecidas": [
+      "Deixe",
+      "passe"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 2.23,
+    "seconds": 2.39,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.28,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 45.9,
-    "asr_match": 1.0,
-    "aligned_words": "138/138",
-    "words_per_min": 180,
-    "heard": "É proibido fumar no avião Então por que o banheiro tem cinzeiro Não é avião velho A regra americana exige o cinzeiro até hoje com proibição e tudo Porque um dia alguém vai acender escondido E é melhor apagar ali do que jogar na lixeira cheia de papel Proibir não basta Tem que saber o que fazer quando alguém desobedece Você combinou com o dono visita só com você Aí no domingo um casal toca a campainha E ele faz o quê Deixe uma frase pronta hoje eu não consigo mostrar mas me passe o seu nome e o telefone que o corretor liga Ele te manda na hora e você liga no mesmo dia Ninguém entra e ninguém se perde Regra boa já vem com cinzeiro Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 45.0,
+    "asr_match": 0.982,
+    "aligned_words": "136/138",
+    "words_per_min": 184,
+    "heard": "É proibido fumar no avião. Então por que o banheiro tem cinzeiro? Não é avião velho. A regra americana exige o cinzeiro até hoje, com proibição e tudo. Porque um dia alguém vai acender escondido. E é melhor apagar ali do que jogar na lixeira, cheia de papel. Proibir não basta. Tem que saber o que fazer quando alguém desobedece. Você combinou com o dono. Visita só com você. Aí, no domingo, um casal toca a campainha. E ele faz o quê? Deixa uma frase pronta. Hoje eu não consigo mostrar, mas me passa o seu nome e o telefone que o corretor liga. Ele te manda na hora. E você liga no mesmo dia. Ninguém entra e ninguém se perde. Regra boa, já vem com o cinzeiro. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 45.9,
-      "wpm": 180
+      "seconds": 47.72,
+      "wpm": 174
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 21,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.72,
     "final": {
-      "seconds": 45.9,
-      "wpm": 180
+      "seconds": 45.0,
+      "wpm": 184
     }
   }
 ]

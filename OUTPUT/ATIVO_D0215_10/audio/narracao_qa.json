@@ -1,61 +1,66 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.42,
+    "seconds": 4.77,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 7.5,
-    "palavras_nao_reconhecidas": []
+    "seconds": 6.07,
+    "palavras_nao_reconhecidas": [
+      "mail"
+    ]
   },
   {
     "seg": "s3",
-    "seconds": 5.54,
+    "seconds": 5.44,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 3.57,
+    "seconds": 2.68,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 15.7,
-    "palavras_nao_reconhecidas": []
+    "seconds": 15.79,
+    "palavras_nao_reconhecidas": [
+      "mail",
+      "mail"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 3.17,
+    "seconds": 3.0,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.31,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 44.88,
-    "asr_match": 1.0,
-    "aligned_words": "136/136",
-    "words_per_min": 182,
-    "heard": "Você mandou o contrato para assinar E o cliente não abriu Ele achou que era golpe Olhe pelo lado dele Chega um e mail de uma empresa que ele nunca viu com o nome dele e um botão assine aqui Ele passou a vida ouvindo não clique em link estranho Então não clicou E ficou quieto E você do outro lado achando que ele tinha desistido Da próxima vez ligue antes de mandar e diga três coisas Quem envia o nome da empresa que aparece no e mail O que chega um contrato de oito páginas E o que esse e mail nunca vai pedir a senha do banco Depois fique na linha enquanto ele abre Link sem aviso parece golpe Até quando é seu Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 44.23,
+    "asr_match": 0.967,
+    "aligned_words": "130/136",
+    "words_per_min": 184,
+    "heard": "Você mandou o contrato para assinar e o cliente não abriu. Ele achou que era golpe. Olhe pelo lado dele. Chega um e-mail de uma empresa que ele nunca viu, com o nome dele e um botão. Assine aqui. Ele passou a vida ouvindo não clique em link estranho. Então não clicou. E ficou quieto. E você, do outro lado, achando que ele tinha desistido. Da próxima vez, ligue antes de mandar e diga três coisas. Quem envia o nome da empresa que aparece no e-mail. O que chega? Um contrato de oito páginas. E o que esse e-mail nunca vai pedir? A senha do banco. Depois fique na linha enquanto ele abre. Link sem aviso parece golpe. Até quando é seu. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 44.88,
-      "wpm": 182
+      "seconds": 48.27,
+      "wpm": 169
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 22,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 4.04,
     "final": {
-      "seconds": 44.88,
-      "wpm": 182
+      "seconds": 44.23,
+      "wpm": 184
     }
   }
 ]

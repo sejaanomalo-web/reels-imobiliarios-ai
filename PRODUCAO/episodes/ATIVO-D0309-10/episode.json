@@ -1,0 +1,536 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0309-10",
+ "lote": "D0309",
+ "title": "Os trinta mil do contrato",
+ "outputDir": "ATIVO_D0309_10",
+ "deliverables": {
+  "final": "ATIVO_D0309_10_FINAL.mp4",
+  "narration": "ATIVO_D0309_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0309_10_legendas.srt",
+  "cover": "ATIVO_D0309_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-09/ATIVO-D0309-10_os_trinta_mil_do_contrato.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Na hora de assinar, o comprador achou trinta mil que ninguém tinha contado.",
+   "caption": "Na hora de | assinar, | o *comprador* achou | *trinta* mil que | ninguém tinha contado.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "valor",
+   "text": "Era a sua comissão. Seis por cento de um apartamento de quinhentos mil.",
+   "caption": "Era a sua | *comissão.* | Seis por cento | de um apartamento | de *quinhentos* mil.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "mesa",
+   "text": "O comprador disse: isso é do dono. O dono disse: comigo ninguém falou. E a caneta voltou para a mesa.",
+   "caption": "O comprador disse: | isso é do | *dono.* | O *dono* disse: | comigo ninguém *falou.* | E a *caneta* | voltou para a | mesa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O problema não era o valor. Era o dia em que ele apareceu.",
+   "caption": "O problema não | era o valor. | Era o *dia* | em que ele | apareceu.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Em geral, quem contrata o corretor é quem paga. Então, na captação, escreva três coisas: quanto, quem paga, e em que dia. O dono assina. No lançamento, a conta pode ir para o comprador. Mas ele precisa saber antes, com o preço de um lado, e a comissão do outro. Mande isso por mensagem, antes da visita. Se alguém for reclamar, que reclame na segunda-feira. Não na mesa do cartório.",
+   "caption": "Em geral, | quem *contrata* o | corretor é quem | *paga.* | Então, | na *captação,* | escreva três coisas: | *quanto,* | quem *paga,* | e em que | dia. | O dono *assina.* | No *lançamento,* | a conta pode | ir para o | comprador. | Mas ele precisa | saber antes, | com o *preço* | de um lado, | e a *comissão* | do outro. | Mande isso por | *mensagem,* | antes da visita. | Se alguém for | reclamar, | que reclame na | segunda-feira. | Não na mesa | do *cartório.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Comissão escondida parece golpe. Comissão explicada é trabalho.",
+   "caption": "Comissão *escondida* parece | golpe. | Comissão *explicada* é | trabalho.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "valor": 0.35,
+  "mesa": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_comprador": {
+   "seg": "s1",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_trinta": {
+   "seg": "s1",
+   "word": "trinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_comissao": {
+   "seg": "s2",
+   "word": "comissão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_quinhentos": {
+   "seg": "s2",
+   "word": "quinhentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dono": {
+   "seg": "s3",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_falou": {
+   "seg": "s3",
+   "word": "falou",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_caneta": {
+   "seg": "s3",
+   "word": "caneta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dia": {
+   "seg": "s4",
+   "word": "dia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_contrata": {
+   "seg": "s5",
+   "word": "contrata",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_captacao": {
+   "seg": "s5",
+   "word": "captação",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quanto": {
+   "seg": "s5",
+   "word": "quanto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_paga": {
+   "seg": "s5",
+   "word": "paga",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_assina": {
+   "seg": "s5",
+   "word": "assina",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lancamento": {
+   "seg": "s5",
+   "word": "lançamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_preco": {
+   "seg": "s5",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_comissao": {
+   "seg": "s5",
+   "word": "comissão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mensagem": {
+   "seg": "s5",
+   "word": "mensagem",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cartorio": {
+   "seg": "s5",
+   "word": "cartório",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_escondida": {
+   "seg": "s6",
+   "word": "escondida",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_explicada": {
+   "seg": "s6",
+   "word": "explicada",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_comprador",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_comissao",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_dono",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_caneta",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_contrata",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_quanto",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_assina",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_preco",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_mensagem",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_escondida",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_trinta",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_dia",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_escondida",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "STJ, Tema 938, cláusula da corretagem no lançamento; TJAM, enciclopédia de precedentes; Conjur, dever de informar o valor.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: surpresa na mesa e conta de saldo pedem cara, gesto e papel grande.",
+  "justificativaHorario": "10h: terça de manhã é hora de captação e contrato.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-03-09",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-03-09.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
