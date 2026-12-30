@@ -128,7 +128,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
         {t > iA && t < iN ? <>
           <Cb p={[0, 0.62, 0.25]} a={[1.9, 0.1, 1.0]} cor="#C9CDD4" b={0.4} />{[-0.8, 0.8].map((x) => <Cb key={x} p={[x, 0.33, 0.25]} a={[0.12, 0.5, 0.7]} cor="#6E7480" b={0.2} />)}
           <Cb p={[0, 0.69, 0.3]} a={[0.62, 0.03, 0.7]} cor={A.hex} b={0.9} />
-          {[[-1.4, 0.35, 1.1], [-0.6, -0.65, 0.3], [0.6, -0.65, -0.3], [1.4, 0.35, -1.1]].map(([x, z, r], i) => { const q = pula(c.a_sala - 1.5 + i * 0.22); return q < 0.04 ? null : <Boneco key={x} pos={[x, 0.08, z]} rot={r} escala={0.95 * q} surge={1} acende={0.6} mat="aceso" />; })}
+          {[[-1.4, 0.35, 1.1], [-0.6, -0.65, 0.3], [0.6, -0.65, -0.3], [1.4, 0.35, -1.1]].map(([x, z, r], i) => { const q = pula(c.a_sala - 3.6 + i * 0.3); return q < 0.04 ? null : <Boneco key={x} pos={[x, 0.08, z]} rot={r} escala={0.95 * q} surge={1} acende={0.6} mat="aceso" />; })}
         </> : null}
         {t > iN && t < iP ? <>
           <group position={[0, 0.08, 0.1]} scale={[1.12, 1.12, 1.12]}><Ctr n={[0, 1, 2, 3].filter((i) => t > c.a_nome - 0.35 + i * 0.28).length} cab={A.hex} /></group>
