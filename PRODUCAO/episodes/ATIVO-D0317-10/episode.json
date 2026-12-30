@@ -1,0 +1,569 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0317-10",
+ "lote": "D0317",
+ "title": "O engenheiro deu de cara com a porta",
+ "outputDir": "ATIVO_D0317_10",
+ "deliverables": {
+  "final": "ATIVO_D0317_10_FINAL.mp4",
+  "narration": "ATIVO_D0317_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0317_10_legendas.srt",
+  "cover": "ATIVO_D0317_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-17/ATIVO-D0317-10_o_engenheiro_deu_de_cara_com_a_porta.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O engenheiro do banco tocou a campainha. Ninguém abriu. E a venda parou.",
+   "caption": "O engenheiro do | banco tocou a | *campainha.* | Ninguém *abriu.* | E a venda | *parou.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "chave",
+   "text": "O dia da vistoria estava marcado. O dono esqueceu. E a chave estava com o vizinho, que viajou.",
+   "caption": "O dia da | vistoria estava *marcado.* | O dono *esqueceu.* | E a chave | estava com o | *vizinho,* | que viajou.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "trancado",
+   "text": "Na segunda vez, um quarto trancado. E, nos fundos, um cômodo que não estava na planta.",
+   "caption": "Na segunda vez, | um quarto *trancado.* | E, | nos fundos, | um cômodo que | não estava na | *planta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ele não faz isso por maldade. O banco só empresta para uma casa que conhece. E ele precisa ver a casa inteira.",
+   "caption": "Ele não faz | isso por *maldade.* | O banco só | empresta para uma | casa que *conhece.* | E ele precisa | ver a casa | *inteira.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então, na véspera, vá você primeiro. Abra todas as portas. Teste a luz e a água. Compare a casa com a matrícula. Achou uma parte a mais? Avise antes, e não no dia. Separe os papéis: a matrícula, e o carnê do IPTU. E vá junto, com a chave na mão. Lembre de uma coisa: quem pagou por essa visita foi o comprador. Se ela falhar, ele espera de novo.",
+   "caption": "Então, | na *véspera,* | vá você primeiro. | Abra todas as | *portas.* | Teste a *luz* | e a água. | Compare a casa | com a *matrícula.* | Achou uma parte | a mais? | *Avise* antes, | e não no | dia. | Separe os *papéis:* | a *matrícula,* | e o carnê | do IPTU. | E vá *junto,* | com a chave | na mão. | Lembre de uma | coisa: | quem pagou por | essa visita foi | o *comprador.* | Se ela falhar, | ele *espera* de | novo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem faz a prova é a casa. Quem estuda é você.",
+   "caption": "Quem faz a | *prova* é a | casa. | Quem *estuda* é | você.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "chave": 0.35,
+  "trancado": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_campainha": {
+   "seg": "s1",
+   "word": "campainha",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_abriu": {
+   "seg": "s1",
+   "word": "abriu",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_parou": {
+   "seg": "s1",
+   "word": "parou",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_marcado": {
+   "seg": "s2",
+   "word": "marcado",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_esqueceu": {
+   "seg": "s2",
+   "word": "esqueceu",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vizinho": {
+   "seg": "s2",
+   "word": "vizinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_trancado": {
+   "seg": "s3",
+   "word": "trancado",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_planta": {
+   "seg": "s3",
+   "word": "planta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_maldade": {
+   "seg": "s4",
+   "word": "maldade",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_conhece": {
+   "seg": "s4",
+   "word": "conhece",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_inteira": {
+   "seg": "s4",
+   "word": "inteira",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vespera": {
+   "seg": "s5",
+   "word": "véspera",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_portas": {
+   "seg": "s5",
+   "word": "portas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_luz": {
+   "seg": "s5",
+   "word": "luz",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_matricula": {
+   "seg": "s5",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_avise": {
+   "seg": "s5",
+   "word": "Avise",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_papeis": {
+   "seg": "s5",
+   "word": "papéis",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_junto": {
+   "seg": "s5",
+   "word": "junto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_comprador": {
+   "seg": "s5",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_espera": {
+   "seg": "s5",
+   "word": "espera",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_prova": {
+   "seg": "s6",
+   "word": "prova",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_estuda": {
+   "seg": "s6",
+   "word": "estuda",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_campainha",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "h_parou",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_esqueceu",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_trancado",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_maldade",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_conhece",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_inteira",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_portas",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_matricula",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_papeis",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_comprador",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_prova",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_estuda",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_abriu",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_maldade",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_prova",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "guia do QuintoAndar sobre a vistoria para financiamento; SP Imóvel, passo a passo da vistoria da Caixa; a cena é um exemplo da equipe.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: engenheiro na porta fechada e galeria do celular pedem cara e gesto.",
+  "justificativaHorario": "10h: quarta-feira de trabalho, com venda financiada em andamento.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-03-17",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-03-17.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
