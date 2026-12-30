@@ -1,0 +1,520 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0316-15",
+ "lote": "D0316",
+ "title": "A rua é mais alta no meio",
+ "outputDir": "ATIVO_D0316_15",
+ "deliverables": {
+  "final": "ATIVO_D0316_15_FINAL.mp4",
+  "narration": "ATIVO_D0316_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0316_15_legendas.srt",
+  "cover": "ATIVO_D0316_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-16/ATIVO-D0316-15_a_rua_mais_alta_no_meio.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Olhe para a rua da sua casa. O meio é mais alto do que os lados. Por quê?",
+   "caption": "Olhe para a | *rua* da sua | casa. | O meio é | mais alto do | que os *lados.* | Por quê?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "chuva",
+   "text": "Para a chuva não ficar parada. Ela escorre para os cantos, e vai para o bueiro.",
+   "caption": "Para a chuva | não ficar *parada.* | Ela escorre para | os cantos, | e vai para | o *bueiro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "pouco",
+   "text": "A diferença é tão pequena, que quase ninguém vê. Dois ou três centímetros a cada metro.",
+   "caption": "A diferença é | tão *pequena,* | que quase ninguém | vê. | Dois ou três | centímetros a cada | *metro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "No banheiro, é igual. O piso precisa descer até o ralo. Se ele desce para a porta, a água vai parar no quarto.",
+   "caption": "No banheiro, | é igual. | O piso precisa | descer até o | *ralo.* | Se ele desce | para a *porta,* | a água vai | parar no *quarto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "E isso não aparece na foto. Então leve uma garrafinha para a visita. Peça licença ao dono, e derrame um pouco no chão do box. Espere um minuto. Foi tudo para o ralo? Ótimo. Ficou uma poça? Anote. Faça igual na varanda, e na área de serviço. Se tiver poça, pergunte: já vazou para o vizinho de baixo? E conte ao cliente antes da proposta. Para arrumar, às vezes, é preciso trocar o piso inteiro.",
+   "caption": "E isso não | aparece na *foto.* | Então leve uma | *garrafinha* para a | visita. | Peça licença ao | dono, | e *derrame* um | pouco no chão | do box. | Espere um *minuto.* | Foi tudo para | o ralo? | Ótimo. | Ficou uma *poça?* | Anote. | Faça igual na | *varanda,* | e na área | de serviço. | Se tiver *poça,* | pergunte: | já vazou para | o *vizinho* de | baixo? | E conte ao | *cliente* antes da | proposta. | Para arrumar, | às vezes, | é preciso *trocar* | o piso inteiro.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O olho não mede o piso. A água mede.",
+   "caption": "O *olho* não | mede o piso. | A *água* mede.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "chuva": 0.35,
+  "pouco": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_rua": {
+   "seg": "s1",
+   "word": "rua",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_lados": {
+   "seg": "s1",
+   "word": "lados",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_parada": {
+   "seg": "s2",
+   "word": "parada",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_bueiro": {
+   "seg": "s2",
+   "word": "bueiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pequena": {
+   "seg": "s3",
+   "word": "pequena",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_metro": {
+   "seg": "s3",
+   "word": "metro",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_ralo": {
+   "seg": "s4",
+   "word": "ralo",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_porta": {
+   "seg": "s4",
+   "word": "porta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_quarto": {
+   "seg": "s4",
+   "word": "quarto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_foto": {
+   "seg": "s5",
+   "word": "foto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_garrafinha": {
+   "seg": "s5",
+   "word": "garrafinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_derrame": {
+   "seg": "s5",
+   "word": "derrame",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_minuto": {
+   "seg": "s5",
+   "word": "minuto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_poca": {
+   "seg": "s5",
+   "word": "poça",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_varanda": {
+   "seg": "s5",
+   "word": "varanda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vizinho": {
+   "seg": "s5",
+   "word": "vizinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cliente": {
+   "seg": "s5",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_trocar": {
+   "seg": "s5",
+   "word": "trocar",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_olho": {
+   "seg": "s6",
+   "word": "olho",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_agua": {
+   "seg": "s6",
+   "word": "água",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_rua",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_parada",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_pequena",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_ralo",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_quarto",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_garrafinha",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_minuto",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_varanda",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cliente",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_olho",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_lados",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_ralo",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_olho",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "apostila da USP sobre assentamento cerâmico, com a descida do box até o ralo; padrão Sudecap para seção de ruas.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: rua e banheiro em corte, com a água correndo, se entendem sem texto.",
+  "justificativaHorario": "15h: curiosidade para quem está na rua à tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-03-16",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-03-16.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
