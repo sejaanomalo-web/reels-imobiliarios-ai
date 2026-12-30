@@ -1,0 +1,1462 @@
+{
+ "id": "ATIVO-D0315-15",
+ "title": "A armadilha no mapa",
+ "fps": 30,
+ "duration": 54.36666666666667,
+ "durationInFrames": 1631,
+ "narrationEnd": 52.165,
+ "voice": "Puck",
+ "estimada": true,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 4.185
+  },
+  {
+   "id": "mapa",
+   "start": 4.185,
+   "end": 11.43
+  },
+  {
+   "id": "copia",
+   "start": 11.43,
+   "end": 14.122
+  },
+  {
+   "id": "virada",
+   "start": 14.122,
+   "end": 22.882
+  },
+  {
+   "id": "acao",
+   "start": 22.882,
+   "end": 43.971
+  },
+  {
+   "id": "desfecho",
+   "start": 43.971,
+   "end": 48.179
+  },
+  {
+   "id": "cta",
+   "start": 48.179,
+   "end": 54.367
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Esta cidade só existia no papel. Foi inventada para pegar ladrão.",
+   "start": 0.12,
+   "end": 4.185
+  },
+  {
+   "id": "s2",
+   "scene": "mapa",
+   "text": "Estados Unidos, século vinte. Dois desenhistas puseram no mapa um lugar falso. Se outro mapa mostrasse esse lugar, era cópia.",
+   "start": 4.185,
+   "end": 11.43
+  },
+  {
+   "id": "s3",
+   "scene": "copia",
+   "text": "E apareceu mesmo, no mapa do concorrente.",
+   "start": 11.43,
+   "end": 14.122
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O seu anúncio também é copiado. O golpista pega as suas fotos, põe um preço baixo, e outro telefone. Quando a vítima descobre, ela procura você.",
+   "start": 14.122,
+   "end": 22.882
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então monte a sua armadilha. Em toda foto principal, deixe um detalhe só seu: um vaso, sempre no mesmo canto. Uma vez por semana, jogue essa foto na busca por imagem do celular. Ela apareceu com outro telefone? Tire um print, com a data. Denuncie no site. E avise o dono do imóvel. No seu anúncio, escreva uma frase: ninguém paga nada antes de visitar.",
+   "start": 22.882,
+   "end": 43.971
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O mapa pegou a cópia por uma cidade. Você pega por um vaso.",
+   "start": 43.971,
+   "end": 48.179
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "start": 48.179,
+   "end": 52.165
+  }
+ ],
+ "cues": {
+  "h_papel": 1.715,
+  "h_ladrao": 3.462,
+  "t_falso": 8.081,
+  "t_copia": 10.736,
+  "p_apareceu": 11.652,
+  "p_concorrente": 13.247,
+  "v_copiado": 15.626,
+  "v_preco": 18.444,
+  "v_vitima": 20.725,
+  "a_detalhe": 26.476,
+  "a_vaso": 27.668,
+  "a_semana": 30.142,
+  "a_busca": 31.737,
+  "a_print": 35.735,
+  "a_dono": 38.684,
+  "a_visitar": 43.217,
+  "d_cidade": 45.981,
+  "d_vaso": 47.516,
+  "cta_quer": 48.179,
+  "cta_comment": 49.4,
+  "cta_word": 49.804,
+  "cta_tiles": 50.43,
+  "cta_sys": 51.177,
+  "cta_leads": 50.834,
+  "cta_atend": 51.581,
+  "cta_direct": 51.581,
+  "cta_end": 52.165
+ },
+ "series": {},
+ "captions": [
+  {
+   "seg": "s1",
+   "start": 0.12,
+   "end": 1.059,
+   "words": [
+    {
+     "text": "Esta",
+     "start": 0.12,
+     "end": 0.433,
+     "emph": false
+    },
+    {
+     "text": "cidade",
+     "start": 0.433,
+     "end": 0.806,
+     "emph": false
+    },
+    {
+     "text": "só",
+     "start": 0.806,
+     "end": 1.059,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 1.059,
+   "end": 2.059,
+   "words": [
+    {
+     "text": "existia",
+     "start": 1.059,
+     "end": 1.463,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 1.463,
+     "end": 1.715,
+     "emph": false
+    },
+    {
+     "text": "papel.",
+     "start": 1.715,
+     "end": 2.059,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 2.059,
+   "end": 3.118,
+   "words": [
+    {
+     "text": "Foi",
+     "start": 2.059,
+     "end": 2.341,
+     "emph": false
+    },
+    {
+     "text": "inventada",
+     "start": 2.341,
+     "end": 2.805,
+     "emph": false
+    },
+    {
+     "text": "para",
+     "start": 2.805,
+     "end": 3.118,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s1",
+   "start": 3.118,
+   "end": 4.185,
+   "words": [
+    {
+     "text": "pegar",
+     "start": 3.118,
+     "end": 3.462,
+     "emph": false
+    },
+    {
+     "text": "ladrão.",
+     "start": 3.462,
+     "end": 4.185,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.185,
+   "end": 4.962,
+   "words": [
+    {
+     "text": "Estados",
+     "start": 4.185,
+     "end": 4.589,
+     "emph": false
+    },
+    {
+     "text": "Unidos,",
+     "start": 4.589,
+     "end": 4.962,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 4.962,
+   "end": 5.679,
+   "words": [
+    {
+     "text": "século",
+     "start": 4.962,
+     "end": 5.335,
+     "emph": false
+    },
+    {
+     "text": "vinte.",
+     "start": 5.335,
+     "end": 5.679,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 5.679,
+   "end": 6.92,
+   "words": [
+    {
+     "text": "Dois",
+     "start": 5.679,
+     "end": 5.992,
+     "emph": false
+    },
+    {
+     "text": "desenhistas",
+     "start": 5.992,
+     "end": 6.516,
+     "emph": false
+    },
+    {
+     "text": "puseram",
+     "start": 6.516,
+     "end": 6.92,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 6.92,
+   "end": 7.738,
+   "words": [
+    {
+     "text": "no",
+     "start": 6.92,
+     "end": 7.172,
+     "emph": false
+    },
+    {
+     "text": "mapa",
+     "start": 7.172,
+     "end": 7.485,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 7.485,
+     "end": 7.738,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 7.738,
+   "end": 8.424,
+   "words": [
+    {
+     "text": "lugar",
+     "start": 7.738,
+     "end": 8.081,
+     "emph": false
+    },
+    {
+     "text": "falso.",
+     "start": 8.081,
+     "end": 8.424,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 8.424,
+   "end": 9.333,
+   "words": [
+    {
+     "text": "Se",
+     "start": 8.424,
+     "end": 8.677,
+     "emph": false
+    },
+    {
+     "text": "outro",
+     "start": 8.677,
+     "end": 9.02,
+     "emph": false
+    },
+    {
+     "text": "mapa",
+     "start": 9.02,
+     "end": 9.333,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 9.333,
+   "end": 10.454,
+   "words": [
+    {
+     "text": "mostrasse",
+     "start": 9.333,
+     "end": 9.797,
+     "emph": false
+    },
+    {
+     "text": "esse",
+     "start": 9.797,
+     "end": 10.11,
+     "emph": false
+    },
+    {
+     "text": "lugar,",
+     "start": 10.11,
+     "end": 10.454,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s2",
+   "start": 10.454,
+   "end": 11.43,
+   "words": [
+    {
+     "text": "era",
+     "start": 10.454,
+     "end": 10.736,
+     "emph": false
+    },
+    {
+     "text": "cópia.",
+     "start": 10.736,
+     "end": 11.43,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 11.43,
+   "end": 12.429,
+   "words": [
+    {
+     "text": "E",
+     "start": 11.43,
+     "end": 11.652,
+     "emph": false
+    },
+    {
+     "text": "apareceu",
+     "start": 11.652,
+     "end": 12.086,
+     "emph": true
+    },
+    {
+     "text": "mesmo,",
+     "start": 12.086,
+     "end": 12.429,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 12.429,
+   "end": 13.247,
+   "words": [
+    {
+     "text": "no",
+     "start": 12.429,
+     "end": 12.682,
+     "emph": false
+    },
+    {
+     "text": "mapa",
+     "start": 12.682,
+     "end": 12.995,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 12.995,
+     "end": 13.247,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s3",
+   "start": 13.247,
+   "end": 14.122,
+   "words": [
+    {
+     "text": "concorrente.",
+     "start": 13.247,
+     "end": 14.122,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 14.122,
+   "end": 15.031,
+   "words": [
+    {
+     "text": "O",
+     "start": 14.122,
+     "end": 14.344,
+     "emph": false
+    },
+    {
+     "text": "seu",
+     "start": 14.344,
+     "end": 14.627,
+     "emph": false
+    },
+    {
+     "text": "anúncio",
+     "start": 14.627,
+     "end": 15.031,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 15.031,
+   "end": 16.03,
+   "words": [
+    {
+     "text": "também",
+     "start": 15.031,
+     "end": 15.404,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 15.404,
+     "end": 15.626,
+     "emph": false
+    },
+    {
+     "text": "copiado.",
+     "start": 15.626,
+     "end": 16.03,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.03,
+   "end": 16.999,
+   "words": [
+    {
+     "text": "O",
+     "start": 16.03,
+     "end": 16.252,
+     "emph": false
+    },
+    {
+     "text": "golpista",
+     "start": 16.252,
+     "end": 16.686,
+     "emph": false
+    },
+    {
+     "text": "pega",
+     "start": 16.686,
+     "end": 16.999,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 16.999,
+   "end": 17.908,
+   "words": [
+    {
+     "text": "as",
+     "start": 16.999,
+     "end": 17.252,
+     "emph": false
+    },
+    {
+     "text": "suas",
+     "start": 17.252,
+     "end": 17.565,
+     "emph": false
+    },
+    {
+     "text": "fotos,",
+     "start": 17.565,
+     "end": 17.908,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 17.908,
+   "end": 18.787,
+   "words": [
+    {
+     "text": "põe",
+     "start": 17.908,
+     "end": 18.191,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 18.191,
+     "end": 18.444,
+     "emph": false
+    },
+    {
+     "text": "preço",
+     "start": 18.444,
+     "end": 18.787,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 18.787,
+   "end": 19.13,
+   "words": [
+    {
+     "text": "baixo,",
+     "start": 18.787,
+     "end": 19.13,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 19.13,
+   "end": 20.129,
+   "words": [
+    {
+     "text": "e",
+     "start": 19.13,
+     "end": 19.352,
+     "emph": false
+    },
+    {
+     "text": "outro",
+     "start": 19.352,
+     "end": 19.696,
+     "emph": false
+    },
+    {
+     "text": "telefone.",
+     "start": 19.696,
+     "end": 20.129,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 20.129,
+   "end": 21.099,
+   "words": [
+    {
+     "text": "Quando",
+     "start": 20.129,
+     "end": 20.503,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 20.503,
+     "end": 20.725,
+     "emph": false
+    },
+    {
+     "text": "vítima",
+     "start": 20.725,
+     "end": 21.099,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 21.099,
+   "end": 21.533,
+   "words": [
+    {
+     "text": "descobre,",
+     "start": 21.099,
+     "end": 21.533,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s4",
+   "start": 21.533,
+   "end": 22.882,
+   "words": [
+    {
+     "text": "ela",
+     "start": 21.533,
+     "end": 21.815,
+     "emph": false
+    },
+    {
+     "text": "procura",
+     "start": 21.815,
+     "end": 22.219,
+     "emph": false
+    },
+    {
+     "text": "você.",
+     "start": 22.219,
+     "end": 22.882,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 22.882,
+   "end": 23.791,
+   "words": [
+    {
+     "text": "Então",
+     "start": 22.882,
+     "end": 23.225,
+     "emph": false
+    },
+    {
+     "text": "monte",
+     "start": 23.225,
+     "end": 23.568,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 23.568,
+     "end": 23.791,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 23.791,
+   "end": 24.538,
+   "words": [
+    {
+     "text": "sua",
+     "start": 23.791,
+     "end": 24.074,
+     "emph": false
+    },
+    {
+     "text": "armadilha.",
+     "start": 24.074,
+     "end": 24.538,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 24.538,
+   "end": 25.416,
+   "words": [
+    {
+     "text": "Em",
+     "start": 24.538,
+     "end": 24.79,
+     "emph": false
+    },
+    {
+     "text": "toda",
+     "start": 24.79,
+     "end": 25.103,
+     "emph": false
+    },
+    {
+     "text": "foto",
+     "start": 25.103,
+     "end": 25.416,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.416,
+   "end": 25.88,
+   "words": [
+    {
+     "text": "principal,",
+     "start": 25.416,
+     "end": 25.88,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 25.88,
+   "end": 26.88,
+   "words": [
+    {
+     "text": "deixe",
+     "start": 25.88,
+     "end": 26.224,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 26.224,
+     "end": 26.476,
+     "emph": false
+    },
+    {
+     "text": "detalhe",
+     "start": 26.476,
+     "end": 26.88,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 26.88,
+   "end": 27.415,
+   "words": [
+    {
+     "text": "só",
+     "start": 26.88,
+     "end": 27.132,
+     "emph": false
+    },
+    {
+     "text": "seu:",
+     "start": 27.132,
+     "end": 27.415,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.415,
+   "end": 27.981,
+   "words": [
+    {
+     "text": "um",
+     "start": 27.415,
+     "end": 27.668,
+     "emph": false
+    },
+    {
+     "text": "vaso,",
+     "start": 27.668,
+     "end": 27.981,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 27.981,
+   "end": 28.95,
+   "words": [
+    {
+     "text": "sempre",
+     "start": 27.981,
+     "end": 28.354,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 28.354,
+     "end": 28.607,
+     "emph": false
+    },
+    {
+     "text": "mesmo",
+     "start": 28.607,
+     "end": 28.95,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 28.95,
+   "end": 29.293,
+   "words": [
+    {
+     "text": "canto.",
+     "start": 28.95,
+     "end": 29.293,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 29.293,
+   "end": 30.142,
+   "words": [
+    {
+     "text": "Uma",
+     "start": 29.293,
+     "end": 29.576,
+     "emph": false
+    },
+    {
+     "text": "vez",
+     "start": 29.576,
+     "end": 29.859,
+     "emph": false
+    },
+    {
+     "text": "por",
+     "start": 29.859,
+     "end": 30.142,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.142,
+   "end": 30.515,
+   "words": [
+    {
+     "text": "semana,",
+     "start": 30.142,
+     "end": 30.515,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 30.515,
+   "end": 31.485,
+   "words": [
+    {
+     "text": "jogue",
+     "start": 30.515,
+     "end": 30.858,
+     "emph": false
+    },
+    {
+     "text": "essa",
+     "start": 30.858,
+     "end": 31.171,
+     "emph": false
+    },
+    {
+     "text": "foto",
+     "start": 31.171,
+     "end": 31.485,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 31.485,
+   "end": 32.363,
+   "words": [
+    {
+     "text": "na",
+     "start": 31.485,
+     "end": 31.737,
+     "emph": false
+    },
+    {
+     "text": "busca",
+     "start": 31.737,
+     "end": 32.08,
+     "emph": true
+    },
+    {
+     "text": "por",
+     "start": 32.08,
+     "end": 32.363,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 32.363,
+   "end": 33.393,
+   "words": [
+    {
+     "text": "imagem",
+     "start": 32.363,
+     "end": 32.737,
+     "emph": false
+    },
+    {
+     "text": "do",
+     "start": 32.737,
+     "end": 32.989,
+     "emph": false
+    },
+    {
+     "text": "celular.",
+     "start": 32.989,
+     "end": 33.393,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 33.393,
+   "end": 34.392,
+   "words": [
+    {
+     "text": "Ela",
+     "start": 33.393,
+     "end": 33.676,
+     "emph": false
+    },
+    {
+     "text": "apareceu",
+     "start": 33.676,
+     "end": 34.109,
+     "emph": false
+    },
+    {
+     "text": "com",
+     "start": 34.109,
+     "end": 34.392,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 34.392,
+   "end": 35.169,
+   "words": [
+    {
+     "text": "outro",
+     "start": 34.392,
+     "end": 34.735,
+     "emph": false
+    },
+    {
+     "text": "telefone?",
+     "start": 34.735,
+     "end": 35.169,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 35.169,
+   "end": 36.078,
+   "words": [
+    {
+     "text": "Tire",
+     "start": 35.169,
+     "end": 35.482,
+     "emph": false
+    },
+    {
+     "text": "um",
+     "start": 35.482,
+     "end": 35.735,
+     "emph": false
+    },
+    {
+     "text": "print,",
+     "start": 35.735,
+     "end": 36.078,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 36.078,
+   "end": 36.896,
+   "words": [
+    {
+     "text": "com",
+     "start": 36.078,
+     "end": 36.361,
+     "emph": false
+    },
+    {
+     "text": "a",
+     "start": 36.361,
+     "end": 36.583,
+     "emph": false
+    },
+    {
+     "text": "data.",
+     "start": 36.583,
+     "end": 36.896,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 36.896,
+   "end": 37.896,
+   "words": [
+    {
+     "text": "Denuncie",
+     "start": 36.896,
+     "end": 37.33,
+     "emph": false
+    },
+    {
+     "text": "no",
+     "start": 37.33,
+     "end": 37.583,
+     "emph": false
+    },
+    {
+     "text": "site.",
+     "start": 37.583,
+     "end": 37.896,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 37.896,
+   "end": 38.684,
+   "words": [
+    {
+     "text": "E",
+     "start": 37.896,
+     "end": 38.118,
+     "emph": false
+    },
+    {
+     "text": "avise",
+     "start": 38.118,
+     "end": 38.461,
+     "emph": false
+    },
+    {
+     "text": "o",
+     "start": 38.461,
+     "end": 38.684,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 38.684,
+   "end": 39.623,
+   "words": [
+    {
+     "text": "dono",
+     "start": 38.684,
+     "end": 38.997,
+     "emph": true
+    },
+    {
+     "text": "do",
+     "start": 38.997,
+     "end": 39.25,
+     "emph": false
+    },
+    {
+     "text": "imóvel.",
+     "start": 39.25,
+     "end": 39.623,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 39.623,
+   "end": 40.562,
+   "words": [
+    {
+     "text": "No",
+     "start": 39.623,
+     "end": 39.876,
+     "emph": false
+    },
+    {
+     "text": "seu",
+     "start": 39.876,
+     "end": 40.158,
+     "emph": false
+    },
+    {
+     "text": "anúncio,",
+     "start": 40.158,
+     "end": 40.562,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 40.562,
+   "end": 41.592,
+   "words": [
+    {
+     "text": "escreva",
+     "start": 40.562,
+     "end": 40.966,
+     "emph": false
+    },
+    {
+     "text": "uma",
+     "start": 40.966,
+     "end": 41.248,
+     "emph": false
+    },
+    {
+     "text": "frase:",
+     "start": 41.248,
+     "end": 41.592,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 41.592,
+   "end": 42.621,
+   "words": [
+    {
+     "text": "ninguém",
+     "start": 41.592,
+     "end": 41.995,
+     "emph": false
+    },
+    {
+     "text": "paga",
+     "start": 41.995,
+     "end": 42.308,
+     "emph": false
+    },
+    {
+     "text": "nada",
+     "start": 42.308,
+     "end": 42.621,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s5",
+   "start": 42.621,
+   "end": 43.971,
+   "words": [
+    {
+     "text": "antes",
+     "start": 42.621,
+     "end": 42.965,
+     "emph": false
+    },
+    {
+     "text": "de",
+     "start": 42.965,
+     "end": 43.217,
+     "emph": false
+    },
+    {
+     "text": "visitar.",
+     "start": 43.217,
+     "end": 43.971,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 43.971,
+   "end": 44.849,
+   "words": [
+    {
+     "text": "O",
+     "start": 43.971,
+     "end": 44.193,
+     "emph": false
+    },
+    {
+     "text": "mapa",
+     "start": 44.193,
+     "end": 44.506,
+     "emph": false
+    },
+    {
+     "text": "pegou",
+     "start": 44.506,
+     "end": 44.849,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 44.849,
+   "end": 45.698,
+   "words": [
+    {
+     "text": "a",
+     "start": 44.849,
+     "end": 45.072,
+     "emph": false
+    },
+    {
+     "text": "cópia",
+     "start": 45.072,
+     "end": 45.415,
+     "emph": false
+    },
+    {
+     "text": "por",
+     "start": 45.415,
+     "end": 45.698,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 45.698,
+   "end": 46.354,
+   "words": [
+    {
+     "text": "uma",
+     "start": 45.698,
+     "end": 45.981,
+     "emph": false
+    },
+    {
+     "text": "cidade.",
+     "start": 45.981,
+     "end": 46.354,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 46.354,
+   "end": 47.263,
+   "words": [
+    {
+     "text": "Você",
+     "start": 46.354,
+     "end": 46.667,
+     "emph": false
+    },
+    {
+     "text": "pega",
+     "start": 46.667,
+     "end": 46.98,
+     "emph": false
+    },
+    {
+     "text": "por",
+     "start": 46.98,
+     "end": 47.263,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s6",
+   "start": 47.263,
+   "end": 48.179,
+   "words": [
+    {
+     "text": "um",
+     "start": 47.263,
+     "end": 47.516,
+     "emph": false
+    },
+    {
+     "text": "vaso.",
+     "start": 47.516,
+     "end": 48.179,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 48.179,
+   "end": 49.4,
+   "words": [
+    {
+     "text": "Se",
+     "start": 48.179,
+     "end": 48.431,
+     "emph": false
+    },
+    {
+     "text": "você",
+     "start": 48.431,
+     "end": 48.744,
+     "emph": false
+    },
+    {
+     "text": "é",
+     "start": 48.744,
+     "end": 48.967,
+     "emph": false
+    },
+    {
+     "text": "corretor,",
+     "start": 48.967,
+     "end": 49.4,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 49.4,
+   "end": 50.208,
+   "words": [
+    {
+     "text": "comente",
+     "start": 49.4,
+     "end": 49.804,
+     "emph": false
+    },
+    {
+     "text": "SISTEMA",
+     "start": 49.804,
+     "end": 50.208,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 50.208,
+   "end": 51.177,
+   "words": [
+    {
+     "text": "e",
+     "start": 50.208,
+     "end": 50.43,
+     "emph": false
+    },
+    {
+     "text": "conheça",
+     "start": 50.43,
+     "end": 50.834,
+     "emph": false
+    },
+    {
+     "text": "nosso",
+     "start": 50.834,
+     "end": 51.177,
+     "emph": false
+    }
+   ]
+  },
+  {
+   "seg": "s7",
+   "start": 51.177,
+   "end": 52.665,
+   "words": [
+    {
+     "text": "sistema",
+     "start": 51.177,
+     "end": 51.581,
+     "emph": false
+    },
+    {
+     "text": "personalizado.",
+     "start": 51.581,
+     "end": 52.165,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "hideCaptions": []
+}
