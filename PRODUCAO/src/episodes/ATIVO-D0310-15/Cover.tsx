@@ -12,8 +12,8 @@ export const D0310_15Cover: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#050505", fontFamily: F.sans }}>
     <FundoNoir t={2} quente={0.6} verde={0.3} />
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-      <Tmd x={300} y={960} s={1.05} r={20} />
-      <Tmd x={740} y={960} s={1.45} r={24} cor={A.hex} cf={A.hex} />
+      <Tmd x={265} y={960} s={0.98} r={20} />
+      <Tmd x={745} y={960} s={1.36} r={24} cor={A.hex} cf={A.hex} />
     </svg>
     <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", textShadow: SOMBRA }}>
       <div style={{ fontWeight: 800, fontSize: 76, lineHeight: 1.0, letterSpacing: "-0.03em", color: C.text }}>Por que o furo</div>
