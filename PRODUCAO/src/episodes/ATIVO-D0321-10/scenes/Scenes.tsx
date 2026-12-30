@@ -110,7 +110,6 @@ export const makeShots = (tl: Timeline): Shot[] => {
       id: "5 cobranca", a: t5, b: t6, clima: "tensao", vin: 0.8, push: 0.015, hits: [c.p_sumir], punch: [{ at: c.p_sumir, s: 1.0 }],
       svg: (t) => (<><g transform="translate(540 664)"><Cob p={prog(t, c.p_sumir + 0.2, 0.35, ease.out)} /></g><Personagem t={t} x={540} y={FLOOR} s={0.92} v={VIS.lider} seed={4} humor="espanto" olhar={0} braco={150} /></>),
       selo: (t) => <Selo t={t} at={t5 + 0.02} texto="E SE SUMIR?" cor="red" size={84} />,
-      flash: c.p_sumir + 0.2,
     },
     {
       id: "6 prova", a: t6, b: t7, clima: "explicacao", vin: 0.8, push: 0.015, hits: [c.v_jogar, c.v_avisei], punch: [{ at: c.v_jogar, s: 1.0 }, { at: c.v_avisei, s: 1.0 }],

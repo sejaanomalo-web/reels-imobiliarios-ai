@@ -1,0 +1,501 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0322-15",
+ "lote": "D0322",
+ "title": "O corte no meio da ponte",
+ "outputDir": "ATIVO_D0322_15",
+ "deliverables": {
+  "final": "ATIVO_D0322_15_FINAL.mp4",
+  "narration": "ATIVO_D0322_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0322_15_legendas.srt",
+  "cover": "ATIVO_D0322_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-22/ATIVO-D0322-15_o_corte_no_meio_da_ponte.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que toda ponte grande tem um corte no meio do asfalto?",
+   "caption": "Por que toda | *ponte* grande tem | um *corte* no | meio do asfalto?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "cresce",
+   "text": "Porque a ponte cresce. No calor, o concreto estica alguns centímetros. No frio, encolhe.",
+   "caption": "Porque a ponte | cresce. | No calor, | o concreto *estica* | alguns centímetros. | No frio, | *encolhe.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "folga",
+   "text": "Aquele corte é a folga. Sem ele, a ponte empurra ela mesma, e racha.",
+   "caption": "Aquele corte é | a *folga.* | Sem ele, | a ponte empurra | ela mesma, | e *racha.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O piso da sala também se mexe. E, sem folga, ele levanta.",
+   "caption": "O piso da | *sala* também se | mexe. | E, | sem folga, | ele *levanta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Você já deve ter visto. Um dia, o piso estufa no meio da sala. Mas, antes, ele costuma avisar. Na captação, faça um teste. Bata de leve, com o nó do dedo, em cinco peças: uma em cada canto, e uma no meio. Som cheio, tudo bem. Som oco? Ela pode estar solta por baixo. Uma peça só não condena a casa: marque com fita, fotografe, e mostre ao dono. Se forem muitas, juntas, chame alguém de obra antes da primeira visita. E pergunte se sobrou uma caixa desse piso, porque achar igual, anos depois, é difícil.",
+   "caption": "Você já deve | ter visto. | Um dia, | o piso *estufa* | no meio da | sala. | Mas, | antes, | ele costuma avisar. | Na captação, | faça um teste. | Bata de leve, | com o nó | do *dedo,* | em *cinco* peças: | uma em cada | canto, | e uma no | meio. | Som *cheio,* | tudo bem. | Som *oco?* | Ela pode estar | solta por baixo. | Uma peça só | não condena a | casa: | marque com *fita,* | fotografe, | e mostre ao | dono. | Se forem *muitas,* | juntas, | chame alguém de | obra antes da | primeira visita. | E pergunte se | sobrou uma *caixa* | desse piso, | porque achar igual, | anos depois, | é difícil.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Ponte boa tem folga. Piso bom também.",
+   "caption": "Ponte *boa* tem | folga. | Piso *bom* também.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "cresce": 0.35,
+  "folga": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_ponte": {
+   "seg": "s1",
+   "word": "ponte",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_corte": {
+   "seg": "s1",
+   "word": "corte",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_estica": {
+   "seg": "s2",
+   "word": "estica",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_encolhe": {
+   "seg": "s2",
+   "word": "encolhe",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_folga": {
+   "seg": "s3",
+   "word": "folga",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_racha": {
+   "seg": "s3",
+   "word": "racha",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_sala": {
+   "seg": "s4",
+   "word": "sala",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_levanta": {
+   "seg": "s4",
+   "word": "levanta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_estufa": {
+   "seg": "s5",
+   "word": "estufa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dedo": {
+   "seg": "s5",
+   "word": "dedo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cinco": {
+   "seg": "s5",
+   "word": "cinco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cheio": {
+   "seg": "s5",
+   "word": "cheio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_oco": {
+   "seg": "s5",
+   "word": "oco",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fita": {
+   "seg": "s5",
+   "word": "fita",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_muitas": {
+   "seg": "s5",
+   "word": "muitas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_caixa": {
+   "seg": "s5",
+   "word": "caixa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_boa": {
+   "seg": "s6",
+   "word": "boa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_bom": {
+   "seg": "s6",
+   "word": "bom",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_ponte",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_estica",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_folga",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_sala",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_estufa",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_cinco",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_oco",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_muitas",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_boa",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_corte",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_sala",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_boa",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "reportagem do UAI com juntas e apoios de pontes; textos de imprensa com defeitos de piso cerâmico e som oco; sequência de batidas criada pela equipe.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: a ponte que estica e o piso que levanta se entendem em corte.",
+  "justificativaHorario": "15h: curiosidade de estrada para a pausa da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-03-22",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-03-22.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
