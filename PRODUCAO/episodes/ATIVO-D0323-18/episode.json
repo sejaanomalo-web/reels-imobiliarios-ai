@@ -1,0 +1,533 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0323-18",
+ "lote": "D0323",
+ "title": "A corrida do meio-dia",
+ "outputDir": "ATIVO_D0323_18",
+ "deliverables": {
+  "final": "ATIVO_D0323_18_FINAL.mp4",
+  "narration": "ATIVO_D0323_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0323_18_legendas.srt",
+  "cover": "ATIVO_D0323_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-23/ATIVO-D0323-18_a_corrida_do_meio_dia.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Cinquenta mil pessoas esperaram um tiro, para correr atrás de um pedaço de terra.",
+   "caption": "Cinquenta mil pessoas | esperaram um *tiro,* | para correr atrás | de um pedaço | de *terra.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "corrida",
+   "text": "Oklahoma, mil oitocentos e oitenta e nove. Ao meio-dia, cavalos e carroças dispararam. Quem chegava, fincava uma estaca.",
+   "caption": "*Oklahoma,* | mil oitocentos e | oitenta e nove. | Ao meio-dia, | *cavalos* e carroças | dispararam. | Quem chegava, | fincava uma *estaca.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "disputa",
+   "text": "Só que muita gente já estava lá, escondida no mato. Três anos depois, cerca de cinco mil lotes seguiam em disputa.",
+   "caption": "Só que muita | gente já estava | lá, | *escondida* no mato. | Três anos depois, | cerca de cinco | mil lotes seguiam | em *disputa.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Estaca no chão não fazia o dono. Chave na mão também não.",
+   "caption": "Estaca no chão | não fazia o | *dono.* | Chave na *mão* | também não.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "No Brasil, em regra, o comprador só vira dono quando a escritura entra no registro. E, se a mesma casa for vendida duas vezes, costuma valer a que entrou primeiro. Então, no dia da assinatura, faça três coisas. Combine quem leva o papel ao cartório. Peça o número do protocolo: ele marca o lugar na fila. E anote o dia de conferir a matrícula nova. Voltou com exigência? Resolva logo: esse lugar tem prazo.",
+   "caption": "No Brasil, | em regra, | o comprador só | vira dono quando | a escritura entra | no *registro.* | E, | se a mesma | casa for vendida | *duas* vezes, | costuma valer a | que entrou *primeiro.* | Então, | no dia da | *assinatura,* | faça três coisas. | Combine quem leva | o papel ao | *cartório.* | Peça o número | do *protocolo:* | ele marca o | lugar na *fila.* | E anote o | dia de conferir | a *matrícula* nova. | Voltou com *exigência?* | Resolva logo: | esse lugar tem | *prazo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Lá, a corrida foi a cavalo. Aqui, ela vai até o cartório.",
+   "caption": "Lá, | a corrida foi | a *cavalo.* | Aqui, | ela vai até | o *cartório.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "corrida": 0.35,
+  "disputa": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_tiro": {
+   "seg": "s1",
+   "word": "tiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_terra": {
+   "seg": "s1",
+   "word": "terra",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_oklahoma": {
+   "seg": "s2",
+   "word": "Oklahoma",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cavalos": {
+   "seg": "s2",
+   "word": "cavalos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_estaca": {
+   "seg": "s2",
+   "word": "estaca",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_escondida": {
+   "seg": "s3",
+   "word": "escondida",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_disputa": {
+   "seg": "s3",
+   "word": "disputa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dono": {
+   "seg": "s4",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_mao": {
+   "seg": "s4",
+   "word": "mão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_registro": {
+   "seg": "s5",
+   "word": "registro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_duas": {
+   "seg": "s5",
+   "word": "duas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_primeiro": {
+   "seg": "s5",
+   "word": "primeiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_assinatura": {
+   "seg": "s5",
+   "word": "assinatura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cartorio": {
+   "seg": "s5",
+   "word": "cartório",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_protocolo": {
+   "seg": "s5",
+   "word": "protocolo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fila": {
+   "seg": "s5",
+   "word": "fila",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_matricula": {
+   "seg": "s5",
+   "word": "matrícula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_exigencia": {
+   "seg": "s5",
+   "word": "exigência",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prazo": {
+   "seg": "s5",
+   "word": "prazo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_cavalo": {
+   "seg": "s6",
+   "word": "cavalo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_cartorio": {
+   "seg": "s6",
+   "word": "cartório",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_tiro",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_oklahoma",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_estaca",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_disputa",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_mao",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_duas",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_assinatura",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_protocolo",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_matricula",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_prazo",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_cartorio",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_terra",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_dono",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_cavalo",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "Oklahoma Historical Society, verbete do caso Smith contra Townsend; History Channel, texto da corrida de 1889; perguntas frequentes do TJDFT com registro de imóveis; tarefas do dia escolhidas pela equipe.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: largada, lotes e estacas se desenham vistos de cima.",
+  "justificativaHorario": "18h: história de faroeste no fim do expediente.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-03-23",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-03-23.json"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0"
+}
