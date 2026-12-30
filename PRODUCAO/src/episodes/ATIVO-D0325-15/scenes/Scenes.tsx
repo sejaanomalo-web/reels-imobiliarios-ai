@@ -39,12 +39,12 @@ export const Volante: React.FC<P> = ({ t, tl }) => {
   if (on <= 0.001) return null;
   const seg = (id: string) => tl.scenes.find((k) => k.id === id)?.start ?? 0;
   const w = (a: number, b: number) => prog(t, a, 0.3) * (1 - prog(t, b, 0.25));
-  const um = seg("fio") - 0.05, pos = c.t_poste - 1.55, ban = seg("caminho") - 0.05, des = seg("virada") - 0.05, obr = seg("acao") - 0.05, tre = c.a_tomada - 3.7, tom = c.a_tomada - 0.65, chu = c.a_chuveiro - 0.65, qua = c.a_quadro - 0.7, cho = c.a_choquinho - 2.3, ele = c.a_eletricista - 0.8, fim = seg("desfecho") - 0.05;
+  const um = seg("fio") - 0.05, pos = c.t_poste - 1.55, ban = seg("caminho") - 0.05, des = seg("virada") - 0.05, obr = seg("acao") - 0.05, tre = c.a_tomada - 3.7, tom = c.a_tomada - 0.65, chu = c.a_chuveiro - 0.65, qua = c.a_quadro - 0.1, cho = c.a_choquinho - 2.3, ele = c.a_eletricista - 0.8, fim = seg("desfecho") - 0.05;
   const s1 = w(-0.5, um - 0.2), s2 = w(um, pos - 0.2), s3 = w(pos, ban - 0.2), s4 = w(ban, des - 0.2), s5 = w(des, obr - 0.2), s6 = w(obr, tre - 0.2), s7 = w(tre, tom - 0.2), s8 = w(tom, chu - 0.2), s9 = w(chu, qua - 0.2), s10 = w(qua, cho - 0.2), s11 = w(cho, ele - 0.2), s12 = w(ele, fim - 0.2), s13 = prog(t, fim, 0.3);
   const li = (k: number) => prog(t, k - 0.3, 0.3);
   const ac = (k: number) => (li(k) > 0.5 ? A.hex : NOIR.branco);
   const vv = (k: number) => (li(k) > 0.5 ? VIVA : NOIR.branco);
-  const sol = li(c.a_solto);
+  const sol = li(c.a_solto - 0.75);
   return (
     <div style={{ position: "absolute", inset: 0, opacity: on }}>
       <CamNoir t={t} push={0.0015} keys={[{ t: 0, s: 1.03, y: 0 }, { t: c.h_passarinho, s: 1.0, e: ease.inOut }, { t: c.h_fio, s: 1.02, e: ease.inOut }, { t: c.t_encosta, s: 1.0, e: ease.inOut }, { t: c.t_corrente, s: 1.02, e: ease.inOut }, { t: c.t_poste, s: 1.0, e: ease.inOut }, { t: c.p_chao, s: 1.02, e: ease.inOut }, { t: c.p_banho, s: 1.0, e: ease.inOut }, { t: c.v_terra, s: 1.02, e: ease.inOut }, { t: c.v_desvio, s: 1.0, e: ease.inOut }, { t: c.a_obra, s: 1.02, e: ease.inOut }, { t: c.a_tomada, s: 1.0, e: ease.inOut }, { t: c.a_chuveiro, s: 1.02, e: ease.inOut }, { t: c.a_solto, s: 1.0, e: ease.inOut }, { t: c.a_quadro, s: 1.02, e: ease.inOut }, { t: c.a_choquinho, s: 1.0, e: ease.inOut }, { t: c.a_eletricista, s: 1.02, e: ease.inOut }, { t: c.a_recibo, s: 1.0, e: ease.inOut }, { t: c.d_passarinho, s: 1.02, e: ease.inOut }, { t: c.d_voce, s: 1.0, e: ease.inOut }]}>

@@ -1,0 +1,517 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0326-21",
+ "lote": "D0326",
+ "title": "Mostre aos concorrentes primeiro",
+ "outputDir": "ATIVO_D0326_21",
+ "deliverables": {
+  "final": "ATIVO_D0326_21_FINAL.mp4",
+  "narration": "ATIVO_D0326_21_NARRACAO.wav",
+  "subtitles": "ATIVO_D0326_21_legendas.srt",
+  "cover": "ATIVO_D0326_21_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-26/ATIVO-D0326-21_mostre_primeiro_aos_concorrentes.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Antes do anúncio, mostre a casa para os seus concorrentes.",
+   "caption": "Antes do anúncio, | mostre a *casa* | para os seus | *concorrentes.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "olhar",
+   "text": "Parece loucura. Mas eles visitam casa todo dia. Em cinco minutos, veem o que o dono não vê, e o que você já parou de ver.",
+   "caption": "Parece *loucura.* | Mas eles visitam | casa todo dia. | Em cinco *minutos,* | veem o que | o dono não | vê, | e o que | você já parou | de ver.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "fora",
+   "text": "Nos Estados Unidos, isso é comum: uma visita só para corretores, antes de abrir ao público.",
+   "caption": "Nos Estados *Unidos,* | isso é comum: | uma visita só | para corretores, | antes de abrir | ao *público.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Você não está entregando o imóvel. Está pegando emprestado cinco pares de olhos.",
+   "caption": "Você não está | *entregando* o imóvel. | Está pegando *emprestado* | cinco pares de | olhos.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Peça licença ao dono, e convide cinco corretores do bairro. Meia hora, com café. Na saída, dê um papel sem nome, com três perguntas. Que preço você pediria? O que arrumaria antes da foto? Tem cliente para ela? Junte as cinco folhas. Quatro escreveram menos do que o dono quer? Agora, não é só a sua opinião. Leve as folhas para ele. Alguém tem cliente? Combine a parceria por escrito, antes da visita.",
+   "caption": "Peça *licença* ao | dono, | e convide cinco | corretores do bairro. | Meia hora, | com *café.* | Na saída, | dê um *papel* | sem nome, | com três perguntas. | Que *preço* você | pediria? | O que arrumaria | antes da foto? | Tem *cliente* para | ela? | *Junte* as cinco | folhas. | *Quatro* escreveram menos | do que o | dono quer? | Agora, | não é só | a sua opinião. | Leve as folhas | para ele. | Alguém tem *cliente?* | Combine a *parceria* | por escrito, | antes da visita.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Quem esconde a casa dos colegas esconde também dos clientes deles.",
+   "caption": "Quem *esconde* a | casa dos colegas | *esconde* também dos | *clientes* deles.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "olhar": 0.35,
+  "fora": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_casa": {
+   "seg": "s1",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_concorrentes": {
+   "seg": "s1",
+   "word": "concorrentes",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_loucura": {
+   "seg": "s2",
+   "word": "loucura",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_minutos": {
+   "seg": "s2",
+   "word": "minutos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_unidos": {
+   "seg": "s3",
+   "word": "Unidos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_publico": {
+   "seg": "s3",
+   "word": "público",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_entregando": {
+   "seg": "s4",
+   "word": "entregando",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_emprestado": {
+   "seg": "s4",
+   "word": "emprestado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_licenca": {
+   "seg": "s5",
+   "word": "licença",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cafe": {
+   "seg": "s5",
+   "word": "café",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_papel": {
+   "seg": "s5",
+   "word": "papel",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_preco": {
+   "seg": "s5",
+   "word": "preço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cliente": {
+   "seg": "s5",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_junte": {
+   "seg": "s5",
+   "word": "Junte",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quatro": {
+   "seg": "s5",
+   "word": "Quatro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_parceria": {
+   "seg": "s5",
+   "word": "parceria",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_esconde": {
+   "seg": "s6",
+   "word": "esconde",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_clientes": {
+   "seg": "s6",
+   "word": "clientes",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_casa",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_loucura",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_unidos",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_entregando",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_licenca",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_papel",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cliente",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_quatro",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_esconde",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_concorrentes",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_entregando",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_esconde",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T02.",
+  "trilhaPlanejada": "T02"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "Redfin e The Close explicam a visita reservada a corretores nos Estados Unidos; adaptação para o bairro proposta pela ATIVO, ainda sem medição por aqui.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "cartoon: o susto no balcão e o café com os colegas pedem cara e gesto.",
+  "justificativaHorario": "21h: ideia para testar na próxima captação.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cliente em 21/12). arco emocional.",
+  "data": "2027-03-26",
+  "slot": "21:00",
+  "arquivo": "PRODUCAO/grade/2027-03-26.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}

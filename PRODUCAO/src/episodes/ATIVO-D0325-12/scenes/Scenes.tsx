@@ -130,8 +130,8 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
         </> : null}
         {t > iC && t < iD ? <>
           <Casa pos={[0.35, 0.1, -0.35]} escala={1.0} rot={-0.2} surge={1} acende={0.5} mat="argila" />
-          <Boneco pos={[-1.1, 0.1, 0.5]} rot={0.3} escala={1.05} surge={1} acende={0.8} mat="aceso" pose={ac(c.a_passam) ? "aponta" : "pe"} />
-          <group position={[voa(iC + 0.4, 0.8), 2.12, 0]} rotation={[0.12, 0, 0]} scale={0.95}><Avi k={ac(c.a_passam) ? AL : PAPEL} /></group>
+          <Boneco pos={[-1.1, 0.1, 0.5]} rot={0.3} escala={0.92} surge={1} acende={0.8} mat="aceso" pose={ac(c.a_passam) ? "aponta" : "pe"} />
+          <group position={[voa(iC + 0.4, 0.8), 2.3, -0.6]} rotation={[0.12, 0, 0]} scale={0.95}><Avi k={ac(c.a_passam) ? AL : PAPEL} /></group>
         </> : null}
         {t > iD ? <group position={[0, 0.08, 0]} rotation={RT}><Cb p={[0, 0.04, 0]} a={[2.5, 0.08, 1.6]} cor={PAPEL} b={0.4} /><Prd n={8} y={0.08} k={ac(c.d_teto + 0.6) ? A.hex : PAPEL} /><Lim y={1.22 + 0.5 * (1 - pula(c.d_teto))} k={A.hex} w={2.5} d={1.6} />{[[-1.25, -0.8], [1.25, -0.8], [-1.25, 0.8], [1.25, 0.8]].map(([x, z]) => <Cb key={`${x}${z}`} p={[x, 0.62, z]} a={[0.03, 1.2, 0.03]} cor={A.hex} b={0.8} />)}</group> : null}
         <ConeLuz pos={[0, 0.05, 0.4]} alt={6} raio={1.8} p={0.5} verde={(t > iT && t < iQ) || (t > iA && t < iM) || (t > iO && t < iC) ? 0.5 : 0} />
