@@ -89,7 +89,7 @@ const Moe: React.FC<{ n: number }> = ({ n }) => <group>{Array.from({ length: Mat
 /** Caixa de mudança. */
 const Cxa: React.FC<{ e?: number }> = ({ e = 1 }) => <group scale={[e, e, e]}><Cb p={[0, 0.2, 0]} a={[0.5, 0.4, 0.42]} cor="#C9CDD4" b={0.35} /><Cb p={[0, 0.405, 0]} a={[0.1, 0.02, 0.43]} cor="#8E9096" b={0.2} /></group>;
 /** Mapa da rua inclinado no balcão (1,5 × 1,1): `p` 0–1 acende a pista. */
-const Mpa: React.FC<{ p: number }> = ({ p }) => <group rotation={[-0.62, 0, 0]}><Cb p={[0, 0, 0]} a={[1.7, 0.05, 1.2]} cor={PAPEL} b={0.6} />{[-0.55, 0, 0.55].map((x) => [-0.33, 0.36].map((z) => <Cb key={`${x}${z}`} p={[x, 0.04, z]} a={[0.34, 0.04, 0.24]} cor="#8E9096" b={0.25} />))}{p > 0.03 ? <Cb p={[-0.8 + 0.8 * p, 0.05, 0.01]} a={[1.6 * p, 0.05, 0.17]} cor={AL} b={1} /> : null}</group>;
+const Mpa: React.FC<{ p: number }> = ({ p }) => <group rotation={[0.85, 0, 0]}><Cb p={[0, 0, 0]} a={[1.7, 0.05, 1.2]} cor={PAPEL} b={0.6} />{[-0.55, 0, 0.55].map((x) => [-0.33, 0.36].map((z) => <Cb key={`${x}${z}`} p={[x, 0.04, z]} a={[0.34, 0.04, 0.24]} cor="#8E9096" b={0.25} />))}{p > 0.03 ? <Cb p={[-0.8 + 0.8 * p, 0.05, 0.01]} a={[1.6 * p, 0.05, 0.17]} cor={AL} b={1} /> : null}</group>;
 
 export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
   const c = tl.cues;
@@ -140,7 +140,7 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
         </> : null}
         {t > iP && t < iR ? <>
           <Cb p={[0, 0.42, 0.35]} a={[2.3, 0.7, 0.55]} cor="#8E9096" b={0.25} /><Cb p={[0, 0.79, 0.35]} a={[2.45, 0.08, 0.7]} cor="#C9CDD4" b={0.4} />
-          <group position={[0, 1.32, 0.2]}><Mpa p={prog(t, c.a_projeto - 0.3, 0.5)} /></group>
+          <group position={[0, 1.4, 0.2]}><Mpa p={prog(t, c.a_projeto - 0.3, 0.5)} /></group>
           <Boneco pos={[-1.5, 0.08, 0.7]} rot={0.7} escala={1.1} surge={1} acende={0.6} mat="aceso" pose="aponta" /><Boneco pos={[1.35, 0.08, -0.4]} rot={-0.5} escala={1.1} surge={1} acende={0.4} mat="grafite" pose="pe" />
         </> : null}
         {t > iR && t < iO ? <>
