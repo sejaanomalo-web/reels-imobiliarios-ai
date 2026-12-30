@@ -132,8 +132,8 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
         </> : null}
         {t > iA && t < iN ? <group position={GP} rotation={[0, GY, 0]}>
           <Lte d={0.85} jan={1} reg={prog(t, c.a_trena + 0.2, 1.3, ease.inOut)} kr={ac(c.a_menos) ? AL : A.hex} />
-          <Boneco pos={[-0.05, 0, 1.2]} rot={0.7} escala={1.02} surge={1} acende={0.8} mat="aceso" pose="aponta" />
-          {t > c.a_menos + 0.9 ? <Boneco pos={[-1.75, 0, 1.0]} rot={0.6} escala={1.02 * Math.max(0.01, prog(t, c.a_menos + 0.9, 0.3, ease.out))} surge={1} gravata={false} acende={0.6} mat="grafite" pose="pe" /> : null}
+          <Boneco pos={[-0.8, 0, 1.25]} rot={0.7} escala={1.02} surge={1} acende={0.8} mat="aceso" pose="aponta" />
+          {t > c.a_menos + 0.9 ? <Boneco pos={[-1.55, 0, 1.15]} rot={0.6} escala={1.02 * Math.max(0.01, prog(t, c.a_menos + 0.9, 0.3, ease.out))} surge={1} gravata={false} acende={0.6} mat="grafite" pose="pe" /> : null}
         </group> : null}
         {t > iN && t < iF ? <group position={[0, 0.1, 0]} rotation={[0, -0.12, 0]} scale={1.12}><Ano n={Math.floor(12 * prog(t, iN + 0.15, 1.3, ease.linear)) + (t > c.a_ano + 0.45 ? 1 : 0)} /></group> : null}
         {t > iF && t < iP ? <group position={GP} rotation={[0, GY, 0]}>
@@ -151,8 +151,8 @@ export const Maquete3D: React.FC<{ t: number; tl: Timeline }> = ({ t, tl }) => {
         </> : null}
         {t > iJ && t < iD ? <group position={GP} rotation={[0, GY, 0]}>
           <Lte d={0.85} jan={-1} gh={ac(c.a_nova - 0.5)} reg={prog(t, c.a_quebrar - 1.0, 0.7, ease.inOut)} />
-          <group position={[-0.02, 0, 1.15]} scale={0.95}><Mrr /></group>
-          <Boneco pos={[-0.55, 0, 1.25]} rot={0.7} escala={1.05} surge={1} gravata={false} acende={0.6} mat="argila" pose="pe" />
+          <group position={[-0.62, 0, 1.25]} scale={0.95}><Mrr /></group>
+          <Boneco pos={[-1.3, 0, 1.2]} rot={0.7} escala={1.05} surge={1} gravata={false} acende={0.6} mat="argila" pose="pe" />
         </group> : null}
         {t > iD ? <group position={GP} rotation={[0, GY, 0]}>
           <Lte d={1.5} jan={ac(c.d_quarto) ? 1 : 0} reg={prog(t, c.d_segura - 1.1, 0.8, ease.inOut)} />
