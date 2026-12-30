@@ -1,0 +1,497 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0327-12",
+ "lote": "D0327",
+ "title": "E se você enchesse uma piscina na sacada?",
+ "outputDir": "ATIVO_D0327_12",
+ "deliverables": {
+  "final": "ATIVO_D0327_12_FINAL.mp4",
+  "narration": "ATIVO_D0327_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0327_12_legendas.srt",
+  "cover": "ATIVO_D0327_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-27/ATIVO-D0327-12_e_se_voce_enchesse_uma_piscina_na_sacada.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se você enchesse uma piscina na sacada?",
+   "caption": "E se você | enchesse uma *piscina* | na sacada?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "leve",
+   "text": "Dessas de criança, com trinta centímetros de água. Parece leve, né?",
+   "caption": "Dessas de criança, | com *trinta* centímetros | de água. | Parece *leve,* | né?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "peso",
+   "text": "Cada metro quadrado dela pesa trezentos quilos. Para sacada de apartamento, a norma começa a conta em duzentos e cinquenta.",
+   "caption": "Cada metro quadrado | dela pesa *trezentos* | quilos. | Para sacada de | apartamento, | a norma começa | a conta em | *duzentos* e cinquenta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Dez amigos numa festa vão embora. A água fica.",
+   "caption": "Dez *amigos* numa | festa vão embora. | A água *fica.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Seu cliente sonha com ofurô, ou piscina na cobertura? Faça a conta com ele. Cada centímetro de água pesa dez quilos, por metro quadrado. Cinquenta centímetros? Meia tonelada em cada metro. Depois, três perguntas. O prédio guarda o projeto da estrutura? Peça ao síndico. Aquele peso foi previsto? Só um engenheiro responde. E a obra, precisa de autorização? Veja a convenção. Já tem uma banheira instalada? Peça o laudo, antes da proposta. E não escreva no anúncio que cabe um ofurô, só porque ele coube na trena.",
+   "caption": "Seu cliente sonha | com *ofurô,* | ou piscina na | cobertura? | Faça a conta | com ele. | Cada centímetro de | água pesa *dez* | quilos, | por metro quadrado. | Cinquenta centímetros? | Meia *tonelada* em | cada metro. | Depois, | três perguntas. | O prédio guarda | o *projeto* da | estrutura? | Peça ao síndico. | Aquele peso foi | previsto? | Só um *engenheiro* | responde. | E a obra, | precisa de autorização? | Veja a *convenção.* | Já tem uma | *banheira* instalada? | Peça o laudo, | antes da proposta. | E não escreva | no anúncio que | cabe um *ofurô,* | só porque ele | coube na *trena.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Caber no espaço é fácil. Difícil é caber no peso.",
+   "caption": "Caber no *espaço* | é fácil. | Difícil é caber | no *peso.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "leve": 0.35,
+  "peso": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_piscina": {
+   "seg": "s1",
+   "word": "piscina",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_trinta": {
+   "seg": "s2",
+   "word": "trinta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_leve": {
+   "seg": "s2",
+   "word": "leve",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_trezentos": {
+   "seg": "s3",
+   "word": "trezentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_duzentos": {
+   "seg": "s3",
+   "word": "duzentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_amigos": {
+   "seg": "s4",
+   "word": "amigos",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_fica": {
+   "seg": "s4",
+   "word": "fica",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ofuro": {
+   "seg": "s5",
+   "word": "ofurô",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dez": {
+   "seg": "s5",
+   "word": "dez",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tonelada": {
+   "seg": "s5",
+   "word": "tonelada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_projeto": {
+   "seg": "s5",
+   "word": "projeto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_engenheiro": {
+   "seg": "s5",
+   "word": "engenheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_convencao": {
+   "seg": "s5",
+   "word": "convenção",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_banheira": {
+   "seg": "s5",
+   "word": "banheira",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_trena": {
+   "seg": "s5",
+   "word": "trena",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_espaco": {
+   "seg": "s6",
+   "word": "espaço",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_peso": {
+   "seg": "s6",
+   "word": "peso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_piscina",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_leve",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_duzentos",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_fica",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_dez",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_projeto",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_convencao",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_trena",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_espaco",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_peso",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:t_trinta",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_amigos",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_espaco",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "cargas de projeto da NBR 6120 para balcões residenciais; caso do síndico que mandou esvaziar, contado em outubro de 2026; demais valores são conta simples de volume.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: água, laje e peso só convencem em volume.",
+  "justificativaHorario": "12h: hipótese de verão para o almoço.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-03-27",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-03-27.json"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0"
+}
