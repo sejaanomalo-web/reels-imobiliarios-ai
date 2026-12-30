@@ -1,0 +1,530 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0314-21",
+ "lote": "D0314",
+ "title": "A página zero",
+ "outputDir": "ATIVO_D0314_21",
+ "deliverables": {
+  "final": "ATIVO_D0314_21_FINAL.mp4",
+  "narration": "ATIVO_D0314_21_NARRACAO.wav",
+  "subtitles": "ATIVO_D0314_21_legendas.srt",
+  "cover": "ATIVO_D0314_21_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-14/ATIVO-D0314-21_a_pagina_zero.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Vinte páginas de contrato. O cliente assinou. E não leu nenhuma.",
+   "caption": "Vinte *páginas* de | contrato. | O cliente assinou. | E não *leu* | nenhuma.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "dificil",
+   "text": "Não é preguiça. O texto é difícil, a letra é pequena, e ele tem vergonha de perguntar.",
+   "caption": "Não é preguiça. | O texto é | *difícil,* | a letra é | pequena, | e ele tem | *vergonha* de perguntar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "briga",
+   "text": "Só que a dúvida não some. Ela volta três meses depois, em forma de briga: ninguém me falou dessa multa!",
+   "caption": "Só que a | dúvida não some. | Ela *volta* três | meses depois, | em forma de | briga: | ninguém me falou | dessa *multa!*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Então crie a página zero. Uma folha, antes do contrato, escrita em português de gente.",
+   "caption": "Então crie a | página *zero.* | Uma folha, | antes do contrato, | escrita em português | de *gente.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Ela tem cinco linhas. Quanto ele paga, e em que dia. Quando recebe a chave. O que acontece se atrasar. O que acontece se desistir. E quem paga cada despesa. Ao lado de cada linha, coloque o número da cláusula. Assim, ele encontra no contrato. Leia as cinco junto com ele, antes da assinatura. E escreva embaixo: isto é um resumo, o que vale é o contrato. Peça para quem fez o contrato conferir.",
+   "caption": "Ela tem cinco | linhas. | Quanto ele paga, | e em que | *dia.* | Quando recebe a | *chave.* | O que acontece | se *atrasar.* | O que acontece | se *desistir.* | E quem paga | cada *despesa.* | Ao lado de | cada linha, | coloque o número | da *cláusula.* | Assim, | ele encontra no | contrato. | Leia as cinco | *junto* com ele, | antes da assinatura. | E escreva embaixo: | isto é um | *resumo,* | o que vale | é o contrato. | Peça para quem | fez o contrato | *conferir.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Vinte páginas protegem. Uma página explica.",
+   "caption": "Vinte páginas *protegem.* | Uma página *explica.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "dificil": 0.35,
+  "briga": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_paginas": {
+   "seg": "s1",
+   "word": "páginas",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_leu": {
+   "seg": "s1",
+   "word": "leu",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_dificil": {
+   "seg": "s2",
+   "word": "difícil",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vergonha": {
+   "seg": "s2",
+   "word": "vergonha",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_volta": {
+   "seg": "s3",
+   "word": "volta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_multa": {
+   "seg": "s3",
+   "word": "multa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_zero": {
+   "seg": "s4",
+   "word": "zero",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_gente": {
+   "seg": "s4",
+   "word": "gente",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dia": {
+   "seg": "s5",
+   "word": "dia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chave": {
+   "seg": "s5",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_atrasar": {
+   "seg": "s5",
+   "word": "atrasar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_desistir": {
+   "seg": "s5",
+   "word": "desistir",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_despesa": {
+   "seg": "s5",
+   "word": "despesa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_clausula": {
+   "seg": "s5",
+   "word": "cláusula",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_junto": {
+   "seg": "s5",
+   "word": "junto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_resumo": {
+   "seg": "s5",
+   "word": "resumo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conferir": {
+   "seg": "s5",
+   "word": "conferir",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_protegem": {
+   "seg": "s6",
+   "word": "protegem",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_explica": {
+   "seg": "s6",
+   "word": "explica",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_paginas",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_dificil",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_volta",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_zero",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_dia",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_atrasar",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_despesa",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_junto",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_conferir",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_explica",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_leu",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_zero",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_protegem",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T02.",
+  "trilhaPlanejada": "T02"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "ideia",
+  "origem": "pesquisa",
+  "origemRef": "ideia da equipe inspirada no quadro de resumo dos contratos de venda na planta, previsto na Lei 13.786.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "cartoon: cliente que não reconhece a própria assinatura e cliente que assina sem ler pedem cara e gesto.",
+  "justificativaHorario": "21h: ideia pronta para usar na segunda-feira.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T02; masters ausentes, fallback aprovado pelo cliente em 21/12). arco emocional.",
+  "data": "2027-03-14",
+  "slot": "21:00",
+  "arquivo": "PRODUCAO/grade/2027-03-14.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
