@@ -1,0 +1,502 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0320-15",
+ "lote": "D0320",
+ "title": "A caixa quadrada da pizza",
+ "outputDir": "ATIVO_D0320_15",
+ "deliverables": {
+  "final": "ATIVO_D0320_15_FINAL.mp4",
+  "narration": "ATIVO_D0320_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0320_15_legendas.srt",
+  "cover": "ATIVO_D0320_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-20/ATIVO-D0320-15_a_caixa_quadrada_da_pizza.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A pizza é redonda. Então por que a caixa é quadrada?",
+   "caption": "A *pizza* é | redonda. | Então por que | a *caixa* é | quadrada?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "folha",
+   "text": "Porque a quadrada sai de uma folha só de papelão. É mais barata, e empilha sem cair.",
+   "caption": "Porque a quadrada | sai de uma | *folha* só de | papelão. | É mais barata, | e *empilha* sem | cair.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "cantos",
+   "text": "O preço disso está nos cantos. São quatro espaços vazios, que ninguém come.",
+   "caption": "O preço disso | está nos *cantos.* | São quatro espaços | *vazios,* | que ninguém come.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Terreno também tem canto que sobra. Dois têm trezentos metros quadrados. Num, a casa cabe. No outro, não.",
+   "caption": "Terreno também tem | canto que sobra. | Dois têm *trezentos* | metros quadrados. | Num, | a casa *cabe.* | No outro, | não.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então não compare só o tamanho. Comece pela frente: doze metros de rua é uma coisa. Seis metros, e um corredor de cinquenta para o fundo, é outra. Depois, meça os quatro lados, porque terreno que termina em ponta perde a ponta. Depois, pergunte na prefeitura quanto precisa ficar livre em volta da casa. Agora, desenhe o que restou num papel quadriculado. É ali que a casa entra. E leve esse desenho na visita, junto com o preço.",
+   "caption": "Então não compare | só o tamanho. | Comece pela frente: | *doze* metros de | rua é uma | coisa. | Seis metros, | e um *corredor* | de cinquenta para | o fundo, | é outra. | Depois, | meça os quatro | *lados,* | porque terreno que | termina em *ponta* | perde a *ponta.* | Depois, | pergunte na *prefeitura* | quanto precisa ficar | livre em volta | da casa. | Agora, | desenhe o que | restou num papel | *quadriculado.* | É ali que | a casa entra. | E leve esse | desenho na *visita,* | junto com o | preço.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O cliente paga pelo terreno inteiro. E mora só na parte que serve.",
+   "caption": "O cliente paga | pelo terreno *inteiro.* | E mora só | na parte que | *serve.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "folha": 0.35,
+  "cantos": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_pizza": {
+   "seg": "s1",
+   "word": "pizza",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_caixa": {
+   "seg": "s1",
+   "word": "caixa",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_folha": {
+   "seg": "s2",
+   "word": "folha",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_empilha": {
+   "seg": "s2",
+   "word": "empilha",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_cantos": {
+   "seg": "s3",
+   "word": "cantos",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_vazios": {
+   "seg": "s3",
+   "word": "vazios",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_trezentos": {
+   "seg": "s4",
+   "word": "trezentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_cabe": {
+   "seg": "s4",
+   "word": "cabe",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_doze": {
+   "seg": "s5",
+   "word": "doze",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_corredor": {
+   "seg": "s5",
+   "word": "corredor",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lados": {
+   "seg": "s5",
+   "word": "lados",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ponta": {
+   "seg": "s5",
+   "word": "ponta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prefeitura": {
+   "seg": "s5",
+   "word": "prefeitura",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quadriculado": {
+   "seg": "s5",
+   "word": "quadriculado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_visita": {
+   "seg": "s5",
+   "word": "visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_inteiro": {
+   "seg": "s6",
+   "word": "inteiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_serve": {
+   "seg": "s6",
+   "word": "serve",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_pizza",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_folha",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_cantos",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_trezentos",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_doze",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_lados",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_prefeitura",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_visita",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_inteiro",
+   "offset": 0.0,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_serve",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_caixa",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_trezentos",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_inteiro",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "textos em inglês a respeito da embalagem quadrada (Mashed e Slice); laudo municipal de Canoas com fator de frente e de fundo; contas da equipe.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: círculo, quadrado e canto vazio se entendem só pela forma.",
+  "justificativaHorario": "15h: curiosidade leve de fim de semana, com pizza.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-03-20",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-03-20.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}

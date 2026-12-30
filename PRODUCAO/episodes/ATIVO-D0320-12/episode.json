@@ -1,0 +1,509 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0320-12",
+ "lote": "D0320",
+ "title": "E se faltar luz?",
+ "outputDir": "ATIVO_D0320_12",
+ "deliverables": {
+  "final": "ATIVO_D0320_12_FINAL.mp4",
+  "narration": "ATIVO_D0320_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0320_12_legendas.srt",
+  "cover": "ATIVO_D0320_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-20/ATIVO-D0320-12_e_se_faltar_luz_no_predio.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se faltar luz, e o seu cliente morar no décimo oitavo andar?",
+   "caption": "E se faltar | *luz,* | e o seu | cliente morar no | décimo *oitavo* andar?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "escada",
+   "text": "Ele chega com as compras, e o elevador não vem. São trinta e seis lances de escada.",
+   "caption": "Ele chega com | as *compras,* | e o elevador | não vem. | São trinta e | seis lances de | *escada.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "gerador",
+   "text": "Calma, o anúncio dizia: com gerador. Só que, em muito prédio, ele liga só um elevador, e a luz do corredor.",
+   "caption": "Calma, | o anúncio dizia: | com *gerador.* | Só que, | em muito prédio, | ele liga só | um *elevador,* | e a luz | do corredor.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Tem gerador é metade da frase. A outra metade é: e ele liga o quê?",
+   "caption": "Tem gerador é | *metade* da frase. | A outra *metade* | é: | e ele liga | o *quê?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Pergunte ao síndico, antes da visita. Quantos elevadores continuam andando? A bomba da água funciona? O portão da garagem abre? Tem tomada para a geladeira? E aguenta quantas horas, com o tanque cheio? Anote a resposta, com o dia. Se alguém da família usa um aparelho de saúde em casa, comece por aí. E se não tem gerador? Diga também. No terceiro andar, muda pouco. No décimo oitavo, muda a vida.",
+   "caption": "Pergunte ao *síndico,* | antes da visita. | Quantos *elevadores* continuam | andando? | A *bomba* da | água funciona? | O *portão* da | garagem abre? | Tem *tomada* para | a geladeira? | E aguenta quantas | *horas,* | com o tanque | cheio? | Anote a resposta, | com o dia. | Se alguém da | família usa um | aparelho de *saúde* | em casa, | comece por aí. | E se não | tem gerador? | Diga também. | No *terceiro* andar, | muda pouco. | No décimo *oitavo,* | muda a vida.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Gerador é uma palavra. O que ele liga é a resposta.",
+   "caption": "Gerador é uma | *palavra.* | O que ele | liga é a | *resposta.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "escada": 0.35,
+  "gerador": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_luz": {
+   "seg": "s1",
+   "word": "luz",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_oitavo": {
+   "seg": "s1",
+   "word": "oitavo",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_compras": {
+   "seg": "s2",
+   "word": "compras",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_escada": {
+   "seg": "s2",
+   "word": "escada",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_gerador": {
+   "seg": "s3",
+   "word": "gerador",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_elevador": {
+   "seg": "s3",
+   "word": "elevador",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_metade": {
+   "seg": "s4",
+   "word": "metade",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_que": {
+   "seg": "s4",
+   "word": "quê",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sindico": {
+   "seg": "s5",
+   "word": "síndico",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_elevadores": {
+   "seg": "s5",
+   "word": "elevadores",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bomba": {
+   "seg": "s5",
+   "word": "bomba",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_portao": {
+   "seg": "s5",
+   "word": "portão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tomada": {
+   "seg": "s5",
+   "word": "tomada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_horas": {
+   "seg": "s5",
+   "word": "horas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_saude": {
+   "seg": "s5",
+   "word": "saúde",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_terceiro": {
+   "seg": "s5",
+   "word": "terceiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_oitavo": {
+   "seg": "s5",
+   "word": "oitavo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_palavra": {
+   "seg": "s6",
+   "word": "palavra",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_resposta": {
+   "seg": "s6",
+   "word": "resposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_luz",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_compras",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_gerador",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_metade",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_sindico",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_bomba",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_tomada",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_saude",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_oitavo",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_resposta",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_oitavo",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_metade",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_palavra",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "SíndicoNet, guia de geradores em prédios; CondomínioSC, relato de um síndico de Florianópolis; hipótese de trabalho da equipe.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: o prédio que apaga andar por andar aparece inteiro na miniatura.",
+  "justificativaHorario": "12h: hipótese para o almoço de sábado, sobre morar no alto.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-03-20",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-03-20.json"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0"
+}
