@@ -7,7 +7,7 @@
 - **Modelo audiovisual:** **Cartoon explicativo** (corretor segurando a placa de vendido virada para baixo; família com malas e mapa; bairros iguais no mapa; virada: aposta num lugar nunca vivido; método: chave do aluguel, tarefa de sexta, lista de cansou e agradou, café no terceiro mês, rua escolhida, duas comissões; final: cliente voltando com a lista).
 - **Proposta:** quem chega de longe quer comprar antes de conhecer; sugerir um aluguel curto, com uma lista semanal do que cansou e agradou, troca uma aposta por uma escolha e mantém o corretor na história até a compra.
 - **Recompensa:** o plano de alguns meses para o cliente que está chegando de fora.
-- **Fontes e limitações:** Rocket Mortgage, página para quem está de mudança; Motley Fool, argumentos a favor do aluguel provisório; AARP, exceções à regra; caderno semanal inventado por nós.
+- **Fontes e limitações:** corretor Jay Thomas, no site HAR, três razões para o aluguel provisório; AARP, exceções à regra; caderno semanal inventado por nós.
 
 ## GANCHOS (etapa 04 + script-creator 02 — 3 mecanismos, teste dos 4 erros e contrafactuais)
 | # | Mecanismo | FALA | Primeiro quadro | Pergunta implícita | Risco / teste dos 4 erros |

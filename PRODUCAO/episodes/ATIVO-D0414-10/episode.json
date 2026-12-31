@@ -1,0 +1,575 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0414-10",
+ "lote": "D0414",
+ "title": "A inquilina abriu um salão na sala",
+ "outputDir": "ATIVO_D0414_10",
+ "deliverables": {
+  "final": "ATIVO_D0414_10_FINAL.mp4",
+  "narration": "ATIVO_D0414_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0414_10_legendas.srt",
+  "cover": "ATIVO_D0414_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-14/ATIVO-D0414-10_a_inquilina_abriu_um_salao.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A inquilina abriu um salão na sala.",
+   "caption": "A *inquilina* abriu | um *salão* na | sala.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "contrato",
+   "text": "O contrato diz: só para morar. Mas agora tem espelho, tem secador, e três clientes no corredor.",
+   "caption": "O contrato diz: | só para *morar.* | Mas agora tem | *espelho,* | tem *secador,* | e três clientes | no *corredor.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "hoje",
+   "text": "O dono quer mandar embora hoje.",
+   "caption": "O dono quer | mandar *embora* hoje.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Calma. Trabalhar em casa é uma coisa. Transformar a casa em loja é outra.",
+   "caption": "Calma. | *Trabalhar* em casa | é uma coisa. | Transformar a casa | em *loja* é | outra.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes de ligar para ela, responda três perguntas. Entra cliente todo dia? Algum vizinho reclamou? E mudou alguma coisa na casa: uma pia, uma tomada, uma placa? Se é tudo não, talvez seja só alguém trabalhando. Se é sim, leia no contrato a parte do uso. E converse, sem ameaça. Ela tem três saídas. Voltar a usar só para morar. Achar um ponto, e você ajuda a procurar. Ou, se o prédio permite, e o dono aceita, mudar o contrato por escrito. Combine um prazo. Não cumpriu? Aí, sim, o caso vai para o advogado.",
+   "caption": "Antes de ligar | para ela, | responda *três* perguntas. | Entra *cliente* todo | dia? | Algum *vizinho* reclamou? | E mudou alguma | coisa na casa: | uma *pia,* | uma tomada, | uma placa? | Se é tudo | não, | talvez seja só | alguém *trabalhando.* | Se é sim, | leia no contrato | a parte do | *uso.* | E *converse,* | sem ameaça. | Ela tem *três* | saídas. | *Voltar* a usar | só para morar. | *Achar* um ponto, | e você ajuda | a procurar. | Ou, | se o prédio | permite, | e o dono | aceita, | mudar o contrato | por *escrito.* | Combine um *prazo.* | Não cumpriu? | Aí, | sim, | o caso vai | para o *advogado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Salão que não cabe na sala é cliente procurando ponto.",
+   "caption": "*Salão* que não | cabe na sala | é cliente procurando | *ponto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "contrato": 0.35,
+  "hoje": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_inquilina": {
+   "seg": "s1",
+   "word": "inquilina",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_salao": {
+   "seg": "s1",
+   "word": "salão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_morar": {
+   "seg": "s2",
+   "word": "morar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_espelho": {
+   "seg": "s2",
+   "word": "espelho",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_secador": {
+   "seg": "s2",
+   "word": "secador",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_corredor": {
+   "seg": "s2",
+   "word": "corredor",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_embora": {
+   "seg": "s3",
+   "word": "embora",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_trabalhar": {
+   "seg": "s4",
+   "word": "Trabalhar",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_loja": {
+   "seg": "s4",
+   "word": "loja",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tres": {
+   "seg": "s5",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cliente": {
+   "seg": "s5",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vizinho": {
+   "seg": "s5",
+   "word": "vizinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pia": {
+   "seg": "s5",
+   "word": "pia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_trabalhando": {
+   "seg": "s5",
+   "word": "trabalhando",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_uso": {
+   "seg": "s5",
+   "word": "uso",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_converse": {
+   "seg": "s5",
+   "word": "converse",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_voltar": {
+   "seg": "s5",
+   "word": "Voltar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_achar": {
+   "seg": "s5",
+   "word": "Achar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escrito": {
+   "seg": "s5",
+   "word": "escrito",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prazo": {
+   "seg": "s5",
+   "word": "prazo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_advogado": {
+   "seg": "s5",
+   "word": "advogado",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_salao": {
+   "seg": "s6",
+   "word": "Salão",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_ponto": {
+   "seg": "s6",
+   "word": "ponto",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_inquilina",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_morar",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_secador",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_embora",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_loja",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_cliente",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_pia",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_uso",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_voltar",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_escrito",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_advogado",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_salao",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_ponto",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_salao",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_trabalhar",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_salao",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "reportagens do canal CB Radar a respeito de barbearia e de loja montada na garagem por quem aluga; lei do aluguel publicada pelo TJ da Bahia; conversa roteirizada por nós.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: inquilina, dono, cliente e corretor pedem rosto.",
+  "justificativaHorario": "10h: quarta-feira, dia de resolver aluguel no meio da semana.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-04-14",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-04-14.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}

@@ -1,0 +1,559 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0414-15",
+ "lote": "D0414",
+ "title": "A bola de tênis já foi branca",
+ "outputDir": "ATIVO_D0414_15",
+ "deliverables": {
+  "final": "ATIVO_D0414_15_FINAL.mp4",
+  "narration": "ATIVO_D0414_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0414_15_legendas.srt",
+  "cover": "ATIVO_D0414_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-14/ATIVO-D0414-15_a_bola_de_tenis_ja_foi_branca.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A bola de tênis já foi branca.",
+   "caption": "A *bola* de | tênis já foi | *branca.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "tela",
+   "text": "Quem estava na quadra via bem. Em casa, na televisão, a bola sumia.",
+   "caption": "Quem estava na | *quadra* via bem. | Em casa, | na televisão, | a bola *sumia.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "regra",
+   "text": "Em mil novecentos e setenta e dois, a regra aceitou aquele amarelo quase verde. Não foi por beleza. Foi para quem via de longe.",
+   "caption": "Em mil novecentos | e setenta e | dois, | a *regra* aceitou | aquele *amarelo* quase | verde. | Não foi por | beleza. | Foi para quem | via de *longe.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O jogo era o mesmo. Mudou para quem olhava pela tela.",
+   "caption": "O jogo era | o *mesmo.* | Mudou para quem | olhava pela *tela.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "O seu anúncio também tem plateia de longe. Você escolhe a foto no computador, grande. O cliente vê no celular, pequena. Abra a foto no telefone, e estique o braço. Porta branca, em parede branca, some. Cozinha escura vira mancha. Letra miúda, ninguém lê. Conserte assim. Abra a cortina, e acenda a luz. Tire o texto de cima da foto. Se é tudo branco, ponha um objeto de cor na cena. Depois, mostre de longe a um colega, e pergunte: que cômodo é esse? Se ele demorar, troque a foto.",
+   "caption": "O seu *anúncio* | também tem plateia | de longe. | Você escolhe a | foto no *computador,* | grande. | O cliente vê | no *celular,* | pequena. | Abra a foto | no telefone, | e estique o | *braço.* | *Porta* branca, | em parede branca, | some. | *Cozinha* escura vira | mancha. | Letra *miúda,* | ninguém lê. | Conserte assim. | Abra a *cortina,* | e acenda a | luz. | Tire o *texto* | de cima da | foto. | Se é tudo | branco, | ponha um *objeto* | de cor na | cena. | Depois, | mostre de longe | a um *colega,* | e pergunte: | que cômodo é | esse? | Se ele demorar, | *troque* a foto.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Foto boa é a que chega inteira na tela do outro.",
+   "caption": "Foto *boa* é | a que chega | *inteira* na tela | do outro.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "tela": 0.35,
+  "regra": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_bola": {
+   "seg": "s1",
+   "word": "bola",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_branca": {
+   "seg": "s1",
+   "word": "branca",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_quadra": {
+   "seg": "s2",
+   "word": "quadra",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_sumia": {
+   "seg": "s2",
+   "word": "sumia",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_regra": {
+   "seg": "s3",
+   "word": "regra",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_amarelo": {
+   "seg": "s3",
+   "word": "amarelo",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_longe": {
+   "seg": "s3",
+   "word": "longe",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_mesmo": {
+   "seg": "s4",
+   "word": "mesmo",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_tela": {
+   "seg": "s4",
+   "word": "tela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anuncio": {
+   "seg": "s5",
+   "word": "anúncio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_computador": {
+   "seg": "s5",
+   "word": "computador",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_celular": {
+   "seg": "s5",
+   "word": "celular",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_braco": {
+   "seg": "s5",
+   "word": "braço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_porta": {
+   "seg": "s5",
+   "word": "Porta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cozinha": {
+   "seg": "s5",
+   "word": "Cozinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_miuda": {
+   "seg": "s5",
+   "word": "miúda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cortina": {
+   "seg": "s5",
+   "word": "cortina",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_texto": {
+   "seg": "s5",
+   "word": "texto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_objeto": {
+   "seg": "s5",
+   "word": "objeto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_colega": {
+   "seg": "s5",
+   "word": "colega",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_troque": {
+   "seg": "s5",
+   "word": "troque",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_boa": {
+   "seg": "s6",
+   "word": "boa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_inteira": {
+   "seg": "s6",
+   "word": "inteira",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_bola",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_quadra",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_regra",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_longe",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_tela",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_computador",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_braco",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_cozinha",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cortina",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_objeto",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_troque",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_boa",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_inteira",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_branca",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_mesmo",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_boa",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "PetaPixel, junho de 2024, câmeras coloridas e o torneio de Wimbledon; History Facts, a troca da cor; Universidade de Houston, programa Engines, episódio a respeito da bola; teste do braço criado por nós.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: bola, televisão e celular funcionam em ícone.",
+  "justificativaHorario": "15h: curiosidade de esporte para a pausa da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-04-14",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-04-14.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
