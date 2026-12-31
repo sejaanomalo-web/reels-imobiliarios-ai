@@ -1,0 +1,549 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0405-10",
+ "lote": "D0405",
+ "title": "Vender e alugar ao mesmo tempo",
+ "outputDir": "ATIVO_D0405_10",
+ "deliverables": {
+  "final": "ATIVO_D0405_10_FINAL.mp4",
+  "narration": "ATIVO_D0405_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0405_10_legendas.srt",
+  "cover": "ATIVO_D0405_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-05/ATIVO-D0405-10_vender_e_alugar_ao_mesmo_tempo.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O dono falou: anuncia para vender e para alugar. O que vier primeiro, eu pego.",
+   "caption": "O dono falou: | anuncia para *vender* | e para *alugar.* | O que vier | primeiro, | eu pego.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "sexta",
+   "text": "Na terça, alguém alugou. Na sexta, apareceu o comprador. E ele queria morar lá.",
+   "caption": "Na *terça,* | alguém alugou. | Na *sexta,* | apareceu o comprador. | E ele queria | *morar* lá.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "dentro",
+   "text": "Só que agora tem gente dentro. E esse inquilino ainda tem preferência na compra.",
+   "caption": "Só que agora | tem gente *dentro.* | E esse inquilino | ainda tem *preferência* | na compra.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O problema não foi o comprador, nem o inquilino. Foi a ordem.",
+   "caption": "O problema não | foi o *comprador,* | nem o inquilino. | Foi a *ordem.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Antes de publicar, faça o dono responder três coisas. Ele precisa do dinheiro todo, ou de uma renda por mês? Até que dia espera um comprador? E, se alugar, topa vender com gente morando? Escreva uma data. Até ali, só venda. Depois, só aluguel. Apareceu alguém para alugar antes da data? Não assine: ligue para o dono, e decidam juntos. Já alugou, e agora quer vender? Anuncie para quem procura renda, com o valor do aluguel na primeira linha.",
+   "caption": "Antes de publicar, | faça o dono | responder *três* coisas. | Ele precisa do | dinheiro todo, | ou de uma | *renda* por mês? | Até que *dia* | espera um comprador? | E, | se alugar, | topa vender com | gente *morando?* | Escreva uma *data.* | Até ali, | só *venda.* | Depois, | só *aluguel.* | Apareceu alguém para | alugar antes da | *data?* | Não assine: | *ligue* para o | dono, | e decidam juntos. | Já *alugou,* | e agora quer | vender? | Anuncie para quem | procura *renda,* | com o valor | do *aluguel* na | primeira *linha.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Dois anúncios não são duas chances. São uma decisão que ninguém tomou.",
+   "caption": "Dois anúncios não | são duas *chances.* | São uma *decisão* | que ninguém tomou.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "sexta": 0.35,
+  "dentro": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_vender": {
+   "seg": "s1",
+   "word": "vender",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_alugar": {
+   "seg": "s1",
+   "word": "alugar",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_terca": {
+   "seg": "s2",
+   "word": "terça",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_sexta": {
+   "seg": "s2",
+   "word": "sexta",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_morar": {
+   "seg": "s2",
+   "word": "morar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dentro": {
+   "seg": "s3",
+   "word": "dentro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_preferencia": {
+   "seg": "s3",
+   "word": "preferência",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_comprador": {
+   "seg": "s4",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_ordem": {
+   "seg": "s4",
+   "word": "ordem",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tres": {
+   "seg": "s5",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_renda": {
+   "seg": "s5",
+   "word": "renda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dia": {
+   "seg": "s5",
+   "word": "dia",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_morando": {
+   "seg": "s5",
+   "word": "morando",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_data": {
+   "seg": "s5",
+   "word": "data",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_venda": {
+   "seg": "s5",
+   "word": "venda",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aluguel": {
+   "seg": "s5",
+   "word": "aluguel",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ligue": {
+   "seg": "s5",
+   "word": "ligue",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_alugou": {
+   "seg": "s5",
+   "word": "alugou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_linha": {
+   "seg": "s5",
+   "word": "linha",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_chances": {
+   "seg": "s6",
+   "word": "chances",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_decisao": {
+   "seg": "s6",
+   "word": "decisão",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_vender",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_terca",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_morar",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_preferencia",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_ordem",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_renda",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_morando",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_venda",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_ligue",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_linha",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_decisao",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_alugar",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_comprador",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_chances",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "artigo de Rafael Rocha Filho no portal dos notários paulistas; blog imobiliário SP Imóvel; personagens criados pela redação.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: o dono indeciso e o cliente desenhando pedem rosto.",
+  "justificativaHorario": "10h: pedido de proprietário que chega na segunda de manhã.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-04-05",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-04-05.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
