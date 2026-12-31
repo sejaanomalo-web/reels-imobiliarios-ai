@@ -1,61 +1,64 @@
 [
   {
     "seg": "s1",
-    "seconds": 3.63,
+    "seconds": 3.2,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 8.04,
+    "seconds": 6.48,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 5.63,
+    "seconds": 5.44,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 6.55,
+    "seconds": 5.9,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 14.26,
-    "palavras_nao_reconhecidas": []
+    "seconds": 16.75,
+    "palavras_nao_reconhecidas": [
+      "rua",
+      "Escreva"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 3.48,
+    "seconds": 3.03,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.36,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 45.58,
-    "asr_match": 1.0,
-    "aligned_words": "131/131",
-    "words_per_min": 172,
-    "heard": "Por cima destes arcos passava água Hoje passa um bonde Rio de Janeiro Os Arcos da Lapa ficaram prontos por volta de mil setecentos e cinquenta Traziam a água do morro para o centro Um século depois a água já vinha por outros caminhos Sobrou uma ponte enorme sem serviço E os arcos ficaram Mudou o que passava por cima Em mil oitocentos e noventa e seis entrou o bonde Tem casa parada nessa mesma situação Como moradia ninguém quer Então pergunte serve para o que mais Consultório Escola de música Escritório Escolha um uso e confirme na prefeitura se a rua permite Permite Escreva outro anúncio para outro público O imóvel continua o mesmo Muda quem passa por ele Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 46.84,
+    "asr_match": 0.981,
+    "aligned_words": "128/131",
+    "words_per_min": 168,
+    "heard": "Por cima destes arcos passava água. Hoje passa um Bonde. Rio de Janeiro. Os arcos da Lapa ficaram prontos por volta de mil setecentos e cinquenta Traziam a água do morro para o centro. Um século depois, a água já vinha por outros caminhos. Sobrou uma ponte enorme, sem serviço. E os arcos ficaram. Mudou o que passava por cima. Em mil oitocentos e noventa e seis entrou Bonde. Tem casa parada nessa mesma situação. Como moradia, ninguém quer. Então pergunte, serve para o que mais? Consultório, escola de música, escritório? Escolha um uso e confirme na prefeitura se a água permite. Permite? Escre outro anúncio para outro público. O imóvel continua o mesmo. Muda quem passa por ele. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 45.58,
-      "wpm": 172
+      "seconds": 48.88,
+      "wpm": 161
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 26,
+      "max_s": 0.53
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.04,
     "final": {
-      "seconds": 45.58,
-      "wpm": 172
+      "seconds": 46.84,
+      "wpm": 168
     }
   }
 ]

@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.2,
+    "seconds": 4.07,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 7.82,
+    "seconds": 7.41,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 7.2,
+    "seconds": 7.13,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 2.57,
+    "seconds": 2.34,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 21.86,
-    "palavras_nao_reconhecidas": []
+    "seconds": 22.1,
+    "palavras_nao_reconhecidas": [
+      "antiga"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 2.82,
+    "seconds": 2.65,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.64,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 50.46,
-    "asr_match": 1.0,
-    "aligned_words": "146/146",
-    "words_per_min": 174,
-    "heard": "Numa madrugada de domingo um país inteiro trocou o lado da rua Foi na Suécia em mil novecentos e sessenta e sete Os carros andavam pela esquerda Às cinco da manhã passaram para a direita Dez minutos antes tudo parou As placas novas já estavam no lugar cobertas E a data tinha sido espalhada pelo país Nenhum dia teve metade de cada lado Quando o dono troca a administradora do aluguel costuma ser o contrário O inquilino paga o boleto velho e recebe a cobrança do novo Então marque uma virada só o primeiro vencimento depois do aviso prévio Avise no mesmo dia o inquilino o condomínio e a seguradora Peça um recado da empresa antiga confirmando porque boleto de desconhecido parece golpe E cancele o velho Uma data só E todo mundo avisado antes Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 52.48,
+    "asr_match": 0.993,
+    "aligned_words": "145/146",
+    "words_per_min": 167,
+    "heard": "Numa madrugada de domingo, um país inteiro trocou o lado da rua. Foi na Suécia, em mil novecentos e sessenta e sete Os carros andavam pela esquerda. Às cinco da manhã, passaram para a direita. Dez minutos antes, tudo parou. As placas novas já estavam no lugar, cobertas, e a data tinha sido espalhada pelo país. Nenhum dia teve metade de cada lado. Quando o dono troca a administradora do aluguel, costuma ser o contrário. O inquilino paga o boleto velho e recebe a cobrança do novo. Então marque uma virada só, o primeiro vencimento depois do aviso prévio. Avise no mesmo dia o inquilino, o condomínio e a seguradora. Peça um recado da empresa, confirmando, porque boleto de desconhecido parece golpe, e cancele o velho. Uma data só. E todo mundo avisado antes. Se você é corretor, comente sistema e conheça o nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 50.46,
-      "wpm": 174
+      "seconds": 54.62,
+      "wpm": 160
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 23,
+      "max_s": 0.51
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.14,
     "final": {
-      "seconds": 50.46,
-      "wpm": 174
+      "seconds": 52.48,
+      "wpm": 167
     }
   }
 ]

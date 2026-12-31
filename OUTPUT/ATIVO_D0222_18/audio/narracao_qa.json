@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 3.88,
+    "seconds": 3.98,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.36,
+    "seconds": 4.87,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 8.98,
-    "palavras_nao_reconhecidas": []
+    "seconds": 8.06,
+    "palavras_nao_reconhecidas": [
+      "quinhentas"
+    ]
   },
   {
     "seg": "s4",
-    "seconds": 3.69,
+    "seconds": 3.61,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 22.68,
+    "seconds": 22.76,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s6",
-    "seconds": 3.73,
+    "seconds": 3.65,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.5,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 52.32,
-    "asr_match": 1.0,
-    "aligned_words": "156/156",
-    "words_per_min": 179,
-    "heard": "Tiraram pedra daqui até sobrar um buraco Hoje é um teatro É a Ópera de Arame em Curitiba Era uma pedreira abandonada com um lago no fundo Em mil novecentos e noventa e dois montaram ali uma estrutura de tubos de aço Em setenta e cinco dias Cabem mais de mil e quinhentas pessoas Ninguém precisou tampar o buraco O projeto usou o buraco Com terreno em declive o cliente olha da rua e desiste Antes de mostrar descubra três coisas Quantos metros ele desce Se o esgoto da rua passa mais alto que a casa E o que o vizinho construiu num terreno igual Leve também um desenho simples a garagem na rua e um andar embaixo com vista E avise que a obra costuma custar mais Antes da proposta chame um engenheiro Da rua parece um buraco No projeto pode ser um andar Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 53.3,
+    "asr_match": 0.984,
+    "aligned_words": "154/156",
+    "words_per_min": 176,
+    "heard": "Tiraram pedra daqui até sobrar um buraco. Hoje é um teatro. É a ópera de Arame, em Curitiba. Era uma pedreira abandonada, com um lago no fundo. Em mil novecentos e noventa e dois montaram ali uma estrutura de tubos de aço em setenta e cinco dias. Cabem mais de mil e quinhentos pessoas. Ninguém precisou tampar o buraco. O projeto usou o buraco. Com o terreno em declive, o cliente olha da rua e desiste. Antes de mostrar, descubra três coisas. Quantos metros ele desce, se o esgoto da rua passa mais alto que a casa e o que o vizinho construiu num terreno igual. Leve também um desenho simples. A garagem na rua e um andar embaixo, com vista. E avise que a obra costuma custar mais. Antes da proposta, chame o engenheiro. Da rua parece um buraco. No projeto, pode ser um andar. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 52.32,
-      "wpm": 179
+      "seconds": 55.9,
+      "wpm": 167
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 25,
+      "max_s": 0.57
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.6,
     "final": {
-      "seconds": 52.32,
-      "wpm": 179
+      "seconds": 53.3,
+      "wpm": 176
     }
   }
 ]
