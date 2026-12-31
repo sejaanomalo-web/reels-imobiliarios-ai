@@ -1,0 +1,520 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0331-18",
+ "lote": "D0331",
+ "title": "O bairro onde o sol não chegava",
+ "outputDir": "ATIVO_D0331_18",
+ "deliverables": {
+  "final": "ATIVO_D0331_18_FINAL.mp4",
+  "narration": "ATIVO_D0331_18_NARRACAO.wav",
+  "subtitles": "ATIVO_D0331_18_legendas.srt",
+  "cover": "ATIVO_D0331_18_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-31/ATIVO-D0331-18_o_bairro_onde_o_sol_nao_chegava.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Em Hong Kong, existiu um bairro onde o sol não chegava à calçada.",
+   "caption": "Em Hong Kong, | existiu um *bairro* | onde o *sol* | não chegava à | calçada.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "kowloon",
+   "text": "Era Kowloon, a cidade murada. Trinta e três mil pessoas, em uns trezentos prédios colados.",
+   "caption": "Era *Kowloon,* | a cidade murada. | Trinta e três | mil pessoas, | em uns trezentos | prédios *colados.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "andares",
+   "text": "Eles subiram até treze, catorze andares. Lá embaixo, a lâmpada ficava acesa ao meio-dia. Nos anos noventa, demoliram tudo, e fizeram um parque.",
+   "caption": "Eles *subiram* até | treze, | catorze andares. | Lá embaixo, | a *lâmpada* ficava | acesa ao meio-dia. | Nos anos noventa, | demoliram tudo, | e fizeram um | *parque.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Cada prédio novo tirou um pouco da luz do vizinho. E quem morava embaixo pagou por todos.",
+   "caption": "Cada prédio novo | tirou um pouco | da luz do | *vizinho.* | E quem morava | *embaixo* pagou por | todos.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Hoje, o escuro se esconde. Antes da visita, alguém passa e acende tudo. Faça o contrário. Chegue ao meio-dia, e apague as luzes, uma por uma. Dá para ler uma página na sala? E no quarto? A cozinha abre para a rua, ou para um poço? Abra a janela: passa ar? Cheire o armário. Depois, escreva no anúncio o que é claro, e o que pede lâmpada. Quem dorme de dia pode querer o quarto escuro.",
+   "caption": "Hoje, | o escuro se | esconde. | Antes da visita, | alguém passa e | *acende* tudo. | Faça o contrário. | Chegue ao meio-dia, | e *apague* as | luzes, | uma por uma. | Dá para ler | uma *página* na | sala? | E no *quarto?* | A cozinha abre | para a rua, | ou para um | *poço?* | Abra a janela: | passa *ar?* | Cheire o *armário.* | Depois, | escreva no *anúncio* | o que é | claro, | e o que | pede lâmpada. | Quem *dorme* de | dia pode querer | o *quarto* escuro.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Luz acesa mostra a lâmpada. Luz apagada mostra a casa.",
+   "caption": "Luz *acesa* mostra | a lâmpada. | Luz *apagada* mostra | a casa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "kowloon": 0.35,
+  "andares": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_bairro": {
+   "seg": "s1",
+   "word": "bairro",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sol": {
+   "seg": "s1",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_kowloon": {
+   "seg": "s2",
+   "word": "Kowloon",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_colados": {
+   "seg": "s2",
+   "word": "colados",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_subiram": {
+   "seg": "s3",
+   "word": "subiram",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lampada": {
+   "seg": "s3",
+   "word": "lâmpada",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_parque": {
+   "seg": "s3",
+   "word": "parque",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_vizinho": {
+   "seg": "s4",
+   "word": "vizinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_embaixo": {
+   "seg": "s4",
+   "word": "embaixo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_acende": {
+   "seg": "s5",
+   "word": "acende",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_apague": {
+   "seg": "s5",
+   "word": "apague",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pagina": {
+   "seg": "s5",
+   "word": "página",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quarto": {
+   "seg": "s5",
+   "word": "quarto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_poco": {
+   "seg": "s5",
+   "word": "poço",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ar": {
+   "seg": "s5",
+   "word": "ar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_armario": {
+   "seg": "s5",
+   "word": "armário",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anuncio": {
+   "seg": "s5",
+   "word": "anúncio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dorme": {
+   "seg": "s5",
+   "word": "dorme",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_acesa": {
+   "seg": "s6",
+   "word": "acesa",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_apagada": {
+   "seg": "s6",
+   "word": "apagada",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_bairro",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_kowloon",
+   "offset": 0.0,
+   "sound": "click",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_subiram",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_parque",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_embaixo",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_apague",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_quarto",
+   "offset": -0.05,
+   "sound": "click",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_ar",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_anuncio",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_acesa",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.85,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_sol",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_vizinho",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_acesa",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T04.",
+  "trilhaPlanejada": "T04"
+ },
+ "modelos4": true,
+ "modelo": 3,
+ "modeloNome": "Planta técnica",
+ "grade": {
+  "territorio": "historia",
+  "origem": "pesquisa",
+  "origemRef": "National Geographic, história da cidade murada; verbete Kowloon Walled City, com a contagem de moradores, prédios e andares; Atlas Obscura, sobre o parque que ficou no lugar.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "planta técnica: prédios em corte e cômodos com e sem luz se leem em desenho de projeto.",
+  "justificativaHorario": "18h: história de cidade no fim do dia, quando a luz some.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T04; masters ausentes, fallback aprovado pelo cliente em 21/12). tensão em movimento.",
+  "data": "2027-03-31",
+  "slot": "18:00",
+  "arquivo": "PRODUCAO/grade/2027-03-31.json"
+ },
+ "formato": "planta-tecnica",
+ "sistemaVisual": "1.0.0"
+}
