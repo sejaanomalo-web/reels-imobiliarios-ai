@@ -1,0 +1,546 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0412-15",
+ "lote": "D0412",
+ "title": "Por que o pneu é preto",
+ "outputDir": "ATIVO_D0412_15",
+ "deliverables": {
+  "final": "ATIVO_D0412_15_FINAL.mp4",
+  "narration": "ATIVO_D0412_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0412_15_legendas.srt",
+  "cover": "ATIVO_D0412_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-12/ATIVO-D0412-15_por_que_o_pneu_e_preto.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que todo pneu é preto, se a borracha é branca?",
+   "caption": "Por que todo | *pneu* é preto, | se a borracha | é *branca?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "claro",
+   "text": "Os primeiros pneus de carro eram claros. E gastavam rápido.",
+   "caption": "Os primeiros pneus | de carro eram | *claros.* | E *gastavam* rápido.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "carvao",
+   "text": "Aí misturaram na borracha um pó de carvão, bem fino. Ela ficou preta, e passou a durar muito mais. Até contra o sol.",
+   "caption": "Aí misturaram na | borracha um pó | de *carvão,* | bem fino. | Ela ficou *preta,* | e passou a | *durar* muito mais. | Até contra o | *sol.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "A parte feia era a proteção.",
+   "caption": "A parte feia | era a *proteção.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Imóvel também tem a sua. No último andar, ela fica em cima da laje: é a camada que segura a chuva. Ninguém fotografa. E ela gasta, porque pega sol e água o ano todo. Vai vender um último andar, ou uma casa com laje? Pergunte três coisas. Quando essa camada foi feita? Quem fez, e deixou nota? E quem paga a próxima, o dono ou o prédio? Depois, olhe o teto por dentro, bem nos cantos. Mancha amarela conta o que ninguém contou. Anote, e fale disso antes da proposta. O cliente prefere ouvir de você.",
+   "caption": "Imóvel também tem | a sua. | No último andar, | ela fica em | cima da *laje:* | é a camada | que segura a | *chuva.* | Ninguém *fotografa.* | E ela *gasta,* | porque pega sol | e água o | ano todo. | Vai vender um | último andar, | ou uma casa | com *laje?* | Pergunte *três* coisas. | *Quando* essa camada | foi feita? | *Quem* fez, | e deixou nota? | E quem *paga* | a próxima, | o dono ou | o prédio? | Depois, | olhe o teto | por dentro, | bem nos *cantos.* | Mancha *amarela* conta | o que ninguém | contou. | Anote, | e fale disso | antes da *proposta.* | O cliente prefere | ouvir de você.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "O que protege a casa quase nunca sai na foto.",
+   "caption": "O que *protege* | a casa quase | nunca sai na | *foto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "claro": 0.35,
+  "carvao": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_pneu": {
+   "seg": "s1",
+   "word": "pneu",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_branca": {
+   "seg": "s1",
+   "word": "branca",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_claros": {
+   "seg": "s2",
+   "word": "claros",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_gastavam": {
+   "seg": "s2",
+   "word": "gastavam",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_carvao": {
+   "seg": "s3",
+   "word": "carvão",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_preta": {
+   "seg": "s3",
+   "word": "preta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_durar": {
+   "seg": "s3",
+   "word": "durar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_sol": {
+   "seg": "s3",
+   "word": "sol",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_protecao": {
+   "seg": "s4",
+   "word": "proteção",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_laje": {
+   "seg": "s5",
+   "word": "laje",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chuva": {
+   "seg": "s5",
+   "word": "chuva",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fotografa": {
+   "seg": "s5",
+   "word": "fotografa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_gasta": {
+   "seg": "s5",
+   "word": "gasta",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tres": {
+   "seg": "s5",
+   "word": "três",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quando": {
+   "seg": "s5",
+   "word": "Quando",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quem": {
+   "seg": "s5",
+   "word": "Quem",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_paga": {
+   "seg": "s5",
+   "word": "paga",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cantos": {
+   "seg": "s5",
+   "word": "cantos",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_amarela": {
+   "seg": "s5",
+   "word": "amarela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_proposta": {
+   "seg": "s5",
+   "word": "proposta",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_protege": {
+   "seg": "s6",
+   "word": "protege",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_foto": {
+   "seg": "s6",
+   "word": "foto",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_pneu",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_claros",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_carvao",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_durar",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_protecao",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_chuva",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_gasta",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_quando",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_paga",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_amarela",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_protege",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_foto",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_branca",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_protecao",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_protege",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Motor1 e SlashGear, a cor original dos pneus e o que mudou; ArchDaily Brasil, quanto tempo duram coberturas e o que desgasta a parte de cima do prédio; ligação com o último andar é interpretação nossa.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: pneu, pó e camada da laje funcionam em ícone.",
+  "justificativaHorario": "15h: curiosidade visual para a pausa da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-04-12",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-04-12.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
