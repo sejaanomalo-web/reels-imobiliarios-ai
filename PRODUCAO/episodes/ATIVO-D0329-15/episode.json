@@ -1,0 +1,501 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0329-15",
+ "lote": "D0329",
+ "title": "A chave que não cabe no bolso",
+ "outputDir": "ATIVO_D0329_15",
+ "deliverables": {
+  "final": "ATIVO_D0329_15_FINAL.mp4",
+  "narration": "ATIVO_D0329_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0329_15_legendas.srt",
+  "cover": "ATIVO_D0329_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-03-29/ATIVO-D0329-15_a_chave_que_nao_cabe_no_bolso.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Por que a chave do hotel antigo pesava tanto?",
+   "caption": "Por que a | *chave* do hotel | antigo *pesava* tanto?",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "pedido",
+   "text": "Um pensador francês explicava assim. O hotel pedia a chave de volta, com educação. E o hóspede saía com ela no bolso.",
+   "caption": "Um pensador francês | explicava assim. | O hotel *pedia* | a chave de | volta, | com educação. | E o hóspede | saía com ela | no *bolso.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "peso",
+   "text": "Então prenderam nela um peso enorme. Ninguém lembrava do pedido. Mas todo mundo queria se livrar daquilo.",
+   "caption": "Então prenderam nela | um *peso* enorme. | Ninguém lembrava do | pedido. | Mas todo mundo | queria se *livrar* | daquilo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O hotel parou de confiar na memória. Mudou a chave.",
+   "caption": "O hotel parou | de confiar na | *memória.* | *Mudou* a chave.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Agora, pense na sua semana. Quantas chaves de imóvel você já procurou? No carro, na bolsa, com o colega. Pedir de novo não resolve. Prenda um chaveiro grande, que incomoda no bolso. Nele, só um código, e nunca o endereço. Pendure todas num quadro só, perto da saída. Levou uma? Deixe no gancho uma ficha, com nome e hora. Gancho vazio, sem ficha? Você descobre hoje, e não no dia da visita. E faça igual com o resto. Esquece sempre a janela aberta? Pendure o aviso na maçaneta.",
+   "caption": "Agora, | pense na sua | semana. | Quantas chaves de | imóvel você já | *procurou?* | No carro, | na bolsa, | com o *colega.* | Pedir de novo | não resolve. | Prenda um *chaveiro* | grande, | que incomoda no | bolso. | Nele, | só um *código,* | e nunca o | endereço. | Pendure todas num | *quadro* só, | perto da saída. | Levou uma? | Deixe no gancho | uma *ficha,* | com nome e | hora. | Gancho *vazio,* | sem *ficha?* | Você descobre hoje, | e não no | dia da visita. | E faça igual | com o resto. | Esquece sempre a | *janela* aberta? | Pendure o aviso | na maçaneta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Cansou de lembrar os outros? Faça o objeto lembrar.",
+   "caption": "Cansou de *lembrar* | os outros? | Faça o *objeto* | *lembrar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "pedido": 0.35,
+  "peso": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_chave": {
+   "seg": "s1",
+   "word": "chave",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_pesava": {
+   "seg": "s1",
+   "word": "pesava",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_pedia": {
+   "seg": "s2",
+   "word": "pedia",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_bolso": {
+   "seg": "s2",
+   "word": "bolso",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_peso": {
+   "seg": "s3",
+   "word": "peso",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_livrar": {
+   "seg": "s3",
+   "word": "livrar",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_memoria": {
+   "seg": "s4",
+   "word": "memória",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_mudou": {
+   "seg": "s4",
+   "word": "Mudou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_procurou": {
+   "seg": "s5",
+   "word": "procurou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_colega": {
+   "seg": "s5",
+   "word": "colega",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chaveiro": {
+   "seg": "s5",
+   "word": "chaveiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_codigo": {
+   "seg": "s5",
+   "word": "código",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_quadro": {
+   "seg": "s5",
+   "word": "quadro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ficha": {
+   "seg": "s5",
+   "word": "ficha",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vazio": {
+   "seg": "s5",
+   "word": "vazio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_janela": {
+   "seg": "s5",
+   "word": "janela",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_lembrar": {
+   "seg": "s6",
+   "word": "lembrar",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_objeto": {
+   "seg": "s6",
+   "word": "objeto",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_chave",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_pedia",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_peso",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_memoria",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_procurou",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_chaveiro",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_quadro",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_vazio",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_lembrar",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_pesava",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_memoria",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_lembrar",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Bruno Latour, ensaio de 1991 em que o peso preso à chave do hotel aparece como exemplo; a adaptação para a imobiliária é proposta nossa.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: a chave com peso se lê num traço.",
+  "justificativaHorario": "15h: curiosidade para a pausa da tarde, com arrumação de semana.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-03-29",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-03-29.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
