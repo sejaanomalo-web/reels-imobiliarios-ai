@@ -1,0 +1,515 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0409-12",
+ "lote": "D0409",
+ "title": "E se uma visita fosse dormir aí hoje?",
+ "outputDir": "ATIVO_D0409_12",
+ "deliverables": {
+  "final": "ATIVO_D0409_12_FINAL.mp4",
+  "narration": "ATIVO_D0409_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0409_12_legendas.srt",
+  "cover": "ATIVO_D0409_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-09/ATIVO-D0409-12_e_se_uma_visita_fosse_dormir_ai_hoje.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se, hoje à noite, a sua tia chegasse com uma mala?",
+   "caption": "E se, | hoje à *noite,* | a sua tia | chegasse com uma | *mala?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "sofa",
+   "text": "Três noites, ela avisa. Você abre o sofá, e ninguém mais passa para a cozinha.",
+   "caption": "Três *noites,* | ela avisa. | Você abre o | *sofá,* | e ninguém mais | passa para a | *cozinha.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "madrugada",
+   "text": "De madrugada, ela procura o banheiro. E o único fica dentro do seu quarto.",
+   "caption": "De madrugada, | ela procura o | *banheiro.* | E o único | fica dentro do | seu *quarto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Na visita, te mostraram onde a família senta. Ninguém mostrou onde a visita dorme.",
+   "caption": "Na visita, | te mostraram onde | a família *senta.* | Ninguém mostrou onde | a visita *dorme.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Então, teste. Pergunte ao cliente: quem costuma dormir na sua casa? Se vem alguém, meça o sofá aberto, e marque no chão. Dá para passar do lado? Depois, faça o caminho até o banheiro, sem entrar em quarto nenhum. Olhe a janela: a luz do poste bate na sala? E de manhã: quem faz café às seis acorda quem está no sofá? Não coube? Procure outro canto. Um escritório com porta, e um colchão que dobra, resolvem. Só conte a verdade: aqui, a visita dorme apertada.",
+   "caption": "Então, | *teste.* | Pergunte ao cliente: | quem costuma dormir | na sua casa? | Se vem alguém, | meça o sofá | *aberto,* | e marque no | *chão.* | Dá para *passar* | do lado? | Depois, | faça o caminho | até o *banheiro,* | sem entrar em | quarto nenhum. | Olhe a janela: | a luz do | *poste* bate na | sala? | E de manhã: | quem faz *café* | às seis acorda | quem está no | sofá? | Não coube? | Procure outro canto. | Um *escritório* com | porta, | e um colchão | que dobra, | resolvem. | Só conte a | *verdade:* | aqui, | a visita dorme | apertada.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Sala boa recebe no domingo. Casa boa recebe até segunda.",
+   "caption": "Sala boa recebe | no *domingo.* | Casa boa recebe | até *segunda.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "sofa": 0.35,
+  "madrugada": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_noite": {
+   "seg": "s1",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_mala": {
+   "seg": "s1",
+   "word": "mala",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_noites": {
+   "seg": "s2",
+   "word": "noites",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_sofa": {
+   "seg": "s2",
+   "word": "sofá",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cozinha": {
+   "seg": "s2",
+   "word": "cozinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_banheiro": {
+   "seg": "s3",
+   "word": "banheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_quarto": {
+   "seg": "s3",
+   "word": "quarto",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_senta": {
+   "seg": "s4",
+   "word": "senta",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dorme": {
+   "seg": "s4",
+   "word": "dorme",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_teste": {
+   "seg": "s5",
+   "word": "teste",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_aberto": {
+   "seg": "s5",
+   "word": "aberto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chao": {
+   "seg": "s5",
+   "word": "chão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_passar": {
+   "seg": "s5",
+   "word": "passar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_banheiro": {
+   "seg": "s5",
+   "word": "banheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_poste": {
+   "seg": "s5",
+   "word": "poste",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cafe": {
+   "seg": "s5",
+   "word": "café",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escritorio": {
+   "seg": "s5",
+   "word": "escritório",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_verdade": {
+   "seg": "s5",
+   "word": "verdade",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_domingo": {
+   "seg": "s6",
+   "word": "domingo",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_segunda": {
+   "seg": "s6",
+   "word": "segunda",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_noite",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_noites",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_cozinha",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_quarto",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_dorme",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_aberto",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_passar",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_poste",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_escritorio",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_domingo",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_mala",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_senta",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_domingo",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "cena imaginada pela equipe da ATIVO; tamanho do sofá aberto varia por modelo e precisa ser medido na hora.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: sofá aberto, passagem e banheiro pedem volume.",
+  "justificativaHorario": "12h: cena de família para o intervalo.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-04-09",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-04-09.json"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0"
+}
