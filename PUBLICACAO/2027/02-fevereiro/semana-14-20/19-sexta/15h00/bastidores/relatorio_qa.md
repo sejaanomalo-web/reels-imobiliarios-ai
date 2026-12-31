@@ -29,14 +29,14 @@ OK   True peak ≤ -1 dBTP → -2.96 dBTP
 OK   Sem trechos pretos ≥ 0,2 s → nenhum
 OK   Sem silêncio total ≥ 0,4 s → nenhum
 OK   Sem chiado de metadados na fala → nenhum
-{"size_mb": 17.08, "duration": 46.78, "video_bitrate_kbps": 2660, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
+{"size_mb": 17.1, "duration": 46.78, "video_bitrate_kbps": 2662, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
 ```
 - `editorial_check` 0 erro (avisos revisados; inclui `sistema_visual_check` do episódio). Legenda do Instagram: `legenda_instagram.txt` (CTA fixa na 1ª linha, sem Markdown, 5 hashtags minúsculas).
 
 ## Revisão visual
 - Folha de 12 quadros revisada antes do render; folhas conferidas quadro a quadro.
 - `sistema_visual_check --quadros` (1 quadro/s do MP4 final): Sistema Visual ATIVO v1.0.0 — 0 erro(s), 0 aviso(s)
-- `motion_check`: 42.8% de quadros parados, maior trecho parado 0.8 s, movimento médio 2.32.
+- `motion_check`: 43.0% de quadros parados, maior trecho parado 0.8 s, movimento médio 2.3.
 
 ## Cenas
 1. Gancho — Rasgue um pedacinho de um QR code. Muitas vezes, ele ainda funciona.

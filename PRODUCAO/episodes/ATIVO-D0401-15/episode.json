@@ -1,0 +1,520 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0401-15",
+ "lote": "D0401",
+ "title": "Para que serve o rodapé?",
+ "outputDir": "ATIVO_D0401_15",
+ "deliverables": {
+  "final": "ATIVO_D0401_15_FINAL.mp4",
+  "narration": "ATIVO_D0401_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0401_15_legendas.srt",
+  "cover": "ATIVO_D0401_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-01/ATIVO-D0401-15_para_que_serve_o_rodape.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Para que serve esse pedacinho de madeira no pé da parede?",
+   "caption": "Para que serve | esse *pedacinho* de | madeira no pé | da *parede?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "vao",
+   "text": "Ele esconde um vão. O piso cresce e encolhe com o calor, e precisa de um espaço para se mexer.",
+   "caption": "Ele esconde um | *vão.* | O piso cresce | e encolhe com | o calor, | e precisa de | um espaço para | se *mexer.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "apanha",
+   "text": "E apanha no lugar da parede. Do rodo, da vassoura, do aspirador, e da água da limpeza.",
+   "caption": "E *apanha* no | lugar da parede. | Do rodo, | da vassoura, | do *aspirador,* | e da água | da limpeza.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ele fica no ponto mais baixo da sala. Então, quando a água aparece, ele avisa primeiro.",
+   "caption": "Ele fica no | ponto mais *baixo* | da sala. | Então, | quando a água | aparece, | ele *avisa* primeiro.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Na próxima visita, agache num canto. Está inchado? Está manchado? Está abrindo da parede? Qualquer um desses pede uma pergunta. Veja o que existe do outro lado: banheiro, tanque, jardim? Passe a mão na parede, logo acima. Está fria, ou descascando? Olhe também atrás do sofá. E pergunte: já molhou aqui? Quando foi? Pode ser só um balde que virou, ou um cano. Quem descobre é o encanador, e não você. Mas foi você que viu.",
+   "caption": "Na próxima visita, | *agache* num canto. | Está *inchado?* | Está *manchado?* | Está *abrindo* da | parede? | Qualquer um desses | pede uma pergunta. | Veja o que | existe do outro | lado: | *banheiro,* | tanque, | jardim? | Passe a *mão* | na parede, | logo acima. | Está fria, | ou descascando? | Olhe também atrás | do *sofá.* | E pergunte: | já *molhou* aqui? | Quando foi? | Pode ser só | um balde que | virou, | ou um *cano.* | Quem descobre é | o *encanador,* | e não você. | Mas foi você | que viu.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Todo mundo olha o teto. O aviso costuma estar no chão.",
+   "caption": "Todo mundo olha | o *teto.* | O aviso costuma | estar no *chão.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "vao": 0.35,
+  "apanha": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_pedacinho": {
+   "seg": "s1",
+   "word": "pedacinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_parede": {
+   "seg": "s1",
+   "word": "parede",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vao": {
+   "seg": "s2",
+   "word": "vão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_mexer": {
+   "seg": "s2",
+   "word": "mexer",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_apanha": {
+   "seg": "s3",
+   "word": "apanha",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_aspirador": {
+   "seg": "s3",
+   "word": "aspirador",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_baixo": {
+   "seg": "s4",
+   "word": "baixo",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_avisa": {
+   "seg": "s4",
+   "word": "avisa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_agache": {
+   "seg": "s5",
+   "word": "agache",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_inchado": {
+   "seg": "s5",
+   "word": "inchado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_manchado": {
+   "seg": "s5",
+   "word": "manchado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_abrindo": {
+   "seg": "s5",
+   "word": "abrindo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_banheiro": {
+   "seg": "s5",
+   "word": "banheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mao": {
+   "seg": "s5",
+   "word": "mão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sofa": {
+   "seg": "s5",
+   "word": "sofá",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_molhou": {
+   "seg": "s5",
+   "word": "molhou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cano": {
+   "seg": "s5",
+   "word": "cano",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_encanador": {
+   "seg": "s5",
+   "word": "encanador",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_teto": {
+   "seg": "s6",
+   "word": "teto",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_chao": {
+   "seg": "s6",
+   "word": "chão",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_pedacinho",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_vao",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_apanha",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_baixo",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_agache",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_manchado",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_banheiro",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_sofa",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_cano",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_teto",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_parede",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_baixo",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_teto",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "Durafloor, página sobre rodapés e folga do piso; Tudo Decor, matéria sobre rodapé inchado; Telhanorte, guia de escolha de rodapés.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: o rodapé aceso no escuro se lê num traço.",
+  "justificativaHorario": "15h: curiosidade de casa para a pausa da tarde.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-04-01",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-04-01.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
