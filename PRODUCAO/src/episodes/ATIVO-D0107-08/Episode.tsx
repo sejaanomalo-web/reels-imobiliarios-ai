@@ -10,7 +10,7 @@ import timelineJson from "./timeline.json";
 import { Volante } from "./scenes/Scenes";
 
 export const timeline = timelineJson as Timeline;
-const NEGATIVAS = /^(juro\.|data\.|coube|prometa)$/i;
+const NEGATIVAS = /^(juro\.|data\.|cabe|prometa)$/i;
 
 /** ATIVO-D0107-08 — "O cliente que esperou 2027" (Segundo modelo, Pictograma cinematográfico · grade 07/01/2027 08h). */
 export const D0107_08: React.FC<{ withAudio?: boolean }> = ({ withAudio = true }) => {

@@ -28,7 +28,7 @@ FALA: É mais dinheiro para emprestar. Mas a regra não manda nenhum banco baixa
 ### VIRADA
 FALA: Então ele esperou uma data. E o que ele precisa é de um número.
 ### TAKE 03
-FALA: Mande mensagem para quem disse: ano que vem eu vejo. Pergunte: com qual parcela você assinaria? Anote o valor na ficha. Depois, peça ao banco uma simulação de hoje. Coube no valor dele? Marque a visita. Não coube? Mostre a diferença, e combine um dia para olhar de novo. Só não prometa que vai cair.
+FALA: Mande mensagem para quem disse: ano que vem eu vejo. Pergunte: com qual parcela você assinaria? Anote o valor na ficha. Depois, peça ao banco uma simulação de hoje. Cabe no valor dele? Marque a visita. Não cabe? Mostre a diferença, e combine um dia para olhar de novo. Só não prometa que vai cair.
 ### DESFECHO
 FALA: O ano novo não decide por ninguém. Um número decide.
 ### CTA

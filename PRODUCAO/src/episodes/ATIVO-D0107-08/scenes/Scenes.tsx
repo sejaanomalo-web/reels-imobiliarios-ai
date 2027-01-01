@@ -75,8 +75,8 @@ export const Volante: React.FC<P> = ({ t, tl }) => {
       <TituloNoir t={t} at={per + 0.1} ate={fic - 0.2} linhas={[{ texto: "MANDE ESTA", size: 108 }, { texto: "PERGUNTA", cor: "verde", size: 124 }]} top={250} respiro={20} />
       <TituloNoir t={t} at={fic + 0.1} ate={sim - 0.2} linhas={[{ texto: "ANOTE", size: 120 }, { texto: "NA FICHA", cor: "verde", size: 124 }]} top={250} respiro={20} />
       <TituloNoir t={t} at={sim + 0.1} ate={vis - 0.2} linhas={[{ texto: "SIMULAÇÃO", size: 112 }, { texto: "DE HOJE", cor: "verde", size: 132 }]} top={250} respiro={20} />
-      <TituloNoir t={t} at={vis + 0.1} ate={dif - 0.2} linhas={[{ texto: "COUBE?", size: 128 }, { texto: "VISITA", cor: "verde", size: 140 }]} top={250} respiro={20} />
-      <TituloNoir t={t} at={dif + 0.1} ate={dia - 0.2} linhas={[{ texto: "NÃO COUBE?", size: 112 }, { texto: "MOSTRE QUANTO", cor: "verde", size: 96 }]} top={250} respiro={20} />
+      <TituloNoir t={t} at={vis + 0.1} ate={dif - 0.2} linhas={[{ texto: "CABE?", size: 128 }, { texto: "VISITA", cor: "verde", size: 140 }]} top={250} respiro={20} />
+      <TituloNoir t={t} at={dif + 0.1} ate={dia - 0.2} linhas={[{ texto: "NÃO CABE?", size: 112 }, { texto: "MOSTRE QUANTO", cor: "verde", size: 96 }]} top={250} respiro={20} />
       <TituloNoir t={t} at={dia + 0.1} ate={pro - 0.2} linhas={[{ texto: "COMBINE", size: 120 }, { texto: "UM DIA", cor: "verde", size: 140 }]} top={250} respiro={20} />
       <TituloNoir t={t} at={pro + 0.1} ate={fim - 0.2} linhas={[{ texto: "NÃO PROMETA", size: 104 }, { texto: "QUEDA", cor: "verde", size: 140 }]} top={250} respiro={20} />
       <TituloNoir t={t} at={fim + 0.1} ate={c.cta_quer - 0.2} linhas={[{ texto: "UM NÚMERO", size: 116 }, { texto: "DECIDE", cor: "verde", size: 140 }]} top={250} respiro={20} />

@@ -75,8 +75,8 @@
   {
    "id": "s5",
    "scene": "acao",
-   "text": "Mande mensagem para quem disse: ano que vem eu vejo. Pergunte: com qual parcela você assinaria? Anote o valor na ficha. Depois, peça ao banco uma simulação de hoje. Coube no valor dele? Marque a visita. Não coube? Mostre a diferença, e combine um dia para olhar de novo. Só não prometa que vai cair.",
-   "caption": "Mande mensagem para | quem disse: | ano que vem | eu *vejo.* | Pergunte: | com qual *parcela* | você assinaria? | Anote o valor | na *ficha.* | Depois, | peça ao banco | uma *simulação* de | hoje. | Coube no valor | dele? | Marque a *visita.* | Não coube? | Mostre a *diferença,* | e combine um | *dia* para olhar | de novo. | Só não *prometa* | que vai cair.",
+   "text": "Mande mensagem para quem disse: ano que vem eu vejo. Pergunte: com qual parcela você assinaria? Anote o valor na ficha. Depois, peça ao banco uma simulação de hoje. Cabe no valor dele? Marque a visita. Não cabe? Mostre a diferença, e combine um dia para olhar de novo. Só não prometa que vai cair.",
+   "caption": "Mande mensagem para | quem disse: | ano que vem | eu *vejo.* | Pergunte: | com qual *parcela* | você assinaria? | Anote o valor | na *ficha.* | Depois, | peça ao banco | uma *simulação* de | hoje. | Cabe no valor | dele? | Marque a *visita.* | Não cabe? | Mostre a *diferença,* | e combine um | *dia* para olhar | de novo. | Só não *prometa* | que vai cair.",
    "pauseAfter": 0.3
   },
   {
@@ -505,8 +505,9 @@
   "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
   "trilhaPlanejada": "T01"
  },
- "formato": "pictograma-cinematografico",
- "sistemaVisual": "1.0.0",
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
  "grade": {
   "territorio": "agora",
   "origem": "pesquisa",
@@ -521,7 +522,6 @@
   "slot": "08:00",
   "arquivo": "PRODUCAO/grade/2027-01-07.json"
  },
- "modelos4": true,
- "modelo": 2,
- "modeloNome": "Pictograma cinematográfico"
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
 }
