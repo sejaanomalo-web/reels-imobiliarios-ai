@@ -1,61 +1,63 @@
 [
   {
     "seg": "s1",
-    "seconds": 4.66,
+    "seconds": 4.76,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 3.63,
+    "seconds": 3.76,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 7.28,
+    "seconds": 6.41,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 2.78,
+    "seconds": 1.78,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 19.22,
-    "palavras_nao_reconhecidas": []
+    "seconds": 20.64,
+    "palavras_nao_reconhecidas": [
+      "ler"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 3.02,
+    "seconds": 2.58,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.0,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 44.58,
-    "asr_match": 1.0,
-    "aligned_words": "133/133",
-    "words_per_min": 179,
-    "heard": "O cliente amou o apartamento E falou posso alugar agora e comprar depois Você disse claro O dono também E ninguém escreveu nada Um ano depois ele quer comprar Só que o preço subiu E ele pergunta e o aluguel que eu já paguei não conta Cada um lembrava de uma conversa diferente Se os dois querem dá para fazer Mas quatro coisas entram no contrato antes da chave Um o preço da compra Dois até que dia ele vale Três se uma parte do aluguel desconta e quanto Quatro o que acontece se ele desistir ou se o banco negar Aí peça para um advogado ler E pergunte no cartório como registrar Depois a gente vê é onde a briga começa Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 46.0,
+    "asr_match": 0.985,
+    "aligned_words": "131/133",
+    "words_per_min": 173,
+    "heard": "O cliente amou o apartamento e falou, posso alugar agora e comprar depois? Você disse, claro. O dono também e ninguém escreveu nada. Um ano depois, ele quer comprar. Só que o preço subiu. E ele pergunta, e o aluguel que eu já paguei? Não conta? Cada um lembrava de uma conversa diferente. Se os dois querem, dá pra fazer. Mas quatro coisas entram no contrato, antes da chave. Um, o preço da compra. Dois, até que dia ele vale. tres Se uma parte do aluguel desconta e quanto. quatro O que acontece se ele desistir ou se o banco negar? Aí, peça para um advogado lê e pergunte no cartório como registrar. Depois a gente vê é onde a briga começa. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 44.58,
-      "wpm": 179
+      "seconds": 49.6,
+      "wpm": 161
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 32,
+      "max_s": 0.54
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 3.6,
     "final": {
-      "seconds": 44.58,
-      "wpm": 179
+      "seconds": 46.0,
+      "wpm": 173
     }
   }
 ]

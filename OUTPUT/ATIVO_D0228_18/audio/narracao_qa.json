@@ -1,61 +1,64 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.03,
+    "seconds": 4.48,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 7.56,
+    "seconds": 6.71,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 10.73,
+    "seconds": 11.39,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s4",
-    "seconds": 2.48,
+    "seconds": 2.26,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 17.11,
-    "palavras_nao_reconhecidas": []
+    "seconds": 19.47,
+    "palavras_nao_reconhecidas": [
+      "ar",
+      "condicionado"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 3.05,
+    "seconds": 2.45,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.24,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 49.95,
-    "asr_match": 1.0,
-    "aligned_words": "149/149",
-    "words_per_min": 179,
-    "heard": "Em Tóquio fizeram um prédio de trocar as peças Cada apartamento era uma cápsula Foi em mil novecentos e setenta e dois A ideia a cada vinte e cinco anos sai a cápsula velha e entra uma nova Passaram cinquenta anos Nenhuma foi trocada Era caro era difícil tirar uma sem mexer nas outras e os donos não se acertavam Em dois mil e vinte e dois desmontaram o prédio Dava para trocar Mas só no papel Lembre disso na visita quando você for dizer isso é fácil depois você troca A janela O piso O ar condicionado Antes responda três coisas O condomínio deixa Quanto custa com a instalação E algum vizinho já fez Se fez peça para ver Se ninguém fez em vinte anos descubra por quê Fácil de trocar é o que alguém já trocou Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 53.28,
+    "asr_match": 0.983,
+    "aligned_words": "146/149",
+    "words_per_min": 168,
+    "heard": "Em Tóquio, fizeram um prédio de trocar as peças. Cada apartamento era uma cápsula. Foi em mil novecentos e setenta e dois A ideia. A cada vinte e cinco anos sai a cápsula velha e entra uma nova. Passaram cinquenta anos. Nenhuma foi trocada. Era caro, era difícil tirar uma sem mexer nas outras. E os donos não se acertavam. Em dois mil e vinte e dois desmontaram o prédio. Dava para trocar, mas só no papel. Lembre disso na visita, quando você for dizer isso é fácil, depois você troca. A janela, o piso, o ar-condicionado. Antes, responda três coisas. O condomínio deixa, quanto custa com a instalação e algum vizinho já fez? Se fez, peça pra ver. Se ninguém fez em vinte anos, descubra por quê. Fácil de trocar é o que alguém já trocou. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 49.95,
-      "wpm": 179
+      "seconds": 56.31,
+      "wpm": 159
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 32,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 3.03,
     "final": {
-      "seconds": 49.95,
-      "wpm": 179
+      "seconds": 53.28,
+      "wpm": 168
     }
   }
 ]
