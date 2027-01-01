@@ -29,7 +29,7 @@ OK   True peak ≤ -1 dBTP → -2.95 dBTP
 OK   Sem trechos pretos ≥ 0,2 s → nenhum
 OK   Sem silêncio total ≥ 0,4 s → nenhum
 OK   Sem chiado de metadados na fala → nenhum
-{"size_mb": 18.94, "duration": 55.57, "video_bitrate_kbps": 2464, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
+{"size_mb": 18.93, "duration": 55.57, "video_bitrate_kbps": 2463, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
 ```
 - `editorial_check` 0 erro (avisos revisados; inclui `sistema_visual_check` do episódio). Legenda do Instagram: `legenda_instagram.txt` (CTA fixa na 1ª linha, sem Markdown, 5 hashtags minúsculas).
 
