@@ -29,13 +29,13 @@ OK   True peak ≤ -1 dBTP → -2.92 dBTP
 OK   Sem trechos pretos ≥ 0,2 s → nenhum
 OK   Sem silêncio total ≥ 0,4 s → nenhum
 OK   Sem chiado de metadados na fala → nenhum
-{"size_mb": 23.23, "duration": 51.97, "video_bitrate_kbps": 3314, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
+{"size_mb": 23.24, "duration": 51.97, "video_bitrate_kbps": 3315, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
 ```
 - `editorial_check` 0 erro (avisos revisados; inclui `sistema_visual_check` do episódio). Legenda do Instagram: `legenda_instagram.txt` (CTA fixa na 1ª linha, sem Markdown, 5 hashtags minúsculas).
 
 ## Revisão visual
 - Folha de 12 quadros revisada antes do render; folhas conferidas quadro a quadro.
-- `sistema_visual_check --quadros` (1 quadro/s do MP4 final): Sistema Visual ATIVO v1.0.0 — 0 erro(s), 0 aviso(s)
+- `sistema_visual_check --quadros` (1 quadro/s do MP4 final):   AVISO  f_048.png: luminância média 47 (≤ 45) / rodapé 4 (≤ 16) — o quadro está claro demais para o universo ATIVO?
 - `motion_check`: 17.5% de quadros parados, maior trecho parado 0.9 s, movimento médio 3.2.
 
 ## Cenas

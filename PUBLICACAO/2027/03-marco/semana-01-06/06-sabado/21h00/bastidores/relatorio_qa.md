@@ -29,14 +29,14 @@ OK   True peak ≤ -1 dBTP → -2.96 dBTP
 OK   Sem trechos pretos ≥ 0,2 s → nenhum
 OK   Sem silêncio total ≥ 0,4 s → nenhum
 OK   Sem chiado de metadados na fala → nenhum
-{"size_mb": 23.84, "duration": 55.34, "video_bitrate_kbps": 3185, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
+{"size_mb": 23.81, "duration": 55.34, "video_bitrate_kbps": 3179, "color_space": "bt709", "audio_sample_rate": "48000", "audio_channels": 2}
 ```
 - `editorial_check` 0 erro (avisos revisados; inclui `sistema_visual_check` do episódio). Legenda do Instagram: `legenda_instagram.txt` (CTA fixa na 1ª linha, sem Markdown, 5 hashtags minúsculas).
 
 ## Revisão visual
 - Folha de 12 quadros revisada antes do render; folhas conferidas quadro a quadro.
 - `sistema_visual_check --quadros` (1 quadro/s do MP4 final):   AVISO  f_051.png: luminância média 47 (≤ 45) / rodapé 4 (≤ 16) — o quadro está claro demais para o universo ATIVO?
-- `motion_check`: 16.1% de quadros parados, maior trecho parado 0.8 s, movimento médio 3.35.
+- `motion_check`: 16.1% de quadros parados, maior trecho parado 0.8 s, movimento médio 3.34.
 
 ## Cenas
 1. Gancho — O seu próximo comprador já tem data para sair de casa.
