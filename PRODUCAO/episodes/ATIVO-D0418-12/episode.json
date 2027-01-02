@@ -1,0 +1,548 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0418-12",
+ "lote": "D0418",
+ "title": "E se o prédio não tivesse síndico?",
+ "outputDir": "ATIVO_D0418_12",
+ "deliverables": {
+  "final": "ATIVO_D0418_12_FINAL.mp4",
+  "narration": "ATIVO_D0418_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0418_12_legendas.srt",
+  "cover": "ATIVO_D0418_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-18/ATIVO-D0418-12_e_se_o_predio_nao_tivesse_sindico.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o prédio do seu anúncio não tivesse síndico?",
+   "caption": "E se o | *prédio* do seu | anúncio não tivesse | *síndico?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "taxa",
+   "text": "Três andares, seis apartamentos, taxa zero. Ninguém manda, todo mundo se entende. Até o telhado pingar.",
+   "caption": "Três andares, | seis *apartamentos,* | taxa *zero.* | Ninguém manda, | todo mundo se | entende. | Até o telhado | *pingar.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "goteira",
+   "text": "Um vizinho quer consertar hoje. Outro diz que a goteira não é dele. E o terceiro nem mora lá.",
+   "caption": "Um vizinho quer | consertar *hoje.* | Outro diz que | a *goteira* não | é dele. | E o terceiro | nem *mora* lá.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Prédio sem síndico não é prédio sem despesa. É prédio sem combinado.",
+   "caption": "Prédio sem síndico | não é prédio | sem *despesa.* | É prédio sem | *combinado.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Pela lei, todo condomínio precisa de um. Então, antes de anunciar, bata em duas portas, e pergunte. Existe convenção, registrada no cartório? Quem guarda o dinheiro, e em nome de quem? Tem seguro contra incêndio? Esse é obrigatório. E quem pagou o último conserto? Anote tudo, e conte ao comprador. Falta papel? Dá para arrumar: os donos se reúnem, aprovam as regras, e escolhem alguém, que pode ser de fora. Sugira isso antes da venda, com um advogado do lado.",
+   "caption": "Pela *lei,* | todo condomínio precisa | de um. | Então, | antes de anunciar, | bata em duas | *portas,* | e pergunte. | Existe *convenção,* | registrada no cartório? | Quem guarda o | *dinheiro,* | e em nome | de quem? | Tem seguro contra | *incêndio?* | Esse é obrigatório. | E quem pagou | o último *conserto?* | *Anote* tudo, | e conte ao | comprador. | Falta papel? | Dá para arrumar: | os donos se | *reúnem,* | aprovam as regras, | e escolhem *alguém,* | que pode ser | de fora. | Sugira isso antes | da *venda,* | com um advogado | do lado.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Taxa zero hoje pode ser um telhado inteiro amanhã.",
+   "caption": "Taxa *zero* hoje | pode ser um | *telhado* inteiro amanhã.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "taxa": 0.35,
+  "goteira": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_predio": {
+   "seg": "s1",
+   "word": "prédio",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sindico": {
+   "seg": "s1",
+   "word": "síndico",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_apartamentos": {
+   "seg": "s2",
+   "word": "apartamentos",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_zero": {
+   "seg": "s2",
+   "word": "zero",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_pingar": {
+   "seg": "s2",
+   "word": "pingar",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_hoje": {
+   "seg": "s3",
+   "word": "hoje",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_goteira": {
+   "seg": "s3",
+   "word": "goteira",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_mora": {
+   "seg": "s3",
+   "word": "mora",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_despesa": {
+   "seg": "s4",
+   "word": "despesa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_combinado": {
+   "seg": "s4",
+   "word": "combinado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_lei": {
+   "seg": "s5",
+   "word": "lei",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_portas": {
+   "seg": "s5",
+   "word": "portas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_convencao": {
+   "seg": "s5",
+   "word": "convenção",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dinheiro": {
+   "seg": "s5",
+   "word": "dinheiro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_incendio": {
+   "seg": "s5",
+   "word": "incêndio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conserto": {
+   "seg": "s5",
+   "word": "conserto",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_anote": {
+   "seg": "s5",
+   "word": "Anote",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_reunem": {
+   "seg": "s5",
+   "word": "reúnem",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_alguem": {
+   "seg": "s5",
+   "word": "alguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_venda": {
+   "seg": "s5",
+   "word": "venda",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_zero": {
+   "seg": "s6",
+   "word": "zero",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_telhado": {
+   "seg": "s6",
+   "word": "telhado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_predio",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_apartamentos",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_pingar",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_goteira",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_despesa",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_combinado",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_lei",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_convencao",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_incendio",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_anote",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_alguem",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_zero",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_telhado",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_sindico",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_despesa",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_zero",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "coluna Finanças em Foco, CNPJ organiza a vida do condomínio; condominiosc.com.br, ponto de vista 6036, informalidade afasta candidatos; seis vizinhos e a goteira são invenção nossa.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: prédio baixo em corte com goteira pede volume.",
+  "justificativaHorario": "12h: pergunta que rende conversa no almoço de família.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-04-18",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-04-18.json"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0"
+}
