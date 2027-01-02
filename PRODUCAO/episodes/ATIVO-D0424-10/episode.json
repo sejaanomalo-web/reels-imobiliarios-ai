@@ -1,0 +1,581 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0424-10",
+ "lote": "D0424",
+ "title": "Ele pagou a luz do vizinho",
+ "outputDir": "ATIVO_D0424_10",
+ "deliverables": {
+  "final": "ATIVO_D0424_10_FINAL.mp4",
+  "narration": "ATIVO_D0424_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0424_10_legendas.srt",
+  "cover": "ATIVO_D0424_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-24/ATIVO-D0424-10_ele_pagou_a_luz_do_vizinho.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Ele pagou a luz do vizinho por seis meses. Ninguém percebeu.",
+   "caption": "Ele pagou a | *luz* do vizinho | por seis meses. | *Ninguém* percebeu.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "conta",
+   "text": "Mora sozinho. Passa o dia fora. E a conta vinha como a de uma família inteira.",
+   "caption": "Mora *sozinho.* | Passa o dia | fora. | E a conta | vinha como a | de uma *família* | inteira.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "geladeira",
+   "text": "Trocou a geladeira. Trocou as lâmpadas. Não mudou nada.",
+   "caption": "Trocou a *geladeira.* | Trocou as *lâmpadas.* | Não *mudou* nada.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O defeito não estava na casa. Estava no corredor: dois relógios, com os números trocados.",
+   "caption": "O defeito não | estava na *casa.* | Estava no *corredor:* | dois relógios, | com os números | *trocados.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "O teste leva dois minutos. Faça no dia da chave. Desligue o disjuntor geral, dentro do apartamento. Agora, vá até o relógio com o número dele. Parou? É o dele. Continua contando? Pode estar medindo outra casa. Não abra a caixa, nem mexa em fio. Filme. Confira também se o número do relógio é o mesmo da conta. Com a água, é igual: feche o registro, e olhe. Deu errado? Chame o síndico e a distribuidora, guarde o protocolo, e peça a revisão das contas. E avise o vizinho, com calma. Ele também não sabia.",
+   "caption": "O *teste* leva | dois minutos. | Faça no dia | da chave. | *Desligue* o disjuntor | geral, | dentro do apartamento. | Agora, | vá até o | *relógio* com o | número dele. | *Parou?* | É o dele. | *Continua* contando? | Pode estar medindo | outra casa. | Não abra a | caixa, | nem mexa em | fio. | *Filme.* | Confira também se | o número do | *relógio* é o | *mesmo* da conta. | Com a *água,* | é igual: | feche o registro, | e olhe. | Deu errado? | Chame o *síndico* | e a distribuidora, | guarde o *protocolo,* | e peça a | *revisão* das contas. | E avise o | *vizinho,* | com calma. | Ele também não | sabia.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Antes da primeira conta, descubra de quem ela é.",
+   "caption": "Antes da *primeira* | conta, | *descubra* de quem | ela é.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "conta": 0.35,
+  "geladeira": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_luz": {
+   "seg": "s1",
+   "word": "luz",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_ninguem": {
+   "seg": "s1",
+   "word": "Ninguém",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_sozinho": {
+   "seg": "s2",
+   "word": "sozinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_familia": {
+   "seg": "s2",
+   "word": "família",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_geladeira": {
+   "seg": "s3",
+   "word": "geladeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_lampadas": {
+   "seg": "s3",
+   "word": "lâmpadas",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_mudou": {
+   "seg": "s3",
+   "word": "mudou",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_casa": {
+   "seg": "s4",
+   "word": "casa",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_corredor": {
+   "seg": "s4",
+   "word": "corredor",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_trocados": {
+   "seg": "s4",
+   "word": "trocados",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_teste": {
+   "seg": "s5",
+   "word": "teste",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_desligue": {
+   "seg": "s5",
+   "word": "Desligue",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_relogio": {
+   "seg": "s5",
+   "word": "relógio",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_parou": {
+   "seg": "s5",
+   "word": "Parou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_continua": {
+   "seg": "s5",
+   "word": "Continua",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_filme": {
+   "seg": "s5",
+   "word": "Filme",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mesmo": {
+   "seg": "s5",
+   "word": "mesmo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_agua": {
+   "seg": "s5",
+   "word": "água",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sindico": {
+   "seg": "s5",
+   "word": "síndico",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_protocolo": {
+   "seg": "s5",
+   "word": "protocolo",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_revisao": {
+   "seg": "s5",
+   "word": "revisão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vizinho": {
+   "seg": "s5",
+   "word": "vizinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_primeira": {
+   "seg": "s6",
+   "word": "primeira",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_descubra": {
+   "seg": "s6",
+   "word": "descubra",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_luz",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_sozinho",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_geladeira",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_mudou",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_corredor",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_trocados",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_teste",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_relogio",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_continua",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_mesmo",
+   "offset": -0.05,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_sindico",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_revisao",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_primeira",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_ninguem",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_casa",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_primeira",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "sindiconet.com.br, como enxergar consumo com tudo desligado; morador e corredor imaginados por nós.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: comprador, vizinho e corretor pedem rosto.",
+  "justificativaHorario": "10h: sábado de manhã, caso de prédio que prende.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-04-24",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-04-24.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}

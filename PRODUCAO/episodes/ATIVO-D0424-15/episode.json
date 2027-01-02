@@ -1,0 +1,546 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0424-15",
+ "lote": "D0424",
+ "title": "O canudo que aprendeu a dobrar",
+ "outputDir": "ATIVO_D0424_15",
+ "deliverables": {
+  "final": "ATIVO_D0424_15_FINAL.mp4",
+  "narration": "ATIVO_D0424_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0424_15_legendas.srt",
+  "cover": "ATIVO_D0424_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-24/ATIVO-D0424-15_o_canudo_que_aprendeu_a_dobrar.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "O canudo dobrável nasceu porque uma menina não alcançava o copo.",
+   "caption": "O *canudo* dobrável | nasceu porque uma | *menina* não alcançava | o copo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "balcao",
+   "text": "Anos trinta, São Francisco. O pai vê a filha no balcão, brigando com um canudo reto.",
+   "caption": "Anos trinta, | São Francisco. | O *pai* vê | a filha no | balcão, | brigando com um | canudo *reto.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "parafuso",
+   "text": "Ele põe um parafuso dentro do canudo de papel. Aperta com fio dental. Tira. Ficou a sanfona.",
+   "caption": "Ele põe um | *parafuso* dentro do | canudo de papel. | Aperta com *fio* | dental. | Tira. | Ficou a *sanfona.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ele não mandou a menina crescer. Dobrou o canudo.",
+   "caption": "Ele não mandou | a menina *crescer.* | *Dobrou* o canudo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "E você, faz o cliente se esticar? Uma ficha de trinta campos, antes da primeira foto. Visita só em dia de semana, às duas da tarde. Pegue as três últimas pessoas que sumiram. Em que passo elas pararam? É ali que o canudo está reto. Dobre. Três perguntas agora, e o resto na visita. Uma noite por semana, para quem trabalha de dia. Os primeiros a comprar o canudo foram os hospitais. Quem estava deitado também conseguia beber. Você facilita para um, e ajuda muita gente que nem reclamou.",
+   "caption": "E você, | faz o cliente | se *esticar?* | Uma *ficha* de | trinta campos, | antes da primeira | foto. | *Visita* só em | dia de semana, | às duas da | tarde. | Pegue as três | últimas pessoas que | *sumiram.* | Em que passo | elas *pararam?* | É ali que | o canudo está | reto. | *Dobre.* | Três *perguntas* agora, | e o resto | na visita. | Uma *noite* por | semana, | para quem trabalha | de dia. | Os primeiros a | comprar o canudo | foram os *hospitais.* | Quem estava *deitado* | também conseguia beber. | Você facilita para | um, | e ajuda muita | gente que nem | *reclamou.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Não peça para o cliente se esticar. Dobre o canudo.",
+   "caption": "Não peça para | o cliente se | *esticar.* | *Dobre* o canudo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "balcao": 0.35,
+  "parafuso": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_canudo": {
+   "seg": "s1",
+   "word": "canudo",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_menina": {
+   "seg": "s1",
+   "word": "menina",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_pai": {
+   "seg": "s2",
+   "word": "pai",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_reto": {
+   "seg": "s2",
+   "word": "reto",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_parafuso": {
+   "seg": "s3",
+   "word": "parafuso",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_fio": {
+   "seg": "s3",
+   "word": "fio",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_sanfona": {
+   "seg": "s3",
+   "word": "sanfona",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_crescer": {
+   "seg": "s4",
+   "word": "crescer",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_dobrou": {
+   "seg": "s4",
+   "word": "Dobrou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_esticar": {
+   "seg": "s5",
+   "word": "esticar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_ficha": {
+   "seg": "s5",
+   "word": "ficha",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_visita": {
+   "seg": "s5",
+   "word": "Visita",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sumiram": {
+   "seg": "s5",
+   "word": "sumiram",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_pararam": {
+   "seg": "s5",
+   "word": "pararam",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dobre": {
+   "seg": "s5",
+   "word": "Dobre",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_perguntas": {
+   "seg": "s5",
+   "word": "perguntas",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_noite": {
+   "seg": "s5",
+   "word": "noite",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_hospitais": {
+   "seg": "s5",
+   "word": "hospitais",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_deitado": {
+   "seg": "s5",
+   "word": "deitado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_reclamou": {
+   "seg": "s5",
+   "word": "reclamou",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_esticar": {
+   "seg": "s6",
+   "word": "esticar",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_dobre": {
+   "seg": "s6",
+   "word": "Dobre",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_canudo",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_pai",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_parafuso",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_sanfona",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_dobrou",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_ficha",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_sumiram",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_dobre",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_noite",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_deitado",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_esticar",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_dobre",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_menina",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_crescer",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_esticar",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "saveur.com e en.wikipedia.org, origem da peça sanfonada e a primeira clientela dela.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: canudo, copo e parafuso já são ícones.",
+  "justificativaHorario": "15h: curiosidade curta para a pausa.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-04-24",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-04-24.json"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0"
+}
