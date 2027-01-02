@@ -1,61 +1,65 @@
 [
   {
     "seg": "s1",
-    "seconds": 5.08,
+    "seconds": 4.3,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s2",
-    "seconds": 5.09,
+    "seconds": 3.89,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s3",
-    "seconds": 12.22,
-    "palavras_nao_reconhecidas": []
+    "seconds": 11.92,
+    "palavras_nao_reconhecidas": [
+      "sobram"
+    ]
   },
   {
     "seg": "s4",
-    "seconds": 3.26,
+    "seconds": 2.72,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s5",
-    "seconds": 17.7,
-    "palavras_nao_reconhecidas": []
+    "seconds": 15.84,
+    "palavras_nao_reconhecidas": [
+      "valer"
+    ]
   },
   {
     "seg": "s6",
-    "seconds": 2.29,
+    "seconds": 2.47,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "s7",
-    "seconds": 3.99,
+    "seconds": 4.35,
     "palavras_nao_reconhecidas": []
   },
   {
     "seg": "TOTAL",
-    "seconds": 49.62,
-    "asr_match": 1.0,
-    "aligned_words": "149/149",
-    "words_per_min": 180,
-    "heard": "O casal escolheu o apartamento E a parcela veio bem maior do que você falou Você fez a conta em trinta e cinco anos Só que ele tem sessenta e dois Em muitos bancos a idade mais o prazo não passa de oitenta anos e seis meses Para ele sobram uns dezoito anos Num financiamento de trezentos mil a primeira parcela pode subir mais de seiscentos reais E você nem perguntou a idade Ficou com vergonha Então pergunte cedo e sem rodeio qual é a data de nascimento de quem vai financiar O banco usa isso na conta Num casal costuma valer a idade do mais velho Aí leve três perguntas ao banco Qual é o prazo máximo Quanto fica o seguro E dá para financiar só no nome do mais novo Idade não é problema Surpresa é Se você é corretor comente SISTEMA e conheça nosso sistema personalizado"
+    "seconds": 47.55,
+    "asr_match": 0.987,
+    "aligned_words": "147/149",
+    "words_per_min": 188,
+    "heard": "O casal escolheu o apartamento. E a parcela veio bem maior do que você falou. Você fez a conta em trinta e cinco anos, só que ele tem sessenta e dois Em muitos bancos, a idade mais o prazo não passa de oitenta anos e seis meses. Para ele sobra uns dezoito anos. Num financiamento de trezentos mil, a primeira parcela pode subir mais de seiscentos reais. E você nem perguntou a idade. Ficou com vergonha. Então pergunte cedo e sem rodeio. Qual é a data de nascimento de quem vai financiar? O banco usa isso na conta. Num casal costuma avaliar a idade do mais velho. Aí leve três perguntas ao banco. Qual é o prazo máximo? Quanto fica o seguro? E dá para financiar só no nome do mais novo? Idade não é problema. Surpresa é. Se você é corretor, comente sistema e conheça nosso sistema personalizado."
   },
   {
     "seg": "PROCESSAMENTO",
     "original": {
-      "seconds": 49.62,
-      "wpm": 180
+      "seconds": 50.01,
+      "wpm": 179
     },
     "pausas_moldadas": {
-      "n": 0,
-      "max_s": 0
+      "n": 20,
+      "max_s": 0.6
     },
-    "pausas_encurtadas_s": 0.0,
+    "pausas_encurtadas_s": 2.46,
     "final": {
-      "seconds": 49.62,
-      "wpm": 180
+      "seconds": 47.55,
+      "wpm": 188
     }
   }
 ]
