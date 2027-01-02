@@ -1,0 +1,553 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0423-12",
+ "lote": "D0423",
+ "title": "E se ele morasse em cima da padaria?",
+ "outputDir": "ATIVO_D0423_12",
+ "deliverables": {
+  "final": "ATIVO_D0423_12_FINAL.mp4",
+  "narration": "ATIVO_D0423_12_NARRACAO.wav",
+  "subtitles": "ATIVO_D0423_12_legendas.srt",
+  "cover": "ATIVO_D0423_12_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-23/ATIVO-D0423-12_e_se_ele_morasse_em_cima_da_padaria.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "E se o seu cliente morasse em cima de uma padaria?",
+   "caption": "E se o | seu *cliente* morasse | em cima de | uma *padaria?*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "pijama",
+   "text": "Pão quente, de pijama. Esqueceu o leite? É só descer.",
+   "caption": "*Pão* quente, | de pijama. | Esqueceu o *leite?* | É só descer.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "forno",
+   "text": "Só que o forno acende às quatro da manhã. E o caminhão da farinha chega às cinco.",
+   "caption": "Só que o | *forno* acende às | quatro da manhã. | E o *caminhão* | da farinha chega | às cinco.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ele visitou às três da tarde. A loja trabalha de madrugada.",
+   "caption": "Ele visitou às | três da *tarde.* | A loja trabalha | de *madrugada.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Pergunte na loja: que horas vem a entrega? Volte uma vez nessa hora. No quarto, ponha a mão no chão. Treme? Pode ser o motor da geladeira lá embaixo. Procure a chaminé. Ela vai até o telhado, ou sopra na janela dele? Pergunte ao síndico da dedetização, e se a conta de água é separada. E se a padaria fechar, o que pode abrir ali? Um bar? Uma oficina? A convenção diz o que pode. Tem cliente que foge disso. E tem quem procura: quem não dirige, e quem mora sozinho, e gosta de luz acesa na porta.",
+   "caption": "Pergunte na *loja:* | que horas vem | a *entrega?* | Volte uma vez | nessa hora. | No quarto, | ponha a *mão* | no chão. | *Treme?* | Pode ser o | motor da geladeira | lá embaixo. | Procure a *chaminé.* | Ela vai até | o telhado, | ou sopra na | *janela* dele? | Pergunte ao síndico | da *dedetização,* | e se a | conta de *água* | é separada. | E se a | padaria *fechar,* | o que pode | abrir ali? | Um *bar?* | Uma oficina? | A *convenção* diz | o que pode. | Tem cliente que | *foge* disso. | E tem quem | procura: | quem não *dirige,* | e quem mora | *sozinho,* | e gosta de | luz acesa na | porta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Você não vende só o apartamento. Vende o vizinho de baixo.",
+   "caption": "Você não vende | só o *apartamento.* | Vende o *vizinho* | de baixo.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "pijama": 0.35,
+  "forno": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_cliente": {
+   "seg": "s1",
+   "word": "cliente",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_padaria": {
+   "seg": "s1",
+   "word": "padaria",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_pao": {
+   "seg": "s2",
+   "word": "Pão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_leite": {
+   "seg": "s2",
+   "word": "leite",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_forno": {
+   "seg": "s3",
+   "word": "forno",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_caminhao": {
+   "seg": "s3",
+   "word": "caminhão",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_tarde": {
+   "seg": "s4",
+   "word": "tarde",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_madrugada": {
+   "seg": "s4",
+   "word": "madrugada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_loja": {
+   "seg": "s5",
+   "word": "loja",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_entrega": {
+   "seg": "s5",
+   "word": "entrega",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_mao": {
+   "seg": "s5",
+   "word": "mão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_treme": {
+   "seg": "s5",
+   "word": "Treme",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chamine": {
+   "seg": "s5",
+   "word": "chaminé",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_janela": {
+   "seg": "s5",
+   "word": "janela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dedetizacao": {
+   "seg": "s5",
+   "word": "dedetização",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_agua": {
+   "seg": "s5",
+   "word": "água",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fechar": {
+   "seg": "s5",
+   "word": "fechar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_bar": {
+   "seg": "s5",
+   "word": "bar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_convencao": {
+   "seg": "s5",
+   "word": "convenção",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_foge": {
+   "seg": "s5",
+   "word": "foge",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_dirige": {
+   "seg": "s5",
+   "word": "dirige",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_sozinho": {
+   "seg": "s5",
+   "word": "sozinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_apartamento": {
+   "seg": "s6",
+   "word": "apartamento",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_vizinho": {
+   "seg": "s6",
+   "word": "vizinho",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_cliente",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_pao",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_forno",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_tarde",
+   "offset": 0.0,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_loja",
+   "offset": -0.05,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_mao",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_chamine",
+   "offset": -0.05,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_dedetizacao",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_fechar",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_convencao",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_dirige",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_apartamento",
+   "offset": 0.0,
+   "sound": "tick",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.1,
+   "sound": "pop",
+   "gain": -29,
+   "pitch": -3
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.2,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.6,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.7,
+   "sound": "shimmer",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_padaria",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_tarde",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_apartamento",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T03.",
+  "trilhaPlanejada": "T03"
+ },
+ "modelos4": true,
+ "modelo": 4,
+ "modeloNome": "Maquete 3D",
+ "grade": {
+  "territorio": "e-se",
+  "origem": "pesquisa",
+  "origemRef": "condominiosc.com.br, moradia e comércio no mesmo empreendimento; loja e morador saíram da nossa imaginação.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "maquete 3D: loja embaixo e quarto em cima pedem volume.",
+  "justificativaHorario": "12h: padaria no almoço rende opinião.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T03; masters ausentes, fallback aprovado pelo cliente em 21/12). arco de descoberta.",
+  "data": "2027-04-23",
+  "slot": "12:00",
+  "arquivo": "PRODUCAO/grade/2027-04-23.json"
+ },
+ "formato": "maquete-3d",
+ "sistemaVisual": "1.0.0"
+}
