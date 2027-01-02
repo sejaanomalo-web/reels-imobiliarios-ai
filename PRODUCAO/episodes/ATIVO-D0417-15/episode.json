@@ -1,0 +1,559 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0417-15",
+ "lote": "D0417",
+ "title": "A escovinha da escada rolante",
+ "outputDir": "ATIVO_D0417_15",
+ "deliverables": {
+  "final": "ATIVO_D0417_15_FINAL.mp4",
+  "narration": "ATIVO_D0417_15_NARRACAO.wav",
+  "subtitles": "ATIVO_D0417_15_legendas.srt",
+  "cover": "ATIVO_D0417_15_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-17/ATIVO-D0417-15_a_escovinha_da_escada_rolante.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Aquela escovinha na escada rolante não é para limpar o sapato.",
+   "caption": "Aquela *escovinha* na | escada rolante não | é para limpar | o *sapato.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "vao",
+   "text": "Do lado do degrau, existe um vão estreito. Ele pode prender um cadarço, ou a ponta do tênis.",
+   "caption": "Do lado do | degrau, | existe um *vão* | estreito. | Ele pode prender | um *cadarço,* | ou a ponta | do *tênis.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "encosta",
+   "text": "A escovinha encosta antes. Você sente, e tira o pé, sem nem pensar.",
+   "caption": "A escovinha *encosta* | antes. | Você sente, | e tira o | *pé,* | sem nem pensar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "Ela não grita perigo. Só toca, na hora certa.",
+   "caption": "Ela não *grita* | perigo. | Só *toca,* | na hora certa.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Agora, pense na visita. O cliente anda olhando para cima: o teto, a vista, o armário. E o chão? Antes de ele chegar, procure onde alguém pode se machucar. Um degrau no meio da sala. O vidro da varanda, limpo demais. O piso do banheiro, molhado. Uma sobra de obra, com prego. Resolva o que der: seque, acenda a luz, ponha uma fita no vidro. No que sobrar, vá na frente, e avise um passo antes: cuidado, degrau aqui. Tem criança? Combine na porta quem segura a mão.",
+   "caption": "Agora, | pense na visita. | O cliente anda | olhando para *cima:* | o teto, | a vista, | o armário. | E o *chão?* | Antes de ele | chegar, | procure onde alguém | pode se *machucar.* | Um *degrau* no | meio da sala. | O *vidro* da | varanda, | limpo demais. | O piso do | banheiro, | *molhado.* | Uma sobra de | obra, | com *prego.* | Resolva o que | der: | *seque,* | acenda a luz, | ponha uma *fita* | no *vidro.* | No que sobrar, | vá na *frente,* | e avise um | passo antes: | *cuidado,* | *degrau* aqui. | Tem *criança?* | Combine na porta | quem segura a | mão.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Aviso bom chega um passo antes do tombo.",
+   "caption": "*Aviso* bom chega | um passo antes | do *tombo.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "vao": 0.35,
+  "encosta": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_escovinha": {
+   "seg": "s1",
+   "word": "escovinha",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_sapato": {
+   "seg": "s1",
+   "word": "sapato",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_vao": {
+   "seg": "s2",
+   "word": "vão",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_cadarco": {
+   "seg": "s2",
+   "word": "cadarço",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_tenis": {
+   "seg": "s2",
+   "word": "tênis",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_encosta": {
+   "seg": "s3",
+   "word": "encosta",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pe": {
+   "seg": "s3",
+   "word": "pé",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_grita": {
+   "seg": "s4",
+   "word": "grita",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_toca": {
+   "seg": "s4",
+   "word": "toca",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cima": {
+   "seg": "s5",
+   "word": "cima",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_chao": {
+   "seg": "s5",
+   "word": "chão",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_machucar": {
+   "seg": "s5",
+   "word": "machucar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_degrau": {
+   "seg": "s5",
+   "word": "degrau",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_vidro": {
+   "seg": "s5",
+   "word": "vidro",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_molhado": {
+   "seg": "s5",
+   "word": "molhado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_prego": {
+   "seg": "s5",
+   "word": "prego",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_seque": {
+   "seg": "s5",
+   "word": "seque",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fita": {
+   "seg": "s5",
+   "word": "fita",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_frente": {
+   "seg": "s5",
+   "word": "frente",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cuidado": {
+   "seg": "s5",
+   "word": "cuidado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_crianca": {
+   "seg": "s5",
+   "word": "criança",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_aviso": {
+   "seg": "s6",
+   "word": "Aviso",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_tombo": {
+   "seg": "s6",
+   "word": "tombo",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_escovinha",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_vao",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "t_tenis",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "p_pe",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "v_toca",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_chao",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_degrau",
+   "offset": -0.05,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_molhado",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_seque",
+   "offset": -0.05,
+   "sound": "hollow",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_frente",
+   "offset": 0.0,
+   "sound": "pin",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_crianca",
+   "offset": -0.05,
+   "sound": "whoosh_fold",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_aviso",
+   "offset": 0.0,
+   "sound": "shimmer",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_tombo",
+   "offset": 0.0,
+   "sound": "swish",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": -0.1,
+   "sound": "swish",
+   "gain": -29
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pin",
+   "gain": -27,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.15,
+   "sound": "whoosh_fold",
+   "gain": -28
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_direct",
+   "offset": -0.1,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.1,
+   "sound": "shimmer",
+   "gain": -25
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 2.3,
+   "sound": "chord",
+   "gain": -27
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_sapato",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_grita",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_aviso",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T01.",
+  "trilhaPlanejada": "T01"
+ },
+ "formato": "pictograma-cinematografico",
+ "sistemaVisual": "1.0.0",
+ "grade": {
+  "territorio": "fora-da-bolha",
+  "origem": "pesquisa",
+  "origemRef": "rádio Itatiaia, para que existem as cerdas laterais segundo a fabricante Schindler; folheto da Otis com faixas que afastam o pé da borda; lista de pontos de tombo montada por nós.",
+  "dataFato": "",
+  "pushPull": "push",
+  "justificativaModelo": "pictograma: cerdas, tênis e degrau funcionam em ícone.",
+  "justificativaHorario": "15h: curiosidade leve para quem está no shopping.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T01; masters ausentes, fallback aprovado pelo cliente em 21/12). cama de explicação.",
+  "data": "2027-04-17",
+  "slot": "15:00",
+  "arquivo": "PRODUCAO/grade/2027-04-17.json"
+ },
+ "modelos4": true,
+ "modelo": 2,
+ "modeloNome": "Pictograma cinematográfico"
+}
