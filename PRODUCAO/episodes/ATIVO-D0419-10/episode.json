@@ -1,0 +1,562 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "leadIn": 0.12,
+ "tail": 2.2,
+ "accent": "#02FB3F",
+ "pronunciation": {
+  "SISTEMA": "sistema"
+ },
+ "master": {
+  "tp": -3.0
+ },
+ "id": "ATIVO-D0419-10",
+ "lote": "D0419",
+ "title": "A câmera do vizinho no quintal",
+ "outputDir": "ATIVO_D0419_10",
+ "deliverables": {
+  "final": "ATIVO_D0419_10_FINAL.mp4",
+  "narration": "ATIVO_D0419_10_NARRACAO.wav",
+  "subtitles": "ATIVO_D0419_10_legendas.srt",
+  "cover": "ATIVO_D0419_10_capa.png"
+ },
+ "fonte": "ROTEIROS/ESTEIRA/2027-04-19/ATIVO-D0419-10_a_camera_do_vizinho_no_quintal.md",
+ "apuracao": {
+  "fato": "ver Parte A do roteiro",
+  "verificado_em": "2026-12-26",
+  "fontes": [],
+  "ressalvas": "ver roteiro"
+ },
+ "diagnostico": {
+  "publico_situacao": "corretor de imóveis",
+  "territorio": "ver grade",
+  "funcao": "C2 + C3",
+  "crenca_questionada": "ver roteiro",
+  "hipotese": "ver roteiro"
+ },
+ "cta": {
+  "type": "comentario",
+  "keyword": "SISTEMA",
+  "channel": "Direct",
+  "base_text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+  "curta": true,
+  "source": "Skill Mestre (21/11/2026): CTA falada vigente para novos Reels orgânicos; sem prometer Direct automático"
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A cliente amou o quintal. Até olhar para o muro.",
+   "caption": "A cliente amou | o *quintal.* | Até olhar para | o *muro.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s2",
+   "scene": "camera",
+   "text": "Tem uma câmera ali. É do vizinho, e aponta direto para a piscina.",
+   "caption": "Tem uma *câmera* | ali. | É do vizinho, | e aponta direto | para a *piscina.*",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s3",
+   "scene": "dono",
+   "text": "Você liga para o dono, e ele responde: ah, ele pode, o muro é dele.",
+   "caption": "Você liga para | o *dono,* | e ele responde: | ah, | ele *pode,* | o muro é | dele.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s4",
+   "scene": "virada",
+   "text": "O muro é dele. A sua piscina, não.",
+   "caption": "O *muro* é | dele. | A sua *piscina,* | não.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s5",
+   "scene": "acao",
+   "text": "Em Minas, uma moradora foi condenada a pagar doze mil reais a duas vizinhas. E teve que tirar as câmeras, ou mudar a posição. Mas comece pela conversa. Fotografe para onde ela aponta, e anote a data. Peça ao dono que fale com o vizinho, sem briga: dá para virar um pouco? Muita câmera também deixa cobrir um pedaço da imagem. Ele topou? Peça uma foto da tela, e guarde. Não topou? O dono faz o pedido por escrito, e procura um advogado. E conte tudo ao comprador, antes da proposta.",
+   "caption": "Em Minas, | uma moradora foi | *condenada* a pagar | doze mil reais | a duas vizinhas. | E teve que | *tirar* as câmeras, | ou mudar a | posição. | Mas comece pela | *conversa.* | *Fotografe* para onde | ela aponta, | e anote a | *data.* | Peça ao dono | que fale com | o vizinho, | sem briga: | dá para *virar* | um pouco? | Muita câmera também | deixa *cobrir* um | pedaço da imagem. | Ele *topou?* | Peça uma foto | da *tela,* | e guarde. | Não *topou?* | O dono faz | o pedido por | *escrito,* | e procura um | *advogado.* | E conte tudo | ao *comprador,* | antes da proposta.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s6",
+   "scene": "desfecho",
+   "text": "Câmera boa vigia a casa do dono. Não a vida do vizinho.",
+   "caption": "*Câmera* boa vigia | a casa do | dono. | Não a *vida* | do vizinho.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "s7",
+   "scene": "cta",
+   "text": "Se você é corretor, comente SISTEMA e conheça nosso sistema personalizado.",
+   "caption": "Se você é *corretor,* | comente *SISTEMA* | e conheça nosso | sistema *personalizado.*",
+   "pauseAfter": 0.3
+  }
+ ],
+ "voice": {
+  "shapePauses": {
+   "keepUnder": 0.22,
+   "ratio": 0.6,
+   "max": 0.6
+  },
+  "nota": "regra do cliente 19/11/2026 (tarde): pausas de respiração e suspense, sem embolar nem arrastar; 1,0× sem time-stretch",
+  "expandNumbers": true
+ },
+ "sceneLead": {
+  "camera": 0.35,
+  "dono": 0.35,
+  "virada": 0.35,
+  "acao": 0.35,
+  "desfecho": 0.35,
+  "cta": 0.3
+ },
+ "hideCaptions": [],
+ "cues": {
+  "h_quintal": {
+   "seg": "s1",
+   "word": "quintal",
+   "edge": "start",
+   "offset": 0
+  },
+  "h_muro": {
+   "seg": "s1",
+   "word": "muro",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_camera": {
+   "seg": "s2",
+   "word": "câmera",
+   "edge": "start",
+   "offset": 0
+  },
+  "t_piscina": {
+   "seg": "s2",
+   "word": "piscina",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_dono": {
+   "seg": "s3",
+   "word": "dono",
+   "edge": "start",
+   "offset": 0
+  },
+  "p_pode": {
+   "seg": "s3",
+   "word": "pode",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_muro": {
+   "seg": "s4",
+   "word": "muro",
+   "edge": "start",
+   "offset": 0
+  },
+  "v_piscina": {
+   "seg": "s4",
+   "word": "piscina",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_condenada": {
+   "seg": "s5",
+   "word": "condenada",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tirar": {
+   "seg": "s5",
+   "word": "tirar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_conversa": {
+   "seg": "s5",
+   "word": "conversa",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_fotografe": {
+   "seg": "s5",
+   "word": "Fotografe",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_data": {
+   "seg": "s5",
+   "word": "data",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_virar": {
+   "seg": "s5",
+   "word": "virar",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_cobrir": {
+   "seg": "s5",
+   "word": "cobrir",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_topou": {
+   "seg": "s5",
+   "word": "topou",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_tela": {
+   "seg": "s5",
+   "word": "tela",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_escrito": {
+   "seg": "s5",
+   "word": "escrito",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_advogado": {
+   "seg": "s5",
+   "word": "advogado",
+   "edge": "start",
+   "offset": 0
+  },
+  "a_comprador": {
+   "seg": "s5",
+   "word": "comprador",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_camera": {
+   "seg": "s6",
+   "word": "Câmera",
+   "edge": "start",
+   "offset": 0
+  },
+  "d_vida": {
+   "seg": "s6",
+   "word": "vida",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_quer": {
+   "seg": "s7",
+   "word": "Se",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_comment": {
+   "seg": "s7",
+   "word": "comente",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_word": {
+   "seg": "s7",
+   "word": "SISTEMA",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_tiles": {
+   "seg": "s7",
+   "word": "conheça",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_sys": {
+   "seg": "s7",
+   "word": "sistema",
+   "edge": "start",
+   "offset": 0,
+   "occ": 2
+  },
+  "cta_leads": {
+   "seg": "s7",
+   "word": "nosso",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_atend": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_direct": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "start",
+   "offset": 0
+  },
+  "cta_end": {
+   "seg": "s7",
+   "word": "personalizado",
+   "edge": "end",
+   "offset": 0
+  }
+ },
+ "series": {},
+ "sfx": [
+  {
+   "cue": "h_quintal",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "t_camera",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "p_dono",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "v_muro",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_condenada",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_conversa",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_data",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_cobrir",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "a_tela",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "a_advogado",
+   "offset": 0.0,
+   "sound": "block",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "d_camera",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": -2
+  },
+  {
+   "cue": "d_vida",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -28,
+   "pitch": 2
+  },
+  {
+   "cue": "cta_quer",
+   "offset": 0.05,
+   "sound": "pop",
+   "gain": -27,
+   "pitch": -2
+  },
+  {
+   "cue": "cta_tiles",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25
+  },
+  {
+   "cue": "cta_leads",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_atend",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 6
+  },
+  {
+   "cue": "cta_comment",
+   "offset": -0.05,
+   "sound": "pop",
+   "gain": -25,
+   "pitch": 3
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.0,
+   "sound": "typing",
+   "gain": -29
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.75,
+   "sound": "click",
+   "gain": -24
+  },
+  {
+   "cue": "cta_word",
+   "offset": 0.85,
+   "sound": "whoosh_up",
+   "gain": -28
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 0.0,
+   "sound": "pop",
+   "gain": -26,
+   "pitch": 4
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.2,
+   "sound": "click",
+   "gain": -23,
+   "pitch": 5
+  },
+  {
+   "cue": "cta_direct",
+   "offset": 1.28,
+   "sound": "shimmer",
+   "gain": -28
+  }
+ ],
+ "music": {
+  "gain": -30,
+  "duck": -5.5,
+  "bpm": 88,
+  "prog": [
+   {
+    "at": 0,
+    "notes": [
+     26,
+     38,
+     45,
+     50,
+     54
+    ],
+    "root": 38,
+    "dens": 1,
+    "bright": 0.5,
+    "label": "abertura"
+   },
+   {
+    "at": "cue:h_muro",
+    "notes": [
+     31,
+     43,
+     50,
+     55,
+     59
+    ],
+    "root": 43,
+    "dens": 2,
+    "bright": 0.55,
+    "label": "desenvolvimento"
+   },
+   {
+    "at": "cue:v_muro",
+    "notes": [
+     33,
+     45,
+     52,
+     57,
+     60
+    ],
+    "root": 45,
+    "dens": 1,
+    "bright": 0.45,
+    "label": "virada"
+   },
+   {
+    "at": "cue:d_camera",
+    "notes": [
+     29,
+     41,
+     48,
+     53,
+     57
+    ],
+    "root": 41,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "desfecho"
+   },
+   {
+    "at": "cue:cta_sys",
+    "notes": [
+     24,
+     36,
+     48,
+     52,
+     55,
+     62
+    ],
+    "root": 36,
+    "dens": 2,
+    "bright": 0.6,
+    "label": "Cadd9 — sistema"
+   }
+  ],
+  "nota": "21/12/2026: trilha SINTETIZADA por código (masters T01–T05 ausentes no container; fallback aprovado pelo cliente no chat em 21/12). Trilha planejada na grade: T05.",
+  "trilhaPlanejada": "T05"
+ },
+ "modelos4": true,
+ "modelo": 1,
+ "modeloNome": "Cartoon explicativo",
+ "grade": {
+  "territorio": "corretor-real",
+  "origem": "pesquisa",
+  "origemRef": "portal do TJMG, setembro de 2025, moradora condenada por câmeras que alcançavam a casa ao lado; sequência da conversa pensada pelo time ATIVO.",
+  "dataFato": "",
+  "pushPull": "pull",
+  "justificativaModelo": "cartoon: cliente, dono e vizinho pedem rosto.",
+  "justificativaHorario": "10h: segunda-feira, véspera de captação nova: olhar o muro antes das fotos.",
+  "trilha": "",
+  "justificativaTrilha": "SINTETIZADA (planejada T05; masters ausentes, fallback aprovado pelo cliente em 21/12). motor prático.",
+  "data": "2027-04-19",
+  "slot": "10:00",
+  "arquivo": "PRODUCAO/grade/2027-04-19.json"
+ },
+ "formato": "cartoon-explicativo",
+ "sistemaVisual": "1.0.0"
+}
